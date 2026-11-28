@@ -994,7 +994,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-28T17:00:28.330897",
+  "quando": "2026-11-28T17:30:23.446734",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24472,7 +24472,8 @@
   "cupom": null,
   "msg": "Pso8g2rv_q1nEug-19sBq53iqHP95g-BN4",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Chinelo Havaianas Feminino Slim Tira Fina Delicado Original Promoção*\n\nDe ~R$79~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50azVW0QpG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134275-820lp-mty4s1y46jghd9"
+  "imagem": "https://cf.shopee.com.br/file/br-11134275-820lp-mty4s1y46jghd9",
+  "conferido": "2026-11-28T17:31:38.769849"
  },
  "3274098": {
   "quando": "2026-11-28T15:30:40.649368",
@@ -24576,5 +24577,22 @@
   "msg": "Psp9QJ9eyzO83Bw-14MBq53iqHP95g-BOI",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Lembrancinha de Batizado para Padrinhos Vela Aromática + Saco de organza e Divino Espírito Santo*\n\nDe ~R$45~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMpEZ29ex",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6feug0eqals0f"
+ },
+ "3274646": {
+  "quando": "2026-11-28T17:30:28.869156",
+  "titulo": "Smart TV Semp 43 43S42R Full HD Roku TV Dolby Audio Wi-Fi",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/80EbHNwMq0",
+  "publico": null,
+  "produto": "shopee:52118023642",
+  "preco": 1539.99,
+  "shopee": [
+   359168917,
+   52118023642
+  ],
+  "cupom": null,
+  "msg": "PsrCgHEKZb6fwt0-16oBq53iqHP95g-BOM",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Smart TV Semp 43” 43S42R Full HD Roku TV Dolby Audio Wi-Fi*\n\nDe ~R$3666~\nPor *R$1540* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80EbHNwMq0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9lcuvgzf9cd3"
  }
 }
