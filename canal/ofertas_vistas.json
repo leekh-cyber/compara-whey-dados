@@ -994,7 +994,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-28T19:00:30.295140",
+  "quando": "2026-11-28T19:30:25.012046",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24651,5 +24651,61 @@
   "msg": "PspSso2_BSJDU9s-128Bq53iqHP95g-BOY",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Cadeira de Escritório Presidente Dr.Office Work Pro Giratória, Mesh Respirável, Braço Ajustável*\n\nDe ~R$983~\nPor *R$600* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LhhPLQJDF",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mo8j20yzf28190"
+ },
+ "3275088": {
+  "quando": "2026-11-28T19:30:28.598148",
+  "titulo": "Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W8aTqOsMc",
+  "publico": null,
+  "produto": "shopee:23892248706",
+  "preco": 59.9,
+  "shopee": [
+   984366979,
+   23892248706
+  ],
+  "cupom": null,
+  "msg": "PsrAGxOGVZKB4NQ-1ycBq53iqHP95g-BOc",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8aTqOsMc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdo33se7hts3e"
+ },
+ "3275083": {
+  "quando": "2026-11-28T19:31:37.789988",
+  "titulo": "Sapatilha Nautica Sola Anti Derrapante Meia Neoprene Tenis Hibrido Meia Praia Canoagem Pesca Rio Jet",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgFb4jKyo",
+  "publico": null,
+  "produto": "shopee:58208944738",
+  "preco": 31.96,
+  "shopee": [
+   1467811745,
+   58208944738
+  ],
+  "cupom": null,
+  "msg": "PsoYrpbpIjf2ox8-1yABq53iqHP95g-BOg",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Sapatilha Nautica Sola Anti Derrapante Meia Neoprene Tenis Hibrido Meia Praia Canoagem Pesca Rio Jet*\n\nDe ~R$79~\nA partir de *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgFb4jKyo",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mtz77x28chkzfc"
+ },
+ "3275092": {
+  "quando": "2026-11-28T19:32:44.492979",
+  "titulo": "Luz de LED com Sensor de Presença para Armário 20cm Ultra Fina Recarregável 3 Cores",
+  "loja": "shopee"
+ },
+ "3275011": {
+  "quando": "2026-11-28T19:32:46.486819",
+  "titulo": "Smart TV LG Nano UHD AI 4K 65\" 65NU850BPSA",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/qlQsc6mTx",
+  "publico": null,
+  "produto": "shopee:51021706993",
+  "preco": 3467.9,
+  "shopee": [
+   1343318906,
+   51021706993
+  ],
+  "cupom": null,
+  "msg": "PsqxmYLlWGGm4ek-14YBq53iqHP95g-BOk",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Smart TV LG Nano UHD AI 4K 65\" 65NU850BPSA*\n\nDe ~R$4816~\nPor *R$3468* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qlQsc6mTx",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mvlysr7rxhxe13"
  }
 }
