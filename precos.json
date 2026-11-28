@@ -1462,10 +1462,10 @@
     },
     "growth-isolado": {
       "oferta": {
-        "valor": 349.9,
-        "loja": "Mercado Livre",
+        "valor": 299.9,
+        "loja": "Growth (oficial)",
         "data": "2026-11-28",
-        "url": "https://www.mercadolivre.com.br/whey-protein-isolado-1kg-growth-supplements-chocolate/p/MLB26879184",
+        "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
         "afiliado": ""
       },
       "historico": [
@@ -1536,8 +1536,8 @@
         },
         {
           "data": "2026-11-28",
-          "valor": 349.9,
-          "loja": "Mercado Livre"
+          "valor": 299.9,
+          "loja": "Growth (oficial)"
         }
       ],
       "lojas": [
@@ -1666,7 +1666,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
           "valor": 299.9,
-          "data": "2026-11-27",
+          "data": "2026-11-28",
           "embalagem": 1000,
           "historico": [
             {
@@ -1763,6 +1763,10 @@
             },
             {
               "data": "2026-11-27",
+              "valor": 299.9
+            },
+            {
+              "data": "2026-11-28",
               "valor": 299.9
             }
           ]
@@ -16340,7 +16344,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/3-whey-protein-1kg-growth-supplements-p985944",
           "valor": 239.9,
-          "data": "2026-11-27",
+          "data": "2026-11-28",
           "embalagem": 1000,
           "historico": [
             {
@@ -16438,6 +16442,10 @@
             {
               "data": "2026-11-27",
               "valor": 239.9
+            },
+            {
+              "data": "2026-11-28",
+              "valor": 239.9
             }
           ]
         }
@@ -16478,7 +16486,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/whey-protein-hidrolisado-1kg-sabor-natural-growth-supplements-p985872",
           "valor": 399.9,
-          "data": "2026-11-27",
+          "data": "2026-11-28",
           "embalagem": 1000,
           "historico": [
             {
@@ -16576,6 +16584,10 @@
             {
               "data": "2026-11-27",
               "valor": 399.9
+            },
+            {
+              "data": "2026-11-28",
+              "valor": 399.9
             }
           ]
         }
@@ -16601,7 +16613,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/whey-protein-zero-lactose",
           "valor": 259.9,
-          "data": "2026-11-27",
+          "data": "2026-11-28",
           "embalagem": 1000,
           "historico": [
             {
@@ -16698,6 +16710,10 @@
             },
             {
               "data": "2026-11-27",
+              "valor": 259.9
+            },
+            {
+              "data": "2026-11-28",
               "valor": 259.9
             }
           ]
@@ -16933,7 +16949,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/medium-whey-protein-1kg-growth-supplements-p986001",
           "valor": 119.9,
-          "data": "2026-11-27",
+          "data": "2026-11-28",
           "embalagem": 1000,
           "historico": [
             {
@@ -17030,6 +17046,10 @@
             },
             {
               "data": "2026-11-27",
+              "valor": 119.9
+            },
+            {
+              "data": "2026-11-28",
               "valor": 119.9
             }
           ]
