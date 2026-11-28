@@ -994,7 +994,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-28T16:30:25.124949",
+  "quando": "2026-11-28T17:00:28.330897",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24274,7 +24274,7 @@
   "msg": "PsqtBtUqeXKO_Rc-1yMBq53iqHP95g-BNU",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Ar Condicionado TCL Split Hi Wall Elite Inverter 12.000 Btus Tac-12csgv-inv Frio 220v*\n\nDe ~R$3146~\nPor *R$1951* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXFnuIMSO",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meiqxdj3jimb7c",
-  "conferido": "2026-11-28T13:31:43.347004"
+  "conferido": "2026-11-28T17:04:10.727287"
  },
  "3272745": {
   "quando": "2026-11-28T10:01:52.882097",
@@ -24454,7 +24454,8 @@
   "cupom": null,
   "msg": "Psp8HMEeXd.KTwo-15IBq53iqHP95g-BN0",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Smart TV HQ 32\" HD tela sem Bordas Sistema Android Design Slim HQS32NKHM*\n\nDe ~R$1057~\nPor *R$899* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qdxfZjVE0",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratl-mb4317s4tber51"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratl-mb4317s4tber51",
+  "conferido": "2026-11-28T17:04:10.263762"
  },
  "3273937": {
   "quando": "2026-11-28T14:30:31.598335",
@@ -24499,5 +24500,81 @@
   "quando": "2026-11-28T15:54:03.815266",
   "titulo": "Monitor Gamer 27\" 1ms 100Hz IPS AMD FreeSync Full HD HDMI DP Frameless HQ Premiu",
   "loja": "shopee"
+ },
+ "3274603": {
+  "quando": "2026-11-28T17:00:32.857346",
+  "titulo": "Caixa De Som Bluetooth Waaw Boom 100Sb By Alok Ipx7",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3LSlgl3ljE",
+  "publico": null,
+  "produto": "shopee:58263748264",
+  "preco": 329.0,
+  "shopee": [
+   1854145879,
+   58263748264
+  ],
+  "cupom": {
+   "codigo": "FINAL50",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoojXe6K.RGiQw-17UBq53iqHP95g-BOA",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Caixa De Som Bluetooth Waaw Boom 100SB By Alok IPX7*\n\nPor *R$329* 🔥\n\n🎟️ Cupom: *FINAL50*\n💸 Com o cupom: *R$265*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LSlgl3ljE",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258k-mq7zrmzah34d55"
+ },
+ "3274602": {
+  "quando": "2026-11-28T17:01:47.449351",
+  "titulo": "Gabinete Gamer Pichau Osiris Mini-Tower Lateral de Vidro Preto PG-OSI-BK",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUvwE0nfJD",
+  "publico": null,
+  "produto": "shopee:22799669620",
+  "preco": 276.9,
+  "shopee": [
+   627750190,
+   22799669620
+  ],
+  "cupom": {
+   "codigo": "FINAL50",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqZnhglas3Vm_8-1z8Bq53iqHP95g-BOE",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Gabinete Gamer Pichau Osiris, Mini-Tower, Lateral de Vidro, Preto, PG-OSI-BK*\n\nDe ~R$576~\nPor *R$277* 🔥\n\n🎟️ Cupom: *FINAL50*\n💸 Com o cupom: *R$215*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUvwE0nfJD",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-mse9z2nshzwh24"
+ },
+ "3274600": {
+  "quando": "2026-11-28T17:02:56.280764",
+  "titulo": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00 Inverter 220v",
+  "loja": "shopee"
+ },
+ "3274577": {
+  "quando": "2026-11-28T17:02:58.128905",
+  "titulo": "Ar Condicionado Split Hi Wall Electrolux MaxComfort Full Inverter 9.000 Btus Frio 220V R-32",
+  "loja": "shopee"
+ },
+ "3274621": {
+  "quando": "2026-11-28T17:03:00.224909",
+  "titulo": "Smart TV 50\" Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
+  "loja": "shopee"
+ },
+ "3274551": {
+  "quando": "2026-11-28T17:03:02.219220",
+  "titulo": "Lembrancinha de Batizado para Padrinhos Vela Aromática + Saco de organza e Divino Espírito Santo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9fMpEZ29ex",
+  "publico": null,
+  "produto": "shopee:23197594831",
+  "preco": 31.98,
+  "shopee": [
+   389375599,
+   23197594831
+  ],
+  "cupom": null,
+  "msg": "Psp9QJ9eyzO83Bw-14MBq53iqHP95g-BOI",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Lembrancinha de Batizado para Padrinhos Vela Aromática + Saco de organza e Divino Espírito Santo*\n\nDe ~R$45~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMpEZ29ex",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6feug0eqals0f"
  }
 }
