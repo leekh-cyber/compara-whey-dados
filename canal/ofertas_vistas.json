@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T17:30:25.445008",
+  "quando": "2026-11-29T18:00:27.364631",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24792,7 +24792,7 @@
   "msg": "Psr1PnngPtlXLUc-1_kBq53iqHP95g-BPE",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Capa de Couro Para Cobrir Moto Interior Não Risca Impermeável Anti Uv*\n\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CKwr8Dbk",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-3rm21ztakmjv38",
-  "conferido": "2026-11-29T14:30:32.710291"
+  "conferido": "2026-11-29T18:00:34.544742"
  },
  "3276207": {
   "quando": "2026-11-29T11:31:44.686261",
@@ -24934,6 +24934,11 @@
  "3277163": {
   "quando": "2026-11-29T17:00:35.357491",
   "titulo": "Kit 2 Whey Core 70% de Proteína Concentrada 900g",
+  "loja": "shopee"
+ },
+ "3277322": {
+  "quando": "2026-11-29T18:00:33.710503",
+  "titulo": "Fonte ASRock Pro 750W 80 Plus Bronze ATX 3.1 PCIe 5.1 PFC Ativo Preto PRO-750B",
   "loja": "shopee"
  }
 }
