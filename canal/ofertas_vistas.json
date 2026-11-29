@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T16:30:25.132909",
+  "quando": "2026-11-29T17:00:27.912723",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24851,7 +24851,8 @@
   "cupom": null,
   "msg": "PspMUS95TqEbwqE-1_EBq53iqHP95g-BPQ",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km*\n\nDe ~R$17019~\nPor *R$7999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS1uOFSYQ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms6hnwelcrnpb5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms6hnwelcrnpb5",
+  "conferido": "2026-11-29T17:01:39.988798"
  },
  "3276699": {
   "quando": "2026-11-29T14:00:36.317742",
@@ -24909,6 +24910,30 @@
  "3277113": {
   "quando": "2026-11-29T16:30:29.153229",
   "titulo": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,ZNO-ZNN",
+  "loja": "shopee"
+ },
+ "3277213": {
+  "quando": "2026-11-29T17:00:32.228917",
+  "titulo": "QIAODAN LEILI 2.0 GT unissex",
+  "loja": "shopee"
+ },
+ "3277167": {
+  "quando": "2026-11-29T17:00:37.073538",
+  "titulo": "Ar Condicionado Split Philco 24.000 Btus Pac24fi Frio 220v",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4qHb4PGAJQ",
+  "publico": null,
+  "produto": "shopee:56413355089",
+  "preco": 2929.35,
+  "shopee": [
+   1009975506,
+   56413355089
+  ],
+  "cupom": null
+ },
+ "3277163": {
+  "quando": "2026-11-29T17:00:35.357491",
+  "titulo": "Kit 2 Whey Core 70% de Proteína Concentrada 900g",
   "loja": "shopee"
  }
 }
