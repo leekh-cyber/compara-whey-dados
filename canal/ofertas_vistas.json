@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T10:30:28.261930",
+  "quando": "2026-11-29T11:00:28.536471",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24764,5 +24764,10 @@
    20799841386
   ],
   "cupom": null
+ },
+ "3276111": {
+  "quando": "2026-11-29T11:00:32.278423",
+  "titulo": "Parafusadeira Furadeira 25V Nakasaki Sem Fio",
+  "loja": "shopee"
  }
 }
