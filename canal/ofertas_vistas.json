@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T19:00:27.691658",
+  "quando": "2026-11-29T19:30:24.905006",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24755,7 +24755,7 @@
   "msg": "Psr4.EcdKM8HBuE-19MBq53iqHP95g-BO8",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Lava e Seca Philco 16 Programas Eco Inverter 11kg Titânio PLS11C*\n\nDe ~R$4666~\nPor *R$2847* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUJ8XwNB1",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-m0962ly7mhgne8",
-  "conferido": "2026-11-29T16:30:30.573404"
+  "conferido": "2026-11-29T19:31:41.429557"
  },
  "3275825": {
   "quando": "2026-11-29T09:31:44.077461",
@@ -24829,7 +24829,7 @@
   "msg": "PsrNtc8fOn3KmAw-1_MBq53iqHP95g-BPM",
   "texto": "🖤 *BLACK FRIDAY*\n\n*MODOFO Smart Ring Anel Inteligente com Tela Touch – Monitor de Sono, Frequência Cardíaca Estresse e Saúde Feminina*\n\nDe ~R$300~\nA partir de *R$159* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqhnSL7cu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvpfd25xnev61c",
-  "conferido": "2026-11-29T16:01:41.295105"
+  "conferido": "2026-11-29T19:31:40.845985"
  },
  "3276597": {
   "quando": "2026-11-29T13:30:32.884106",
@@ -25039,5 +25039,22 @@
    58217716573
   ],
   "cupom": null
+ },
+ "3277592": {
+  "quando": "2026-11-29T19:30:29.000685",
+  "titulo": "Patinete infantil 3 rodas LED ajustável",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7fbmbuBEQK",
+  "publico": null,
+  "produto": "shopee:21798597083",
+  "preco": 57.9,
+  "shopee": [
+   325008325,
+   21798597083
+  ],
+  "cupom": null,
+  "msg": "PsrNhGk2QweN3pQ-1_sBq53iqHP95g-BPo",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina*\n\nA partir de *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbmbuBEQK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mpnszoiek9og7e"
  }
 }
