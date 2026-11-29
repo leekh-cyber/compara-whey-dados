@@ -1,51 +1,4 @@
 {
- "3158341": {
-  "quando": "2026-10-30T19:41:41.234389",
-  "titulo": "Conjunto Linho Feminino Camisa E Short Linha Premium"
- },
- "3158338": {
-  "quando": "2026-10-30T19:41:43.271481",
-  "titulo": "Body Splash Masculino Blunn 200ml By Primacial - Perfume Floral Cítrico"
- },
- "3158354": {
-  "quando": "2026-10-30T19:41:45.627185",
-  "titulo": "Mesa Diretor 1,80m Dynamica Cor Preto Ônix  Est.Preta"
- },
- "3158327": {
-  "quando": "2026-10-30T19:41:49.324133",
-  "titulo": "Proteína Max Titanium Whey Pro Concetrado Em Pó Sabor Morango X 1kg",
-  "link": "https://meli.la/15Mfz9q"
- },
- "3158364": {
-  "quando": "2026-10-30T19:41:58.571949",
-  "titulo": "Camiseta Casual Masculina Básica Gola Careca Reserva Oferta"
- },
- "3158363": {
-  "quando": "2026-10-30T19:41:59.690549",
-  "titulo": "Armário de Cozinha Compacta Xangai Multimóveis VM2840 BrancoLacca Fumê",
-  "link": "https://meli.la/1uivnKG"
- },
- "3158337": {
-  "quando": "2026-10-30T19:42:04.260070",
-  "titulo": "Perfume Carolina Herrera Good Girl Eau De Parfum 150 Ml Feminino"
- },
- "3158263": {
-  "quando": "2026-10-30T19:42:05.555818",
-  "titulo": "Monitor Gamer Curvo Aoc Agon Quad 32'' 180hz Hdr10 Cq32g4e"
- },
- "3158352": {
-  "quando": "2026-10-30T19:42:06.748706",
-  "titulo": "Placa Mãe A520m K V2 Amd Am4 Matx Ddr4 Gigabyte"
- },
- "3158326": {
-  "quando": "2026-10-30T19:42:07.850550",
-  "titulo": "Monitor Gamer Curvo Samsung Odyssey G5, 27\", Qhd, 165hz Cor Preto"
- },
- "3158329": {
-  "quando": "2026-10-30T19:42:08.958536",
-  "titulo": "Perfume Árabe Lattafa Asdaaf Ameerat Al Arab EDP 100ml",
-  "link": "https://meli.la/1m56HUA"
- },
  "3159044": {
   "quando": "2026-10-31T03:01:30.011604",
   "titulo": "Kit 4 Bermudas Tactel"
@@ -900,7 +853,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T19:30:24.905006",
+  "quando": "2026-11-29T20:00:30.292470",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24852,7 +24805,7 @@
   "msg": "PspMUS95TqEbwqE-1_EBq53iqHP95g-BPQ",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km*\n\nDe ~R$17019~\nPor *R$7999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS1uOFSYQ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms6hnwelcrnpb5",
-  "conferido": "2026-11-29T17:01:39.988798"
+  "conferido": "2026-11-29T20:01:45.097521"
  },
  "3276699": {
   "quando": "2026-11-29T14:00:36.317742",
@@ -25056,5 +25009,22 @@
   "msg": "PsrNhGk2QweN3pQ-1_sBq53iqHP95g-BPo",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina*\n\nA partir de *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbmbuBEQK",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mpnszoiek9og7e"
+ },
+ "3265704": {
+  "quando": "2026-11-29T20:00:35.586663",
+  "titulo": "Kit Finalizadores Elseve Loreal Paris: Colágeno + Óleo Extraordinário + Liso dos Sonhos",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8pnk27LUbB",
+  "publico": null,
+  "produto": "shopee:58271490008",
+  "preco": 108.2,
+  "shopee": [
+   1855095856,
+   58271490008
+  ],
+  "cupom": null,
+  "msg": "PsrHWpxkiVppD8c-1wkBq53iqHP95g-BPs",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*KIT Finalizadores Elseve Loreal Paris: Colágeno + Óleo Extraordinário + Liso dos Sonhos*\n\nDe ~R$183~\nPor *R$108* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnk27LUbB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mus3indp2tqb67"
  }
 }
