@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T16:00:30.843496",
+  "quando": "2026-11-29T16:30:25.132909",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24755,7 +24755,7 @@
   "msg": "Psr4.EcdKM8HBuE-19MBq53iqHP95g-BO8",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Lava e Seca Philco 16 Programas Eco Inverter 11kg Titânio PLS11C*\n\nDe ~R$4666~\nPor *R$2847* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUJ8XwNB1",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-m0962ly7mhgne8",
-  "conferido": "2026-11-29T13:01:52.970884"
+  "conferido": "2026-11-29T16:30:30.573404"
  },
  "3275825": {
   "quando": "2026-11-29T09:31:44.077461",
@@ -24905,5 +24905,10 @@
    22099006912
   ],
   "cupom": null
+ },
+ "3277113": {
+  "quando": "2026-11-29T16:30:29.153229",
+  "titulo": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,ZNO-ZNN",
+  "loja": "shopee"
  }
 }
