@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T13:30:26.159244",
+  "quando": "2026-11-29T14:00:28.059477",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24832,6 +24832,28 @@
  "3276597": {
   "quando": "2026-11-29T13:30:32.884106",
   "titulo": "Ar Condicionado Split Midea Inverter 24.000 BTU",
+  "loja": "shopee"
+ },
+ "3276661": {
+  "quando": "2026-11-29T14:00:38.501221",
+  "titulo": "Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/gS1uOFSYQ",
+  "publico": null,
+  "produto": "shopee:58216741679",
+  "preco": 7999.0,
+  "shopee": [
+   1461936230,
+   58216741679
+  ],
+  "cupom": null,
+  "msg": "PspMUS95TqEbwqE-1_EBq53iqHP95g-BPQ",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km*\n\nDe ~R$17019~\nPor *R$7999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS1uOFSYQ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms6hnwelcrnpb5"
+ },
+ "3276699": {
+  "quando": "2026-11-29T14:00:36.317742",
+  "titulo": "Monitor Gamer Curvo AOC AGON QUAD 34\" Ultrawide WQHD 180Hz 0,5ms Base Ajustável U34G4C",
   "loja": "shopee"
  }
 }
