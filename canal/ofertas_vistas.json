@@ -900,7 +900,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T12:30:24.790396",
+  "quando": "2026-11-29T13:00:28.990122",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24754,7 +24754,8 @@
   "cupom": null,
   "msg": "Psr4.EcdKM8HBuE-19MBq53iqHP95g-BO8",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Lava e Seca Philco 16 Programas Eco Inverter 11kg Titânio PLS11C*\n\nDe ~R$4666~\nPor *R$2847* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUJ8XwNB1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-m0962ly7mhgne8"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-m0962ly7mhgne8",
+  "conferido": "2026-11-29T13:01:52.970884"
  },
  "3275825": {
   "quando": "2026-11-29T09:31:44.077461",
@@ -24810,5 +24811,22 @@
   "quando": "2026-11-29T12:00:38.571668",
   "titulo": "Kit Ventoinha Pichau Ventus NX ARGB 5x120mm Branco PCH-VTNX5-WH01",
   "loja": "shopee"
+ },
+ "3276531": {
+  "quando": "2026-11-29T13:00:36.688309",
+  "titulo": "MODOFO Smart Ring Anel Inteligente com Tela Touch Monitor de Sono Frequência Cardíaca Estresse e Saúde Feminina",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5fqhnSL7cu",
+  "publico": "feminino",
+  "produto": "shopee:58270519026",
+  "preco": 159.0,
+  "shopee": [
+   1929327476,
+   58270519026
+  ],
+  "cupom": null,
+  "msg": "PsrNtc8fOn3KmAw-1_MBq53iqHP95g-BPM",
+  "texto": "🖤 *BLACK FRIDAY*\n\n*MODOFO Smart Ring Anel Inteligente com Tela Touch – Monitor de Sono, Frequência Cardíaca Estresse e Saúde Feminina*\n\nDe ~R$300~\nA partir de *R$159* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqhnSL7cu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvpfd25xnev61c"
  }
 }
