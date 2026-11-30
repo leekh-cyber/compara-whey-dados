@@ -802,7 +802,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-30T10:30:27.631009",
+  "quando": "2026-11-30T11:00:29.393212",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25091,7 +25091,8 @@
   },
   "msg": "PsrPbpencT_z7oU-10YBq53iqHP95g-BP8",
   "texto": "💻 *CYBER MONDAY*\n\n*Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+*\n\nDe ~R$3088~\nPor *R$2378* 🔥\n\n🎟️ Cupom: *HDR10*\n💸 Com o cupom: *R$1848*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gKaIP6amX",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
+  "conferido": "2026-11-30T11:04:02.891695"
  },
  "3278626": {
   "quando": "2026-11-30T08:01:55.057500",
@@ -25137,7 +25138,8 @@
   "cupom": null,
   "msg": "PspPRRGUefva3W8-12ABq53iqHP95g-BQA",
   "texto": "💻 *CYBER MONDAY*\n\n*Árvore de Natal Premium Super Cheia Grande Luxo Decoração de Natal*\n\nA partir de *R$130* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AmzepPQHJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfyeoex5dudh03"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfyeoex5dudh03",
+  "conferido": "2026-11-30T11:04:03.363459"
  },
  "3278743": {
   "quando": "2026-11-30T08:30:30.452335",
@@ -25476,5 +25478,61 @@
   "quando": "2026-11-30T10:32:54.924497",
   "titulo": "Ração Quatree Life Salmão e Arroz para Gatos Castrados - 10kg",
   "loja": "shopee"
+ },
+ "3279598": {
+  "quando": "2026-11-30T11:00:33.087716",
+  "titulo": "Sabonete Líquido Glicerina * TRADICIONAL * GRANADO Bebê 250 ml - ENVIO RÁPIDO",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LDsrUMONi",
+  "publico": null,
+  "produto": "shopee:58254035950",
+  "preco": 29.9,
+  "shopee": [
+   1717685143,
+   58254035950
+  ],
+  "cupom": null,
+  "msg": "PsomGUm33cwOj1s-1yIBq53iqHP95g-BQw",
+  "texto": "💻 *CYBER MONDAY*\n\n*Sabonete Líquido  Glicerina * TRADICIONAL * GRANADO Bebê 250 ml - ENVIO RÁPIDO*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDsrUMONi",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260r-mjxnj54mn9xhe9"
+ },
+ "3279597": {
+  "quando": "2026-11-30T11:01:44.980562",
+  "titulo": "Amaciante Downy Concentrado Sensitive Hipoalergênico 1,35L",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUvz1495fJ",
+  "publico": null,
+  "produto": "shopee:10968517012",
+  "preco": 22.45,
+  "shopee": [
+   353664457,
+   10968517012
+  ],
+  "cupom": null,
+  "msg": "Psqho7AIhVW8n1g-16IBq53iqHP95g-BQ0",
+  "texto": "💻 *CYBER MONDAY*\n\n*Amaciante Downy Concentrado Sensitive Hipoalergênico para Roupa de Bebê 1,35L*\n\nDe ~R$47~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUvz1495fJ",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauq-max6j10oo0uodd"
+ },
+ "3279561": {
+  "quando": "2026-11-30T11:02:52.189950",
+  "titulo": "Panela Pressão Elétrica 11 Funções 6L Multilaser",
+  "loja": "shopee"
+ },
+ "3279574": {
+  "quando": "2026-11-30T11:02:54.322500",
+  "titulo": "Kit com 2 Unidades - Granado Refil Sabonete Líquido Bebê Lavanda - 250ml",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LDsreML7p",
+  "publico": null,
+  "produto": "shopee:58219962744",
+  "preco": 32.99,
+  "shopee": [
+   1934672270,
+   58219962744
+  ],
+  "cupom": null,
+  "msg": "Psrz8mGRAx6wp30-1.8Bq53iqHP95g-BQ4",
+  "texto": "💻 *CYBER MONDAY*\n\n*Kit com 2 Unidades - Granado Refil Sabonete Líquido Bebê Lavanda - 250ml*\n\nDe ~R$40~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDsreML7p",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mu25w4hq251e9c"
  }
 }
