@@ -802,7 +802,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-30T09:00:35.836813",
+  "quando": "2026-11-30T09:30:28.789578",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25264,6 +25264,105 @@
  "3278841": {
   "quando": "2026-11-30T09:04:20.169811",
   "titulo": "Monitor Gamer HQ 34\" Preto Curvo 1ms 180Hz UltraWide (QHD) - 3440x1440 AMD FreeSync,",
+  "loja": "shopee"
+ },
+ "3279095": {
+  "quando": "2026-11-30T09:30:57.395854",
+  "titulo": "Micro-ondas Philco 20L Pmo24b 127V Branco",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5qA9MFpbWO",
+  "publico": null,
+  "produto": "shopee:45672256294",
+  "preco": 389.9,
+  "shopee": [
+   1343318906,
+   45672256294
+  ],
+  "cupom": null
+ },
+ "3279096": {
+  "quando": "2026-11-30T09:30:34.926688",
+  "titulo": "Caixa De Som Speaker Philco Extreme 180W PBS60 Bivolt",
+  "loja": "shopee"
+ },
+ "3279128": {
+  "quando": "2026-11-30T09:30:36.229832",
+  "titulo": "Mixer Elétrico Triturador Desmontável Liquidificador Chef MIX-20 3 em 1 200W Preto Elgin",
+  "loja": "shopee"
+ },
+ "3279135": {
+  "quando": "2026-11-30T09:30:37.149605",
+  "titulo": "Micro-ondas Philco 20L PMO24B - 127V Branco",
+  "loja": "shopee"
+ },
+ "3279020": {
+  "quando": "2026-11-30T09:30:38.687207",
+  "titulo": "Controle Sem Fio Xbox - Carbon Black",
+  "loja": "shopee"
+ },
+ "3279074": {
+  "quando": "2026-11-30T09:30:39.935656",
+  "titulo": "Panela Pressão Elétrica 11 Funções 6L Multilaser",
+  "loja": "shopee"
+ },
+ "3279124": {
+  "quando": "2026-11-30T09:30:40.935460",
+  "titulo": "Lenço Umedecido Bepantol Baby 4 Pacotes com 48 Unidades Cada",
+  "loja": "shopee"
+ },
+ "3279114": {
+  "quando": "2026-11-30T09:30:42.056280",
+  "titulo": "Fralda Pampers Confort Sec Jumbo Plus M com 148un",
+  "loja": "shopee"
+ },
+ "3279123": {
+  "quando": "2026-11-30T09:30:42.907473",
+  "titulo": "Desinfetante Herbal Vet Bactericida Concentrado 1L Herbalvet",
+  "loja": "shopee"
+ },
+ "3279092": {
+  "quando": "2026-11-30T09:30:43.726048",
+  "titulo": "Air Fryer Philco 11L 8 Funções 1800W",
+  "loja": "shopee"
+ },
+ "3279141": {
+  "quando": "2026-11-30T09:30:44.589730",
+  "titulo": "Lenços Umedecidos Pampers Cuidado de Bebê 576 Unidades",
+  "loja": "shopee"
+ },
+ "3279133": {
+  "quando": "2026-11-30T09:30:45.881296",
+  "titulo": "Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar Braço Retr",
+  "loja": "shopee"
+ },
+ "3279100": {
+  "quando": "2026-11-30T09:30:47.904251",
+  "titulo": "Gabinete Gamer Mancer CV450, Mini-Tower, Lateral de Vidro, Com 9 Fans, Preto, MCR-CV4509F-BK",
+  "loja": "shopee"
+ },
+ "3279105": {
+  "quando": "2026-11-30T09:30:49.920188",
+  "titulo": "Chuveiro Lorenzetti Loren Shower Multi Temperatura 7500W",
+  "loja": "shopee"
+ },
+ "3279039": {
+  "quando": "2026-11-30T09:30:50.726196",
+  "titulo": "Controle para Xbox sem Fio Microsoft",
+  "loja": "shopee"
+ },
+ "3279157": {
+  "quando": "2026-11-30T09:30:52.935398",
+  "titulo": "Smart Tv 49\" Philco Uhd 4K Dled Roku P49cra",
+  "loja": "shopee"
+ },
+ "3279087": {
+  "quando": "2026-11-30T09:30:54.255554",
+  "titulo": "Robô Aspirador e Passa Pano KABUM! smart K800",
+  "loja": "shopee"
+ },
+ "3279071": {
+  "quando": "2026-11-30T09:30:56.580087",
+  "titulo": "Placa de Vídeo Husky Alpha RX 580 AMD 8GB Gddr5 256-bit",
   "loja": "shopee"
  }
 }
