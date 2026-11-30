@@ -853,7 +853,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T21:00:30.116916",
+  "quando": "2026-11-29T21:30:26.975167",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25057,5 +25057,10 @@
    46321254190
   ],
   "cupom": null
+ },
+ "3277955": {
+  "quando": "2026-11-29T21:30:31.763764",
+  "titulo": "Purificador Filtro de Água Everest Foz Refrigerado Gelado Por Compressor",
+  "loja": "shopee"
  }
 }
