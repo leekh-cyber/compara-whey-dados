@@ -853,7 +853,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-29T20:30:25.664005",
+  "quando": "2026-11-29T21:00:30.116916",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24745,7 +24745,7 @@
   "msg": "Psr1PnngPtlXLUc-1_kBq53iqHP95g-BPE",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Capa de Couro Para Cobrir Moto Interior Não Risca Impermeável Anti Uv*\n\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CKwr8Dbk",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-3rm21ztakmjv38",
-  "conferido": "2026-11-29T18:00:34.544742"
+  "conferido": "2026-11-29T21:01:38.327771"
  },
  "3276207": {
   "quando": "2026-11-29T11:31:44.686261",
@@ -25043,5 +25043,19 @@
   "msg": "PspOQwcVS5qpQLA-16IBq53iqHP95g-BPw",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Oimotoo S6 Bicicleta Elétrica Adulto Dobrável, 450w-35km-40km/h-120kg, 14 Aro, Bike Eletrica*\n\nDe ~R$4973~\nPor *R$2288* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9NJl4Yle",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mnfgf1i4o3k1a4"
+ },
+ "3277872": {
+  "quando": "2026-11-29T21:00:34.444164",
+  "titulo": "Ferro Passar Black+Decker FX1050 Antiaderente",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BGq9z92qT",
+  "publico": null,
+  "produto": "shopee:46321254190",
+  "preco": 69.9,
+  "shopee": [
+   1051446617,
+   46321254190
+  ],
+  "cupom": null
  }
 }
