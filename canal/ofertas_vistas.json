@@ -802,7 +802,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-30T09:30:28.789578",
+  "quando": "2026-11-30T10:00:32.232273",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25363,6 +25363,45 @@
  "3279071": {
   "quando": "2026-11-30T09:30:56.580087",
   "titulo": "Placa de Vídeo Husky Alpha RX 580 AMD 8GB Gddr5 256-bit",
+  "loja": "shopee"
+ },
+ "3279289": {
+  "quando": "2026-11-30T10:00:37.288959",
+  "titulo": "Caixa Acústica Philco PCX30000",
+  "loja": "shopee"
+ },
+ "3279281": {
+  "quando": "2026-11-30T10:00:46.583213",
+  "titulo": "Water Cooler Thermalright Core Matrix Vision 360 ARGB 360mm Branco TR-CMV-360-WH-AR",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gD7cU2k48",
+  "publico": null,
+  "produto": "shopee:58213479316",
+  "preco": 546.9,
+  "shopee": [
+   627750190,
+   58213479316
+  ],
+  "cupom": null
+ },
+ "3279175": {
+  "quando": "2026-11-30T10:00:40.182049",
+  "titulo": "Creme Preventivo de Assaduras para Bebês Bepantol Baby 100g",
+  "loja": "shopee"
+ },
+ "3279228": {
+  "quando": "2026-11-30T10:00:41.361629",
+  "titulo": "Frigobar HQ 52 Litros Branco BC-52",
+  "loja": "shopee"
+ },
+ "3279178": {
+  "quando": "2026-11-30T10:00:43.775308",
+  "titulo": "Estante Vintage Multiuso 5 Prateleiras",
+  "loja": "shopee"
+ },
+ "3278497": {
+  "quando": "2026-11-30T10:00:44.997296",
+  "titulo": "Placa de Vídeo NVIDIA GeForce Zotac Gaming RTX 5060 Ti 16GB Twin Edge Oc ZT-B50620H-10M",
   "loja": "shopee"
  }
 }
