@@ -802,7 +802,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-11-30T08:30:27.112986",
+  "quando": "2026-11-30T09:00:35.836813",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23998,7 +23998,7 @@
   "msg": "PsqA1rvWhCwHvSg-17wBq53iqHP95g-BNI",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16*\n\nDe ~R$1863~\nPor *R$1304* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qP1mpzvqp",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8226q-mhi4rsliaupu11",
-  "conferido": "2026-11-29T22:31:53.432768"
+  "conferido": "2026-11-30T09:05:27.363254"
  },
  "3272276": {
   "quando": "2026-11-28T09:32:39.616122",
@@ -24035,7 +24035,7 @@
   "msg": "PspwErv4snlTczk-140Bq53iqHP95g-BNM",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Cortina Blackout Corta Luz Blackout 2,20m X 1,30m Decoração Sala e Quarto Blecaute Várias Cores*\n\nDe ~R$49~\nA partir de *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VPmxtYXbd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mspjdyc2m1olcf",
-  "conferido": "2026-11-29T22:31:54.032598"
+  "conferido": "2026-11-30T09:05:27.611112"
  },
  "3271879": {
   "quando": "2026-11-28T09:33:44.737331",
@@ -24223,7 +24223,7 @@
   "msg": "PsrMwj54HvwQaTo-1z4Bq53iqHP95g-BNs",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Manta Bebe Saida de Maternidade Antialergica Premium Menino Menina Macia Soft Bolha Pipoquinha*\n\nDe ~R$59~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W17CubkxK",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mvbvl8q6b08y08",
-  "conferido": "2026-11-29T22:31:52.932841"
+  "conferido": "2026-11-30T09:05:26.857645"
  },
  "3273419": {
   "quando": "2026-11-28T12:32:45.190923",
@@ -24241,7 +24241,7 @@
   "msg": "PsqkzW8bNot_VeA-16cBq53iqHP95g-BNw",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Memória RAM Para Notebook DDR4 8gb 3200Mhz  Kingston Sodimm Preto*\n\nDe ~R$501~\nPor *R$396* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KjyXOEiP5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma490e05z4apd7",
-  "conferido": "2026-11-29T22:31:53.185539"
+  "conferido": "2026-11-30T09:05:27.131528"
  },
  "3273366": {
   "quando": "2026-11-28T12:32:43.952142",
@@ -24484,7 +24484,7 @@
   "msg": "PsrAGxOGVZKB4NQ-1ycBq53iqHP95g-BOc",
   "texto": "🖤 *BLACK FRIDAY*\n\n*Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8aTqOsMc",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdo33se7hts3e",
-  "conferido": "2026-11-29T22:31:54.274589"
+  "conferido": "2026-11-30T09:05:27.847924"
  },
  "3275083": {
   "quando": "2026-11-28T19:31:37.789988",
@@ -25179,6 +25179,91 @@
  "3278549": {
   "quando": "2026-11-30T08:30:36.685621",
   "titulo": "Placa de Vídeo RTX 5060 Ti 16GB Zotac Gaming Twin Edge OC",
+  "loja": "shopee"
+ },
+ "aviso:Cyber Monday:2026-11-30": {
+  "quando": "2026-11-30T09:00:35.836813",
+  "titulo": "aviso:Cyber Monday:2026-11-30"
+ },
+ "3278822": {
+  "quando": "2026-11-30T09:01:43.955451",
+  "titulo": "Smart Tv TCL QLED P8LS 4K 55''",
+  "loja": "shopee"
+ },
+ "3278821": {
+  "quando": "2026-11-30T09:01:45.396467",
+  "titulo": "Smart Tv TCL QLED P8LS 4K 65''",
+  "loja": "shopee"
+ },
+ "3278918": {
+  "quando": "2026-11-30T09:01:46.710027",
+  "titulo": "Lava Roupas Ola Bebê 3,8L",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7pvDhvW4Tq",
+  "publico": null,
+  "produto": "shopee:13283726155",
+  "preco": 49.9,
+  "shopee": [
+   557242410,
+   13283726155
+  ],
+  "cupom": null,
+  "msg": "PsrSvwS6PnLpZRw-14ABq53iqHP95g-BQQ",
+  "texto": "💻 *CYBER MONDAY*\n\n*Lava Roupas Ola Bebê 3,8L*\n\nDe ~R$113~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvDhvW4Tq",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvj-mc9la8x5nhaz06"
+ },
+ "3278885": {
+  "quando": "2026-11-30T09:04:21.216860",
+  "titulo": "Lava Louças 8 Serviços Brastemp Cinza - BLF08BS",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gD7YblITy",
+  "publico": null,
+  "produto": "shopee:58200412404",
+  "preco": 1673.07,
+  "shopee": [
+   1648122739,
+   58200412404
+  ],
+  "cupom": null,
+  "msg": "PspxacRQucM07E8-150Bq53iqHP95g-BQY",
+  "texto": "💻 *CYBER MONDAY*\n\n*Lava Louças 8 Serviços Brastemp Cinza - BLF08BS*\n\nDe ~R$2497~\nPor *R$1673* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gD7YblITy",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-muxm910r57gh65"
+ },
+ "3278896": {
+  "quando": "2026-11-30T09:03:03.674928",
+  "titulo": "Smart TV LG 65\" 4K UHD HDR10 NanoCell AI 65UN85CBPSA.BWZ",
+  "loja": "shopee"
+ },
+ "3278876": {
+  "quando": "2026-11-30T09:03:05.772899",
+  "titulo": "Secante Para Lava Louças Abrilhantador Secagem Rápida Brilho Intenso Evita Manchas 250ml",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/907B6A3gnt",
+  "publico": null,
+  "produto": "shopee:56710273525",
+  "preco": 16.99,
+  "shopee": [
+   1652704087,
+   56710273525
+  ],
+  "cupom": null,
+  "msg": "Psr2yFZGMDF2q7Y-1zcBq53iqHP95g-BQU",
+  "texto": "💻 *CYBER MONDAY*\n\n*Secante Para Lava Louças Abrilhantador Secagem Rápida Brilho Intenso Evita Manchas Para Máquina*\n\nDe ~R$28~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907B6A3gnt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-msoianinwf7p7e"
+ },
+ "3278857": {
+  "quando": "2026-11-30T09:04:16.032928",
+  "titulo": "Fechadura Eletrônica Digital Smart Lock com Biometria de Sobrepor SL140B - Papaiz",
+  "loja": "shopee"
+ },
+ "3278901": {
+  "quando": "2026-11-30T09:04:18.652033",
+  "titulo": "Geladeira Frost Free Duplex Consul 377 Litros cor Inox - CRM44MK",
+  "loja": "shopee"
+ },
+ "3278841": {
+  "quando": "2026-11-30T09:04:20.169811",
+  "titulo": "Monitor Gamer HQ 34\" Preto Curvo 1ms 180Hz UltraWide (QHD) - 3440x1440 AMD FreeSync,",
   "loja": "shopee"
  }
 }
