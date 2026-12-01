@@ -1,29 +1,5 @@
 [
  {
-  "id": "3282960",
-  "quando": "2026-11-30T22:00:26.955121",
-  "titulo": "Tênis Fila Maxxi Lite Masculino Leve Confortável Original",
-  "texto": "*Tênis Fila Maxxi Lite Masculino Leve Confortável Original*\n\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EY3kkN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978253-MLB108366225803_032026-P.webp",
-  "link": "https://meli.la/1EY3kkN",
-  "produto": "MLB4069819017",
-  "publico": "masculino",
-  "preco": 149.99,
-  "cupom": null
- },
- {
-  "id": "3283337",
-  "quando": "2026-12-01T08:00:11.497465",
-  "titulo": "Kit 3 Bermudas Linho Masculina Short Mauricinho Praia Verão",
-  "texto": "*Kit 3 Bermudas Linho Masculina Short Mauricinho Praia Verão Azul/bege/preto G*\n\nDe ~R$123~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18ksNJm",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_848592-MLB116774149336_092026-P.webp",
-  "link": "https://meli.la/18ksNJm",
-  "produto": "MLB5298727149",
-  "publico": "masculino",
-  "preco": 69.99,
-  "cupom": null
- },
- {
   "id": "3283364",
   "quando": "2026-12-01T08:00:23.905629",
   "titulo": "Kit 4 Body Splash Árabe",
@@ -57,6 +33,64 @@
   "produto": "MLB7594262898",
   "publico": "masculino",
   "preco": 206.0,
+  "cupom": null
+ },
+ {
+  "id": "3283292",
+  "quando": "2026-12-01T08:35:16.735769",
+  "titulo": "Mini Karaokê JYX D25-T com 2 Microfones e Bluetooth",
+  "texto": "*Mini Karaokê Portátil JYX D25-T com Bluetooth, Microfones Sem Fio, Luzes LED e Efeitos de Voz para Meninos e Meninas*\n\nPor *R$148* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1UUDVRN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_834475-MLA120928196511_112026-P.webp",
+  "link": "https://meli.la/1UUDVRN",
+  "produto": "MLB76739511",
+  "publico": null,
+  "preco": 148.25,
+  "cupom": null
+ },
+ {
+  "id": "3283434",
+  "quando": "2026-12-01T08:35:30.858340",
+  "titulo": "Rasteira Sandália Feminina Com Detalhe Em Anel No Dedo",
+  "texto": "*Rasteira Sandália Feminina Com Detalhe Em Anel No Dedo*\n\nDe ~R$42~\nPor *R$41* 🔥 no pix\n\n🎟️ Cupom: *FESTIVALDECUPONS*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2as71QH",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_878495-MLB116986334981_082026-P.webp",
+  "link": "https://meli.la/2as71QH",
+  "produto": "MLB6203263946",
+  "publico": "feminino",
+  "preco": 40.75,
+  "cupom": {
+   "codigo": "FESTIVALDECUPONS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3283471",
+  "quando": "2026-12-01T08:35:37.498933",
+  "titulo": "Máquina De Fazer Waffle Mini Grill Panqueca Elétrica Vermelho 220v",
+  "texto": "*220v Máquina De Fazer Waffle Mini Grill Panqueca Elétrica Vermelho 220v*\n\nDe ~R$138~\nPor *R$60* 🔥\n\n🎟️ Cupom: *TOCOUNOML*\n💸 Com o cupom: *R$44*\n\n👉 *Pegar promoção:* https://meli.la/19VyLfy",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805282-MLB122541622857_112026-P.webp",
+  "link": "https://meli.la/19VyLfy",
+  "produto": "MLB4714462765",
+  "publico": null,
+  "preco": 59.98,
+  "cupom": {
+   "codigo": "TOCOUNOML",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3283374",
+  "quando": "2026-12-01T08:35:44.442197",
+  "titulo": "Balança Digital Cozinha 10kg Touch Alta Precisão Portátil Inox Davely",
+  "texto": "*Balança Digital Cozinha 10kg Touch Alta Precisão Portátil Balança de Cozinha Profissional Para Pesar Alimentos Confeitaria Dieta Fitness Nutricional Eletrônica Display LCD Aço Inox Função Tara Davely*\n\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jJb72Y",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_934856-MLA115140922057_072026-P.webp",
+  "link": "https://meli.la/1jJb72Y",
+  "produto": "MLB61373269",
+  "publico": null,
+  "preco": 21.9,
   "cupom": null
  }
 ]
