@@ -145,27 +145,32 @@
   }
  },
  {
-  "id": "3284352",
-  "quando": "2026-12-01T12:40:04.793536",
-  "titulo": "Perfume Banderas The Golden Secret EDT 200ml",
-  "texto": "*Perfume Banderas The Golden Secret Eau de Toilette 200 ml*\n\nDe ~R$329~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31ihjzf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926952-MLU75954118474_052024-P.webp",
-  "link": "https://meli.la/31ihjzf",
-  "produto": "MLB1036460316",
-  "publico": null,
-  "preco": 170.1,
+  "id": "3284645",
+  "quando": "2026-12-01T13:50:05.283795",
+  "titulo": "Kit 3 Camisetas Térmicas, Segunda Pele, UV50",
+  "texto": "*Kit 3 Camisetas Térmicas Masculina Segunda Pele Camisa Uv50-*\n\nDe ~R$122~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xN3Nhm\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.webp",
+  "link": "https://meli.la/2xN3Nhm",
+  "produto": "MLB1886834300",
+  "publico": "masculino",
+  "preco": 78.9,
   "cupom": null
  },
  {
-  "id": "3284544",
-  "quando": "2026-12-01T13:15:05.795167",
-  "titulo": "Kit Com 3 Camisetas Femi Slim Básicas Gola Redonda Hering Branco  Preto  Cinza Lisa Xg",
-  "texto": "*Kit Com 3 Camisetas Femi Slim Básicas Gola Redonda Hering Branco / Preto / Cinza Lisa Xg*\n\nDe ~R$159~\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2aPnquu\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_860134-MLB88180295633_072025-P.webp",
-  "link": "https://meli.la/2aPnquu",
-  "produto": "MLB6433765614",
-  "publico": "feminino",
-  "preco": 66.99,
-  "cupom": null
+  "id": "3284646",
+  "quando": "2026-12-01T13:50:12.464895",
+  "titulo": "Perfume masculino Jpg Le Beau Narcisse Edp 75 ml",
+  "texto": "*Perfume masculino Jpg Le Beau Narcisse Edp 75 ml*\n\nDe ~R$729~\nPor *R$605* 🔥\n\n🎟️ Cupom: *GLOWUP* (10% OFF acima de R$129, até R$20)\n💸 Com o cupom: *R$585*\n\n👉 *Pegar promoção:* https://meli.la/2KDLKZx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644556-MLA112739186419_062026-P.webp",
+  "link": "https://meli.la/2KDLKZx",
+  "produto": "MLB72184372",
+  "publico": "masculino",
+  "preco": 605.07,
+  "cupom": {
+   "codigo": "GLOWUP",
+   "id": "73049",
+   "publicado": "2026-12-01T09:07:32-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
