@@ -707,7 +707,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T14:00:33.141765",
+  "quando": "2026-12-01T14:30:33.990834",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20532,11 +20532,7 @@
    908041635,
    56768774958
   ],
-  "cupom": null,
-  "msg": "Pso8g2rv_q1nEug-19sBq53iqHP95g-BN4",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Chinelo Havaianas Feminino Slim Tira Fina Delicado Original Promoção*\n\nDe ~R$79~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50azVW0QpG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134275-820lp-mty4s1y46jghd9",
-  "conferido": "2026-11-30T12:04:16.629345"
+  "cupom": null
  },
  "3274098": {
   "quando": "2026-11-28T15:30:40.649368",
@@ -23404,7 +23400,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Vinho Rosé Chileno Reservado Sweet Rosé 750ml*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmG4fLdbN",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zn-mi4l5xu4th52a2",
-  "conferido": "2026-12-01T11:03:16.877038"
+  "conferido": "2026-12-01T14:32:59.276944"
  },
  "3282960": {
   "quando": "2026-12-01T08:02:54.619792",
@@ -23747,7 +23743,8 @@
    "120363411869793766@newsletter": "Pspl_6OnxwK1iuY-1xUBq53iqHP95g-BU0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16*\n\nDe ~R$1863~\nPor *R$1304* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qWZVrNp8D",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8226q-mhi4rsliaupu11"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8226q-mhi4rsliaupu11",
+  "conferido": "2026-12-01T14:32:59.692307"
  },
  "3284169": {
   "quando": "2026-12-01T11:30:44.676596",
@@ -23973,5 +23970,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume masculino Jpg Le Beau Narcisse Edp 75 ml*\n\nDe ~R$729~\nPor *R$605* 🔥\n\n🎟️ Cupom: *GLOWUP* (10% OFF acima de R$129, até R$20)\n💸 Com o cupom: *R$585*\n\n👉 *Pegar promoção:* https://meli.la/2KDLKZx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_644556-MLA112739186419_062026-P.webp"
+ },
+ "3284718": {
+  "quando": "2026-12-01T14:30:38.893535",
+  "titulo": "QIAODAN TG 1.0 unissex",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9fMtqlsJIG",
+  "publico": "masculino",
+  "produto": "shopee:45962433905",
+  "preco": 258.99,
+  "shopee": [
+   1535859203,
+   45962433905
+  ],
+  "cupom": null,
+  "msg": "Psq1iwj3fZnvIJg-wp0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq1iwj3fZnvIJg-wp0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqjoSU17JeaSww-198Bq53iqHP95g-BVk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nA partir de *R$259* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMtqlsJIG",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc"
+ },
+ "3284783": {
+  "quando": "2026-12-01T14:31:51.432924",
+  "titulo": "Perfume Maison Alhambra Reyna Pour Femme EDP 100ml Feminino",
+  "link": "https://meli.la/2dX1Uwg",
+  "publico": "feminino",
+  "produto": "MLB6783730624",
+  "preco": 154.0,
+  "cupom": null,
+  "msg": "PsphtmVlxHySvSU-wtQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsphtmVlxHySvSU-wtQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr5qRNNFVtA0Pw-1_EBq53iqHP95g-BVo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe - Maison Alhambra Reyna Pour Femme Edp 100ml*\n\nDe ~R$249~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dX1Uwg\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972769-MLB111752758765_052026-P.webp"
  }
 }
