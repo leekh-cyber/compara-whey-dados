@@ -798,7 +798,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T10:30:26.721994",
+  "quando": "2026-12-01T11:00:35.366832",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20476,10 +20476,7 @@
   "titulo": "15% OFF em Pampers com cupom Mercado Livre",
   "id": "72666",
   "publicado": "2026-11-26T14:39:51-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsrnbYodU9L5_Xw-13wBq53iqHP95g-BNc",
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*15% OFF acima de R$199*\nem Pampers com cupom Mercado Livre\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "3273113": {
   "quando": "2026-11-28T11:30:36.174426",
@@ -23508,7 +23505,8 @@
    "120363411869793766@newsletter": "PsrGlX0q2ThAowI-1.cBq53iqHP95g-BT8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Vinho Rosé Chileno Reservado Sweet Rosé 750ml*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmG4fLdbN",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zn-mi4l5xu4th52a2"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zn-mi4l5xu4th52a2",
+  "conferido": "2026-12-01T11:03:16.877038"
  },
  "3282960": {
   "quando": "2026-12-01T08:02:54.619792",
@@ -23779,5 +23777,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camisetas Masculinas Polo Wear Sortido Sortido M Liso*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1NAZmQm\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_864609-MLB104431005254_012026-P.webp"
+ },
+ "3283721": {
+  "quando": "2026-12-01T11:00:43.048719",
+  "titulo": "Impressora 3D Bambu Lab A1 mini",
+  "loja": "shopee"
+ },
+ "3284077": {
+  "quando": "2026-12-01T11:00:45.116785",
+  "titulo": "Relogio Prata Masculino Technos Riviera Original Fundo Azul",
+  "link": "https://meli.la/1xposBn",
+  "publico": "masculino",
+  "produto": "MLB23827803",
+  "preco": 387.0,
+  "cupom": null,
+  "msg": "PspXjPkuJCKiio8-wh4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspXjPkuJCKiio8-wh4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso.pCFTfpMKUiA-17wBq53iqHP95g-BUs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$549~\nPor *R$387* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp"
+ },
+ "3283364": {
+  "quando": "2026-12-01T11:01:53.180428",
+  "titulo": "Kit 4 Body Splash Árabe",
+  "link": "https://meli.la/1eAhYA1",
+  "publico": null,
+  "produto": "MLB5418680871",
+  "preco": 46.66,
+  "cupom": null,
+  "msg": "PsofY6nXUK5AAuE-wpoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsofY6nXUK5AAuE-wpoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoeL_UIRyaFbF0-1y0Bq53iqHP95g-BUw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nPor *R$47* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp"
  }
 }
