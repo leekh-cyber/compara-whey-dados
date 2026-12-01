@@ -707,7 +707,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T17:00:32.747724",
+  "quando": "2026-12-01T17:30:25.794218",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20637,11 +20637,7 @@
    359168917,
    52118023642
   ],
-  "cupom": null,
-  "msg": "PsrCgHEKZb6fwt0-16oBq53iqHP95g-BOM",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Smart TV Semp 43” 43S42R Full HD Roku TV Dolby Audio Wi-Fi*\n\nDe ~R$3666~\nPor *R$1540* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80EbHNwMq0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mt9lcuvgzf9cd3",
-  "conferido": "2026-11-30T15:31:54.564980"
+  "cupom": null
  },
  "3274764": {
   "quando": "2026-11-28T18:00:37.584360",
@@ -23982,7 +23978,8 @@
    "120363411869793766@newsletter": "PsqjoSU17JeaSww-198Bq53iqHP95g-BVk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nA partir de *R$259* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMtqlsJIG",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc"
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc",
+  "conferido": "2026-12-01T17:32:49.059687"
  },
  "3284783": {
   "quando": "2026-12-01T14:31:51.432924",
@@ -24256,5 +24253,57 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cinto Masculino Couro Legítimo Ferracini Verona Cor Preto Tamanho 100*\n\nDe ~R$97~\nPor *R$77* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n\n👉 *Pegar promoção:* https://meli.la/1PWMP4k",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_772636-MLA93500961597_092025-P.webp"
+ },
+ "3285466": {
+  "quando": "2026-12-01T17:30:33.676392",
+  "titulo": "Xiaomi Poco F9 Ultra 256GB 512GB 1TB 5G Tela Amoled 6.9\" Câmera 200MP Versão Global Original",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/80Eg441gCz",
+  "publico": null,
+  "produto": "shopee:58217789322",
+  "preco": 5699.0,
+  "shopee": [
+   1427325462,
+   58217789322
+  ],
+  "cupom": null,
+  "msg": "PspGL.MbrqAxQMw-wnABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspGL.MbrqAxQMw-wnABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp1ZoLUQlbtswQ-1_ABq53iqHP95g-BWU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Xiaomi Poco F9 Ultra 256GB / 512GB / 1TB 5G, Tela Amoled 6.9\", Câmera 200MP, Versão Global Original*\n\nDe ~R$8026~\nA partir de *R$5699* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80Eg441gCz",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mswp6nnocyyp38"
+ },
+ "3285365": {
+  "quando": "2026-12-01T17:30:30.613861",
+  "titulo": "Water Cooler Cooler Master Elite Liquid 360 ARGB 360mm Branco - ELW-D36M-A21DA-RW",
+  "loja": "shopee"
+ },
+ "3285420": {
+  "quando": "2026-12-01T17:30:31.836500",
+  "titulo": "Processador Intel Core I5 - 11400 11º Geração",
+  "loja": "shopee"
+ },
+ "3285019": {
+  "quando": "2026-12-01T17:31:41.587984",
+  "titulo": "Kit com 2 Camisetas Tommy Hilfiger 1985",
+  "link": "https://meli.la/1L2UroY",
+  "publico": "masculino",
+  "produto": "MLB7531728274",
+  "preco": 239.99,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "PsoBBK4pjy1M5.M-wrQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoBBK4pjy1M5.M-wrQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrIU5Q.Y8O5Bf0-128Bq53iqHP95g-BWY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camisetas Tommy Hilfiger Core/stack Azul Marinho/preta Azul Marinho/preta L/g*\n\nPor *R$240* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$216*\n\n👉 *Pegar promoção:* https://meli.la/1L2UroY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744015-MLB116813944771_082026-P.webp"
  }
 }
