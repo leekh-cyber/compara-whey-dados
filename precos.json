@@ -1,11 +1,11 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "wheys": {
     "integralmedica-100-pure": {
       "oferta": {
         "valor": 149.9,
         "loja": "Pague Menos",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.paguemenos.com.br/whey-100porcento-pure-integral-baunilha-900g/p",
         "afiliado": ""
       },
@@ -211,6 +211,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 149.9,
+          "loja": "Pague Menos"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 149.9,
           "loja": "Pague Menos"
         }
@@ -446,7 +451,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/integralmedica-whey-100-pure-cookies-and-cream-900g-1152498.html",
           "valor": 199.99,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -496,6 +501,10 @@
             {
               "data": "2026-11-30",
               "valor": 199.99
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 199.99
             }
           ]
         },
@@ -503,7 +512,7 @@
           "loja": "Pague Menos",
           "url": "https://www.paguemenos.com.br/whey-100porcento-pure-integral-baunilha-900g/p",
           "valor": 149.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -549,6 +558,10 @@
             {
               "data": "2026-11-30",
               "valor": 149.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 149.9
             }
           ]
         }
@@ -558,7 +571,7 @@
       "oferta": {
         "valor": 219.9,
         "loja": "Preço Popular",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.precopopular.com.br/max-titanium-100--whey-baunilha-900gr/p",
         "afiliado": ""
       },
@@ -759,6 +772,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 219.9,
+          "loja": "Preço Popular"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 219.9,
           "loja": "Preço Popular"
         }
@@ -1011,7 +1029,7 @@
           "loja": "Preço Popular",
           "url": "https://www.precopopular.com.br/max-titanium-100--whey-baunilha-900gr/p",
           "valor": 219.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -1065,6 +1083,10 @@
             {
               "data": "2026-11-30",
               "valor": 219.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 219.9
             }
           ]
         }
@@ -1074,7 +1096,7 @@
       "oferta": {
         "valor": 235.74,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/whey-protein-growth-100-concentrado-baunilha-900g-1495323.html",
         "afiliado": ""
       },
@@ -1241,6 +1263,11 @@
           "data": "2026-11-30",
           "valor": 235.74,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 235.74,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -1248,7 +1275,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/whey-protein-growth-100-concentrado-baunilha-900g-1495323.html",
           "valor": 235.74,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -1337,6 +1364,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 235.74
+            },
+            {
+              "data": "2026-12-01",
               "valor": 235.74
             }
           ]
@@ -1966,10 +1997,10 @@
     },
     "on-gold-standard": {
       "oferta": {
-        "valor": 319.9,
-        "loja": "Shopee",
-        "data": "2026-11-30",
-        "url": "https://shopee.com.br/product/353906453/23593563829",
+        "valor": 379.9,
+        "loja": "Drogasil",
+        "data": "2026-12-01",
+        "url": "https://www.drogasil.com.br/whey-gold-standard-100-vanilla-ice-cream-flavor-optimum-nutrition-907g-631420.html",
         "afiliado": ""
       },
       "historico": [
@@ -2195,6 +2226,11 @@
           "data": "2026-11-30",
           "valor": 319.9,
           "loja": "Shopee"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 379.9,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -2428,7 +2464,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/whey-gold-standard-907-gramas-2lbs-optimum-nutrition-baunilha-1154090.html",
           "valor": 384.8,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -2550,6 +2586,10 @@
             {
               "data": "2026-11-30",
               "valor": 384.8
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 384.8
             }
           ]
         },
@@ -2557,7 +2597,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-gold-standard-100-vanilla-ice-cream-flavor-optimum-nutrition-907g-631420.html",
           "valor": 379.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -2611,6 +2651,10 @@
             {
               "data": "2026-11-30",
               "valor": 379.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 379.9
             }
           ]
         }
@@ -2620,7 +2664,7 @@
       "oferta": {
         "valor": 259.2,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/h-i-whey-essential-nutrition-proteina-hidrolisada-e-isolada-375g-sem-sabor-zero-carboidrato-1271621.html",
         "afiliado": ""
       },
@@ -2847,6 +2891,11 @@
           "data": "2026-11-30",
           "valor": 259.2,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 259.2,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -2854,7 +2903,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/h-i-whey-essential-nutrition-proteina-hidrolisada-e-isolada-375g-sem-sabor-zero-carboidrato-1271621.html",
           "valor": 259.2,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 375,
           "historico": [
             {
@@ -3007,6 +3056,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 259.2
+            },
+            {
+              "data": "2026-12-01",
               "valor": 259.2
             }
           ]
@@ -3225,7 +3278,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/hi-whey-essential-nutrition-sem-sabor-375g-948520.html",
           "valor": 297.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 375,
           "historico": [
             {
@@ -3275,6 +3328,10 @@
             {
               "data": "2026-11-30",
               "valor": 297.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 297.0
             }
           ]
         }
@@ -3300,7 +3357,7 @@
       "oferta": {
         "valor": 146.09,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/100-pure-whey-pote-900g-cookies-and-cream-probiotica-984128.html",
         "afiliado": ""
       },
@@ -3523,14 +3580,19 @@
           "data": "2026-11-30",
           "valor": 146.09,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 146.09,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
         {
           "loja": "Droga Raia",
-          "url": "https://www.drogaraia.com.br/100-pure-whey-900g-sabor-iogurte-c-coco-882559.html",
-          "valor": 179.9,
-          "data": "2026-11-30",
+          "url": "https://www.drogaraia.com.br/100-pure-whey-900g-nova-formula-sabor-iogurte-c-limao-1009654.html",
+          "valor": 172.85,
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -3644,6 +3706,10 @@
             {
               "data": "2026-11-30",
               "valor": 179.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 172.85
             }
           ]
         },
@@ -3780,7 +3846,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/100-pure-whey-pote-900g-cookies-and-cream-probiotica-984128.html",
           "valor": 146.09,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -3865,6 +3931,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 146.09
+            },
+            {
+              "data": "2026-12-01",
               "valor": 146.09
             }
           ]
@@ -3980,7 +4050,7 @@
       "oferta": {
         "valor": 218.36,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/whey-protein-concentrado-pote-900g-cookies-984832.html",
         "afiliado": ""
       },
@@ -4205,6 +4275,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 218.36,
+          "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 218.36,
           "loja": "Drogasil"
         }
@@ -4456,7 +4531,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-protein-concentrado-pote-900g-cookies-984832.html",
           "valor": 218.36,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -4530,6 +4605,10 @@
             {
               "data": "2026-11-30",
               "valor": 218.36
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 218.36
             }
           ]
         },
@@ -4537,7 +4616,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/dux-whey-protein-concentrado-chocolate-900g-1302894.html",
           "valor": 325.86,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -4575,6 +4654,10 @@
             {
               "data": "2026-11-30",
               "valor": 325.86
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 325.86
             }
           ]
         }
@@ -4584,7 +4667,7 @@
       "oferta": {
         "valor": 225.9,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/top-whey-3w-mais-performance-900g-max-titanium-fresh-lemon-632773.html",
         "afiliado": ""
       },
@@ -4811,6 +4894,11 @@
           "data": "2026-11-30",
           "valor": 225.9,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 225.9,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -4818,7 +4906,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/top-whey-3w-mais-performance-900g-max-titanium-fresh-lemon-632773.html",
           "valor": 225.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -4976,6 +5064,10 @@
             {
               "data": "2026-11-30",
               "valor": 225.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 225.9
             }
           ]
         },
@@ -4983,7 +5075,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/top-whey-3w-mais-performance-900g-max-titanium-900-g-baunilha-878394.html",
           "valor": 279.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -5120,6 +5212,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 279.9
+            },
+            {
+              "data": "2026-12-01",
               "valor": 279.9
             }
           ]
@@ -5330,10 +5426,10 @@
     },
     "atlhetica-best-whey": {
       "oferta": {
-        "valor": 235.9,
-        "loja": "Shopee",
-        "data": "2026-11-30",
-        "url": "https://shopee.com.br/product/867367204/22393959573",
+        "valor": 265.83,
+        "loja": "Droga Raia",
+        "data": "2026-12-01",
+        "url": "https://www.drogaraia.com.br/best-whey-900g-sabor-original-1008905.html",
         "afiliado": ""
       },
       "historico": [
@@ -5559,6 +5655,11 @@
           "data": "2026-11-30",
           "valor": 235.9,
           "loja": "Shopee"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 265.83,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -5566,7 +5667,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/best-whey-900g-brigadeiro-gourmet-atlhetica-nutrition-744591.html",
           "valor": 292.33,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -5724,6 +5825,10 @@
             {
               "data": "2026-11-30",
               "valor": 292.33
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 292.33
             }
           ]
         },
@@ -5848,7 +5953,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/best-whey-900g-sabor-original-1008905.html",
           "valor": 265.83,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -5970,6 +6075,10 @@
             {
               "data": "2026-11-30",
               "valor": 265.83
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 265.83
             }
           ]
         },
@@ -6084,7 +6193,7 @@
       "oferta": {
         "valor": 299.9,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/isofort-900g-sabor-neutro-1463029.html",
         "afiliado": ""
       },
@@ -6311,6 +6420,11 @@
           "data": "2026-11-30",
           "valor": 299.9,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 299.9,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -6318,7 +6432,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/isofort-900g-sabor-neutro-1463029.html",
           "valor": 299.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -6471,6 +6585,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 299.9
+            },
+            {
+              "data": "2026-12-01",
               "valor": 299.9
             }
           ]
@@ -6697,7 +6815,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/isofort-chocolate-vitafor-900g-907550.html",
           "valor": 450.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -6727,6 +6845,10 @@
             {
               "data": "2026-11-30",
               "valor": 450.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 450.0
             }
           ]
         }
@@ -6752,7 +6874,7 @@
       "oferta": {
         "valor": 339.9,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/tasty-iso-whey-900g-sabor-original-1266943.html",
         "afiliado": ""
       },
@@ -6975,6 +7097,11 @@
           "data": "2026-11-30",
           "valor": 339.9,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 339.9,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -7192,7 +7319,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/tasty-iso-whey-900g-sabor-original-1266943.html",
           "valor": 339.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -7342,6 +7469,10 @@
             {
               "data": "2026-11-30",
               "valor": 339.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 339.9
             }
           ]
         },
@@ -7349,7 +7480,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/tasty-iso-whey-isolado-pote-900g-sabor-trufa-de-chocolate-864108.html",
           "valor": 373.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -7379,6 +7510,10 @@
             {
               "data": "2026-11-30",
               "valor": 373.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 373.9
             }
           ]
         }
@@ -7388,7 +7523,7 @@
       "oferta": {
         "valor": 189.9,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/whey-isolate-protein-zero-lactose-900g-morango-1435371.html",
         "afiliado": ""
       },
@@ -7495,6 +7630,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 189.9,
+          "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 189.9,
           "loja": "Drogasil"
         }
@@ -7609,7 +7749,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-isolate-protein-zero-lactose-900g-morango-1435371.html",
           "valor": 189.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -7679,6 +7819,10 @@
             {
               "data": "2026-11-30",
               "valor": 189.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 189.9
             }
           ]
         }
@@ -7687,9 +7831,9 @@
     "under-labz-crush": {
       "oferta": {
         "valor": 149.0,
-        "loja": "Droga Raia",
-        "data": "2026-11-30",
-        "url": "https://www.drogaraia.com.br/100-whey-crush-concentrada-900g-dulce-de-leche-under-labz-1462365.html",
+        "loja": "Drogasil",
+        "data": "2026-12-01",
+        "url": "https://www.drogasil.com.br/100-whey-crush-concentrada-900g-cookies-under-labz-1480033.html",
         "afiliado": ""
       },
       "historico": [
@@ -7915,14 +8059,19 @@
           "data": "2026-11-30",
           "valor": 149.0,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 149.0,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
         {
           "loja": "Drogasil",
-          "url": "https://www.drogasil.com.br/100-whey-crush-concentrada-900g-cocobear-under-labz-1462363.html",
-          "valor": 149.9,
-          "data": "2026-11-30",
+          "url": "https://www.drogasil.com.br/100-whey-crush-concentrada-900g-cookies-under-labz-1480033.html",
+          "valor": 149.0,
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -8080,6 +8229,10 @@
             {
               "data": "2026-11-30",
               "valor": 149.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 149.0
             }
           ]
         },
@@ -8297,7 +8450,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/100-whey-crush-concentrada-900g-dulce-de-leche-under-labz-1462365.html",
           "valor": 149.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -8355,6 +8508,10 @@
             {
               "data": "2026-11-30",
               "valor": 149.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 149.0
             }
           ]
         }
@@ -8364,7 +8521,7 @@
       "oferta": {
         "valor": 288.78,
         "loja": "Drogarias Pacheco",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogariaspacheco.com.br/iso-hydro-whey-crush-907g-sabor-dulce-de-leche-175b951410j765t0/p",
         "afiliado": ""
       },
@@ -8585,6 +8742,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 288.78,
+          "loja": "Drogarias Pacheco"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 288.78,
           "loja": "Drogarias Pacheco"
         }
@@ -8820,7 +8982,7 @@
           "loja": "Drogarias Pacheco",
           "url": "https://www.drogariaspacheco.com.br/iso-hydro-whey-crush-907g-sabor-dulce-de-leche-175b951410j765t0/p",
           "valor": 288.78,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -8942,6 +9104,10 @@
             {
               "data": "2026-11-30",
               "valor": 288.78
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 288.78
             }
           ]
         },
@@ -9057,7 +9223,7 @@
       "oferta": {
         "valor": 92.61,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/nutri-whey-protein-907g-refil-baunilha-integralmedica-731948.html",
         "afiliado": ""
       },
@@ -9266,6 +9432,11 @@
           "data": "2026-11-30",
           "valor": 92.61,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 92.61,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -9435,7 +9606,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/nutri-whey-protein-907g-chocolate-integralmedica-728325.html",
           "valor": 104.24,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -9525,6 +9696,10 @@
             {
               "data": "2026-11-30",
               "valor": 104.24
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 104.24
             }
           ]
         },
@@ -9532,7 +9707,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/nutri-whey-protein-907g-refil-baunilha-integralmedica-731948.html",
           "valor": 92.61,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -9618,6 +9793,10 @@
             {
               "data": "2026-11-30",
               "valor": 92.61
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 92.61
             }
           ]
         }
@@ -9627,7 +9806,7 @@
       "oferta": {
         "valor": 275.93,
         "loja": "Ultrafarma",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.ultrafarma.com.br/iso-triple-zero-sabor-chocolate-907g",
         "afiliado": ""
       },
@@ -9836,6 +10015,11 @@
           "data": "2026-11-30",
           "valor": 275.93,
           "loja": "Ultrafarma"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 275.93,
+          "loja": "Ultrafarma"
         }
       ],
       "lojas": [
@@ -9843,7 +10027,7 @@
           "loja": "Ultrafarma",
           "url": "https://www.ultrafarma.com.br/iso-triple-zero-sabor-chocolate-907g",
           "valor": 275.93,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -9997,6 +10181,10 @@
             {
               "data": "2026-11-30",
               "valor": 275.93
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 275.93
             }
           ]
         },
@@ -10125,7 +10313,7 @@
           "loja": "Drogarias Pacheco",
           "url": "https://www.drogariaspacheco.com.br/iso-triple-zero-907g-sabor-chocolate-900g--175951y4y2087p21/p",
           "valor": 310.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 907,
           "historico": [
             {
@@ -10214,6 +10402,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 310.9
+            },
+            {
+              "data": "2026-12-01",
               "valor": 310.9
             }
           ]
@@ -10329,8 +10521,8 @@
       "oferta": {
         "valor": 313.28,
         "loja": "Drogasil",
-        "data": "2026-11-30",
-        "url": "https://www.drogasil.com.br/iso-whey-900g-sabor-morango-1257460.html",
+        "data": "2026-12-01",
+        "url": "https://www.drogasil.com.br/iso-whey-pote-900g-sabor-morango-max-titanium-1002827.html",
         "afiliado": ""
       },
       "historico": [
@@ -10493,6 +10685,11 @@
           "data": "2026-11-30",
           "valor": 313.28,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 313.28,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -10603,9 +10800,9 @@
         },
         {
           "loja": "Drogasil",
-          "url": "https://www.drogasil.com.br/iso-whey-900g-sabor-morango-1257460.html",
+          "url": "https://www.drogasil.com.br/iso-whey-pote-900g-sabor-morango-max-titanium-1002827.html",
           "valor": 313.28,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -10694,6 +10891,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 313.28
+            },
+            {
+              "data": "2026-12-01",
               "valor": 313.28
             }
           ]
@@ -10807,7 +11008,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/iso-whey-900g-sabor-chocolate-883619.html",
           "valor": 471.81,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -10853,6 +11054,10 @@
             {
               "data": "2026-11-30",
               "valor": 471.81
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 471.81
             }
           ]
         }
@@ -10862,7 +11067,7 @@
       "oferta": {
         "valor": 127.71,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/black-skull-whey-100-hd-gourmet-sorvete-baunilha-900g-1131213.html",
         "afiliado": ""
       },
@@ -11059,6 +11264,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 127.71,
+          "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 127.71,
           "loja": "Drogasil"
         }
@@ -11299,7 +11509,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/black-skull-whey-100-hd-gourmet-sorvete-baunilha-900g-1131213.html",
           "valor": 127.71,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -11345,6 +11555,10 @@
             {
               "data": "2026-11-30",
               "valor": 127.71
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 127.71
             }
           ]
         },
@@ -11352,7 +11566,7 @@
           "loja": "Pague Menos",
           "url": "https://www.paguemenos.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph--17s235626oc21116-1/p",
           "valor": 149.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -11394,6 +11608,10 @@
             {
               "data": "2026-11-30",
               "valor": 149.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 149.9
             }
           ]
         }
@@ -11403,7 +11621,7 @@
       "oferta": {
         "valor": 409.9,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/whey-protein-isolado-pote-900g-739067.html",
         "afiliado": ""
       },
@@ -11607,6 +11825,11 @@
           "data": "2026-11-30",
           "valor": 409.9,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 409.9,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -11614,7 +11837,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-protein-isolado-dux-nutrition-pote-900g-chocolate-1002785.html",
           "valor": 413.73,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -11768,6 +11991,10 @@
             {
               "data": "2026-11-30",
               "valor": 413.73
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 413.73
             }
           ]
         },
@@ -11880,7 +12107,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/whey-protein-isolado-pote-900g-739067.html",
           "valor": 409.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -11966,6 +12193,10 @@
             {
               "data": "2026-11-30",
               "valor": 409.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 409.9
             }
           ]
         },
@@ -12048,7 +12279,7 @@
       "oferta": {
         "valor": 419.92,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/whey-protein-hydrolisado-dux-baunilha-900g-985691.html",
         "afiliado": ""
       },
@@ -12252,6 +12483,11 @@
           "data": "2026-11-30",
           "valor": 419.92,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 419.92,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -12259,7 +12495,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-protein-hydrolisado-dux-baunilha-900g-985691.html",
           "valor": 419.92,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -12416,6 +12652,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 419.92
+            },
+            {
+              "data": "2026-12-01",
               "valor": 419.92
             }
           ]
@@ -12631,55 +12871,15 @@
           ]
         },
         {
-          "loja": "Pague Menos",
-          "url": "https://www.paguemenos.com.br/whey-protein-hydro-pote-900g-17ow2j0441763036-1/p",
-          "valor": 528.9,
-          "data": "2026-11-30",
+          "loja": "Droga Raia",
+          "url": "https://www.drogaraia.com.br/whey-protein-hydro-pote-900g-dux-nutrition-chocolate-1429503.html",
+          "valor": 661.9,
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
-              "data": "2026-11-20",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-21",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-22",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-23",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-24",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-25",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-26",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-27",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-28",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-29",
-              "valor": 528.9
-            },
-            {
-              "data": "2026-11-30",
-              "valor": 528.9
+              "data": "2026-12-01",
+              "valor": 661.9
             }
           ]
         }
@@ -12689,7 +12889,7 @@
       "oferta": {
         "valor": 210.0,
         "loja": "Drogarias Pacheco",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogariaspacheco.com.br/3-whey-protein-900g-sabor-baunilha-175950552kd252z3/p",
         "afiliado": ""
       },
@@ -12891,6 +13091,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 210.0,
+          "loja": "Drogarias Pacheco"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 210.0,
           "loja": "Drogarias Pacheco"
         }
@@ -13110,7 +13315,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/3-whey-protein-900g-sabor-chocolate-882513.html",
           "valor": 241.88,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -13268,6 +13473,10 @@
             {
               "data": "2026-11-30",
               "valor": 241.88
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 241.88
             }
           ]
         },
@@ -13275,7 +13484,7 @@
           "loja": "Drogarias Pacheco",
           "url": "https://www.drogariaspacheco.com.br/3-whey-protein-900g-sabor-baunilha-175950552kd252z3/p",
           "valor": 210.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -13317,6 +13526,10 @@
             {
               "data": "2026-11-30",
               "valor": 210.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 210.0
             }
           ]
         }
@@ -13324,10 +13537,10 @@
     },
     "probiotica-iso-pro": {
       "oferta": {
-        "valor": 328.99,
-        "loja": "Shopee",
-        "data": "2026-11-30",
-        "url": "https://shopee.com.br/product/422783358/23698746811",
+        "valor": 345.0,
+        "loja": "Drogarias Pacheco",
+        "data": "2026-12-01",
+        "url": "https://www.drogariaspacheco.com.br/iso-pro-whey-900g-sabor-baunilha-175951r41378j6j7/p",
         "afiliado": ""
       },
       "historico": [
@@ -13535,6 +13748,11 @@
           "data": "2026-11-30",
           "valor": 328.99,
           "loja": "Shopee"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 345.0,
+          "loja": "Drogarias Pacheco"
         }
       ],
       "lojas": [
@@ -13643,7 +13861,7 @@
           "loja": "Drogarias Pacheco",
           "url": "https://www.drogariaspacheco.com.br/iso-pro-whey-900g-sabor-baunilha-175951r41378j6j7/p",
           "valor": 345.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -13765,6 +13983,10 @@
             {
               "data": "2026-11-30",
               "valor": 345.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 345.0
             }
           ]
         },
@@ -13877,7 +14099,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/iso-pro-whey-900g-sabor-baunilha-883647.html",
           "valor": 456.98,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -13923,6 +14145,10 @@
             {
               "data": "2026-11-30",
               "valor": 456.98
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 456.98
             }
           ]
         }
@@ -13932,7 +14158,7 @@
       "oferta": {
         "valor": 340.73,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/best-whey-iso-900g-baunilha-atlhetica-nutrition-744643.html",
         "afiliado": ""
       },
@@ -14136,6 +14362,11 @@
           "data": "2026-11-30",
           "valor": 340.73,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 340.73,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -14143,7 +14374,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/best-whey-iso-900g-baunilha-atlhetica-nutrition-744643.html",
           "valor": 340.73,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -14301,6 +14532,10 @@
             {
               "data": "2026-11-30",
               "valor": 340.73
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 340.73
             }
           ]
         },
@@ -14308,7 +14543,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/best-whey-iso-900g-baunilha-atlhetica-nutrition-744643.html",
           "valor": 340.73,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -14433,6 +14668,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 340.73
+            },
+            {
+              "data": "2026-12-01",
               "valor": 340.73
             }
           ]
@@ -14645,7 +14884,7 @@
       "oferta": {
         "valor": 199.0,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/whey-fort-3w-vitafor-900-g-frutas-1472079.html",
         "afiliado": ""
       },
@@ -14847,6 +15086,11 @@
         },
         {
           "data": "2026-11-30",
+          "valor": 199.0,
+          "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
           "valor": 199.0,
           "loja": "Drogasil"
         }
@@ -15066,7 +15310,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-fort-3w-vitafor-900-g-frutas-1472079.html",
           "valor": 199.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -15224,6 +15468,10 @@
             {
               "data": "2026-11-30",
               "valor": 199.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 199.0
             }
           ]
         },
@@ -15250,7 +15498,7 @@
       "oferta": {
         "valor": 138.0,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/whey-100-refil-new-millen-900g-sabor-doce-de-leite-1324490.html",
         "afiliado": ""
       },
@@ -15454,6 +15702,11 @@
           "data": "2026-11-30",
           "valor": 138.0,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 138.0,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -15461,7 +15714,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-100-refil-new-millen-900g-sabor-doce-de-leite-1324490.html",
           "valor": 138.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -15619,6 +15872,10 @@
             {
               "data": "2026-11-30",
               "valor": 138.0
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 138.0
             }
           ]
         },
@@ -15626,7 +15883,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/whey-100-refil-900g-sabor-cookies-e-cream-1001329.html",
           "valor": 183.12,
-          "data": "2026-11-29",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -15759,6 +16016,10 @@
             },
             {
               "data": "2026-11-29",
+              "valor": 183.12
+            },
+            {
+              "data": "2026-12-01",
               "valor": 183.12
             }
           ]
@@ -15931,7 +16192,7 @@
       "oferta": {
         "valor": 219.0,
         "loja": "Droga Raia",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogaraia.com.br/tasty-whey-adaptogen-900g-whey-protein-3w-proteina-concentrada-isolada-hidrolisada-chocomaltine-1408979.html",
         "afiliado": ""
       },
@@ -16135,6 +16396,11 @@
           "data": "2026-11-30",
           "valor": 219.0,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 219.0,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -16142,7 +16408,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/tasty-whey-3w-adaptogen-900g-brigadeiro-1482355.html",
           "valor": 313.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -16296,6 +16562,10 @@
             {
               "data": "2026-11-30",
               "valor": 313.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 313.9
             }
           ]
         },
@@ -16303,7 +16573,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/tasty-whey-adaptogen-900g-whey-protein-3w-proteina-concentrada-isolada-hidrolisada-chocomaltine-1408979.html",
           "valor": 219.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 900,
           "historico": [
             {
@@ -16448,6 +16718,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 219.0
+            },
+            {
+              "data": "2026-12-01",
               "valor": 219.0
             }
           ]
@@ -16669,7 +16943,7 @@
       "oferta": {
         "valor": 297.0,
         "loja": "Drogasil",
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "url": "https://www.drogasil.com.br/cacao-whey-essential-nutrition-420g-948525.html",
         "afiliado": ""
       },
@@ -16873,6 +17147,11 @@
           "data": "2026-11-30",
           "valor": 297.0,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-01",
+          "valor": 297.0,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -16880,7 +17159,7 @@
           "loja": "Droga Raia",
           "url": "https://www.drogaraia.com.br/cacao-whey-420g-nova-embalagem-padrao-unico-941476.html",
           "valor": 299.9,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 420,
           "historico": [
             {
@@ -17034,6 +17313,10 @@
             {
               "data": "2026-11-30",
               "valor": 299.9
+            },
+            {
+              "data": "2026-12-01",
+              "valor": 299.9
             }
           ]
         },
@@ -17146,7 +17429,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/cacao-whey-essential-nutrition-420g-948525.html",
           "valor": 297.0,
-          "data": "2026-11-30",
+          "data": "2026-12-01",
           "embalagem": 420,
           "historico": [
             {
@@ -17235,6 +17518,10 @@
             },
             {
               "data": "2026-11-30",
+              "valor": 297.0
+            },
+            {
+              "data": "2026-12-01",
               "valor": 297.0
             }
           ]
