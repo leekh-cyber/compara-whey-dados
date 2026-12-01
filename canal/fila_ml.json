@@ -46,5 +46,63 @@
   "publico": null,
   "preco": 218.41,
   "cupom": null
+ },
+ {
+  "id": "3282988",
+  "quando": "2026-11-30T22:00:04.739323",
+  "titulo": "Chinelo Dedo Perolas Elegante Luxo Rasteirinha Brilho Leve",
+  "texto": "*Chinelo Dedo Perolas Elegante Luxo Rasteirinha Brilho Leve*\n\nPor *R$65* 🔥 no pix\n\n🎟️ Cupom: *CHEGOUCUPOM25*\n💸 Com o cupom: *R$48*\n\n👉 *Pegar promoção:* https://meli.la/1QHSwjQ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_688635-MLB117056683854_102026-P.webp",
+  "link": "https://meli.la/1QHSwjQ",
+  "produto": "MLB7349549900",
+  "publico": "feminino",
+  "preco": 64.6,
+  "cupom": {
+   "codigo": "CHEGOUCUPOM25",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3282974",
+  "quando": "2026-11-30T22:00:13.752339",
+  "titulo": "Sandália Feminina Rasteira Tiras Confortável Antiderrapante Off 3334",
+  "texto": "*Sandália Feminina Rasteira Tiras Confortável Antiderrapante Off 33/34*\n\nDe ~R$59~\nPor *R$33* 🔥 no pix\n\n🎟️ Cupom: *CHEGOUCUPOM25*\n💸 Com o cupom: *R$25*\n\n👉 *Pegar promoção:* https://meli.la/2NRLZNw\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689670-MLB114724646843_072026-P.webp",
+  "link": "https://meli.la/2NRLZNw",
+  "produto": "MLB4908528181",
+  "publico": "feminino",
+  "preco": 33.15,
+  "cupom": {
+   "codigo": "CHEGOUCUPOM25",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3282958",
+  "quando": "2026-11-30T22:00:19.675692",
+  "titulo": "Pijama De Calor Feminino Verão Xadrez Antialérgico Dormir",
+  "texto": "*Pijama De Calor Feminino Verão Xadrez Antialérgico Dormir*\n\nDe ~R$78~\nPor *R$40* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1LEjAbF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900639-MLB118561920109_102026-P.webp",
+  "link": "https://meli.la/1LEjAbF",
+  "produto": "MLB4298402369",
+  "publico": "feminino",
+  "preco": 39.58,
+  "cupom": null
+ },
+ {
+  "id": "3282960",
+  "quando": "2026-11-30T22:00:26.955121",
+  "titulo": "Tênis Fila Maxxi Lite Masculino Leve Confortável Original",
+  "texto": "*Tênis Fila Maxxi Lite Masculino Leve Confortável Original*\n\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EY3kkN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978253-MLB108366225803_032026-P.webp",
+  "link": "https://meli.la/1EY3kkN",
+  "produto": "MLB4069819017",
+  "publico": "masculino",
+  "preco": 149.99,
+  "cupom": null
  }
 ]
