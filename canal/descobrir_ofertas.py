@@ -216,6 +216,12 @@ def carregar_vistas():
 def salvar_vistas(vistas):
     limite = (datetime.now() - timedelta(days=30)).isoformat()
     vistas = {k: v for k, v in vistas.items() if v.get("quando", "") >= limite}
+    # texto, foto e ids dos posts so servem para editar posts recentes; sem isso o registro passou de 1 MB (30/11/2026)
+    velho = (datetime.now() - timedelta(hours=HORAS_CONFERIR + 24)).isoformat()
+    for v in vistas.values():
+        if v.get("quando", "") < velho:
+            for campo in ("texto", "imagem", "msgs", "msg", "conferido"):
+                v.pop(campo, None)
     with open(ARQ_VISTAS, "w", encoding="utf-8") as f:
         json.dump(vistas, f, ensure_ascii=False, indent=1)
 
@@ -588,7 +594,14 @@ def repo_ler(caminho):
             return None, None
         raise RuntimeError(f"gh api: {(r.stderr or r.stdout).strip()[:200]}")
     j = json.loads(r.stdout)
-    return base64.b64decode(j["content"]).decode("utf-8"), j["sha"]
+    if j.get("encoding") == "base64" and j.get("content"):
+        return base64.b64decode(j["content"]).decode("utf-8"), j["sha"]
+    # acima de 1 MB a API nao manda o conteudo junto (encoding "none"): baixa o arquivo cru
+    r = subprocess.run(["gh", "api", f"repos/{REPO}/contents/{caminho}", "-H", "Accept: application/vnd.github.raw"],
+                       capture_output=True, timeout=120)
+    if r.returncode != 0:
+        raise RuntimeError(f"gh api (arquivo grande): {r.stderr.decode(errors='replace').strip()[:200]}")
+    return r.stdout.decode("utf-8"), j["sha"]
 
 
 def repo_gravar(caminho, texto, sha, mensagem):
