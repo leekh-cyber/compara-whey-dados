@@ -1,17 +1,5 @@
 [
  {
-  "id": "3283364",
-  "quando": "2026-12-01T08:00:23.905629",
-  "titulo": "Kit 4 Body Splash Árabe",
-  "texto": "*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nPor *R$47* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp",
-  "link": "https://meli.la/1eAhYA1",
-  "produto": "MLB5418680871",
-  "publico": null,
-  "preco": 46.66,
-  "cupom": null
- },
- {
   "id": "3283381",
   "quando": "2026-12-01T08:00:35.556765",
   "titulo": "O Boticário Glamour Midnight Colônia 75ml",
@@ -157,15 +145,32 @@
   }
  },
  {
-  "id": "3284077",
-  "quando": "2026-12-01T10:55:05.301576",
-  "titulo": "Relogio Prata Masculino Technos Riviera Original Fundo Azul",
-  "texto": "*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$549~\nPor *R$387* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
-  "link": "https://meli.la/1xposBn",
-  "produto": "MLB23827803",
+  "id": "3284220",
+  "quando": "2026-12-01T11:30:05.305412",
+  "titulo": "Kit 5 Camisetas Masculinas Slim Básicas Coloridas Premium",
+  "texto": "*Kit 5 Camisetas Masculinas Slim Básicas Coloridas Premium*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/12tBdcY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_669686-MLB122181107717_112026-P.webp",
+  "link": "https://meli.la/12tBdcY",
+  "produto": "MLB1894079521",
   "publico": "masculino",
-  "preco": 387.0,
+  "preco": 100.38,
   "cupom": null
+ },
+ {
+  "id": "3284236",
+  "quando": "2026-12-01T11:30:11.807349",
+  "titulo": "Kit 2 Camiseta Camisa Uvb 50+ Térmica Masculina Blusa Pesca",
+  "texto": "*Kit 2 Camiseta Camisa Uvb 50+ Térmica Masculina Blusa Pesca*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n🎟️ Cupom: *SUPERDESCONTO*\n💸 Com o cupom: *R$45*\n\n👉 *Pegar promoção:* https://meli.la/1sUgB93",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689611-MLB94887349233_102025-P.webp",
+  "link": "https://meli.la/1sUgB93",
+  "produto": "MLB3653991539",
+  "publico": "masculino",
+  "preco": 59.98,
+  "cupom": {
+   "codigo": "SUPERDESCONTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
