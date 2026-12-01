@@ -157,15 +157,20 @@
   "cupom": null
  },
  {
-  "id": "3284783",
-  "quando": "2026-12-01T14:25:08.302979",
-  "titulo": "Perfume Maison Alhambra Reyna Pour Femme EDP 100ml Feminino",
-  "texto": "*Perfume Árabe - Maison Alhambra Reyna Pour Femme Edp 100ml*\n\nDe ~R$249~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dX1Uwg\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972769-MLB111752758765_052026-P.webp",
-  "link": "https://meli.la/2dX1Uwg",
-  "produto": "MLB6783730624",
-  "publico": "feminino",
-  "preco": 154.0,
-  "cupom": null
+  "id": "3284852",
+  "quando": "2026-12-01T15:00:05.664081",
+  "titulo": "Kit com 5 Camisetas Dry All Black Alpha",
+  "texto": "*Kit 5 Camisetas Dry All Black Alpha*\n\nDe ~R$249~\nPor *R$117* 🔥 no pix\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$106*\n\n👉 *Pegar promoção:* https://meli.la/13kaxVf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.webp",
+  "link": "https://meli.la/13kaxVf",
+  "produto": "MLB3981079177",
+  "publico": "masculino",
+  "preco": 117.45,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
