@@ -82,18 +82,6 @@
   "cupom": null
  },
  {
-  "id": "3283560",
-  "quando": "2026-12-01T09:10:04.811758",
-  "titulo": "Kit 3 Regatas Femininas Tradicional Canelado Premium Balse Preto  Off White  Rosa P",
-  "texto": "*Kit 3 Regatas Femininas Tradicional Canelado Premium Balse Preto / Off White / Rosa P*\n\nDe ~R$99~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2Rqkbru\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901149-MLB116370266897_082026-P.webp",
-  "link": "https://meli.la/2Rqkbru",
-  "produto": "MLB7483055532",
-  "publico": "feminino",
-  "preco": 55.5,
-  "cupom": null
- },
- {
   "id": "3283498",
   "quando": "2026-12-01T09:10:11.941821",
   "titulo": "Deo Colônia Natura Urbano 100ml",
@@ -128,5 +116,56 @@
   "publico": "masculino",
   "preco": 161.05,
   "cupom": null
+ },
+ {
+  "id": "3283753",
+  "quando": "2026-12-01T09:45:04.965677",
+  "titulo": "Carro Elétrico Infantil Controle Remoto Bateria 6v Marcha FrenteRé Bluetooth Som Luz Urban Maxi Toys - BRANCO",
+  "texto": "*Carro Elétrico Infantil Controle Remoto Bateria 6v Marcha Frente/Ré Bluetooth Som Luz Urban Maxi Toys - BRANCO*\n\nDe ~R$899~\nPor *R$553* 🔥 no pix\n\n🎟️ Cupom: *MUNDOINFANTIL* (12% OFF, até R$50)\n💸 Com o cupom: *R$503*\n\n👉 *Pegar promoção:* https://meli.la/31trDCS\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_803047-MLA116816002791_082026-P.webp",
+  "link": "https://meli.la/31trDCS",
+  "produto": "MLB78624326",
+  "publico": null,
+  "preco": 552.81,
+  "cupom": {
+   "codigo": "MUNDOINFANTIL",
+   "id": "73047",
+   "publicado": "2026-12-01T09:07:31-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3283706",
+  "quando": "2026-12-01T09:45:12.120141",
+  "titulo": "Tênis Kappa Pulse Rx Unissex Corrida Conforto",
+  "texto": "*Tênis Kappa Pulse Rx Unissex Corrida Conforto*\n\nDe ~R$289~\nPor *R$133* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$119*\n\n👉 *Pegar promoção:* https://meli.la/1D8ZRKA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_747746-MLB114087021168_072026-P.webp",
+  "link": "https://meli.la/1D8ZRKA",
+  "produto": "MLB5532075156",
+  "publico": "masculino",
+  "preco": 132.66,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3283720",
+  "quando": "2026-12-01T09:45:18.597473",
+  "titulo": "Polo Masculina Reserva Regular New Basic!",
+  "texto": "*Polo Masculina Reserva Regular New Basic Preto/vermelho Liso P*\n\nDe ~R$199~\nPor *R$128* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$115*\n\n👉 *Pegar promoção:* https://meli.la/1axXLkJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_923941-MLB115540055306_082026-P.webp",
+  "link": "https://meli.la/1axXLkJ",
+  "produto": "MLB6692323768",
+  "publico": "masculino",
+  "preco": 127.99,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
