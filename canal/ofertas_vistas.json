@@ -707,7 +707,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T18:00:36.455319",
+  "quando": "2026-12-01T18:30:30.659517",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20670,11 +20670,7 @@
    400477897,
    15457501449
   ],
-  "cupom": null,
-  "msg": "PspF6E67u4gOqJE-1x0Bq53iqHP95g-BOU",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Kit 3, 6 ou 9 Pares Meia Sapatilha Antiderrapante Infantil Menino ou Menina 2 até 10 anos*\n\nDe ~R$55~\nA partir de *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qP2NqsLQx",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mchsd8rqykvmec",
-  "conferido": "2026-11-30T15:31:56.958701"
+  "cupom": null
  },
  "3274841": {
   "quando": "2026-11-28T18:31:46.495880",
@@ -20688,11 +20684,7 @@
    1552226494,
    23098946746
   ],
-  "cupom": null,
-  "msg": "PspSso2_BSJDU9s-128Bq53iqHP95g-BOY",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Cadeira de Escritório Presidente Dr.Office Work Pro Giratória, Mesh Respirável, Braço Ajustável*\n\nDe ~R$983~\nPor *R$600* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LhhPLQJDF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mo8j20yzf28190",
-  "conferido": "2026-11-30T15:31:57.196350"
+  "cupom": null
  },
  "3275088": {
   "quando": "2026-11-28T19:30:28.598148",
@@ -24352,5 +24344,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Relógio Condor Feminino Prata Aço Co2035new/k4k Prata*\n\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZLQtm7\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924133-MLA109935975055_042026-P.webp"
+ },
+ "3285580": {
+  "quando": "2026-12-01T18:30:33.997704",
+  "titulo": "Pista Dinossauro Looping Radical Carrinho Com Luz e Som",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g5gyDpUaf",
+  "publico": null,
+  "produto": "shopee:23097832684",
+  "preco": 69.9,
+  "shopee": [
+   325008325,
+   23097832684
+  ],
+  "cupom": null,
+  "msg": "PspD_Oqs2ivJPdQ-wjABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspD_Oqs2ivJPdQ-wjABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrnjmX7vpiRW2M-17EBq53iqHP95g-BWo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Dinossauro Looping Radical Carrinho Com Luz e Som*\n\nDe ~R$134~\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5gyDpUaf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-miaj4h13g1s67c"
+ },
+ "3285640": {
+  "quando": "2026-12-01T18:31:45.719085",
+  "titulo": "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
+  "link": "https://meli.la/1JmebeG",
+  "publico": "masculino",
+  "produto": "MLB1230533155",
+  "preco": 96.59,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "Psoq7BHcqE2Fvbk-wvQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoq7BHcqE2Fvbk-wvQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoEG5k4CywNfWw-18UBq53iqHP95g-BWs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão*\n\nDe ~R$179~\nPor *R$97* 🔥 no pix\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$87*\n\n👉 *Pegar promoção:* https://meli.la/1JmebeG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_852130-MLB72535399953_102023-P.webp"
  }
 }
