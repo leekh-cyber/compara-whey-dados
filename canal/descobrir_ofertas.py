@@ -229,10 +229,11 @@ def publicar(texto, imagem, rotulo, enviar, registro=None):
         f.write(f"### {time.strftime('%Y-%m-%d %H:%M')} | {rotulo}\n{texto}\n\n")
     if enviar:
         try:
-            r = enviar_whapi(texto, imagem)
-            print(r)
-            if registro is not None and isinstance(r, dict) and (r.get("message") or {}).get("id"):
-                registro.update(msg=r["message"]["id"], texto=texto, imagem=imagem)
+            from whapi import postar_em_todos
+            ids = postar_em_todos(texto, imagem)  # grupo e Canal espelhado (whapi.destinos)
+            if registro is not None and ids:
+                # msgs: id do post em cada destino, para editar quando a oferta ou o cupom acabar
+                registro.update(msg=next(iter(ids.values())), msgs=ids, texto=texto, imagem=imagem)
                 registro.pop("encerrada", None)
                 registro.pop("conferido", None)
             time.sleep(PAUSA_ENTRE_POSTS)
@@ -294,15 +295,15 @@ def avisos_do_dia(dia=None):
         nome = c["nome"]
         if falta == 0:
             texto = c.get("dia", f"🛍️ *Hoje é {nome}!*\n\nAs melhores ofertas saem aqui o dia todo.\n\n"
-                                 "🔔 Ative as notificações do Canal para não perder.")
+                                 "🔔 Ative as notificações para não perder.")
         elif falta == 1:
             texto = c.get("vespera", f"🚨 *Amanhã é {nome}!*\n\nAs ofertas vão sair aqui o dia todo.\n\n"
-                                     "🔔 Ative as notificações do Canal para não perder.")
+                                     "🔔 Ative as notificações para não perder.")
         elif (falta > 1 and c.get("contagem") and c.get("esquenta", c["inicio"]) <= dia.isoformat()
               and falta <= c.get("contagem_dias", falta)):
             texto = (f"⏳ *Faltam {falta} dias para {c.get('artigo', 'o')} {nome}!*\n\n"
                      f"O esquenta já começou: os achados com o selo {c.get('selo_esquenta', '')} saem aqui todos os dias.\n\n"
-                     "🔔 Ative as notificações do Canal para não perder.")
+                     "🔔 Ative as notificações para não perder.")
         else:
             continue
         if texto:
@@ -665,18 +666,30 @@ def acabou(v, agora):
     return agora is None or agora > v["preco"] * (1 + TOLERANCIA_PRECO)
 
 
+def editar_post(v, texto, imagem):
+    """Edita o post em cada destino em que saiu. Grupo: o WhatsApp so aceita editar nos primeiros 15 min,
+    entao so o Canal recebe a marcacao. True se alguma edicao foi aceita."""
+    import whapi
+    msgs = v.get("msgs") or {whapi.config()["canal"]: v["msg"]}  # posts de antes do grupo: so o Canal
+    ok = False
+    for destino, mid in msgs.items():
+        if not destino.endswith("@newsletter"):
+            continue
+        try:
+            print(destino, whapi.postar(texto, imagem, editar=mid, para=destino))
+            ok = True
+            time.sleep(5)
+        except BaseException as e:
+            print(f"ERRO ao editar em {destino}: {e}")
+    return ok
+
+
 def encerrar(v, imagem, motivo, enviar, aviso=ENCERRADA):
     """Edita o post: o aviso no topo e o texto original embaixo (o link continua, para quem quiser conferir)."""
     texto = f"{aviso}\n\n{v['texto']}"
     print(f"\n===== OFERTA ENCERRADA ({motivo}) | {v.get('titulo', '')[:50]} =====")
-    if enviar:
-        from whapi import postar
-        try:
-            print(postar(texto, imagem or v.get("imagem"), editar=v["msg"]))
-            time.sleep(5)
-        except BaseException as e:
-            print(f"ERRO ao editar: {e}")
-            return False
+    if enviar and not editar_post(v, texto, imagem or v.get("imagem")):
+        return False
     v["encerrada"] = datetime.now().isoformat()
     return True
 
@@ -784,14 +797,8 @@ def riscar_cupom(v, motivo, enviar):
     """Post de produto cujo cupom venceu: risca a linha do cupom; a oferta continua no ar."""
     texto = cupons.riscar(v["texto"], v["cupom"]["codigo"])
     print(f"\n===== CUPOM DO POST {motivo.upper()} ({v['cupom']['codigo']}) | {v.get('titulo', '')[:50]} =====\n{texto}")
-    if enviar:
-        from whapi import postar
-        try:
-            print(postar(texto, v.get("imagem"), editar=v["msg"]))
-            time.sleep(5)
-        except BaseException as e:
-            print(f"ERRO ao editar: {e}")
-            return False
+    if enviar and not editar_post(v, texto, v.get("imagem")):
+        return False
     v["texto"] = texto  # se a oferta acabar depois, o aviso entra em cima deste texto
     v["cupom"]["encerrado"] = datetime.now().isoformat()
     return True
