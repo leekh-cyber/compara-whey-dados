@@ -145,32 +145,32 @@
   }
  },
  {
-  "id": "3284645",
-  "quando": "2026-12-01T13:50:05.283795",
-  "titulo": "Kit 3 Camisetas Térmicas, Segunda Pele, UV50",
-  "texto": "*Kit 3 Camisetas Térmicas Masculina Segunda Pele Camisa Uv50-*\n\nDe ~R$122~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xN3Nhm\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.webp",
-  "link": "https://meli.la/2xN3Nhm",
-  "produto": "MLB1886834300",
+  "id": "3285019",
+  "quando": "2026-12-01T15:35:07.529915",
+  "titulo": "Kit com 2 Camisetas Tommy Hilfiger 1985",
+  "texto": "*Kit Camisetas Tommy Hilfiger Core/stack Azul Marinho/preta Azul Marinho/preta L/g*\n\nPor *R$240* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$216*\n\n👉 *Pegar promoção:* https://meli.la/1L2UroY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744015-MLB116813944771_082026-P.webp",
+  "link": "https://meli.la/1L2UroY",
+  "produto": "MLB7531728274",
   "publico": "masculino",
-  "preco": 78.9,
-  "cupom": null
- },
- {
-  "id": "3284852",
-  "quando": "2026-12-01T15:00:05.664081",
-  "titulo": "Kit com 5 Camisetas Dry All Black Alpha",
-  "texto": "*Kit 5 Camisetas Dry All Black Alpha*\n\nDe ~R$249~\nPor *R$117* 🔥 no pix\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$106*\n\n👉 *Pegar promoção:* https://meli.la/13kaxVf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.webp",
-  "link": "https://meli.la/13kaxVf",
-  "produto": "MLB3981079177",
-  "publico": "masculino",
-  "preco": 117.45,
+  "preco": 239.99,
   "cupom": {
    "codigo": "MODODIVA",
    "id": "73043",
    "publicado": "2026-12-01T09:07:29-03:00",
    "ate": "2026-12-06T23:59:59-0300"
   }
+ },
+ {
+  "id": "3284996",
+  "quando": "2026-12-01T15:35:15.179203",
+  "titulo": "Kit 4 Body Splash Árabe Masculino Perfume Inspirações Luxo",
+  "texto": "*Kit 4 Body Splash Árabe Masculino Perfume Inspirações Luxo*\n\nDe ~R$119~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2joMd5J",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_691283-MLB117345596812_102026-P.webp",
+  "link": "https://meli.la/2joMd5J",
+  "produto": "MLB5321833403",
+  "publico": "masculino",
+  "preco": 53.99,
+  "cupom": null
  }
 ]
