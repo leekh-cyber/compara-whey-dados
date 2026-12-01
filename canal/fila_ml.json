@@ -94,18 +94,6 @@
   "cupom": null
  },
  {
-  "id": "3283568",
-  "quando": "2026-12-01T09:10:17.935903",
-  "titulo": "Kit Jogo de Ferramentas 46 Peças Catraca",
-  "texto": "*Jogo de Chaves e Soquetes Allen Kit 46 Ferramentas com Maleta*\n\nDe ~R$42~\nPor *R$25* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/12gACpf",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_622148-MLA99897200939_112025-P.webp",
-  "link": "https://meli.la/12gACpf",
-  "produto": "MLB45123280",
-  "publico": null,
-  "preco": 24.7,
-  "cupom": null
- },
- {
   "id": "3283533",
   "quando": "2026-12-01T09:10:29.831790",
   "titulo": "Tênis Masculino Olympikus Gama",
@@ -161,6 +149,23 @@
   "produto": "MLB6692323768",
   "publico": "masculino",
   "preco": 127.99,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3283841",
+  "quando": "2026-12-01T10:20:06.994394",
+  "titulo": "Kit 4 Camisetas Masculinas Polo Wear Sortido Sortido M Liso",
+  "texto": "*Kit 4 Camisetas Masculinas Polo Wear Sortido Sortido M Liso*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1NAZmQm\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864609-MLB104431005254_012026-P.webp",
+  "link": "https://meli.la/1NAZmQm",
+  "produto": "MLB4423831637",
+  "publico": "masculino",
+  "preco": 99.99,
   "cupom": {
    "codigo": "MODODIVA",
    "id": "73043",
