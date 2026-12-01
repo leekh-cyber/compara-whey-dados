@@ -136,16 +136,33 @@ def foto_quadrada(url):
             return None
 
 
-def postar(texto, imagem=None, editar=None):
-    """Posta no Canal. Modo link: card com foto que abre o link + texto. Modo imagem: foto + legenda. Sem imagem: so texto.
-    editar: id de um post ja enviado; o Canal troca o texto dele (testado em post de 31h em 10/11/2026)."""
-    cfg = config()
-    if not cfg["canal"].endswith("@newsletter"):
+def destinos(cfg=None):
+    """Onde os posts saem, na ordem: WHAPI_DESTINOS (ou "destinos" no whapi.json), separados por virgula,
+    ex.: "1203...@g.us,1203...@newsletter" (grupo primeiro, Canal espelhado). Sem isso, so o Canal."""
+    cfg = cfg or config()
+    lista = os.environ.get("WHAPI_DESTINOS") or cfg.get("destinos") or cfg["canal"]
+    if isinstance(lista, str):
+        lista = lista.split(",")
+    lista = [d.strip() for d in lista if d and d.strip()]
+    for d in lista:
+        if not d.endswith(("@newsletter", "@g.us")):
+            raise SystemExit(f"Destino invalido: {d} (Canal termina em @newsletter, grupo em @g.us)")
+    if not lista:
         raise SystemExit('Falta o ID do Canal no whapi.json ("canal": "...@newsletter"). Rode: python whapi.py --canais')
+    return lista
+
+
+def postar(texto, imagem=None, editar=None, para=None):
+    """Posta em um destino (para; sem ele, o primeiro de destinos()). Modo link: card com foto que abre o link + texto.
+    Modo imagem: foto + legenda. Sem imagem: so texto.
+    editar: id de um post ja enviado; o Canal troca o texto dele (testado em post de 31h em 10/11/2026).
+    Em grupo o WhatsApp so aceita editar nos primeiros 15 minutos."""
+    cfg = config()
+    para = para or destinos(cfg)[0]
     extra = {"edit": editar} if editar else {}
     if cfg["modo"] == "link" and imagem and "https://" in texto:
         # O Whapi exige title; em branco o card mostra so a foto e o dominio (meli.la).
-        card = {"to": cfg["canal"], "body": texto, "title": " ", **extra}
+        card = {"to": para, "body": texto, "title": " ", **extra}
         original = imagem_jpg(imagem)
         quadrada = foto_quadrada(original)
         if quadrada:
@@ -155,9 +172,29 @@ def postar(texto, imagem=None, editar=None):
                 print(f"Foto quadrada recusada ({e}); enviando a original.")
         return chamar("POST", "/messages/link_preview", {**card, "media": original})
     if cfg["modo"] != "texto" and imagem:
-        return chamar("POST", "/messages/image", {"to": cfg["canal"], "media": imagem_jpg(imagem), "caption": texto, **extra})
+        return chamar("POST", "/messages/image", {"to": para, "media": imagem_jpg(imagem), "caption": texto, **extra})
     # Sem foto propria, o WhatsApp usaria a imagem da pagina do link: no perfil social, a de um produto qualquer.
-    return chamar("POST", "/messages/text", {"to": cfg["canal"], "body": texto, "no_link_preview": True, **extra})
+    return chamar("POST", "/messages/text", {"to": para, "body": texto, "no_link_preview": True, **extra})
+
+
+def postar_em_todos(texto, imagem=None):
+    """Posta em cada destino; erro em um nao impede os outros. Devolve {destino: id do post} dos que sairam."""
+    ids = {}
+    for d in destinos():
+        try:
+            r = postar(texto, imagem, para=d)
+            print(d, r)
+            if isinstance(r, dict) and (r.get("message") or {}).get("id"):
+                ids[d] = r["message"]["id"]
+        except (RuntimeError, OSError) as e:
+            print(f"ERRO ao postar em {d}: {e}")
+    return ids
+
+
+def listar_grupos():
+    r = chamar("GET", "/groups?count=100")
+    for g in r.get("groups", r if isinstance(r, list) else []):
+        print(f"{g.get('id')}  |  {g.get('name')}  |  participantes: {len(g.get('participants') or [])}")
 
 
 def listar_canais():
@@ -173,10 +210,13 @@ def listar_canais():
 def main():
     ap = argparse.ArgumentParser(description="Whapi.Cloud: listar Canais e testar a conexao")
     ap.add_argument("--canais", action="store_true", help="lista os Canais do numero conectado")
+    ap.add_argument("--grupos", action="store_true", help="lista os grupos do numero conectado")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     if a.canais:
         listar_canais()
+    elif a.grupos:
+        listar_grupos()
     else:
         ap.print_help()
 
