@@ -1,29 +1,5 @@
 [
  {
-  "id": "3283381",
-  "quando": "2026-12-01T08:00:35.556765",
-  "titulo": "O Boticário Glamour Midnight Colônia 75ml",
-  "texto": "*O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1BCE21k\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_877365-MLA84540253096_052025-P.webp",
-  "link": "https://meli.la/1BCE21k",
-  "produto": "MLB24310715",
-  "publico": null,
-  "preco": 99.9,
-  "cupom": null
- },
- {
-  "id": "3283335",
-  "quando": "2026-12-01T08:00:47.530150",
-  "titulo": "Tênis Casual Unissex Versa Esportivo Confortável - Olympikus",
-  "texto": "*Tênis Casual Unissex Versa Esportivo Confortável - Olympikus Preto 39 Br*\n\nDe ~R$359~\nPor *R$206* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2d5xVsB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_902189-MLB117249898941_092026-P.webp",
-  "link": "https://meli.la/2d5xVsB",
-  "produto": "MLB7594262898",
-  "publico": "masculino",
-  "preco": 206.0,
-  "cupom": null
- },
- {
   "id": "3283434",
   "quando": "2026-12-01T08:35:30.858340",
   "titulo": "Rasteira Sandália Feminina Com Detalhe Em Anel No Dedo",
@@ -157,15 +133,49 @@
   "cupom": null
  },
  {
-  "id": "3285852",
-  "quando": "2026-12-01T19:40:06.162096",
-  "titulo": "Kit 4 Cuecas Boxer Box Mash Algodão Cotton Original",
-  "texto": "*Kit 4 Cuecas Boxer Box Mash Algodão Cotton Original*\n\nDe ~R$156~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1nSPMhM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_917973-MLB79109110414_092024-P.webp",
-  "link": "https://meli.la/1nSPMhM",
-  "produto": "MLB1241639425",
+  "id": "3285937",
+  "quando": "2026-12-01T20:15:05.701093",
+  "titulo": "Kit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida 1-marinho-1-cinza Gg",
+  "texto": "*Kit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida 1-marinho-1-cinza Gg*\n\nDe ~R$57~\nPor *R$47* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/1CJfB6D",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_618332-MLB122041898769_112026-P.webp",
+  "link": "https://meli.la/1CJfB6D",
+  "produto": "MLB7321509300",
   "publico": "masculino",
-  "preco": 78.9,
+  "preco": 47.43,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3285894",
+  "quando": "2026-12-01T20:15:14.895226",
+  "titulo": "Motorola Moto G06 128GB Azul Marinho",
+  "texto": "*Smartphone Motorola Moto G06 128gb Azul-marinho*\n\nPor *R$932* 🔥\n\n🎟️ Cupom: *APLIC*\n💸 Com o cupom: *R$709*\n\n👉 *Pegar promoção:* https://meli.la/2DS2FjG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621856-MLA120233755023_102026-P.webp",
+  "link": "https://meli.la/2DS2FjG",
+  "produto": "MLB81041922",
+  "publico": null,
+  "preco": 932.0,
+  "cupom": {
+   "codigo": "APLIC",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3285841",
+  "quando": "2026-12-01T20:15:30.582978",
+  "titulo": "Perfume Banderas Blue Seduction EDT 100ml",
+  "texto": "*Perfume Banderas Blue Seduction EDT 100ml - Distribuidor Autorizado*\n\nDe ~R$239~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2idrm72\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874052-MLA72876105659_112023-P.webp",
+  "link": "https://meli.la/2idrm72",
+  "produto": "MLB1006093959",
+  "publico": null,
+  "preco": 148.71,
   "cupom": null
  }
 ]
