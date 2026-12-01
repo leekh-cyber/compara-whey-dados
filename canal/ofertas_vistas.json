@@ -798,7 +798,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T09:30:31.011584",
+  "quando": "2026-12-01T10:00:32.154330",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20445,11 +20445,7 @@
    1009975506,
    22194359615
   ],
-  "cupom": null,
-  "msg": "PsqtBtUqeXKO_Rc-1yMBq53iqHP95g-BNU",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Ar Condicionado TCL Split Hi Wall Elite Inverter 12.000 Btus Tac-12csgv-inv Frio 220v*\n\nDe ~R$3146~\nPor *R$1951* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXFnuIMSO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meiqxdj3jimb7c",
-  "conferido": "2026-11-30T08:32:46.196062"
+  "cupom": null
  },
  "3272745": {
   "quando": "2026-11-28T10:01:52.882097",
@@ -23649,5 +23645,72 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Regatas Femininas Tradicional Canelado Premium Balse Preto / Off White / Rosa P*\n\nDe ~R$99~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2Rqkbru\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901149-MLB116370266897_082026-P.webp"
+ },
+ "3283820": {
+  "quando": "2026-12-01T10:00:36.569965",
+  "titulo": "HUAWEI WATCH FIT 5 Pro| Smartwatch Relogio | Tela FullView AMOLED de 1,92\"| Mini Treino | 64 GB ECG",
+  "loja": "shopee"
+ },
+ "3283709": {
+  "quando": "2026-12-01T10:00:38.102284",
+  "titulo": "Kit 2 Câmeras De Câmera De Segurança Ip Doméstica À Prova D'água 360 ° 2.4 GHz",
+  "loja": "shopee"
+ },
+ "3283700": {
+  "quando": "2026-12-01T10:00:39.355047",
+  "titulo": "Kit 2 Câmeras De Segurança Ip Doméstica À Prova D'água 360 ° 2.4 GHz",
+  "loja": "shopee"
+ },
+ "3283612": {
+  "quando": "2026-12-01T10:00:40.506735",
+  "titulo": "Placa mãe Gigabyte B760M Aorus Elite",
+  "loja": "shopee"
+ },
+ "3283710": {
+  "quando": "2026-12-01T10:00:41.712192",
+  "titulo": "Impressora 3d Creality Ender-3 V3 Se 250mms Bivolt",
+  "loja": "shopee"
+ },
+ "3283625": {
+  "quando": "2026-12-01T10:00:43.738477",
+  "titulo": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
+  "loja": "shopee"
+ },
+ "3283698": {
+  "quando": "2026-12-01T10:00:45.526305",
+  "titulo": "Dli Novo Drone V88V88 Tela Dual Camera Quadcopter Dobrável Fpv Hd Mini Drone",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fyDb34mOa",
+  "publico": null,
+  "produto": "shopee:58206781265",
+  "preco": 141.86,
+  "shopee": [
+   1112374385,
+   58206781265
+  ],
+  "cupom": null,
+  "msg": "PsrSe.WYIAQCEZA-wm4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSe.WYIAQCEZA-wm4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspUfmNHSf6zgeU-1woBq53iqHP95g-BUc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*DLI Novo Drone V88/V88 Tela Dual Camera Quadcopter Dobrável FPV HD Mini Drone*\n\nA partir de *R$142* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyDb34mOa",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mlq31cu5ymm819"
+ },
+ "3283568": {
+  "quando": "2026-12-01T10:01:53.797413",
+  "titulo": "Kit Jogo de Ferramentas 46 Peças Catraca",
+  "link": "https://meli.la/12gACpf",
+  "publico": null,
+  "produto": "MLB45123280",
+  "preco": 24.7,
+  "cupom": null,
+  "msg": "PsoEfNaF4EFcauI-wjABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoEfNaF4EFcauI-wjABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspymAf5rtmNOUo-11YBq53iqHP95g-BUg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo de Chaves e Soquetes Allen Kit 46 Ferramentas com Maleta*\n\nDe ~R$42~\nPor *R$25* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/12gACpf",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_622148-MLA99897200939_112025-P.webp"
  }
 }
