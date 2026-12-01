@@ -162,15 +162,20 @@
   }
  },
  {
-  "id": "3285127",
-  "quando": "2026-12-01T16:10:05.476439",
-  "titulo": "Relógio Prateado Feminino Saint Germain Harlem Silver 32mm Fundo Branco",
-  "texto": "*Relógio Prateado Feminino Saint Germain Harlem Silver 32mm Fundo Branco*\n\nPor *R$102* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1cd29Le\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_754106-MLA121226667587_112026-P.webp",
-  "link": "https://meli.la/1cd29Le",
-  "produto": "MLB21477146",
-  "publico": "feminino",
-  "preco": 101.75,
-  "cupom": null
+  "id": "3285234",
+  "quando": "2026-12-01T16:45:07.339836",
+  "titulo": "Kit 2 Cintos Masculinos Preto Café Couro Legítimo Social!",
+  "texto": "*Cinto Masculino Couro Legítimo Ferracini Verona Cor Preto Tamanho 100*\n\nDe ~R$97~\nPor *R$77* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n\n👉 *Pegar promoção:* https://meli.la/1PWMP4k",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772636-MLA93500961597_092025-P.webp",
+  "link": "https://meli.la/1PWMP4k",
+  "produto": "MLB24072340",
+  "publico": "masculino",
+  "preco": 76.85,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
