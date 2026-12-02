@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T13:30:27.186921",
+  "quando": "2026-12-02T14:00:40.309452",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20834,11 +20834,7 @@
    1461936230,
    58216741679
   ],
-  "cupom": null,
-  "msg": "PspMUS95TqEbwqE-1_EBq53iqHP95g-BPQ",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km*\n\nDe ~R$17019~\nPor *R$7999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS1uOFSYQ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms6hnwelcrnpb5",
-  "conferido": "2026-12-01T12:02:54.505417"
+  "cupom": null
  },
  "3276699": {
   "quando": "2026-11-29T14:00:36.317742",
@@ -24494,7 +24490,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Skydiver Anadigi Garantia Original*\n\nDe ~R$723~\nPor *R$550* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70M9q3TcJz",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtgznqd2bbb4c4",
-  "conferido": "2026-12-02T11:02:59.982450"
+  "conferido": "2026-12-02T14:03:05.029238"
  },
  "3286219": {
   "quando": "2026-12-02T08:02:55.248637",
@@ -24821,7 +24817,8 @@
    "120363411869793766@newsletter": "PsrAvOlQ5Zk52Q8-18oBq53iqHP95g-BYI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Forno Elétrico Britânia 43L Preto Dupla Resistência BFE43*\n\nDe ~R$399~\nPor *R$316* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$262*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnoDiRD3T",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mudihjmdh9mp7c"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mudihjmdh9mp7c",
+  "conferido": "2026-12-02T14:03:04.627201"
  },
  "3287385": {
   "quando": "2026-12-02T11:01:53.650297",
@@ -25112,5 +25109,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Tigela Inox 6 Em 1 Ralador Cortador Bowl Multifuncional Macarrão Alimentos*\n\nPor *R$26* 🔥\n\n🎟️ Cupom: *LARCOMESTILO* (8% OFF, até R$30)\n\n👉 *Pegar promoção:* https://meli.la/1n4tZpE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_936467-MLB119790041577_102026-P.webp"
+ },
+ "3287925": {
+  "quando": "2026-12-02T14:00:45.849422",
+  "titulo": "Placa mãe Gigabyte B760m Aorus Elite",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5fqmeGJgK7",
+  "publico": null,
+  "produto": "shopee:42904291134",
+  "preco": 699.0,
+  "shopee": [
+   1343318906,
+   42904291134
+  ],
+  "cupom": {
+   "codigo": "70D3D3SC0NT0",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Pso184NTjS6Bsq8-wq0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso184NTjS6Bsq8-wq0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqP6eShP39vKo8-13gBq53iqHP95g-BY8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Placa mãe Gigabyte B760M Aorus Elite*\n\nPor *R$699* 🔥\n\n🎟️ Cupom: *70D3D3SC0NT0*\n💸 Com o cupom: *R$578*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqmeGJgK7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mawr3u3hjcvtc7"
+ },
+ "3286895": {
+  "quando": "2026-12-02T14:01:58.145894",
+  "titulo": "Relógio Smartwatch S10 Serie 10 Compatível Android e Ios",
+  "link": "https://meli.la/1ceGeo3",
+  "publico": null,
+  "produto": "MLB64997788",
+  "preco": 71.01,
+  "cupom": {
+   "codigo": "CASAELUZ",
+   "id": "73063",
+   "publicado": "2026-12-02T09:06:38-03:00",
+   "ate": "2026-12-02T23:59:59-0300"
+  },
+  "msg": "PsrJLnO9IEvqKM0-wsUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrJLnO9IEvqKM0-wsUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrB5vjZOdYeTGM-12oBq53iqHP95g-BZA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch S10 Série 10 Relógio Digital Masculino Feminino Resistente A Agua Caixa Preta Com 2 Pulseiras Smartwatch Completo Compatível Android E Ios Monitor Atividades 3 Tech Preto Liso*\n\nPor *R$71* 🔥 no pix\n\n🎟️ Cupom: *CASAELUZ* (10% OFF, até R$150)\n\n👉 *Pegar promoção:* https://meli.la/1ceGeo3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-P.webp"
  }
 }
