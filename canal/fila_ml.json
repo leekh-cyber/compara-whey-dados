@@ -41,18 +41,6 @@
   "cupom": null
  },
  {
-  "id": "3286908",
-  "quando": "2026-12-02T09:10:13.527444",
-  "titulo": "Kit 9 Pares Meias Puma Sapatilha Cano Curto",
-  "texto": "*Kit 9 Pares Meias Puma Sapatilha Cano Curto Baixo Original*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/324QAiK\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_711792-MLB54129158447_032023-P.webp",
-  "link": "https://meli.la/324QAiK",
-  "produto": "MLB3240449537",
-  "publico": "masculino",
-  "preco": 69.99,
-  "cupom": null
- },
- {
   "id": "3286895",
   "quando": "2026-12-02T09:10:58.927753",
   "titulo": "Relógio Smartwatch S10 Serie 10 Compatível Android e Ios",
@@ -182,5 +170,17 @@
    "publicado": "2026-12-01T09:07:31-03:00",
    "ate": "2026-12-06T23:59:59-0300"
   }
+ },
+ {
+  "id": "3287385",
+  "quando": "2026-12-02T10:55:11.853822",
+  "titulo": "Kit com 2 Chinelos Polo Wear",
+  "texto": "*Kit 2 Chinelos Antiderrapantes Polo Wear Original Branco 43/44*\n\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tLwqmr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715301-MLB110999825223_042026-P.webp",
+  "link": "https://meli.la/1tLwqmr",
+  "produto": "MLB4475276699",
+  "publico": "masculino",
+  "preco": 38.99,
+  "cupom": null
  }
 ]
