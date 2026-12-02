@@ -1,29 +1,5 @@
 [
  {
-  "id": "3283498",
-  "quando": "2026-12-01T09:10:11.941821",
-  "titulo": "Deo Colônia Natura Urbano 100ml",
-  "texto": "*Deo Colônia Natura Urbano 100ml*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2UVSgkW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843234-MLB103353540284_012026-P.webp",
-  "link": "https://meli.la/2UVSgkW",
-  "produto": "MLB4405182515",
-  "publico": null,
-  "preco": 69.8,
-  "cupom": null
- },
- {
-  "id": "3283533",
-  "quando": "2026-12-01T09:10:29.831790",
-  "titulo": "Tênis Masculino Olympikus Gama",
-  "texto": "*Tênis Masculino Olympikus Gama Arenito/preto Liso 34 Br*\n\nDe ~R$329~\nPor *R$161* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1QjjCqw\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_806501-MLB91412476795_092025-P.webp",
-  "link": "https://meli.la/1QjjCqw",
-  "produto": "MLB6241365072",
-  "publico": "masculino",
-  "preco": 161.05,
-  "cupom": null
- },
- {
   "id": "3283753",
   "quando": "2026-12-01T09:45:04.965677",
   "titulo": "Carro Elétrico Infantil Controle Remoto Bateria 6v Marcha FrenteRé Bluetooth Som Luz Urban Maxi Toys - BRANCO",
@@ -176,6 +152,35 @@
    "id": "73045",
    "publicado": "2026-12-01T09:07:30-03:00",
    "ate": "2026-12-06T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3286110",
+  "quando": "2026-12-01T21:25:07.282167",
+  "titulo": "Opk Relógio Masculino Original Prata À Prova D'água 6010",
+  "texto": "*Opk Relógio Masculino Original Prata À Prova D'água 6010*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11bYqYP",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907844-MLB82669186517_022025-P.webp",
+  "link": "https://meli.la/11bYqYP",
+  "produto": "MLB5225236028",
+  "publico": "masculino",
+  "preco": 79.2,
+  "cupom": null
+ },
+ {
+  "id": "3286101",
+  "quando": "2026-12-01T21:25:17.329854",
+  "titulo": "Kit 3 Pares Meias Poliamida Corrida Zhamaro Cano Alto Sport 1 Preta 1 Marinho 1 Cinza Lisa G - 39 A 43",
+  "texto": "*Kit 3 Pares Meias Poliamida Corrida Zhamaro Cano Alto Sport 1 Preta 1 Marinho 1 Cinza Lisa G - 39 A 43*\n\nDe ~R$99~\nPor *R$50* 🔥\n\n🎟️ Cupom: *PEGUEIJA*\n💸 Com o cupom: *R$37*\n\n👉 *Pegar promoção:* https://meli.la/2mubsro\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620805-MLB116662423819_082026-P.webp",
+  "link": "https://meli.la/2mubsro",
+  "produto": "MLB7266470584",
+  "publico": "masculino",
+  "preco": 49.99,
+  "cupom": {
+   "codigo": "PEGUEIJA",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
