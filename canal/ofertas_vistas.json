@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T12:30:26.144360",
+  "quando": "2026-12-02T13:00:35.436019",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20815,11 +20815,7 @@
    1929327476,
    58270519026
   ],
-  "cupom": null,
-  "msg": "PsrNtc8fOn3KmAw-1_MBq53iqHP95g-BPM",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*MODOFO Smart Ring Anel Inteligente com Tela Touch – Monitor de Sono, Frequência Cardíaca Estresse e Saúde Feminina*\n\nDe ~R$300~\nA partir de *R$159* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqhnSL7cu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvpfd25xnev61c",
-  "conferido": "2026-12-01T12:02:54.224400"
+  "cupom": null
  },
  "3276597": {
   "quando": "2026-11-29T13:30:32.884106",
@@ -24714,7 +24710,8 @@
    "120363411869793766@newsletter": "PspLdHWKOzQjMeY-10YBq53iqHP95g-BX4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gabinete Gamer Mancer CV100 Purple Edition, Mid-Tower, Com 3 Fans, Branco, MCR-CV100-PEW*\n\nPor *R$210* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BON1VvjAl",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4a-lvkgnw00v9545e"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4a-lvkgnw00v9545e",
+  "conferido": "2026-12-02T13:03:00.286224"
  },
  "3286920": {
   "quando": "2026-12-02T10:01:59.413324",
@@ -25011,5 +25008,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Casual Mo2035LG/8r cor Preto Mormaii*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2JcMHf9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_625406-MLA96883770885_102025-P.webp"
+ },
+ "3287801": {
+  "quando": "2026-12-02T13:00:40.685120",
+  "titulo": "Saia Para Árvore De Natal 90cm 120cm Decoração Natalina Elegante Com Laços Vermelhos Pelúcia Macia",
+  "loja": "shopee"
+ },
+ "3287843": {
+  "quando": "2026-12-02T13:00:43.305640",
+  "titulo": "Kit 5 Short Bermuda Infantil Juvenil Tactel",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9zzlk69ST2",
+  "publico": null,
+  "produto": "shopee:58270211702",
+  "preco": 46.07,
+  "shopee": [
+   424773647,
+   58270211702
+  ],
+  "cupom": null,
+  "msg": "PsqzZY1ZqW6CTJg-ws4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqzZY1ZqW6CTJg-ws4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrSe3tdnWDtsmI-12sBq53iqHP95g-BYo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short Bermuda Infantil Juvenil Tactel Menino Praia Com Bolso  Premium Escola Lazer*\n\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzlk69ST2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mu4yws0de5fn0c"
+ },
+ "3287250": {
+  "quando": "2026-12-02T13:01:53.506300",
+  "titulo": "Hot Wheels Pista de Brinquedo Desafio Turbina de Ação",
+  "link": "https://meli.la/1A25Zng",
+  "publico": null,
+  "produto": "MLB54086247",
+  "preco": 196.55,
+  "cupom": {
+   "codigo": "MUNDOINFANTIL",
+   "id": "73047",
+   "publicado": "2026-12-01T09:07:31-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "PspHsPc2hHWbC0s-wn8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspHsPc2hHWbC0s-wn8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psroml6SCiGEZwM-14sBq53iqHP95g-BYs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Hot Wheels Pista de Brinquedo Desafio Turbina de Ação*\n\nDe ~R$299~\nPor *R$197* 🔥 no pix\n\n🎟️ Cupom: *MUNDOINFANTIL* (12% OFF, até R$50)\n\n👉 *Pegar promoção:* https://meli.la/1A25Zng\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782373-MLA99504160654_112025-P.webp"
  }
 }
