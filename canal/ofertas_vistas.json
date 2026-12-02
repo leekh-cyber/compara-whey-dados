@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T13:00:35.436019",
+  "quando": "2026-12-02T13:30:27.186921",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24763,7 +24763,8 @@
    "120363411869793766@newsletter": "Psrju4.A7QOlBlk-14sBq53iqHP95g-BYA"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W*\n\nDe ~R$298~\nPor *R$209* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$160*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5i29S7Uj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mt584b66c8hx92"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mt584b66c8hx92",
+  "conferido": "2026-12-02T13:33:54.256093"
  },
  "3286908": {
   "quando": "2026-12-02T10:31:44.621254",
@@ -25055,5 +25056,61 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Hot Wheels Pista de Brinquedo Desafio Turbina de Ação*\n\nDe ~R$299~\nPor *R$197* 🔥 no pix\n\n🎟️ Cupom: *MUNDOINFANTIL* (12% OFF, até R$50)\n\n👉 *Pegar promoção:* https://meli.la/1A25Zng\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_782373-MLA99504160654_112025-P.webp"
+ },
+ "cupom:MELIVIP35": {
+  "quando": "2026-12-02T13:30:30.805483",
+  "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73071",
+  "publicado": "2026-12-02T12:57:04-03:00",
+  "ate": "2026-12-23T23:59:59-0300",
+  "msg": "Psoq6Eu3naP9f8Q-wpcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoq6Eu3naP9f8Q-wpcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspe3xrHq6y11N8-184Bq53iqHP95g-BYw"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*35% OFF, até R$500*\n\nCódigo: *MELIVIP35*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3287994": {
+  "quando": "2026-12-02T13:31:38.204184",
+  "titulo": "Ducha Higiênica Mangueira Espiral Controle de Água",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BGuRpHEig",
+  "publico": null,
+  "produto": "shopee:58208580036",
+  "preco": 27.99,
+  "shopee": [
+   1177319319,
+   58208580036
+  ],
+  "cupom": null,
+  "msg": "PsoiZR.VxBJ_Ic8-whMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoiZR.VxBJ_Ic8-whMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr8XbqK89U_sFs-14cBq53iqHP95g-BY0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ducha Higiênica Banheiro Parede Mangueira Espiral Controle de Água Fácil por Botão*\n\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BGuRpHEig",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmvt4gnwlaf5d6"
+ },
+ "3286398": {
+  "quando": "2026-12-02T13:32:47.285454",
+  "titulo": "Kit Tigela Inox 6 Em 1 Ralador Cortador Bowl Multifuncional Macarrão Alimentos - R$ 25,80",
+  "link": "https://meli.la/1n4tZpE",
+  "publico": null,
+  "produto": "MLB79381497",
+  "preco": 25.8,
+  "cupom": {
+   "codigo": "LARCOMESTILO",
+   "id": "73045",
+   "publicado": "2026-12-01T09:07:30-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "PsrVO06U_F.vPkI-wgMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrVO06U_F.vPkI-wgMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspQWaWDQ9EDg64-1x4Bq53iqHP95g-BY4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Tigela Inox 6 Em 1 Ralador Cortador Bowl Multifuncional Macarrão Alimentos*\n\nPor *R$26* 🔥\n\n🎟️ Cupom: *LARCOMESTILO* (8% OFF, até R$30)\n\n👉 *Pegar promoção:* https://meli.la/1n4tZpE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_936467-MLB119790041577_102026-P.webp"
  }
 }
