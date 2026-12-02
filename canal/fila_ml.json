@@ -1,17 +1,5 @@
 [
  {
-  "id": "3285775",
-  "quando": "2026-12-01T19:05:07.284906",
-  "titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
-  "texto": "*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
-  "link": "https://meli.la/2pae6io",
-  "produto": "MLB4592320910",
-  "publico": "masculino",
-  "preco": 59.99,
-  "cupom": null
- },
- {
   "id": "3285937",
   "quando": "2026-12-01T20:15:05.701093",
   "titulo": "Kit 2 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida 1-marinho-1-cinza Gg",
@@ -177,5 +165,17 @@
    "publicado": "2026-12-01T09:07:29-03:00",
    "ate": "2026-12-01T23:59:59-0300"
   }
+ },
+ {
+  "id": "3286463",
+  "quando": "2026-12-02T08:00:10.854238",
+  "titulo": "Kit 3 Bermuda Masculina Treino Academia Dry Fit Confortável",
+  "texto": "*Kit 3 Bermuda Masculina Treino Academia Dry Fit Confortável Preto Azul Cinza G*\n\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26vYSzv",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_665630-MLB109872500182_042026-P.webp",
+  "link": "https://meli.la/26vYSzv",
+  "produto": "MLB7995695350",
+  "publico": "masculino",
+  "preco": 63.99,
+  "cupom": null
  }
 ]
