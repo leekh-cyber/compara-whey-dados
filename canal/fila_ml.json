@@ -1,39 +1,5 @@
 [
  {
-  "id": "3286193",
-  "quando": "2026-12-01T22:01:06.123332",
-  "titulo": "Kit 2 Poltronas Decorativas Zoe Orgânicas Modernas Linho",
-  "texto": "*Kit 2 Poltronas Decorativas Zoe Orgânicas Modernas Linho  Terracota Liso*\n\nPor *R$640* 🔥\n\n🎟️ Cupom: *LARCOMESTILO* (8% OFF, até R$30)\n💸 Com o cupom: *R$610*\n\n👉 *Pegar promoção:* https://meli.la/141dZfW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_666566-MLB115893956810_092026-P.webp",
-  "link": "https://meli.la/141dZfW",
-  "produto": "MLB7606241500",
-  "publico": null,
-  "preco": 640.1,
-  "cupom": {
-   "codigo": "LARCOMESTILO",
-   "id": "73045",
-   "publicado": "2026-12-01T09:07:30-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  }
- },
- {
-  "id": "3286211",
-  "quando": "2026-12-01T22:01:17.755442",
-  "titulo": "Fone Ouvido Bluetooth Regulável Com Microfone E Redução Ruíd",
-  "texto": "*Fone Ouvido Bluetooth Regulável Com Microfone E Redução Ruíd*\n\nDe ~R$150~\nPor *R$64* 🔥\n\n🎟️ Cupom: *HOMETECH* (10% OFF, até R$150)\n\n👉 *Pegar promoção:* https://meli.la/1mDedye",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641383-MLB117640017320_102026-P.webp",
-  "link": "https://meli.la/1mDedye",
-  "produto": "MLB5453100486",
-  "publico": null,
-  "preco": 63.99,
-  "cupom": {
-   "codigo": "HOMETECH",
-   "id": "73042",
-   "publicado": "2026-12-01T09:07:29-03:00",
-   "ate": "2026-12-01T23:59:59-0300"
-  }
- },
- {
   "id": "3286881",
   "quando": "2026-12-02T08:35:12.166469",
   "titulo": "Relógio Masculino Casual Mo2035LG8r cor Preto Mormaii",
@@ -85,23 +51,6 @@
   "publico": "masculino",
   "preco": 69.99,
   "cupom": null
- },
- {
-  "id": "3286920",
-  "quando": "2026-12-02T09:10:25.481582",
-  "titulo": "Kit com 2 Camisetas Aramis Basic",
-  "texto": "*Kit Camisetas Aramis Basic Lisa Azul Alumínio/preta Preto S/p Lisa*\n\nPor *R$200* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2eEevfW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694286-MLB118502021521_092026-P.webp",
-  "link": "https://meli.la/2eEevfW",
-  "produto": "MLB5315152957",
-  "publico": "masculino",
-  "preco": 199.99,
-  "cupom": {
-   "codigo": "MODODIVA",
-   "id": "73043",
-   "publicado": "2026-12-01T09:07:29-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  }
  },
  {
   "id": "3286895",
@@ -181,6 +130,57 @@
    "id": null,
    "publicado": null,
    "ate": null
+  }
+ },
+ {
+  "id": "3287193",
+  "quando": "2026-12-02T10:20:11.916939",
+  "titulo": "Smartband Xiaomi Band 9 Active",
+  "texto": "*Smartband Xiaomi Band 9 Active Preta com Pulseira em Silicone*\n\nDe ~R$299~\nPor *R$155* 🔥 no pix\n\n🎟️ Cupom: *CASAELUZ* (10% OFF, até R$150)\n\n👉 *Pegar promoção:* https://meli.la/1s1cQUk",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867003-MLA82939406358_032025-P.webp",
+  "link": "https://meli.la/1s1cQUk",
+  "produto": "MLB47315504",
+  "publico": null,
+  "preco": 154.7,
+  "cupom": {
+   "codigo": "CASAELUZ",
+   "id": "73063",
+   "publicado": "2026-12-02T09:06:38-03:00",
+   "ate": "2026-12-02T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3287252",
+  "quando": "2026-12-02T10:20:19.393720",
+  "titulo": "Celular Samsung Galaxy A08 128GB 4GB RAM 6.000mAh 6,7\" - Prata",
+  "texto": "*Celular Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh, 6,7\" - Prata*\n\nDe ~R$1399~\nPor *R$899* 🔥 no pix\n\n🎟️ Cupom: *CASAELUZ* (10% OFF, até R$150)\n💸 Com o cupom: *R$809*\n\n👉 *Pegar promoção:* https://meli.la/2zU4Atp\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_679831-MLA115961491550_092026-P.webp",
+  "link": "https://meli.la/2zU4Atp",
+  "produto": "MLB79122903",
+  "publico": null,
+  "preco": 899.1,
+  "cupom": {
+   "codigo": "CASAELUZ",
+   "id": "73063",
+   "publicado": "2026-12-02T09:06:38-03:00",
+   "ate": "2026-12-02T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3287250",
+  "quando": "2026-12-02T10:20:24.652030",
+  "titulo": "Hot Wheels Pista de Brinquedo Desafio Turbina de Ação",
+  "texto": "*Hot Wheels Pista de Brinquedo Desafio Turbina de Ação*\n\nDe ~R$299~\nPor *R$197* 🔥 no pix\n\n🎟️ Cupom: *MUNDOINFANTIL* (12% OFF, até R$50)\n\n👉 *Pegar promoção:* https://meli.la/1A25Zng\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782373-MLA99504160654_112025-P.webp",
+  "link": "https://meli.la/1A25Zng",
+  "produto": "MLB54086247",
+  "publico": null,
+  "preco": 196.55,
+  "cupom": {
+   "codigo": "MUNDOINFANTIL",
+   "id": "73047",
+   "publicado": "2026-12-01T09:07:31-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
   }
  }
 ]
