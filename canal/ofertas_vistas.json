@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T10:00:39.523379",
+  "quando": "2026-12-02T10:30:33.447681",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24734,5 +24734,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camisetas Aramis Basic Lisa Azul Alumínio/preta Preto S/p Lisa*\n\nPor *R$200* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2eEevfW\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_694286-MLB118502021521_092026-P.webp"
+ },
+ "3287246": {
+  "quando": "2026-12-02T10:30:35.620543",
+  "titulo": "Kit Elseve",
+  "loja": "shopee"
+ },
+ "3287195": {
+  "quando": "2026-12-02T10:30:36.607522",
+  "titulo": "Caixa de Som Speaker Philco Pbs45bt Extreme Bluetooth V5.3 40W",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g5i29S7Uj",
+  "publico": null,
+  "produto": "shopee:52367859874",
+  "preco": 209.0,
+  "shopee": [
+   564780452,
+   52367859874
+  ],
+  "cupom": {
+   "codigo": "40N0C4RR1NH0",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoVV3ac47Gf12c-woUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoVV3ac47Gf12c-woUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrju4.A7QOlBlk-14sBq53iqHP95g-BYA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W*\n\nDe ~R$298~\nPor *R$209* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$160*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5i29S7Uj",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mt584b66c8hx92"
+ },
+ "3286908": {
+  "quando": "2026-12-02T10:31:44.621254",
+  "titulo": "Kit 9 Pares Meias Puma Sapatilha Cano Curto",
+  "link": "https://meli.la/324QAiK",
+  "publico": "masculino",
+  "produto": "MLB3240449537",
+  "preco": 69.99,
+  "cupom": null,
+  "msg": "Psq0wcBTo0HXMtM-wlUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq0wcBTo0HXMtM-wlUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqC.RteVumy184-10EBq53iqHP95g-BYE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Puma Sapatilha Cano Curto Baixo Original*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/324QAiK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_711792-MLB54129158447_032023-P.webp"
  }
 }
