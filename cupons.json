@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29T21:19-03:00",
+  "atualizado": "2026-12-02T03:56-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
@@ -15,16 +15,64 @@
       "publicado": "2026-11-26T16:46-03:00"
     },
     {
-      "codigo": "DESCONTO",
-      "pct": 25,
+      "codigo": "",
+      "pct": 20,
       "fixo": null,
-      "minimo": 1.0,
-      "teto": 500.0,
+      "minimo": 129.0,
+      "teto": null,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": true,
+      "ate": "2026-12-07T23:59:59-03:00",
+      "publicado": "2026-12-01T17:59-03:00"
+    },
+    {
+      "codigo": "",
+      "pct": 20,
+      "fixo": null,
+      "minimo": 50.0,
+      "teto": null,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": true,
+      "ate": "2026-12-31T23:59:59-03:00",
+      "publicado": "2026-12-01T17:58-03:00"
+    },
+    {
+      "codigo": "GLOWUP",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 129.0,
+      "teto": 20.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
-      "ate": "2027-05-31T23:59:59-03:00",
-      "publicado": "2026-11-29T09:46-03:00"
+      "ate": "2026-12-06T23:59:59-03:00",
+      "publicado": "2026-12-01T09:07-03:00"
+    },
+    {
+      "codigo": "CUIDADOESSENCIAL",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 50.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-06T23:59:59-03:00",
+      "publicado": "2026-12-01T09:07-03:00"
+    },
+    {
+      "codigo": "MODODIVA",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 79.0,
+      "teto": 30.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-06T23:59:59-03:00",
+      "publicado": "2026-12-01T09:07-03:00"
     }
   ]
 }
