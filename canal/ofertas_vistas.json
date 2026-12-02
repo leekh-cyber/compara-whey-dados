@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T09:00:32.674350",
+  "quando": "2026-12-02T09:30:26.521700",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -20749,11 +20749,7 @@
    1009975506,
    22993279469
   ],
-  "cupom": null,
-  "msg": "Psr4.EcdKM8HBuE-19MBq53iqHP95g-BO8",
-  "texto": "🖤 *BLACK FRIDAY*\n\n*Lava e Seca Philco 16 Programas Eco Inverter 11kg Titânio PLS11C*\n\nDe ~R$4666~\nPor *R$2847* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUJ8XwNB1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwt-m0962ly7mhgne8",
-  "conferido": "2026-12-01T08:33:09.851829"
+  "cupom": null
  },
  "3275825": {
   "quando": "2026-11-29T09:31:44.077461",
@@ -24599,5 +24595,77 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Regata Modelo Americano Canelada Premium*\n\nDe ~R$118~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RKrZ3U\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871232-MLB97519633810_112025-P.webp"
+ },
+ "3287024": {
+  "quando": "2026-12-02T09:30:30.682656",
+  "titulo": "Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Valvula",
+  "loja": "shopee"
+ },
+ "3287032": {
+  "quando": "2026-12-02T09:30:37.041691",
+  "titulo": "Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicionador Litrão Salon Line",
+  "loja": "shopee"
+ },
+ "3287004": {
+  "quando": "2026-12-02T09:30:38.653673",
+  "titulo": "KIT 01 und Panettone Frutas Cristalizadas 400g + 01 und Chocottone 400g Bauducco",
+  "loja": "shopee"
+ },
+ "3287031": {
+  "quando": "2026-12-02T09:30:39.897809",
+  "titulo": "Kit 3 Lencos Umedecidos Babysec 192 unidades",
+  "loja": "shopee"
+ },
+ "3287006": {
+  "quando": "2026-12-02T09:30:41.641195",
+  "titulo": "Kit de 2 Chocottones Tradicionais 400g Bauducco",
+  "loja": "shopee"
+ },
+ "3287000": {
+  "quando": "2026-12-02T09:30:42.762314",
+  "titulo": "Tablet POCO PAD X1 11 Processador Snapdragon 7+ Gen 3 512GB8GB RAM Bateria de 8850mAh Versão global Tela 3.2K",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gDAmCc8iW",
+  "publico": null,
+  "produto": "shopee:58259527789",
+  "preco": 2566.0,
+  "shopee": [
+   1263417865,
+   58259527789
+  ],
+  "cupom": {
+   "codigo": "3SQU3NT41212",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspK5sq1nyTAvY4-wicBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspK5sq1nyTAvY4-wicBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspswJ8UW226hls-1xsBq53iqHP95g-BXw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tablet POCO PAD X1 11''2, Processador Snapdragon 7+ Gen 3, 512GB/8GB RAM, Bateria de 8850mAh, Versão global Tela 3.2K*\n\nDe ~R$3515~\nPor *R$2566* 🔥\n\n🎟️ Cupom: *3SQU3NT41212*\n💸 Com o cupom: *R$2223*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDAmCc8iW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnfxbhht4bgi0a"
+ },
+ "3286959": {
+  "quando": "2026-12-02T09:31:55.365118",
+  "titulo": "Kit Com 5 Cuecas Boxer Masculina Microfibra Original",
+  "link": "https://meli.la/2Pv8qny",
+  "publico": "masculino",
+  "produto": "MLB2758900183",
+  "preco": 49.9,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrEZDvWK8HP1es-wu8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrEZDvWK8HP1es-wu8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspNnELDqNffLKo-18MBq53iqHP95g-BX0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 5 Cuecas Boxer Masculina Microfibra Original*\n\nDe ~R$69~\nPor *R$50* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2Pv8qny\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724220-MLB105700958883_012026-P.webp"
  }
 }
