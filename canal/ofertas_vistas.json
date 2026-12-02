@@ -617,7 +617,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T09:30:26.521700",
+  "quando": "2026-12-02T10:00:39.523379",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24667,5 +24667,72 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 5 Cuecas Boxer Masculina Microfibra Original*\n\nDe ~R$69~\nPor *R$50* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2Pv8qny\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_724220-MLB105700958883_012026-P.webp"
+ },
+ "3287173": {
+  "quando": "2026-12-02T10:00:44.344370",
+  "titulo": "Microfone Lapela Bluetooth sem fio Hollyland Lark M2 Versão Lighting USB-C Câmera Combo",
+  "loja": "shopee"
+ },
+ "3287144": {
+  "quando": "2026-12-02T10:00:46.057613",
+  "titulo": "Caixa de Som Bluetooth JBL Boombox 4 com Auracast IP68 Bivolt Preta",
+  "loja": "shopee"
+ },
+ "3287180": {
+  "quando": "2026-12-02T10:00:46.973247",
+  "titulo": "Xiaomi Redmi Note 17 PRO 5G Bateria 8340mAh Versão Global Snapdragon 6s de 4ª gen 128-512GB + 6-8GB RAM",
+  "loja": "shopee"
+ },
+ "3287175": {
+  "quando": "2026-12-02T10:00:47.806310",
+  "titulo": "Kit Upgrade Gamer Processador AMD Ryzen 5 5500 A520M 16GB DDR4",
+  "loja": "shopee"
+ },
+ "3287133": {
+  "quando": "2026-12-02T10:00:49.686731",
+  "titulo": "Gabinete Gamer Mancer CV100 Purple Edition, Mid-Tower, Com 3 Fans, Branco",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1BON1VvjAl",
+  "publico": null,
+  "produto": "shopee:23393044193",
+  "preco": 209.99,
+  "shopee": [
+   627750190,
+   23393044193
+  ],
+  "cupom": {
+   "codigo": "40N0C4RR1NH0",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoJ6UMVlph_U3M-whMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoJ6UMVlph_U3M-whMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspLdHWKOzQjMeY-10YBq53iqHP95g-BX4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gabinete Gamer Mancer CV100 Purple Edition, Mid-Tower, Com 3 Fans, Branco, MCR-CV100-PEW*\n\nPor *R$210* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BON1VvjAl",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4a-lvkgnw00v9545e"
+ },
+ "3286920": {
+  "quando": "2026-12-02T10:01:59.413324",
+  "titulo": "Kit com 2 Camisetas Aramis Basic",
+  "link": "https://meli.la/2eEevfW",
+  "publico": "masculino",
+  "produto": "MLB5315152957",
+  "preco": 199.99,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": "73043",
+   "publicado": "2026-12-01T09:07:29-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "PspEUWiSzRhBV04-wvYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspEUWiSzRhBV04-wvYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoKhF05UjVz.O8-1w4Bq53iqHP95g-BX8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camisetas Aramis Basic Lisa Azul Alumínio/preta Preto S/p Lisa*\n\nPor *R$200* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2eEevfW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694286-MLB118502021521_092026-P.webp"
  }
 }
