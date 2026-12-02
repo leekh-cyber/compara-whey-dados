@@ -707,7 +707,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-01T20:30:25.093460",
+  "quando": "2026-12-01T21:00:32.688891",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23955,7 +23955,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nA partir de *R$259* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMtqlsJIG",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc",
-  "conferido": "2026-12-01T17:32:49.059687"
+  "conferido": "2026-12-01T21:01:40.128481"
  },
  "3284783": {
   "quando": "2026-12-01T14:31:51.432924",
@@ -24253,7 +24253,8 @@
    "120363411869793766@newsletter": "Psp1ZoLUQlbtswQ-1_ABq53iqHP95g-BWU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Xiaomi Poco F9 Ultra 256GB / 512GB / 1TB 5G, Tela Amoled 6.9\", Câmera 200MP, Versão Global Original*\n\nDe ~R$8026~\nA partir de *R$5699* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80Eg441gCz",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mswp6nnocyyp38"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mswp6nnocyyp38",
+  "conferido": "2026-12-01T21:01:38.755982"
  },
  "3285365": {
   "quando": "2026-12-01T17:30:30.613861",
@@ -24532,5 +24533,19 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Cuecas Boxer Box Mash Algodão Cotton Original*\n\nDe ~R$156~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1nSPMhM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_917973-MLB79109110414_092024-P.webp"
+ },
+ "cupom:73059": {
+  "quando": "2026-12-01T21:00:34.813773",
+  "titulo": "Mercado Livre: cupom de 20% OFF em Limpeza acima de R$ 50",
+  "id": "73059",
+  "publicado": "2026-12-01T17:58:36-03:00",
+  "ate": "2026-12-31T23:59:59-0300",
+  "msg": "PsqDHbxTgUkEAOM-wrgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqDHbxTgUkEAOM-wrgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqd.bLdxl9TiH4-1x8Bq53iqHP95g-BXM"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF acima de R$50*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
  }
 }
