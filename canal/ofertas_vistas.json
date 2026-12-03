@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-03T10:00:37.908546",
+  "quando": "2026-12-03T10:30:27.899201",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -21436,10 +21436,6 @@
    46756985323
   ],
   "cupom": null,
-  "msg": "PsrQ5T1a2Setseg-1xEBq53iqHP95g-BQk",
-  "texto": "💻 *CYBER MONDAY*\n\n*Fones De Ouvido Sem Fio HAYLOU Flowbuds N55 ANC , Bluetooth 6.0 , Modo De Transparência , Reprodução Contínua De 40 H*\n\nA partir de *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VelptkP1q",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnb7pu90wglf0e",
-  "conferido": "2026-12-01T11:34:31.155965",
   "encerrada": "2026-12-01T11:34:38.711747"
  },
  "3279384": {
@@ -21455,10 +21451,6 @@
    20297809108
   ],
   "cupom": null,
-  "msg": "PspbnW9xtDOLNxg-150Bq53iqHP95g-BQo",
-  "texto": "💻 *CYBER MONDAY*\n\n*Babá Eletrônica com Monitor Visão Noturna Áudio Bidirecional Sensor de Temperatura Monitor Infantil Digital*\n\nDe ~R$604~\nPor *R$242* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcYmmX0mS",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwc-lzz9hn7c0eaqdc",
-  "conferido": "2026-12-01T11:34:38.711778",
   "encerrada": "2026-12-01T11:34:45.635343"
  },
  "3279503": {
@@ -26163,6 +26155,58 @@
  "3290289": {
   "quando": "2026-12-03T10:00:58.542342",
   "titulo": "Monitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz 0.5ms Fast VA FreeSync Premium Altura",
+  "loja": "shopee"
+ },
+ "3286738": {
+  "quando": "2026-12-03T10:30:31.462741",
+  "titulo": "Camiseta Fusca 53 Herbie Vintage Unissex | Camisa Carro Clássico Volkswagen Estampa Exclusiva Fusca",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2LaM2aKMsf",
+  "publico": "masculino",
+  "produto": "shopee:23799196672",
+  "preco": 19.99,
+  "shopee": [
+   1571321922,
+   23799196672
+  ],
+  "cupom": null,
+  "msg": "Psq7uGrQaVj06HU-wuQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq7uGrQaVj06HU-wuQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq13jaZhk5CVME-15EBq53iqHP95g-Bbo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Fusca 53 Herbie Vintage Unissex | Camisa Carro Clássico Volkswagen Estampa Exclusiva, Fusca*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LaM2aKMsf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1mzru0k64ib9"
+ },
+ "3289985": {
+  "quando": "2026-12-03T10:31:48.385950",
+  "titulo": "Smart TV 50 4K TCL P7L QLED Google 120Hz",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W8hrIyf5D",
+  "publico": null,
+  "produto": "shopee:28945469566",
+  "preco": 2109.9,
+  "shopee": [
+   1343318906,
+   28945469566
+  ],
+  "cupom": null,
+  "msg": "Psrr6kg6DGJo7cU-wqoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrr6kg6DGJo7cU-wqoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrhMQ0MxMu.CLo-18UBq53iqHP95g-Bbs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smart TV 50\" 4K TCL P7L QLED Google TV 120Hz Dolby Vision*\n\nDe ~R$3196~\nPor *R$2110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8hrIyf5D",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mrg4mk560emcbe"
+ },
+ "3286999": {
+  "quando": "2026-12-03T10:31:45.412919",
+  "titulo": "Vinho Chileno Tinto Seco Casillero Del Diablo Cabernet Sauvignon 375ml",
+  "loja": "shopee"
+ },
+ "3290607": {
+  "quando": "2026-12-03T10:31:46.548006",
+  "titulo": "Cadeira Roma em Polipropileno para Sala de Jantar e Cozinha Design Moderno Branco Suporta até 120kg",
   "loja": "shopee"
  }
 }
