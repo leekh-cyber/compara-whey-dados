@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-03T09:30:26.677885",
+  "quando": "2026-12-03T10:00:37.908546",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -26108,5 +26108,61 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado*\n\nDe ~R$10499~\nPor *R$5399* 🔥 no pix\n\n🎟️ Cupom: *DESCONTABF300*\n💸 Com o cupom: *R$5129*\n\n👉 *Pegar promoção:* https://meli.la/1hMH8JA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.webp"
+ },
+ "3290425": {
+  "quando": "2026-12-03T10:01:00.104184",
+  "titulo": "Secador de Cabelo Philco Motor Fast Dry 1600W",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5qAEAzQnZW",
+  "publico": null,
+  "produto": "shopee:58261060170",
+  "preco": 379.9,
+  "shopee": [
+   811034337,
+   58261060170
+  ],
+  "cupom": null,
+  "msg": "Psos6jtdlqDz9Jo-wtABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psos6jtdlqDz9Jo-wtABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqvvOxZHhbN.6A-1z0Bq53iqHP95g-Bbk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A*\n\nDe ~R$808~\nPor *R$380* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAEAzQnZW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd"
+ },
+ "3290293": {
+  "quando": "2026-12-03T10:00:46.407910",
+  "titulo": "Monitor Gamer ASRock Phantom Gaming PG27FFS1A 27 Pol Full HD IPS 1ms 240Hz FreeSync",
+  "loja": "shopee"
+ },
+ "3290292": {
+  "quando": "2026-12-03T10:00:49.009762",
+  "titulo": "Placa Mãe Maxsun Challenger B650M WiFi Ice V2 Chipset B650 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3290294": {
+  "quando": "2026-12-03T10:00:50.770756",
+  "titulo": "Gabinete Gamer Aquário Mancer CV700L Mid Tower Lateral De Vidro Preto MCR-CV700L-BK",
+  "loja": "shopee"
+ },
+ "3290319": {
+  "quando": "2026-12-03T10:00:52.295971",
+  "titulo": "Placa-Mãe MSI A520M-A PRO, AMD AM4, mATX, DDR4, Preto",
+  "loja": "shopee"
+ },
+ "3290296": {
+  "quando": "2026-12-03T10:00:54.897628",
+  "titulo": "Memória RAM Para Notebook DDR4 8GB 3200Mhz Kingston Sodimm Preto",
+  "loja": "shopee"
+ },
+ "3290374": {
+  "quando": "2026-12-03T10:00:56.478889",
+  "titulo": "Monitor Gamer Asus Tuf Gaming Series 5, 27\", Full Hd, Fast Ips, 260Hz, 0.3ms, Hdr10, FreeSync, Preto Vg279qm5f",
+  "loja": "shopee"
+ },
+ "3290289": {
+  "quando": "2026-12-03T10:00:58.542342",
+  "titulo": "Monitor Gamer Curvo ASUS TUF 34\" WQHD 250Hz 0.5ms Fast VA FreeSync Premium Altura",
+  "loja": "shopee"
  }
 }
