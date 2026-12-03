@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-03T09:00:47.777185",
+  "quando": "2026-12-03T09:30:26.677885",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -21243,10 +21243,6 @@
    58200412404
   ],
   "cupom": null,
-  "msg": "PspxacRQucM07E8-150Bq53iqHP95g-BQY",
-  "texto": "💻 *CYBER MONDAY*\n\n*Lava Louças 8 Serviços Brastemp Cinza - BLF08BS*\n\nDe ~R$2497~\nPor *R$1673* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gD7YblITy",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-muxm910r57gh65",
-  "conferido": "2026-11-30T19:32:02.053622",
   "encerrada": "2026-11-30T19:32:09.248130"
  },
  "3278896": {
@@ -26056,5 +26052,61 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash Musk Exhale 150ml*\n\nDe ~R$44~\nPor *R$28* 🔥\n\n🎟️ Cupom: *CUPOMDEHOJE25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2N9DRnE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_822518-MLA107768588312_032026-P.webp"
+ },
+ "cupom:MELHORESPROMOS30": {
+  "quando": "2026-12-03T09:30:28.827140",
+  "titulo": "Mercado Livre: cupom de 30% OFF em Casa, Esportes e mais",
+  "id": "73073",
+  "publicado": "2026-12-02T12:57:04-03:00",
+  "ate": "2026-12-18T23:59:59-0300",
+  "msg": "PsqjVmiUOrXJalk-wjQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqjVmiUOrXJalk-wjQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso_uNFa3WvhE4w-15EBq53iqHP95g-BbY"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\nem Casa, Esportes e mais\n\nCódigo: *MELHORESPROMOS30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3290255": {
+  "quando": "2026-12-03T09:31:34.311555",
+  "titulo": "SHORTS SAIA VAELA FEMININO ESPORTE PADEL TENIS FITNESS ACADEMIA COM DESCRIÇAO E BELEZA FLEXIBILIDADE",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4VeqYWGqx3",
+  "publico": "feminino",
+  "produto": "shopee:58269884787",
+  "preco": 179.99,
+  "shopee": [
+   1409759902,
+   58269884787
+  ],
+  "cupom": null,
+  "msg": "PsqmFUebi3yh20o-wgIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqmFUebi3yh20o-wgIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspc_.SPZuVxh.g-11QBq53iqHP95g-Bbc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Short Saia Vaela Feminino Esporte Padel Tênis Fitness Academia Treino Flexibilidade*\n\nDe ~R$299~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VeqYWGqx3",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b7-mtzoyb50ewhz26"
+ },
+ "3289822": {
+  "quando": "2026-12-03T09:32:43.421503",
+  "titulo": "iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado",
+  "link": "https://meli.la/1hMH8JA",
+  "publico": null,
+  "produto": "MLB1054107096",
+  "preco": 5399.0,
+  "cupom": {
+   "codigo": "DESCONTABF300",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoS6.Ux288kHIM-wk0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoS6.Ux288kHIM-wk0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr77aS2hW9F2Hs-1_YBq53iqHP95g-Bbg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*iPhone Air 256 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado*\n\nDe ~R$10499~\nPor *R$5399* 🔥 no pix\n\n🎟️ Cupom: *DESCONTABF300*\n💸 Com o cupom: *R$5129*\n\n👉 *Pegar promoção:* https://meli.la/1hMH8JA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.webp"
  }
 }
