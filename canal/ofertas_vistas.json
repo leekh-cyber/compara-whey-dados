@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-03T19:30:27.032855",
+  "quando": "2026-12-03T20:00:31.665978",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -22491,10 +22491,6 @@
    50363290205
   ],
   "cupom": null,
-  "msg": "PspYeFDEpr3uBp0-10sBq53iqHP95g-BTE",
-  "texto": "💻 *CYBER MONDAY*\n\n*Lava Louças Praxis Portátil LLPP 2.0 Semi-Automática 127V Pr*\n\nDe ~R$1489~\nPor *R$849* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fboErqhd1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259z-muccor4jksg702",
-  "conferido": "2026-12-01T15:02:51.200311",
   "encerrada": "2026-12-01T15:02:59.516837"
  },
  "3280184": {
@@ -26661,7 +26657,8 @@
    "120363411869793766@newsletter": "Psq_PJyf8Yn1EWo-1yIBq53iqHP95g-BdI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Nichos Prateleira Borboleta Para Bebê Infantil Quarto e Sala*\n\nDe ~R$70~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5k3tkKUY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhh06l68d3pefb"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhh06l68d3pefb",
+  "conferido": "2026-12-03T20:03:57.574003"
  },
  "3291929": {
   "quando": "2026-12-03T17:02:50.748845",
@@ -26687,7 +26684,8 @@
    "120363411869793766@newsletter": "PsonMFm_04a31xY-19oBq53iqHP95g-BdM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bateria de Lítio 12V LiFePO4 314Ah 4,0kWh RAIVOLT com Bluetooth e BMS 200A para Energia Solar e Backup Residencial*\n\nDe ~R$3998~\nA partir de *R$1999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9TT42Dzi",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mw9lbwhtsb2k08"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mw9lbwhtsb2k08",
+  "conferido": "2026-12-03T20:03:58.046841"
  },
  "3291869": {
   "quando": "2026-12-03T17:02:53.471926",
@@ -26941,5 +26939,61 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Fila Progress Lite Feminino Original Caminhada Academia Treino Confortável*\n\nDe ~R$416~\nPor *R$300* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BVs3m3Vvs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mvynpeugdhxc19"
+ },
+ "cupom:CORREPROAPP30": {
+  "quando": "2026-12-03T20:00:33.934111",
+  "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73159",
+  "publicado": "2026-12-03T13:06:21-03:00",
+  "ate": "2026-12-31T23:59:59-0300",
+  "msg": "PsohfpeorHKZTH8-wisBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsohfpeorHKZTH8-wisBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psoz0hbwpRyRUBs-1yMBq53iqHP95g-Bd8"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *CORREPROAPP30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3292196": {
+  "quando": "2026-12-03T20:01:39.868950",
+  "titulo": "Tênis Feminino Kolosh Slip On Sem Cadarço Elástico Calce Fácil Conforto Esportivo Casual",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/50b7qhzoBe",
+  "publico": "feminino",
+  "produto": "shopee:58266531196",
+  "preco": 179.99,
+  "shopee": [
+   1409759902,
+   58266531196
+  ],
+  "cupom": null,
+  "msg": "PsrXLC9ysDOGHVU-wkABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrXLC9ysDOGHVU-wkABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqh67oErf_Xev0-16oBq53iqHP95g-BeA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Feminino Kolosh Slip On Sem Cadarço Elástico Calce Fácil Conforto Esportivo Casual*\n\nDe ~R$239~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50b7qhzoBe",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-ms34w2y8nyticd"
+ },
+ "3292314": {
+  "quando": "2026-12-03T20:02:49.542090",
+  "titulo": "Bolsa De Viagem",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8AY9cbm96P",
+  "publico": null,
+  "produto": "shopee:22698694363",
+  "preco": 26.99,
+  "shopee": [
+   618690087,
+   22698694363
+  ],
+  "cupom": null,
+  "msg": "PspGWF3.VygivaQ-wvEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspGWF3.VygivaQ-wvEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqiBi0xOmIF4uA-1_YBq53iqHP95g-BeE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa de viagem de praia, natação, fitness, multifuncional, Grande capacidade*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AY9cbm96P",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbngjxseydfc8b"
  }
 }
