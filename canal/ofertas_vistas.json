@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-02T20:30:30.757037",
+  "quando": "2026-12-02T21:00:32.903353",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24445,7 +24445,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Skydiver Anadigi Garantia Original*\n\nDe ~R$723~\nPor *R$550* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70M9q3TcJz",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtgznqd2bbb4c4",
-  "conferido": "2026-12-02T17:32:48.752770"
+  "conferido": "2026-12-02T21:01:39.567603"
  },
  "3286219": {
   "quando": "2026-12-02T08:02:55.248637",
@@ -24773,7 +24773,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Forno Elétrico Britânia 43L Preto Dupla Resistência BFE43*\n\nDe ~R$399~\nPor *R$316* 🔥\n\n🎟️ Cupom: *40N0C4RR1NH0*\n💸 Com o cupom: *R$262*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnoDiRD3T",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mudihjmdh9mp7c",
-  "conferido": "2026-12-02T17:32:48.544650"
+  "conferido": "2026-12-02T21:01:39.046578"
  },
  "3287385": {
   "quando": "2026-12-02T11:01:53.650297",
@@ -25144,7 +25144,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mesa com Regulagem de Altura Elétrica Estrutura Mesa com regulagem eletrônica e memória | 72-120cm*\n\nPor *R$509* 🔥\n\n🎟️ Cupom: *70D3D3SC0NT0*\n💸 Com o cupom: *R$417*\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3VFMJma3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhzkfreke39ie6",
-  "conferido": "2026-12-02T17:32:48.975676"
+  "conferido": "2026-12-02T21:01:39.925725"
  },
  "3288191": {
   "quando": "2026-12-02T14:31:51.690366",
@@ -25774,5 +25774,19 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Masculino Da Bandeirinha Original Dois Pares Havianas Sandália De Dedo Bandeirinha Feminino*\n\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmIT5HsN6",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mn248m4c4ykh3b"
+ },
+ "cupom:MELIACHA30": {
+  "quando": "2026-12-02T21:00:35.200987",
+  "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73083",
+  "publicado": "2026-12-02T13:06:36-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "PsrG_.lztRYNLug-wjoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrG_.lztRYNLug-wjoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrM0iF.7XPbyow-15ABq53iqHP95g-Ba0"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *MELIACHA30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
  }
 }
