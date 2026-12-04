@@ -164,12 +164,12 @@ def registro(codigo, c):
     return {"codigo": codigo, "id": c and c["id"], "publicado": c and c["publicado"].isoformat(), "ate": c and c["ate"]}
 
 
-def riscar(texto, codigo):
+def riscar(texto, codigo, nota="venceu ou esgotou"):
     """Texto do post com a linha do cupom riscada e sem o preco com cupom."""
     linhas = []
     for linha in texto.split("\n"):
         if linha.startswith("🎟️ Cupom:"):
-            linha = f"🎟️ ~Cupom: {codigo}~ _(venceu ou esgotou)_"
+            linha = f"🎟️ ~Cupom: {codigo}~ _({nota})_"
         elif linha.startswith("💸 Com o cupom:"):
             continue
         linhas.append(linha)
