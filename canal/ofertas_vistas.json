@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T16:30:30.398086",
+  "quando": "2026-12-04T17:00:33.003083",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23540,14 +23540,7 @@
    1125543872,
    22194698355
   ],
-  "cupom": null,
-  "msg": "PsooerqLKMG8Wj4-wg0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsooerqLKMG8Wj4-wg0Bq53jF1LjNQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis infantil casual moderno e confortável modinha*\n\nDe ~R$106~\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1COVKL1aq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mt98kmgxdjb4fe",
-  "conferido": "2026-12-03T15:03:11.102739"
+  "cupom": null
  },
  "3285249": {
   "quando": "2026-12-01T17:00:44.444816",
@@ -23596,14 +23589,7 @@
    "id": "73043",
    "publicado": "2026-12-01T09:07:29-03:00",
    "ate": "2026-12-06T23:59:59-0300"
-  },
-  "msg": "PsqoVn8rtJBqbaQ-wggBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqoVn8rtJBqbaQ-wggBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrPge4n_MWQrEQ-12IBq53iqHP95g-BWQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cinto Masculino Couro Legítimo Ferracini Verona Cor Preto Tamanho 100*\n\nDe ~R$97~\nPor *R$77* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n\n👉 *Pegar promoção:* https://meli.la/1PWMP4k",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772636-MLA93500961597_092025-P.webp"
+  }
  },
  "3285466": {
   "quando": "2026-12-01T17:30:33.676392",
@@ -27335,7 +27321,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelos Britania Bsc2250 2100W Preto Bivolt*\n\nDe ~R$212~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbu1Rpy4O",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwx-md2bcr2sdat5ed",
-  "conferido": "2026-12-04T14:02:54.696137"
+  "conferido": "2026-12-04T17:04:12.256210"
  },
  "3293784": {
   "quando": "2026-12-04T11:01:50.215322",
@@ -27608,7 +27594,8 @@
    "120363411869793766@newsletter": "PsqRXJglj3pLqrI-1xwBq53iqHP95g-BgM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Puff Dobrável  3 em 1 Que Vira Cama Colchão Solteiro Com Bau -Banqueta Estofado Cinza- Resistente*\n\nDe ~R$631~\nPor *R$360* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30q4fCgMa2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mv7iftcbp2iq65"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mv7iftcbp2iq65",
+  "conferido": "2026-12-04T17:04:11.891682"
  },
  "3294474": {
   "quando": "2026-12-04T14:30:48.105577",
@@ -27837,5 +27824,91 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Infantil Natal Homem Aranha Noel Presente Estampa Exclusiva Herói Estampa Fofa Marvel*\n\nDe ~R$55~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VtoEbIzg3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mfxz3kmz2nta55"
+ },
+ "cupom:PROMONOML30": {
+  "quando": "2026-12-04T17:00:35.418117",
+  "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73234",
+  "publicado": "2026-12-04T12:56:14-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "PsqLILMlrJDTmtM-wlsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqLILMlrJDTmtM-wlsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspQmJyxhBz.XOQ-13MBq53iqHP95g-Bg4"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *PROMONOML30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3295155": {
+  "quando": "2026-12-04T17:01:41.309097",
+  "titulo": "Lançador de Dardos com 27 Dardos de Espuma",
+  "loja": "shopee"
+ },
+ "3294848": {
+  "quando": "2026-12-04T17:01:42.794673",
+  "titulo": "Camiseta Natal Da Família Personalizado Sobrenome",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LDzdr0u59",
+  "publico": "masculino",
+  "produto": "shopee:58220018510",
+  "preco": 36.9,
+  "shopee": [
+   508155593,
+   58220018510
+  ],
+  "cupom": null,
+  "msg": "PsqPiLYVdHYA7XQ-wiIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqPiLYVdHYA7XQ-wiIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqD7i150Wp_uNc-11EBq53iqHP95g-Bg8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Natal Da Família Personalizado Sobrenome Natalina Festas Fim de Ano Fofa Adulto Infantil*\n\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzdr0u59",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mu24hjb9qj2a25"
+ },
+ "3294772": {
+  "quando": "2026-12-04T17:02:54.200710",
+  "titulo": "Parafusadeira Furadeira 25V Nakasaki Sem Fio",
+  "loja": "shopee"
+ },
+ "3294947": {
+  "quando": "2026-12-04T17:02:56.214934",
+  "titulo": "Placa Mãe Maxsun Terminator B650M WiFi6 Chipset B650 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3295166": {
+  "quando": "2026-12-04T17:02:57.939898",
+  "titulo": "Colchão Luuna Blue Espuma 20 cm Bloqueio de Movimento - Casal",
+  "loja": "shopee"
+ },
+ "3295036": {
+  "quando": "2026-12-04T17:02:59.747282",
+  "titulo": "Placa de Vídeo RTX 5070 12GB GDDR7 Twin X2",
+  "loja": "shopee"
+ },
+ "3294948": {
+  "quando": "2026-12-04T17:03:00.747515",
+  "titulo": "Placa de Vídeo NVIDIA GeForce INNO3D RTX 5070 12GB TWIN X2 GDDR7 N50702-12D7-195064N",
+  "loja": "shopee"
+ },
+ "3295175": {
+  "quando": "2026-12-04T17:03:03.036962",
+  "titulo": "Copo Térmico GTA VI 473ml Personalizado em Gravação 360° a Laser",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8VB1PlUgiW",
+  "publico": null,
+  "produto": "shopee:46150672849",
+  "preco": 49.9,
+  "shopee": [
+   401361065,
+   46150672849
+  ],
+  "cupom": null,
+  "msg": "PsoAd3of1MDeGHI-wgYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoAd3of1MDeGHI-wgYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsroK930iBGF4y8-19YBq53iqHP95g-BhA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Copo Térmico GTA VI 473ml – Personalizado em Gravação 360° a Laser*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VB1PlUgiW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjmzztgvimc29"
  }
 }
