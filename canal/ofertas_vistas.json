@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T10:30:26.368090",
+  "quando": "2026-12-04T11:00:38.654596",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23187,14 +23187,7 @@
   "publico": "masculino",
   "produto": "MLB23827803",
   "preco": 387.0,
-  "cupom": null,
-  "msg": "PspXjPkuJCKiio8-wh4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspXjPkuJCKiio8-wh4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso.pCFTfpMKUiA-17wBq53iqHP95g-BUs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$549~\nPor *R$387* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp"
+  "cupom": null
  },
  "3283364": {
   "quando": "2026-12-01T11:01:53.180428",
@@ -23203,14 +23196,7 @@
   "publico": null,
   "produto": "MLB5418680871",
   "preco": 46.66,
-  "cupom": null,
-  "msg": "PsofY6nXUK5AAuE-wpoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsofY6nXUK5AAuE-wpoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoeL_UIRyaFbF0-1y0Bq53iqHP95g-BUw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nPor *R$47* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp"
+  "cupom": null
  },
  "3284212": {
   "quando": "2026-12-01T11:30:40.355753",
@@ -27175,7 +27161,8 @@
    "120363411869793766@newsletter": "PsqKqPL0kr3aHBs-1_YBq53iqHP95g-Bew"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico*\n\nDe ~R$30~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xX4dwBwy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mowqrc9hs6bpfa"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mowqrc9hs6bpfa",
+  "conferido": "2026-12-04T11:03:17.478515"
  },
  "3292651": {
   "quando": "2026-12-04T08:02:51.345342",
@@ -27459,6 +27446,101 @@
  "3293705": {
   "quando": "2026-12-04T10:31:54.171389",
   "titulo": "Fonte XPG Core Reactor II VE 850W Modular 80 Plus Gold",
+  "loja": "shopee"
+ },
+ "cupom:DESCONTEI30": {
+  "quando": "2026-12-04T11:00:42.050791",
+  "titulo": "30% OFF em Moda, Esportes e mais com cupom Mercado Livre",
+  "id": "73151",
+  "publicado": "2026-12-03T13:06:17-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "PsrSvR6aoFgycxE-wrEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSvR6aoFgycxE-wrEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrv9ddRbWdp1QM-130Bq53iqHP95g-Bfg"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\nem Moda, Esportes e mais com cupom Mercado Livre\n\nCódigo: *DESCONTEI30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3293840": {
+  "quando": "2026-12-04T11:02:08.782858",
+  "titulo": "Secador de Cabelos Britania 2100W Bivolt",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7fbu1Rpy4O",
+  "publico": null,
+  "produto": "shopee:28089530991",
+  "preco": 116.9,
+  "shopee": [
+   564780452,
+   28089530991
+  ],
+  "cupom": null,
+  "msg": "PsrfbAUQOpbD6CQ-wtQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrfbAUQOpbD6CQ-wtQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr5d.RMoM.qVAE-13MBq53iqHP95g-Bfk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelos Britania Bsc2250 2100W Preto Bivolt*\n\nDe ~R$212~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbu1Rpy4O",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwx-md2bcr2sdat5ed"
+ },
+ "3293784": {
+  "quando": "2026-12-04T11:01:50.215322",
+  "titulo": "Kit Principia Pele Sensível com Protetor Solar FPS 60",
+  "loja": "shopee"
+ },
+ "3293733": {
+  "quando": "2026-12-04T11:01:51.188752",
+  "titulo": "Suporte de Parede para Caixas De Som Boombox 1 2 3 e 4 Ultra Resistente",
+  "loja": "shopee"
+ },
+ "3293780": {
+  "quando": "2026-12-04T11:01:53.335820",
+  "titulo": "Placa Mãe Maxsun eSport B650M WiFi Ice Chipset B650 AMD AM5 mATX DDR5 Branco",
+  "loja": "shopee"
+ },
+ "3293738": {
+  "quando": "2026-12-04T11:01:55.572332",
+  "titulo": "Gabinete Gamer Aquário Mancer CV700L Mid Tower Lateral De Vidro Preto MCR-CV700L-BK",
+  "loja": "shopee"
+ },
+ "3293727": {
+  "quando": "2026-12-04T11:01:57.131580",
+  "titulo": "Aspirador de Pó Vertical Britânia 2 em 1 1200W",
+  "loja": "shopee"
+ },
+ "3293718": {
+  "quando": "2026-12-04T11:01:59.499888",
+  "titulo": "Placa Mãe ASRock B650M-HM.2+ Chipset B650 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3293752": {
+  "quando": "2026-12-04T11:02:00.645141",
+  "titulo": "Cafeteira Oster Inox Compacta 0,75L",
+  "loja": "shopee"
+ },
+ "3293720": {
+  "quando": "2026-12-04T11:02:01.682593",
+  "titulo": "Panela Elétrica de Arroz 0,6L Oster Grafite",
+  "loja": "shopee"
+ },
+ "3293753": {
+  "quando": "2026-12-04T11:02:04.003572",
+  "titulo": "Geladeira 437L Philco Inverter Side by Side Inox PRF535I",
+  "loja": "shopee"
+ },
+ "3293789": {
+  "quando": "2026-12-04T11:02:05.424199",
+  "titulo": "Memória RAM Para Notebook DDR4 8GB 3200Mhz Kingston Sodimm Preto",
+  "loja": "shopee"
+ },
+ "3293851": {
+  "quando": "2026-12-04T11:02:06.484312",
+  "titulo": "Monitor Gamer Curvo Haiz 32 Va 180hz Qhd 1ms Freesync R1500",
+  "loja": "shopee"
+ },
+ "3293732": {
+  "quando": "2026-12-04T11:02:07.677560",
+  "titulo": "Monitor 24\" HQ Pro 100Hz FullHD+ 1920x1080 Widescreen HDMI VGA VESA Ajuste de in",
   "loja": "shopee"
  }
 }
