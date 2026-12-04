@@ -450,7 +450,9 @@ def rodada_shopee(vistas, quantos, enviar):
                 continue
             loja, item = shopee.ids_do_link(m.group(0))
             d = shopee.produto(loja, item)
-            cod, cdet, preco_cupom = cupom_da_oferta(o, "shopee", d["por"])
+            # Sem cupom na Shopee: os do Promobit sao de criador/afiliado (ex.: 40N0C4RR1NH0, P1XDAY15AF) e so valem
+            # pelo link de quem divulgou; pelo nosso link o seguidor nao consegue aplicar (03/12/2026)
+            cod = cdet = preco_cupom = None
             if o.get("preco_atual"):
                 if not desconto_real(d):
                     continue
@@ -762,9 +764,16 @@ def conferir_cupons(vistas, enviar):
     recentes = [(k, v) for k, v in vistas.items() if v.get("msg") and v.get("texto")
                 and not v.get("encerrada") and v.get("quando", "") >= limite]
     posts_cupom = [(k, v) for k, v in recentes if k.startswith("cupom:")]
-    com_cupom = [(k, v) for k, v in recentes if (v.get("cupom") or {}).get("id") and not v["cupom"].get("encerrado")]
+    # cupom de criador/afiliado da Shopee (postados ate 03/12/2026): nao vale pelo nosso link
+    shopee_cupom = [(k, v) for k, v in recentes if v.get("loja") == "shopee" and (v.get("cupom") or {}).get("codigo")
+                    and not v["cupom"].get("encerrado")]
+    com_cupom = [(k, v) for k, v in recentes if (v.get("cupom") or {}).get("id") and not v["cupom"].get("encerrado")
+                 and v.get("loja") != "shopee"]
+    feitos = 0
+    for k, v in shopee_cupom:
+        feitos += riscar_cupom(v, "indisponivel pelo nosso link", enviar, nota="cupom indisponível")
     if not posts_cupom and not com_cupom:
-        return 0
+        return feitos
     agora = datetime.now(timezone.utc)
     paginas = {}
 
@@ -794,7 +803,6 @@ def conferir_cupons(vistas, enviar):
             return "saiu do ar no Promobit"
         return None
 
-    feitos = 0
     for k, v in posts_cupom:
         m = motivo(v, "mercado-livre")
         if m:
@@ -806,9 +814,9 @@ def conferir_cupons(vistas, enviar):
     return feitos
 
 
-def riscar_cupom(v, motivo, enviar):
+def riscar_cupom(v, motivo, enviar, nota="venceu ou esgotou"):
     """Post de produto cujo cupom venceu: risca a linha do cupom; a oferta continua no ar."""
-    texto = cupons.riscar(v["texto"], v["cupom"]["codigo"])
+    texto = cupons.riscar(v["texto"], v["cupom"]["codigo"], nota)
     print(f"\n===== CUPOM DO POST {motivo.upper()} ({v['cupom']['codigo']}) | {v.get('titulo', '')[:50]} =====\n{texto}")
     if enviar and not editar_post(v, texto, v.get("imagem")):
         return False
