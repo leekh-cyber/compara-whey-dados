@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T13:00:33.482558",
+  "quando": "2026-12-04T13:30:28.732748",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23323,14 +23323,7 @@
   "publico": "feminino",
   "produto": "MLB6023248296",
   "preco": 128.67,
-  "cupom": null,
-  "msg": "PspBXovsHsC5DDI-wlcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspBXovsHsC5DDI-wlcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso0r74jCbHNsYg-11YBq53iqHP95g-BVQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Sedutor Árabe Sabah 100ml Original Feminino*\n\nDe ~R$214~\nPor *R$129* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2HVqvg8\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616706-MLB95602323080_102025-P.webp"
+  "cupom": null
  },
  "3284544": {
   "quando": "2026-12-01T13:30:33.287722",
@@ -23339,14 +23332,7 @@
   "publico": "feminino",
   "produto": "MLB6433765614",
   "preco": 66.99,
-  "cupom": null,
-  "msg": "Psrz6cQo9u0pqk0-wnsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrz6cQo9u0pqk0-wnsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrapSYmBRuUzuM-100Bq53iqHP95g-BVU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 3 Camisetas Femi Slim Básicas Gola Redonda Hering Branco / Preto / Cinza Lisa Xg*\n\nDe ~R$159~\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2aPnquu\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_860134-MLB88180295633_072025-P.webp"
+  "cupom": null
  },
  "3284352": {
   "quando": "2026-12-01T13:31:40.339841",
@@ -23355,14 +23341,7 @@
   "publico": null,
   "produto": "MLB1036460316",
   "preco": 170.1,
-  "cupom": null,
-  "msg": "PsqBuaFvdLsLcGM-wg8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqBuaFvdLsLcGM-wg8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrtvbuUokoxEPo-1zUBq53iqHP95g-BVY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Banderas The Golden Secret Eau de Toilette 200 ml*\n\nDe ~R$329~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31ihjzf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926952-MLU75954118474_052024-P.webp"
+  "cupom": null
  },
  "3284607": {
   "quando": "2026-12-01T14:00:38.643452",
@@ -27344,7 +27323,8 @@
    "120363411869793766@newsletter": "Psqt2XeNUVFMkaw-19MBq53iqHP95g-BfY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Celular Xiaomi Poco X8 Pro 512GB / 256GB 5G NFC Versão Global Original e Envio Imediato Com NF*\n\nDe ~R$5261~\nA partir de *R$2999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyINo3fmS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-moo1vcisbrib78"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-moo1vcisbrib78",
+  "conferido": "2026-12-04T13:32:57.002714"
  },
  "3293013": {
   "quando": "2026-12-04T10:01:58.877416",
@@ -27375,7 +27355,8 @@
    "120363411869793766@newsletter": "PsrjyKLx0zkGVV4-18wBq53iqHP95g-Bfc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lenços Umedecidos Pampers Carícia de Bebê 576 unidades*\n\nDe ~R$141~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VesDSz1UK",
-  "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed"
+  "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed",
+  "conferido": "2026-12-04T13:32:57.488511"
  },
  "3293666": {
   "quando": "2026-12-04T10:30:34.766459",
@@ -27625,5 +27606,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop Spray Com Reservatório Esfregão Vassoura Mágica*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzNIfdz2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d"
+ },
+ "3294353": {
+  "quando": "2026-12-04T13:30:35.759890",
+  "titulo": "Extrator de Sucos Turbo Premium Mondial 250W Preto e Inox",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5qAG0H5lw7",
+  "publico": null,
+  "produto": "shopee:20498962219",
+  "preco": 146.73,
+  "shopee": [
+   1062544851,
+   20498962219
+  ],
+  "cupom": null,
+  "msg": "PsoHm1xHbfwY9tY-wtoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoHm1xHbfwY9tY-wtoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq6m_4ODduJSfs-11YBq53iqHP95g-BgA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Extrator de Sucos Turbo Premium Mondial Preto e Inox 250W E-10*\n\nDe ~R$287~\nPor *R$147* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAG0H5lw7",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260s-mkwhm62zdurl9a"
+ },
+ "3294384": {
+  "quando": "2026-12-04T13:31:47.103693",
+  "titulo": "Mochila Escolar Infantil",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6L6WbH6FTH",
+  "publico": null,
+  "produto": "shopee:23698672566",
+  "preco": 34.99,
+  "shopee": [
+   618690087,
+   23698672566
+  ],
+  "cupom": null,
+  "msg": "PspeTDbWYuqW.0Q-wuwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspeTDbWYuqW.0Q-wuwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp0Gc.8zeKInTM-174Bq53iqHP95g-BgE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mochila Escolar Infantil Menina e Menino Dinossauro e Unicórnio Resistente e Divertida*\n\nDe ~R$69~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6WbH6FTH",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbfhui6mt3vm35"
  }
 }
