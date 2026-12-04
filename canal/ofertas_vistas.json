@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T10:00:37.263774",
+  "quando": "2026-12-04T10:30:26.368090",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23159,15 +23159,7 @@
    373745451,
    23897556965
   ],
-  "cupom": null,
-  "msg": "PsqkgudsgEDIbCY-wtcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqkgudsgEDIbCY-wtcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoRcwC4LHRRWCE-1zQBq53iqHP95g-BUk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Massageadora De Pescoço E Lombar Travesseiro Massageador 110V/220V*\n\nDe ~R$124~\nA partir de *R$91* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VProTGpEt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lw76jsrfdr3q04",
-  "conferido": "2026-12-03T08:33:14.674181"
+  "cupom": null
  },
  "3283841": {
   "quando": "2026-12-01T10:31:50.031110",
@@ -23181,14 +23173,7 @@
    "id": "73043",
    "publicado": "2026-12-01T09:07:29-03:00",
    "ate": "2026-12-06T23:59:59-0300"
-  },
-  "msg": "Psp5.DOwwvztzZU-wtYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp5.DOwwvztzZU-wtYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq9pa3E3tY1pY4-14EBq53iqHP95g-BUo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camisetas Masculinas Polo Wear Sortido Sortido M Liso*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1NAZmQm\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864609-MLB104431005254_012026-P.webp"
+  }
  },
  "3283721": {
   "quando": "2026-12-01T11:00:43.048719",
@@ -27423,6 +27408,57 @@
  "3293013": {
   "quando": "2026-12-04T10:01:58.877416",
   "titulo": "Smart TV Toshiba 50\" Qled Full HD Wi-fi Bluetooth 50V45ss",
+  "loja": "shopee"
+ },
+ "3293673": {
+  "quando": "2026-12-04T10:30:31.730606",
+  "titulo": "Carregador USB-C de 20W Apple Branco Original",
+  "loja": "shopee"
+ },
+ "3293674": {
+  "quando": "2026-12-04T10:30:39.046807",
+  "titulo": "Lenços Umedecidos Pampers Cuidado de Bebê 576 Unidades",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4VesDSz1UK",
+  "publico": null,
+  "produto": "shopee:23296759926",
+  "preco": 110.0,
+  "shopee": [
+   1062557396,
+   23296759926
+  ],
+  "cupom": null,
+  "msg": "PsrqwCFYUx4vmxI-ws0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrqwCFYUx4vmxI-ws0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrjyKLx0zkGVV4-18wBq53iqHP95g-Bfc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lenços Umedecidos Pampers Carícia de Bebê 576 unidades*\n\nDe ~R$141~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VesDSz1UK",
+  "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed"
+ },
+ "3293666": {
+  "quando": "2026-12-04T10:30:34.766459",
+  "titulo": "Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
+  "loja": "shopee"
+ },
+ "3293008": {
+  "quando": "2026-12-04T10:30:36.850128",
+  "titulo": "Placa de Vídeo ASRock Rx 7600 Challenger Pro Oc Amd Radeon, 8GB, Gddr6, Triple Fan",
+  "loja": "shopee"
+ },
+ "3293714": {
+  "quando": "2026-12-04T10:31:56.310365",
+  "titulo": "Placa-Mãe MSI A520M-A PRO AMD AM4 mATX DDR4 Preto - A520M-A PRO",
+  "loja": "shopee"
+ },
+ "3293693": {
+  "quando": "2026-12-04T10:31:51.973268",
+  "titulo": "Memória Ram DDR5 8GB para Pc 5600mhz SAMSUNGADATAZILIAKingston para PC GAMER UPGRADE",
+  "loja": "shopee"
+ },
+ "3293705": {
+  "quando": "2026-12-04T10:31:54.171389",
+  "titulo": "Fonte XPG Core Reactor II VE 850W Modular 80 Plus Gold",
   "loja": "shopee"
  }
 }
