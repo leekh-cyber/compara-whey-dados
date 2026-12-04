@@ -7524,10 +7524,10 @@
     },
     "new-millen-iso": {
       "oferta": {
-        "valor": 255.99,
-        "loja": "Drogasil",
-        "data": "2026-12-03",
-        "url": "https://www.drogasil.com.br/whey-isolate-protein-zero-lactose-900g-new-millen-orange-juice-1492769.html",
+        "valor": null,
+        "loja": null,
+        "data": null,
+        "url": "",
         "afiliado": ""
       },
       "historico": [
@@ -7577,163 +7577,12 @@
           "loja": "Mercado Livre"
         },
         {
-          "data": "2026-11-18",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-19",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-20",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-21",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-22",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-24",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-25",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-26",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-27",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-28",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
           "data": "2026-11-29",
           "valor": 263.92,
           "loja": "Mercado Livre"
-        },
-        {
-          "data": "2026-11-30",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-12-01",
-          "valor": 189.9,
-          "loja": "Drogasil"
-        },
-        {
-          "data": "2026-12-03",
-          "valor": 255.99,
-          "loja": "Drogasil"
         }
       ],
-      "lojas": [
-        {
-          "loja": "Drogasil",
-          "url": "https://www.drogasil.com.br/whey-isolate-protein-zero-lactose-900g-new-millen-orange-juice-1492769.html",
-          "valor": 255.99,
-          "data": "2026-12-03",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-11-10",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-11",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-12",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-13",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-14",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-17",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-18",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-19",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-20",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-21",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-22",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-24",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-25",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-26",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-27",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-28",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-11-30",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-12-01",
-              "valor": 189.9
-            },
-            {
-              "data": "2026-12-03",
-              "valor": 255.99
-            }
-          ]
-        }
-      ]
+      "lojas": []
     },
     "under-labz-crush": {
       "oferta": {
