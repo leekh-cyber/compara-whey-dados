@@ -7649,111 +7649,6 @@
       ],
       "lojas": [
         {
-          "loja": "Mercado Livre",
-          "url": "https://www.mercadolivre.com.br/iso-whey-isolado-900g-new-millen-sabor-baunilha/p/MLB19797243",
-          "valor": 263.92,
-          "data": "2026-11-29",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-10-25",
-              "valor": 263.92
-            },
-            {
-              "data": "2026-10-28",
-              "valor": 263.92
-            },
-            {
-              "data": "2026-10-29",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-10-30",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-01",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-02",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-03",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-04",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-05",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-06",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-07",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-08",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-09",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-10",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-11",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-12",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-13",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-14",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-15",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-16",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-17",
-              "valor": 149.0
-            },
-            {
-              "data": "2026-11-26",
-              "valor": 263.92
-            },
-            {
-              "data": "2026-11-27",
-              "valor": 263.92
-            },
-            {
-              "data": "2026-11-29",
-              "valor": 263.92
-            }
-          ]
-        },
-        {
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-isolate-protein-zero-lactose-900g-new-millen-orange-juice-1492769.html",
           "valor": 255.99,
@@ -8259,7 +8154,7 @@
         },
         {
           "loja": "Mercado Livre",
-          "url": "https://www.mercadolivre.com.br/proteina-under-labz-whey-concentrado-crush-em-po-sabor-cookies-bear-x-900g/p/MLB58803320",
+          "url": "https://www.mercadolivre.com.br/whey-protein-crush-alpine-900g-under-labz-cookie-milk-cream/p/MLB59184491",
           "valor": 127.9,
           "data": "2026-11-22",
           "embalagem": 900,
@@ -12625,7 +12520,7 @@
         },
         {
           "loja": "Mercado Livre",
-          "url": "https://www.mercadolivre.com.br/whey-protein-hydro-900g-dux-nutrition-sabor-baunilha/p/MLB79445822",
+          "url": "https://www.mercadolivre.com.br/whey-protein-hydro-900g-dux-nutrition-sabor-baunilha/p/MLB19549763",
           "valor": 709.9,
           "data": "2026-11-22",
           "embalagem": 900,
@@ -13768,7 +13663,7 @@
       "lojas": [
         {
           "loja": "Mercado Livre",
-          "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-pro-whey-900g-sabor-baunilha-whey-protein/p/MLB30948212",
+          "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-whey-900g-iso-pro-whey-proteina-isolada-em-po-sabor-chocolate/p/MLB58817889",
           "valor": 449.9,
           "data": "2026-11-22",
           "embalagem": 900,
