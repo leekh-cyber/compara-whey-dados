@@ -7737,10 +7737,10 @@
     },
     "under-labz-crush": {
       "oferta": {
-        "valor": 149.0,
-        "loja": "Drogasil",
+        "valor": 127.9,
+        "loja": "Mercado Livre",
         "data": "2026-12-03",
-        "url": "https://www.drogasil.com.br/100-whey-crush-concentrada-900g-cocobear-under-labz-1462363.html",
+        "url": "https://www.mercadolivre.com.br/whey-protein-crush-alpine-900g-under-labz-cookie-milk-cream/p/MLB59184491",
         "afiliado": ""
       },
       "historico": [
@@ -7974,8 +7974,8 @@
         },
         {
           "data": "2026-12-03",
-          "valor": 149.0,
-          "loja": "Drogasil"
+          "valor": 127.9,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -8156,7 +8156,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-crush-alpine-900g-under-labz-cookie-milk-cream/p/MLB59184491",
           "valor": 127.9,
-          "data": "2026-11-22",
+          "data": "2026-12-03",
           "embalagem": 900,
           "historico": [
             {
@@ -8253,6 +8253,10 @@
             },
             {
               "data": "2026-11-22",
+              "valor": 127.9
+            },
+            {
+              "data": "2026-12-03",
               "valor": 127.9
             }
           ]
@@ -12521,8 +12525,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-hydro-900g-dux-nutrition-sabor-baunilha/p/MLB19549763",
-          "valor": 709.9,
-          "data": "2026-11-22",
+          "valor": 499.99,
+          "data": "2026-12-03",
           "embalagem": 900,
           "historico": [
             {
@@ -12620,6 +12624,10 @@
             {
               "data": "2026-11-22",
               "valor": 709.9
+            },
+            {
+              "data": "2026-12-03",
+              "valor": 499.99
             }
           ]
         },
@@ -13432,10 +13440,10 @@
     },
     "probiotica-iso-pro": {
       "oferta": {
-        "valor": 328.99,
-        "loja": "Shopee",
+        "valor": 284.0,
+        "loja": "Mercado Livre",
         "data": "2026-12-03",
-        "url": "https://shopee.com.br/product/422783358/23698746811",
+        "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-whey-900g-iso-pro-whey-proteina-isolada-em-po-sabor-chocolate/p/MLB58817889",
         "afiliado": ""
       },
       "historico": [
@@ -13656,16 +13664,16 @@
         },
         {
           "data": "2026-12-03",
-          "valor": 328.99,
-          "loja": "Shopee"
+          "valor": 284.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-whey-900g-iso-pro-whey-proteina-isolada-em-po-sabor-chocolate/p/MLB58817889",
-          "valor": 449.9,
-          "data": "2026-11-22",
+          "valor": 284.0,
+          "data": "2026-12-03",
           "embalagem": 900,
           "historico": [
             {
@@ -13759,6 +13767,10 @@
             {
               "data": "2026-11-22",
               "valor": 449.9
+            },
+            {
+              "data": "2026-12-03",
+              "valor": 284.0
             }
           ]
         },
