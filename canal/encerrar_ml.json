@@ -52,5 +52,23 @@
   "quando": "2026-12-03T20:53:54.766976",
   "motivo": "R$38.99 -> R$49.99",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_715301-MLB110999825223_042026-P.webp"
+ },
+ {
+  "id": "3286876",
+  "quando": "2026-12-03T21:14:28.072542",
+  "motivo": "R$90.15 -> R$97.99",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703205-MLB89664660440_082025-P.webp"
+ },
+ {
+  "id": "3287250",
+  "quando": "2026-12-03T21:14:30.174223",
+  "motivo": "R$196.55 -> R$299.90",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782373-MLA99504160654_112025-P.webp"
+ },
+ {
+  "id": "3288191",
+  "quando": "2026-12-03T21:14:33.805625",
+  "motivo": "R$36.90 -> R$38.90",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907811-MLA112159861189_052026-P.webp"
  }
 ]
