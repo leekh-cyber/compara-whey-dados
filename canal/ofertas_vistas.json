@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T19:00:32.037032",
+  "quando": "2026-12-04T19:30:25.930158",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23725,28 +23725,14 @@
    "id": "73049",
    "publicado": "2026-12-01T09:07:32-03:00",
    "ate": "2026-12-06T23:59:59-0300"
-  },
-  "msg": "Pso24yOulcMhGh0-wpIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso24yOulcMhGh0-wpIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr367peptPdIrk-1_cBq53iqHP95g-BW0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Moschino Toy 2 EDP 30ml para feminino*\n\nDe ~R$398~\nPor *R$219* 🔥\n\n🎟️ Cupom: *GLOWUP* (10% OFF acima de R$129, até R$20)\n💸 Com o cupom: *R$199*\n\n👉 *Pegar promoção:* https://meli.la/1x1KcvU\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_927545-MLA84173954310_052025-P.webp"
+  }
  },
  "cupom:73060": {
   "quando": "2026-12-01T19:30:32.106869",
   "titulo": "Cupom de desconto Mercado Livre: 20% OFF em produtos CN",
   "id": "73060",
   "publicado": "2026-12-01T17:59:17-03:00",
-  "ate": "2026-12-07T23:59:59-0300",
-  "msg": "PsogROBXy5EUwX4-wnYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsogROBXy5EUwX4-wnYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso201n_7Gb04NY-1_wBq53iqHP95g-BW4"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF acima de R$129*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-07T23:59:59-0300"
  },
  "3285550": {
   "quando": "2026-12-01T19:31:39.935136",
@@ -23765,15 +23751,7 @@
    1248180593,
    18199723451
   ],
-  "cupom": null,
-  "msg": "PspLsF5tpZT6Mk4-wisBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspLsF5tpZT6Mk4-wisBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoCZC9VfomsLqA-1wYBq53iqHP95g-BW8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Lopazzi Grande Corpo Inteiro Decorativo Polido Moderno 90x40cm Quarto Sala Banheiro*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LhmG8CHLw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lk-mr0wpk5f89adf4",
-  "conferido": "2026-12-03T18:34:36.125367"
+  "cupom": null
  },
  "3285719": {
   "quando": "2026-12-01T19:32:51.382171",
@@ -26150,7 +26128,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Infantil Escola Macio Confortável Sola Antiderrapante Blogueira*\n\nDe ~R$109~\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MBtnoSuA",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvp03bpx6r5u35",
-  "conferido": "2026-12-04T16:02:52.532061"
+  "conferido": "2026-12-04T19:31:43.751949"
  },
  "cupom:OFERTAS35": {
   "quando": "2026-12-03T15:30:29.122227",
@@ -26196,7 +26174,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core i5-12400F LGA1700 6 Núcleos 12 Threads Até 4.4GHz Cache 18MB 12ª Geração - Box*\n\nDe ~R$1203~\nPor *R$999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50b7YATBmE",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtf7yyrwtfk20b",
-  "conferido": "2026-12-04T16:02:54.707595"
+  "conferido": "2026-12-04T19:31:45.840125"
  },
  "3291433": {
   "quando": "2026-12-03T15:31:39.000991",
@@ -26228,7 +26206,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Eletrica Dobravel TOP-A 400W ,Bateria de Litio 48V 6Ah, Ate 25 km/h eFreios a Disco*\n\nDe ~R$3298~\nA partir de *R$2045* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqoNNpLdd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mv3bei58fo5e55",
-  "conferido": "2026-12-04T16:02:55.107110"
+  "conferido": "2026-12-04T19:31:46.317936"
  },
  "3291793": {
   "quando": "2026-12-03T16:30:38.305491",
@@ -26480,7 +26458,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Via Marte 378 Feminino Original Casual Calçado Feminino*\n\nDe ~R$530~\nPor *R$260* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOPBVfWvq",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259k-mu3v21iokumic8",
-  "conferido": "2026-12-04T16:02:52.938457"
+  "conferido": "2026-12-04T19:31:44.153272"
  },
  "3292175": {
   "quando": "2026-12-03T18:33:13.962233",
@@ -26502,7 +26480,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Coturno Masculino Freeway Absolut Tamanho Especial Casual Zíper Sola de Borracha Original*\n\nDe ~R$499~\nPor *R$420* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqoXrQMqK",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822z1-mhvyhvj6ry8118",
-  "conferido": "2026-12-04T16:02:53.188702"
+  "conferido": "2026-12-04T19:31:44.354079"
  },
  "3292192": {
   "quando": "2026-12-03T19:00:37.735398",
@@ -26551,7 +26529,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Olympikus Pleno Feminino Original Slide Confortável Leve Macio Casual Eleva Pro Max Evasense Ultrax*\n\nDe ~R$261~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLQzRcDrY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw0dthffot1ed5",
-  "conferido": "2026-12-04T16:02:54.906746"
+  "conferido": "2026-12-04T19:31:46.093717"
  },
  "3292185": {
   "quando": "2026-12-03T19:30:31.922507",
@@ -26873,7 +26851,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*bota açougueiro frigorifico mercado limpeza faxina bb85 soft works epi calçados*\n\nDe ~R$150~\nPor *R$108* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5kOTErSB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi216wcwhudf62",
-  "conferido": "2026-12-04T16:02:53.419701"
+  "conferido": "2026-12-04T19:31:44.656705"
  },
  "3292303": {
   "quando": "2026-12-03T22:02:26.558734",
@@ -27088,7 +27066,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Árvore de Natal Verde Tradicional luxo 1,50m 1,80m 2,10m 2,40m  - Decoração Festiva Luxuosa para Natal*\n\nDe ~R$399~\nA partir de *R$164* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LaNZR73b7",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e7-mghosqykfimk34",
-  "conferido": "2026-12-04T16:02:53.901805"
+  "conferido": "2026-12-04T19:31:45.106751"
  },
  "3293076": {
   "quando": "2026-12-04T09:32:54.422795",
@@ -27120,7 +27098,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Console Portátil R36S + de 15.000 Jogos Vídeo Game 64g Linux Tela IPS 3.5 Polegadas*\n\nDe ~R$291~\nPor *R$181* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VPwXBBaN9",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mtb3be74acy050",
-  "conferido": "2026-12-04T16:02:54.454934"
+  "conferido": "2026-12-04T19:31:45.519930"
  },
  "3293035": {
   "quando": "2026-12-04T10:00:46.034193",
@@ -27142,7 +27120,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Placa-Mãe MSI A520M-A PRO, AMD AM4, mATX, DDR4, Preto - A520M-A PRO*\n\nDe ~R$395~\nPor *R$320* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS9cMyqyR",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mu41ecz6opac32",
-  "conferido": "2026-12-04T16:02:56.111001"
+  "conferido": "2026-12-04T19:31:46.524613"
  },
  "3293400": {
   "quando": "2026-12-04T10:00:44.352835",
@@ -27457,7 +27435,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop Spray Com Reservatório Esfregão Vassoura Mágica*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzNIfdz2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
-  "conferido": "2026-12-04T16:02:54.158310"
+  "conferido": "2026-12-04T19:31:45.347224"
  },
  "3294353": {
   "quando": "2026-12-04T13:30:35.759890",
@@ -27746,7 +27724,8 @@
    "120363411869793766@newsletter": "Pso.fS6mcyYBM_A-1.gBq53iqHP95g-Bgw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Peças Sortido Roupa Infantil Menino Verão 2 Camisas 2 Bermudas TAM 1 ao 8*\n\nDe ~R$66~\nA partir de *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDEQoyNev",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbeabbkp5oy7b2"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbeabbkp5oy7b2",
+  "conferido": "2026-12-04T19:31:46.963828"
  },
  "3294985": {
   "quando": "2026-12-04T16:31:54.449039",
@@ -28039,5 +28018,36 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash BFF Cheiro De Banho 200ML Forever Liss*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Lhr0feNj2",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261g-mkjkxne7b5kwcd"
+ },
+ "3295608": {
+  "quando": "2026-12-04T19:30:29.894002",
+  "titulo": "Kit 2 Pares de Tenis Masculino Esportivo Casual Super Leve Confortavel Estiloso",
+  "loja": "shopee"
+ },
+ "3295670": {
+  "quando": "2026-12-04T19:30:31.539098",
+  "titulo": "Joico Style & Finish Curl Confidence - Leave-in 177ml",
+  "loja": "shopee"
+ },
+ "3295672": {
+  "quando": "2026-12-04T19:30:32.714095",
+  "titulo": "K.Pro Condicionador Hidra Profissional 1L",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5VXQ0Nm58M",
+  "publico": null,
+  "produto": "shopee:50071816711",
+  "preco": 69.9,
+  "shopee": [
+   561154403,
+   50071816711
+  ],
+  "cupom": null,
+  "msg": "PsoD2BooXh0KXUs-wjIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoD2BooXh0KXUs-wjIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psob0vtYDp6r1xQ-15kBq53iqHP95g-Bhg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*K.Pro Condicionador Hidra Profissional 1L*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXQ0Nm58M",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mvn76q48k269ea"
  }
 }
