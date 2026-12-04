@@ -1,7 +1,19 @@
 {
-  "atualizado": "2026-12-03T08:39-03:00",
+  "atualizado": "2026-12-04T04:57-03:00",
   "fonte": "Promobit",
   "cupons": [
+    {
+      "codigo": "SOUVIP30",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Saúde, Esportes e mais",
+      "suplementos": true,
+      "automatico": false,
+      "ate": "2026-12-20T23:59:59-03:00",
+      "publicado": "2026-12-03T12:56-03:00"
+    },
     {
       "codigo": "QUEROCUPONS30",
       "pct": 30,
@@ -15,7 +27,7 @@
       "publicado": "2026-12-02T13:06-03:00"
     },
     {
-      "codigo": "MELIVIP35",
+      "codigo": "OFERTAJA35",
       "pct": 35,
       "fixo": null,
       "minimo": 1.0,
@@ -24,10 +36,10 @@
       "suplementos": false,
       "automatico": false,
       "ate": "2026-12-23T23:59:59-03:00",
-      "publicado": "2026-12-02T12:57-03:00"
+      "publicado": "2026-12-03T13:06-03:00"
     },
     {
-      "codigo": "MELIOFF35",
+      "codigo": "OFERTAS35",
       "pct": 35,
       "fixo": null,
       "minimo": 1.0,
@@ -36,10 +48,22 @@
       "suplementos": false,
       "automatico": false,
       "ate": "2026-12-23T23:59:59-03:00",
-      "publicado": "2026-12-02T12:57-03:00"
+      "publicado": "2026-12-03T12:56-03:00"
     },
     {
-      "codigo": "MELHORNOML30",
+      "codigo": "SUPERPROMO35",
+      "pct": 35,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-23T23:59:59-03:00",
+      "publicado": "2026-12-03T12:56-03:00"
+    },
+    {
+      "codigo": "CORREPROMELI30",
       "pct": 30,
       "fixo": null,
       "minimo": 1.0,
@@ -48,31 +72,7 @@
       "suplementos": false,
       "automatico": false,
       "ate": "2026-12-31T23:59:59-03:00",
-      "publicado": "2026-12-02T13:06-03:00"
-    },
-    {
-      "codigo": "PROMOSCERTAS30",
-      "pct": 30,
-      "fixo": null,
-      "minimo": 1.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": "2026-12-31T23:59:59-03:00",
-      "publicado": "2026-12-02T13:06-03:00"
-    },
-    {
-      "codigo": "MELIACHA30",
-      "pct": 30,
-      "fixo": null,
-      "minimo": 1.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": "2026-12-20T23:59:59-03:00",
-      "publicado": "2026-12-02T13:06-03:00"
+      "publicado": "2026-12-03T13:06-03:00"
     }
   ]
 }
