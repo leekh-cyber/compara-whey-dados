@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T17:00:33.003083",
+  "quando": "2026-12-04T17:30:26.776804",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23603,15 +23603,7 @@
    1427325462,
    58217789322
   ],
-  "cupom": null,
-  "msg": "PspGL.MbrqAxQMw-wnABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspGL.MbrqAxQMw-wnABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp1ZoLUQlbtswQ-1_ABq53iqHP95g-BWU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Xiaomi Poco F9 Ultra 256GB / 512GB / 1TB 5G, Tela Amoled 6.9\", Câmera 200MP, Versão Global Original*\n\nDe ~R$8026~\nA partir de *R$5699* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80Eg441gCz",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mswp6nnocyyp38",
-  "conferido": "2026-12-03T15:03:11.379975"
+  "cupom": null
  },
  "3285365": {
   "quando": "2026-12-01T17:30:30.613861",
@@ -23636,13 +23628,6 @@
    "publicado": "2026-12-01T09:07:29-03:00",
    "ate": "2026-12-06T23:59:59-0300"
   },
-  "msg": "PsoBBK4pjy1M5.M-wrQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoBBK4pjy1M5.M-wrQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrIU5Q.Y8O5Bf0-128Bq53iqHP95g-BWY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camisetas Tommy Hilfiger Core/stack Azul Marinho/preta Azul Marinho/preta L/g*\n\nPor *R$240* 🔥\n\n🎟️ Cupom: *MODODIVA* (10% OFF acima de R$79, até R$30)\n💸 Com o cupom: *R$216*\n\n👉 *Pegar promoção:* https://meli.la/1L2UroY\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744015-MLB116813944771_082026-P.webp",
   "encerrada": "2026-12-02T09:03:07.963403"
  },
  "cupom:73058": {
@@ -27616,7 +27601,8 @@
    "120363411869793766@newsletter": "PspD2Yb17fRmEso-13MBq53iqHP95g-BgQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYAqhGBnt",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
+  "conferido": "2026-12-04T17:31:49.025449"
  },
  "3294550": {
   "quando": "2026-12-04T14:30:46.162494",
@@ -27910,5 +27896,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Copo Térmico GTA VI 473ml – Personalizado em Gravação 360° a Laser*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VB1PlUgiW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjmzztgvimc29"
+ },
+ "3295287": {
+  "quando": "2026-12-04T17:30:36.591887",
+  "titulo": "Fone De Ouvido Bluetooth Sem Fio Honor Choice X7e Active Conexão Dupla Bateria Longa 38h Original",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6An6fN0qGf",
+  "publico": null,
+  "produto": "shopee:23494993370",
+  "preco": 148.0,
+  "shopee": [
+   1779444076,
+   23494993370
+  ],
+  "cupom": null,
+  "msg": "PspXm6VATz2W9KA-wt4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspXm6VATz2W9KA-wt4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psow_QBqwsFJ8Pw-1xMBq53iqHP95g-BhE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone De Ouvido Bluetooth Sem Fio Honor Choice X7e Active Conexão Dupla Bateria Longa 38h Original*\n\nDe ~R$250~\nPor *R$148* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6An6fN0qGf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw7gm82ujgg33f"
+ },
+ "3295293": {
+  "quando": "2026-12-04T17:30:33.106679",
+  "titulo": "Monitor Portátil Arzopa Z1C 16.1 Polegadas FHD",
+  "loja": "shopee"
+ },
+ "3295242": {
+  "quando": "2026-12-04T17:30:34.922544",
+  "titulo": "Monitor Portátil Arzopa Z1C Cinza Com Suporte 100 % sRGB De 16.1 Polegadas 1080P FHD Tela De Extensão De USB C HDMI Para PC",
+  "loja": "shopee"
+ },
+ "3295262": {
+  "quando": "2026-12-04T17:30:35.717598",
+  "titulo": "Processador Intel Core I5 - 11400 11º Geração",
+  "loja": "shopee"
  }
 }
