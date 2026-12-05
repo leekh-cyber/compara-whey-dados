@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T10:00:31.387186",
+  "quando": "2026-12-05T10:30:24.217752",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24039,15 +24039,7 @@
    "publicado": null,
    "ate": null,
    "encerrado": "2026-12-03T21:34:53.922970"
-  },
-  "msg": "PsoVV3ac47Gf12c-woUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoVV3ac47Gf12c-woUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrju4.A7QOlBlk-14sBq53iqHP95g-BYA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Speaker Philco PBS45BT Extreme Bluetooth V5.3 40W*\n\nDe ~R$298~\nPor *R$209* 🔥\n\n🎟️ ~Cupom: 40N0C4RR1NH0~ _(cupom indisponível)_\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5i29S7Uj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mt584b66c8hx92",
-  "conferido": "2026-12-04T09:02:59.373460"
+  }
  },
  "3286908": {
   "quando": "2026-12-02T10:31:44.621254",
@@ -28247,5 +28239,26 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % DECORADA COM BÓTONS PINGENTES EM ABS CONFORTÁVEL*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQjKxZma5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-muardwn5yygx0d"
+ },
+ "3296453": {
+  "quando": "2026-12-05T10:30:28.704626",
+  "titulo": "Biquíni Fio Cortininha Com Bojo Removível Estampado",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8pnsyJE6C4",
+  "publico": "feminino",
+  "produto": "shopee:43779180904",
+  "preco": 49.31,
+  "shopee": [
+   796300491,
+   43779180904
+  ],
+  "cupom": null,
+  "msg": "Psp8Pmxs0bo51So-wlABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp8Pmxs0bo51So-wlABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqBq4gaG3FeBOw-17oBq53iqHP95g-BiM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Biquíni Fio Cortininha Com Bojo Removível Estampado*\n\nDe ~R$74~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnsyJE6C4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff"
  }
 }
