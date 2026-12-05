@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T19:30:23.911647",
+  "quando": "2026-12-05T20:00:30.954133",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24756,15 +24756,7 @@
    1541994310,
    58214913448
   ],
-  "cupom": null,
-  "msg": "Psq1vzgk8A0_kcU-wosBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq1vzgk8A0_kcU-wosBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso4pnTYdcr.Fds-1wcBq53iqHP95g-Bao"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghosting USB*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5idOIvxB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mr1pu215296u72",
-  "conferido": "2026-12-04T18:34:13.775526"
+  "cupom": null
  },
  "3289408": {
   "quando": "2026-12-02T20:00:49.666814",
@@ -24778,15 +24770,7 @@
    328536526,
    23792886917
   ],
-  "cupom": null,
-  "msg": "PsptaMYvwyO_Uqs-wh8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsptaMYvwyO_Uqs-wh8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoMwkOc8CZ_Q7M-1_EBq53iqHP95g-Bas"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pegboard Premium Mdf Setup Gamer Home Office Preto Top Full*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LSsGhG87r",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-msu9pkm8bsas8a",
-  "conferido": "2026-12-04T19:01:50.827013"
+  "cupom": null
  },
  "3289118": {
   "quando": "2026-12-02T20:01:59.554942",
@@ -24805,15 +24789,7 @@
    1598184222,
    58200496184
   ],
-  "cupom": null,
-  "msg": "Pso1r2PGRTHzYdA-wk4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso1r2PGRTHzYdA-wk4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso7kRYqqjYjYM0-15sBq53iqHP95g-Baw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Masculino Da Bandeirinha Original Dois Pares Havianas Sandália De Dedo Bandeirinha Feminino*\n\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmIT5HsN6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mn248m4c4ykh3b",
-  "conferido": "2026-12-04T19:01:51.126949"
+  "cupom": null
  },
  "cupom:MELIACHA30": {
   "quando": "2026-12-02T21:00:35.200987",
@@ -27007,7 +26983,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop Spray Com Reservatório Esfregão Vassoura Mágica*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzNIfdz2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
-  "conferido": "2026-12-05T17:01:37.855923"
+  "conferido": "2026-12-05T20:03:54.467400"
  },
  "3294353": {
   "quando": "2026-12-04T13:30:35.759890",
@@ -27963,7 +27939,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Biquíni Fio Cortininha Com Bojo Removível Estampado*\n\nDe ~R$74~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnsyJE6C4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff",
-  "conferido": "2026-12-05T17:01:38.320022"
+  "conferido": "2026-12-05T20:03:54.827117"
  },
  "cupom:VALEAPENANOMELI25": {
   "quando": "2026-12-05T11:00:30.885647",
@@ -28552,5 +28528,61 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Amend Seca Sem Frizz + Acidificante O Queridinho*\n\nDe ~R$125~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CpmXVX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692277-MLA97684426532_112025-P.webp"
+ },
+ "cupom:QUEROPROMO22": {
+  "quando": "2026-12-05T20:00:33.066923",
+  "titulo": "22% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73240",
+  "publicado": "2026-12-04T13:06:10-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "PspBK7P.RRfkh70-wrcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspBK7P.RRfkh70-wrcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso.lmHifvOXFXw-1x0Bq53iqHP95g-BkA"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*22% OFF, até R$500*\n\nCódigo: *QUEROPROMO22*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3297443": {
+  "quando": "2026-12-05T20:01:39.721041",
+  "titulo": "Cama Box Conjugada Umaflex de Mola Ensacada Manu",
+  "loja": "shopee"
+ },
+ "3297399": {
+  "quando": "2026-12-05T20:01:41.181893",
+  "titulo": "Perfume Armaf Club de Nuit Milestone Eau de Parfum 105ml",
+  "link": "https://meli.la/2u6ANxc",
+  "publico": null,
+  "produto": "MLB57392078",
+  "preco": 189.59,
+  "cupom": null,
+  "msg": "PsoVRLKbq9yOZ18-wvsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoVRLKbq9yOZ18-wvsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoAlUcqcq7XhSk-15YBq53iqHP95g-BkE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Armaf Club de Nuit Milestone Eau de Parfum 105ml*\n\nDe ~R$239~\nPor *R$190* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2u6ANxc",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_783017-MLA93122261909_092025-P.webp"
+ },
+ "3297376": {
+  "quando": "2026-12-05T20:02:47.845258",
+  "titulo": "Tênis Flyer Runner Mesh Feminino Puma",
+  "link": "https://meli.la/1p3QMzX",
+  "publico": "feminino",
+  "produto": "MLB65637634",
+  "preco": 199.99,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsqBrDDDTYPsy84-wrIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqBrDDDTYPsy84-wrIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrN2F73HI9f3pI-10IBq53iqHP95g-BkI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Flyer Runner Mesh Feminino Puma*\n\nDe ~R$249~\nPor *R$200* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1p3QMzX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745008-MLA107265285199_022026-P.webp"
  }
 }
