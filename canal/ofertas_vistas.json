@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T12:00:30.603195",
+  "quando": "2026-12-05T12:30:23.490523",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24165,15 +24165,7 @@
    337570318,
    49467816595
   ],
-  "cupom": null,
-  "msg": "PsoVHsiW9RUZtIw-wikBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoVHsiW9RUZtIw-wikBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoQWm8K6qJYuXQ-1xsBq53iqHP95g-BYg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Xiaomi Redmi Buds 6 Play Fone Bluetooth 5.4 TWS Sem Fio Driver 10mm IPX4 Preto*\n\nDe ~R$162~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXMLlptaB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt2rgeulnh8mff",
-  "conferido": "2026-12-04T09:34:41.822489"
+  "cupom": null
  },
  "3287741": {
   "quando": "2026-12-02T12:30:33.091753",
@@ -28355,5 +28347,19 @@
   "quando": "2026-12-05T12:00:43.106135",
   "titulo": "Smart TV HQ 32 HD tela sem Bordas Sistema Android Design Slim",
   "loja": "shopee"
+ },
+ "cupom:COMMELI25": {
+  "quando": "2026-12-05T12:30:25.895205",
+  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73236",
+  "publicado": "2026-12-04T13:06:08-03:00",
+  "ate": "2026-12-25T23:59:59-0300",
+  "msg": "PsrDGdBk.57TD3g-wrEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrDGdBk.57TD3g-wrEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqhVIe.fc8DRGo-18IBq53iqHP95g-Bio"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *COMMELI25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
  }
 }
