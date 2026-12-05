@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T22:30:24.585485",
+  "quando": "2026-12-05T08:00:33.172313",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23815,14 +23815,7 @@
   "titulo": "Cupom Mercado Livre: R$ 80 OFF em KER acima de R$ 599",
   "id": "73061",
   "publicado": "2026-12-01T18:01:58-03:00",
-  "ate": "2026-12-12T23:59:59-0300",
-  "msg": "PspvdrgfFkX9A2E-wiYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspvdrgfFkX9A2E-wiYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspnpZu1wbld7UU-17UBq53iqHP95g-BXU"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*R$80 OFF acima de R$599*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-12T23:59:59-0300"
  },
  "3286727": {
   "quando": "2026-12-02T08:01:42.834593",
@@ -23846,15 +23839,7 @@
    463371489,
    19198989272
   ],
-  "cupom": null,
-  "msg": "PsqbYbb_Ow.UJYY-wgMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqbYbb_Ow.UJYY-wgMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqZb4UamPIpW6M-14kBq53iqHP95g-BXY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Skydiver Anadigi Garantia Original*\n\nDe ~R$723~\nPor *R$550* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70M9q3TcJz",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtgznqd2bbb4c4",
-  "conferido": "2026-12-03T22:03:34.681190"
+  "cupom": null
  },
  "3286219": {
   "quando": "2026-12-02T08:02:55.248637",
@@ -23863,14 +23848,7 @@
   "publico": "feminino",
   "produto": "MLB55458883",
   "preco": 19.0,
-  "cupom": null,
-  "msg": "PsqvTJ3Q3LO1Ess-wsEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqvTJ3Q3LO1Ess-wsEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.YrvsBh3eDxc-10UBq53iqHP95g-BXc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pincel De Maquiagem Com 13 Unidades Sombra Blush Cor Marrom*\n\nDe ~R$29~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/23DSVYq",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_672781-MLA92082962837_092025-P.webp"
+  "cupom": null
  },
  "3286419": {
   "quando": "2026-12-02T08:30:33.933637",
@@ -26138,7 +26116,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core i5-12400F LGA1700 6 Núcleos 12 Threads Até 4.4GHz Cache 18MB 12ª Geração - Box*\n\nDe ~R$1203~\nPor *R$999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50b7YATBmE",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtf7yyrwtfk20b",
-  "conferido": "2026-12-04T19:31:45.840125"
+  "conferido": "2026-12-05T08:03:22.574498"
  },
  "3291433": {
   "quando": "2026-12-03T15:31:39.000991",
@@ -26170,7 +26148,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Eletrica Dobravel TOP-A 400W ,Bateria de Litio 48V 6Ah, Ate 25 km/h eFreios a Disco*\n\nDe ~R$3298~\nA partir de *R$2045* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqoNNpLdd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mv3bei58fo5e55",
-  "conferido": "2026-12-04T19:31:46.317936"
+  "conferido": "2026-12-05T08:03:22.988648"
  },
  "3291793": {
   "quando": "2026-12-03T16:30:38.305491",
@@ -26493,7 +26471,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Olympikus Pleno Feminino Original Slide Confortável Leve Macio Casual Eleva Pro Max Evasense Ultrax*\n\nDe ~R$261~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLQzRcDrY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw0dthffot1ed5",
-  "conferido": "2026-12-04T19:31:46.093717"
+  "conferido": "2026-12-05T08:03:22.786788"
  },
  "3292185": {
   "quando": "2026-12-03T19:30:31.922507",
@@ -27062,7 +27040,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Console Portátil R36S + de 15.000 Jogos Vídeo Game 64g Linux Tela IPS 3.5 Polegadas*\n\nDe ~R$291~\nPor *R$181* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VPwXBBaN9",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mtb3be74acy050",
-  "conferido": "2026-12-04T19:31:45.519930"
+  "conferido": "2026-12-05T08:03:22.215676"
  },
  "3293035": {
   "quando": "2026-12-04T10:00:46.034193",
@@ -27084,7 +27062,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Placa-Mãe MSI A520M-A PRO, AMD AM4, mATX, DDR4, Preto - A520M-A PRO*\n\nDe ~R$395~\nPor *R$320* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gS9cMyqyR",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mu41ecz6opac32",
-  "conferido": "2026-12-04T19:31:46.524613"
+  "conferido": "2026-12-05T08:03:23.216691"
  },
  "3293400": {
   "quando": "2026-12-04T10:00:44.352835",
@@ -27111,7 +27089,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Celular Xiaomi Poco X8 Pro 512GB / 256GB 5G NFC Versão Global Original e Envio Imediato Com NF*\n\nDe ~R$5261~\nA partir de *R$2999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyINo3fmS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-moo1vcisbrib78",
-  "conferido": "2026-12-04T20:01:41.106649"
+  "conferido": "2026-12-05T08:03:24.285594"
  },
  "3293013": {
   "quando": "2026-12-04T10:01:58.877416",
@@ -27143,7 +27121,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lenços Umedecidos Pampers Carícia de Bebê 576 unidades*\n\nDe ~R$141~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VesDSz1UK",
   "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed",
-  "conferido": "2026-12-04T20:01:41.366158"
+  "conferido": "2026-12-05T08:03:24.496107"
  },
  "3293666": {
   "quando": "2026-12-04T10:30:34.766459",
@@ -27204,7 +27182,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelos Britania Bsc2250 2100W Preto Bivolt*\n\nDe ~R$212~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbu1Rpy4O",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwx-md2bcr2sdat5ed",
-  "conferido": "2026-12-04T20:30:29.010717"
+  "conferido": "2026-12-05T08:03:25.433210"
  },
  "3293784": {
   "quando": "2026-12-04T11:01:50.215322",
@@ -27421,7 +27399,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Extrator de Sucos Turbo Premium Mondial Preto e Inox 250W E-10*\n\nDe ~R$287~\nPor *R$147* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAG0H5lw7",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260s-mkwhm62zdurl9a",
-  "conferido": "2026-12-04T20:01:40.404008"
+  "conferido": "2026-12-05T08:03:23.872618"
  },
  "3294384": {
   "quando": "2026-12-04T13:31:47.103693",
@@ -27443,7 +27421,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mochila Escolar Infantil Menina e Menino Dinossauro e Unicórnio Resistente e Divertida*\n\nDe ~R$69~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6WbH6FTH",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbfhui6mt3vm35",
-  "conferido": "2026-12-04T20:01:40.907854"
+  "conferido": "2026-12-05T08:03:24.098406"
  },
  "cupom:CHEGUEIML30": {
   "quando": "2026-12-04T14:00:34.077446",
@@ -27479,7 +27457,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Puff Dobrável  3 em 1 Que Vira Cama Colchão Solteiro Com Bau -Banqueta Estofado Cinza- Resistente*\n\nDe ~R$631~\nPor *R$360* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30q4fCgMa2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mv7iftcbp2iq65",
-  "conferido": "2026-12-04T20:30:28.769951"
+  "conferido": "2026-12-05T08:03:25.219388"
  },
  "3294474": {
   "quando": "2026-12-04T14:30:48.105577",
@@ -27689,7 +27667,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Peças Sortido Roupa Infantil Menino Verão 2 Camisas 2 Bermudas TAM 1 ao 8*\n\nDe ~R$66~\nA partir de *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDEQoyNev",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbeabbkp5oy7b2",
-  "conferido": "2026-12-04T19:31:46.963828"
+  "conferido": "2026-12-05T08:03:23.412459"
  },
  "3294985": {
   "quando": "2026-12-04T16:31:54.449039",
@@ -27716,7 +27694,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Infantil Natal Homem Aranha Noel Presente Estampa Exclusiva Herói Estampa Fofa Marvel*\n\nDe ~R$55~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VtoEbIzg3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mfxz3kmz2nta55",
-  "conferido": "2026-12-04T20:01:39.946565"
+  "conferido": "2026-12-05T08:03:23.640764"
  },
  "cupom:PROMONOML30": {
   "quando": "2026-12-04T17:00:35.418117",
@@ -27757,7 +27735,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Natal Da Família Personalizado Sobrenome Natalina Festas Fim de Ano Fofa Adulto Infantil*\n\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzdr0u59",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mu24hjb9qj2a25",
-  "conferido": "2026-12-04T20:30:28.124752"
+  "conferido": "2026-12-05T08:03:24.702020"
  },
  "3294772": {
   "quando": "2026-12-04T17:02:54.200710",
@@ -27804,7 +27782,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Copo Térmico GTA VI 473ml – Personalizado em Gravação 360° a Laser*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VB1PlUgiW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjmzztgvimc29",
-  "conferido": "2026-12-04T20:30:28.577931"
+  "conferido": "2026-12-05T08:03:24.929513"
  },
  "3295287": {
   "quando": "2026-12-04T17:30:36.591887",
@@ -28122,6 +28100,131 @@
  "3296025": {
   "quando": "2026-12-04T22:30:34.378254",
   "titulo": "Monitor 19.5\" LED Widescreen 75Hz 2ms HD HDMI VGA VESA Ajuste de inclinação - 3green Branco M195BHD",
+  "loja": "shopee"
+ },
+ "cupom:QUEROJA25": {
+  "quando": "2026-12-05T08:00:34.939221",
+  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73243",
+  "publicado": "2026-12-04T13:06:11-03:00",
+  "ate": "2026-12-31T23:59:59-0300",
+  "msg": "PsosgsndmfvmbjM-wicBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsosgsndmfvmbjM-wicBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqu5BD2K3bqAUQ-14wBq53iqHP95g-Bh0"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *QUEROJA25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3296108": {
+  "quando": "2026-12-05T08:01:41.659267",
+  "titulo": "Revlon Professional Kit Uniq One All in One Leave-in (2 produtos)",
+  "loja": "shopee"
+ },
+ "3296276": {
+  "quando": "2026-12-05T08:02:10.622914",
+  "titulo": "Processador AMD Ryzen 5 5500 3.6GHz Cache 16MB Hexa Core 12 Threads AM4 - 100-100000457BOX",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/BVuUCG8js",
+  "publico": null,
+  "produto": "shopee:22098341792",
+  "preco": 580.54,
+  "shopee": [
+   344381236,
+   22098341792
+  ],
+  "cupom": null,
+  "msg": "PsrUtRiJEBvXswo-wkoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrUtRiJEBvXswo-wkoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspW4Fgg8XA.nMo-1wcBq53iqHP95g-Bh4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador AMD Ryzen 5 5500, 3.6GHz, Cache 16MB, Hexa Core, 12 Threads, AM4 - 100-100000457BOX*\n\nDe ~R$795~\nPor *R$581* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BVuUCG8js",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7gz1moves0c3d"
+ },
+ "3296290": {
+  "quando": "2026-12-05T08:01:45.543887",
+  "titulo": "Processador AMD Ryzen 5 5500 3.6GHz Hexa Core AM4",
+  "loja": "shopee"
+ },
+ "3296184": {
+  "quando": "2026-12-05T08:01:47.694538",
+  "titulo": "Cadeira Gamer Fox Racer Luna com Apoio de Pés UT-B200 Cinza",
+  "loja": "shopee"
+ },
+ "3296137": {
+  "quando": "2026-12-05T08:01:49.776773",
+  "titulo": "Smart TV Hisense 43 Polegadas Full HD DLED VIDAA Wi-Fi Bluetooth HDR10 43A4NVV Bivolt",
+  "loja": "shopee"
+ },
+ "3296131": {
+  "quando": "2026-12-05T08:01:51.196117",
+  "titulo": "Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits",
+  "loja": "shopee"
+ },
+ "3296185": {
+  "quando": "2026-12-05T08:01:52.616635",
+  "titulo": "Monitor Gamer Pichau Athen V3S 27 Pol IPS FHD 1ms 100Hz HDMIVGA PG-ATH27V3S-BL0",
+  "loja": "shopee"
+ },
+ "3296139": {
+  "quando": "2026-12-05T08:01:54.728008",
+  "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Dual OC, 8GB, GDDR7, 128-bit",
+  "loja": "shopee"
+ },
+ "3296191": {
+  "quando": "2026-12-05T08:01:55.667462",
+  "titulo": "Placa de Video Asus GeForce RTX 5060 Ti Dual OC 8GB GDDR7 128-bit DUAL-RTX 5060 Ti",
+  "loja": "shopee"
+ },
+ "3296192": {
+  "quando": "2026-12-05T08:01:56.566032",
+  "titulo": "Placa de Video INNO3D GeForce RTX 5060 Ti Twin X2 OC 8GB GDDR7 128-bit N506T2-08D7X",
+  "loja": "shopee"
+ },
+ "3296149": {
+  "quando": "2026-12-05T08:01:58.560699",
+  "titulo": "Placa de Video INNO3D GeForce RTX 5060 Ti Twin X2 OC, 8GB, GDDR7, 128-bit",
+  "loja": "shopee"
+ },
+ "3296051": {
+  "quando": "2026-12-05T08:01:59.451293",
+  "titulo": "Smart TV 75 Philips 4K LED Ultra UHD PUG7231",
+  "loja": "shopee"
+ },
+ "3296189": {
+  "quando": "2026-12-05T08:02:01.414964",
+  "titulo": "Smart TV HQ 43\" Full HD tela sem bordas Android 11 design Slim HQS43NKHM",
+  "loja": "shopee"
+ },
+ "3296136": {
+  "quando": "2026-12-05T08:02:02.725506",
+  "titulo": "Smart TV HQ 43 Polegadas Full HD Tela Sem Bordas Android 11 Design Slim",
+  "loja": "shopee"
+ },
+ "3296145": {
+  "quando": "2026-12-05T08:02:03.608917",
+  "titulo": "Placa de Video Mancer GeForce RTX 3070 Heimdall X, 8GB, GDDR6, 256-bit",
+  "loja": "shopee"
+ },
+ "3296187": {
+  "quando": "2026-12-05T08:02:05.046363",
+  "titulo": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon 8GB GDDR6 128bit - GV-R9050GA",
+  "loja": "shopee"
+ },
+ "3296046": {
+  "quando": "2026-12-05T08:02:06.293309",
+  "titulo": "Smart TV 50 Haier 4K UHD com Wi-Fi e 4 HDMI",
+  "loja": "shopee"
+ },
+ "3296196": {
+  "quando": "2026-12-05T08:02:07.722999",
+  "titulo": "Placa de Vídeo NVIDIA GeForce MSI RTX 5060 8GB GDDR7 128BITS SHADOW 2X OC - 912-V537-03",
+  "loja": "shopee"
+ },
+ "3296154": {
+  "quando": "2026-12-05T08:02:09.313478",
+  "titulo": "Placa de Vídeo NVIDIA GeForce MSI RTX 5060 8GB GDDR7 128BITS SHADOW 2X OC",
   "loja": "shopee"
  }
 }
