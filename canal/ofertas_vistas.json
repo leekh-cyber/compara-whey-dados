@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T18:00:28.312587",
+  "quando": "2026-12-05T18:30:23.220957",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24650,14 +24650,7 @@
    "publicado": "2026-12-02T09:06:38-03:00",
    "ate": "2026-12-02T23:59:59-0300",
    "encerrado": "2026-12-03T08:05:41.304594"
-  },
-  "msg": "PsoZd67YVWDsXGo-wiIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoZd67YVWDsXGo-wiIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoE_wWU1ylQBs0-12YBq53iqHP95g-BaM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartband Xiaomi Band 9 Active Preta com Pulseira em Silicone*\n\nDe ~R$299~\nPor *R$155* 🔥 no pix\n\n🎟️ ~Cupom: CASAELUZ~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/1s1cQUk",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867003-MLA82939406358_032025-P.webp"
+  }
  },
  "3289009": {
   "quando": "2026-12-02T18:30:34.839260",
@@ -24671,15 +24664,7 @@
    1490877207,
    58258110347
   ],
-  "cupom": null,
-  "msg": "Psro76LISGvqO20-wpkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psro76LISGvqO20-wpkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspz_p_dhX7tpmc-10IBq53iqHP95g-BaQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Quebra-Cabeça 3D Encaixe Divertido | MDF Animais/Dinos Formas | Sensorial Pedagógico | Montessori para Bebê e Crianças*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQf7DiC37",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mv8khosg5zpd58",
-  "conferido": "2026-12-04T16:02:55.378477"
+  "cupom": null
  },
  "3287033": {
   "quando": "2026-12-02T18:31:48.528044",
@@ -24688,14 +24673,7 @@
   "publico": null,
   "produto": "MLB20308712",
   "preco": 139.9,
-  "cupom": null,
-  "msg": "PsowxkludzVW9DA-wncBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsowxkludzVW9DA-wncBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrm.oW_UZv2Auw-15YBq53iqHP95g-BaU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Beleza Para Viagens Britânia Secador + E Difusor*\n\nDe ~R$170~\nPor *R$140* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1eF6qn6\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_708651-MLA109735985707_032026-P.webp"
+  "cupom": null
  },
  "3289212": {
   "quando": "2026-12-02T19:00:37.105105",
@@ -26174,7 +26152,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Feminino Fila Breeze Racer Original Corrida Speed Running Treino Esportivo*\n\nDe ~R$597~\nPor *R$400* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VPvbKQAVi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825as-mti3wjhr46br07",
-  "conferido": "2026-12-05T15:03:10.322066"
+  "conferido": "2026-12-05T18:33:46.798723"
  },
  "3292187": {
   "quando": "2026-12-03T19:31:45.430191",
@@ -26196,7 +26174,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Fila Progress Lite Feminino Original Caminhada Academia Treino Confortável*\n\nDe ~R$416~\nPor *R$300* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BVs3m3Vvs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mvynpeugdhxc19",
-  "conferido": "2026-12-05T15:03:10.526237"
+  "conferido": "2026-12-05T18:33:47.021115"
  },
  "cupom:CORREPROAPP30": {
   "quando": "2026-12-03T20:00:33.934111",
@@ -26232,7 +26210,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Feminino Kolosh Slip On Sem Cadarço Elástico Calce Fácil Conforto Esportivo Casual*\n\nDe ~R$239~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50b7qhzoBe",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-ms34w2y8nyticd",
-  "conferido": "2026-12-05T15:03:11.041496"
+  "conferido": "2026-12-05T18:33:47.220398"
  },
  "3292314": {
   "quando": "2026-12-03T20:02:49.542090",
@@ -26254,7 +26232,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa de viagem de praia, natação, fitness, multifuncional, Grande capacidade*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AY9cbm96P",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbngjxseydfc8b",
-  "conferido": "2026-12-05T15:03:11.240505"
+  "conferido": "2026-12-05T18:33:47.454788"
  },
  "3292546": {
   "quando": "2026-12-03T20:30:32.154563",
@@ -26536,7 +26514,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lança Bolhas Sabão Automático Brinquedo Infantil Menino Menina Festa Aniversário Presente Elétrico*\n\nDe ~R$30~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xX4dwBwy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mowqrc9hs6bpfa",
-  "conferido": "2026-12-05T15:03:09.152006"
+  "conferido": "2026-12-05T18:33:46.233809"
  },
  "3292651": {
   "quando": "2026-12-04T08:02:51.345342",
@@ -26864,7 +26842,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelos Britania Bsc2250 2100W Preto Bivolt*\n\nDe ~R$212~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbu1Rpy4O",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwx-md2bcr2sdat5ed",
-  "conferido": "2026-12-05T15:03:08.106012"
+  "conferido": "2026-12-05T18:33:45.233714"
  },
  "3293784": {
   "quando": "2026-12-04T11:01:50.215322",
@@ -26946,7 +26924,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Video Game Console Portátil XF35H Retro 20000 Jogos + Brindes*\n\nDe ~R$399~\nPor *R$279* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHigCDTGQ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mtjuszoi05xd29",
-  "conferido": "2026-12-05T15:03:10.004127"
+  "conferido": "2026-12-05T18:33:46.605658"
  },
  "3294006": {
   "quando": "2026-12-04T12:00:36.505877",
@@ -27161,7 +27139,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYAqhGBnt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
-  "conferido": "2026-12-05T15:03:08.667243"
+  "conferido": "2026-12-05T18:33:45.779861"
  },
  "3294550": {
   "quando": "2026-12-04T14:30:46.162494",
@@ -27486,7 +27464,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone De Ouvido Bluetooth Sem Fio Honor Choice X7e Active Conexão Dupla Bateria Longa 38h Original*\n\nDe ~R$250~\nPor *R$148* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6An6fN0qGf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw7gm82ujgg33f",
-  "conferido": "2026-12-05T15:03:08.406310"
+  "conferido": "2026-12-05T18:33:45.495897"
  },
  "3295293": {
   "quando": "2026-12-04T17:30:33.106679",
@@ -27528,7 +27506,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n**QUEIMA DE ESTOQUE* Armário de Cozinha Completo com Balcão e Nichos Decorativos Design Moderno*\n\nDe ~R$759~\nA partir de *R$357* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B22Jl9Tkm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mv6eibouj28299",
-  "conferido": "2026-12-05T15:03:08.926242"
+  "conferido": "2026-12-05T18:33:46.050353"
  },
  "3295354": {
   "quando": "2026-12-04T18:00:39.881960",
@@ -28100,7 +28078,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Sono Tranquilo Shampoo 400ml + Condicionador 210ml + Colônia 120ml + Sabonete Líquido 210ml Baruel Baby*\n\nDe ~R$94~\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fbveHlBJZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mqxdruvd3b44e0",
-  "conferido": "2026-12-05T15:03:07.460007"
+  "conferido": "2026-12-05T18:33:44.533742"
  },
  "3296711": {
   "quando": "2026-12-05T11:31:40.703887",
@@ -28122,7 +28100,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lavagem e Finalização Meu Liso Ostentação Top Coat*\n\nDe ~R$93~\nPor *R$75* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fN022kgtQ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mnu2bnm9wetde0",
-  "conferido": "2026-12-05T15:03:07.802704"
+  "conferido": "2026-12-05T18:33:45.022378"
  },
  "3296755": {
   "quando": "2026-12-05T12:00:36.085712",
@@ -28159,7 +28137,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fonte XPG Kyber 750W 80 Plus Gold PFC Ativo Cabo Fixo Preta - KYBER750G-BKCBR*\n\nDe ~R$563~\nPor *R$389* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Lhs8j1WVt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-mumeifxp6n7m16",
-  "conferido": "2026-12-05T15:03:11.652761"
+  "conferido": "2026-12-05T18:33:47.635581"
  },
  "3296621": {
   "quando": "2026-12-05T12:00:43.106135",
@@ -28347,7 +28325,8 @@
    "120363411869793766@newsletter": "PspS6f6HK0rtKbA-18sBq53iqHP95g-BjI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nPor *R$307* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpLBMqABO",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc"
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc",
+  "conferido": "2026-12-05T18:33:47.849538"
  },
  "3297126": {
   "quando": "2026-12-05T15:32:50.294641",
@@ -28373,7 +28352,8 @@
    "120363411869793766@newsletter": "Pso0hB8yuXavV7Y-1.EBq53iqHP95g-BjM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Necessaire de Viagem Grande com Separação entre Seco e Molhado, 2 Compartimentos e Visor Translúcido - T12*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qe8yD8pdf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvfrzjjsbmrn2c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvfrzjjsbmrn2c",
+  "conferido": "2026-12-05T18:33:48.128336"
  },
  "cupom:CHEGUEIML25": {
   "quando": "2026-12-05T17:00:31.036634",
@@ -28472,5 +28452,56 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia*\n\nDe ~R$99~\nPor *R$72* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/16UEK6u",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949957-MLB115601154336_092026-P.webp"
+ },
+ "cupom:CORREAQUIML25": {
+  "quando": "2026-12-05T18:30:25.541212",
+  "titulo": "25% OFF em Casa, Moda e mais com cupom Mercado Livre",
+  "id": "73228",
+  "publicado": "2026-12-04T12:56:11-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "PsocI3wwZbyILj8-whkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsocI3wwZbyILj8-whkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspLiEg6iYlPBAE-168Bq53iqHP95g-Bjk"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\nem Casa, Moda e mais com cupom Mercado Livre\n\nCódigo: *CORREAQUIML25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3297224": {
+  "quando": "2026-12-05T18:31:31.744172",
+  "titulo": "Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra",
+  "link": "https://meli.la/327nJCc",
+  "publico": "masculino",
+  "produto": "MLB1010954920",
+  "preco": 126.56,
+  "cupom": {
+   "codigo": "MELIDK",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psrt37RfdD8PTZE-wt0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrt37RfdD8PTZE-wt0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp8VuVYxQ430B8-1wABq53iqHP95g-Bjo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra*\n\nDe ~R$288~\nPor *R$127* 🔥 no pix\n\n🎟️ Cupom: *MELIDK*\n💸 Com o cupom: *R$124*\n\n👉 *Pegar promoção:* https://meli.la/327nJCc\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600424-MLB119244521316_112026-P.webp"
+ },
+ "3297151": {
+  "quando": "2026-12-05T18:32:37.868485",
+  "titulo": "Perfume Ralph Lauren Polo Blue 125ml",
+  "link": "https://meli.la/2zjnGuL",
+  "publico": null,
+  "produto": "MLB6093095",
+  "preco": 482.59,
+  "cupom": null,
+  "msg": "PsobrvpykZzj4LA-wscBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsobrvpykZzj4LA-wscBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoNfLVN..juhEY-1wgBq53iqHP95g-Bjs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml*\n\nDe ~R$829~\nPor *R$483* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zjnGuL\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_722811-MLA118846579875_102026-P.webp"
  }
 }
