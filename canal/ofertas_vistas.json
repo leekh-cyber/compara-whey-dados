@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-04T20:30:24.990297",
+  "quando": "2026-12-04T21:00:31.386772",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -23801,14 +23801,7 @@
   "titulo": "Mercado Livre: cupom de 20% OFF em Limpeza acima de R$ 50",
   "id": "73059",
   "publicado": "2026-12-01T17:58:36-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsqDHbxTgUkEAOM-wrgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqDHbxTgUkEAOM-wrgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqd.bLdxl9TiH4-1x8Bq53iqHP95g-BXM"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF acima de R$50*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "cupom:73057": {
   "quando": "2026-12-01T22:30:29.406427",
@@ -27515,7 +27508,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYAqhGBnt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
-  "conferido": "2026-12-04T17:31:49.025449"
+  "conferido": "2026-12-04T21:00:36.181679"
  },
  "3294550": {
   "quando": "2026-12-04T14:30:46.162494",
@@ -27839,7 +27832,8 @@
    "120363411869793766@newsletter": "Psow_QBqwsFJ8Pw-1xMBq53iqHP95g-BhE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone De Ouvido Bluetooth Sem Fio Honor Choice X7e Active Conexão Dupla Bateria Longa 38h Original*\n\nDe ~R$250~\nPor *R$148* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6An6fN0qGf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw7gm82ujgg33f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mw7gm82ujgg33f",
+  "conferido": "2026-12-04T21:00:35.765851"
  },
  "3295293": {
   "quando": "2026-12-04T17:30:33.106679",
