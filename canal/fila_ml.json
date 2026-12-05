@@ -1,22 +1,5 @@
 [
  {
-  "id": "3297224",
-  "quando": "2026-12-05T17:16:17.962322",
-  "titulo": "Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra",
-  "texto": "*Kit 6 Cuecas Lupo Boxer Box Sem Costura Basic Microfibra*\n\nDe ~R$288~\nPor *R$127* 🔥 no pix\n\n🎟️ Cupom: *MELIDK*\n💸 Com o cupom: *R$124*\n\n👉 *Pegar promoção:* https://meli.la/327nJCc\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600424-MLB119244521316_112026-P.webp",
-  "link": "https://meli.la/327nJCc",
-  "produto": "MLB1010954920",
-  "publico": "masculino",
-  "preco": 126.56,
-  "cupom": {
-   "codigo": "MELIDK",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3297226",
   "quando": "2026-12-05T17:16:41.526725",
   "titulo": "Carrinho Elétrico Jipe Maxi Toys 12V Bluetooth Controle Remoto",
@@ -80,18 +63,6 @@
   }
  },
  {
-  "id": "3297151",
-  "quando": "2026-12-05T18:27:00.700182",
-  "titulo": "Perfume Ralph Lauren Polo Blue 125ml",
-  "texto": "*Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml*\n\nDe ~R$829~\nPor *R$483* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zjnGuL\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_722811-MLA118846579875_102026-P.webp",
-  "link": "https://meli.la/2zjnGuL",
-  "produto": "MLB6093095",
-  "publico": null,
-  "preco": 482.59,
-  "cupom": null
- },
- {
   "id": "3297328",
   "quando": "2026-12-05T18:27:12.245921",
   "titulo": "Camisa Masculina Slim Fit Polo Wear",
@@ -136,5 +107,73 @@
   "publico": null,
   "preco": 119.99,
   "cupom": null
+ },
+ {
+  "id": "3297352",
+  "quando": "2026-12-05T19:01:05.279401",
+  "titulo": "Bota Adventure Masculina Coturno Botina Oferta Limitada",
+  "texto": "*Bota Adventure Masculina Coturno Botina Oferta Limitada*\n\nDe ~R$119~\nPor *R$65* 🔥 no pix\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2HSDgPi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.webp",
+  "link": "https://meli.la/2HSDgPi",
+  "produto": "MLB2777210484",
+  "publico": "masculino",
+  "preco": 64.51,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297367",
+  "quando": "2026-12-05T19:01:14.171498",
+  "titulo": "Jogo Vampire Masquerade Bloodlines 2 para PS5",
+  "texto": "*Jogo Vampire Masquerade – Bloodlines 2 para PS5*\n\nPor *R$134* 🔥 no pix\n\n🎟️ Cupom: *LARCONECTADO* (8% OFF, até R$100)\n\n👉 *Pegar promoção:* https://meli.la/29u2CHR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619860-MLA109232790701_032026-P.webp",
+  "link": "https://meli.la/29u2CHR",
+  "produto": "MLB59141628",
+  "publico": null,
+  "preco": 134.1,
+  "cupom": {
+   "codigo": "LARCONECTADO",
+   "id": "73272",
+   "publicado": "2026-12-05T09:06:03-03:00",
+   "ate": "2026-12-05T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297309",
+  "quando": "2026-12-05T19:01:18.804963",
+  "titulo": "Gabinete Banheiro Com Cuba Armário Suspenso Pequeno",
+  "texto": "*Gabinete Banheiro Com Cuba Armário Suspenso Pequeno*\n\nDe ~R$229~\nPor *R$105* 🔥 no pix\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1gNCxvM",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_934751-MLB118690850483_102026-P.webp",
+  "link": "https://meli.la/1gNCxvM",
+  "produto": "MLB6907306772",
+  "publico": null,
+  "preco": 104.94,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297312",
+  "quando": "2026-12-05T19:01:26.290081",
+  "titulo": "Purificador De Agua Eletronico Pe15p Preto - Electrolux",
+  "texto": "*Purificador De Agua Eletronico Pe15p Preto - Electrolux*\n\nDe ~R$989~\nPor *R$531* 🔥 no pix\n\n🎟️ Cupom: *LARCONECTADO* (8% OFF, até R$100)\n💸 Com o cupom: *R$489*\n\n👉 *Pegar promoção:* https://meli.la/22jzVzY",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_601853-MLA99993270993_112025-P.webp",
+  "link": "https://meli.la/22jzVzY",
+  "produto": "MLB41035263",
+  "publico": null,
+  "preco": 531.05,
+  "cupom": {
+   "codigo": "LARCONECTADO",
+   "id": "73272",
+   "publicado": "2026-12-05T09:06:03-03:00",
+   "ate": "2026-12-05T23:59:59-0300"
+  }
  }
 ]
