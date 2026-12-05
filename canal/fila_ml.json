@@ -165,32 +165,32 @@
   }
  },
  {
-  "id": "3297399",
-  "quando": "2026-12-05T19:36:21.850787",
-  "titulo": "Perfume Armaf Club de Nuit Milestone Eau de Parfum 105ml",
-  "texto": "*Perfume Armaf Club de Nuit Milestone Eau de Parfum 105ml*\n\nDe ~R$239~\nPor *R$190* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2u6ANxc",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_783017-MLA93122261909_092025-P.webp",
-  "link": "https://meli.la/2u6ANxc",
-  "produto": "MLB57392078",
+  "id": "3297416",
+  "quando": "2026-12-05T20:11:06.290644",
+  "titulo": "Kit 5 Panos De Prato Luxo Atoalhados Alta Absorção Premium",
+  "texto": "*Kit 5 Panos De Prato Luxo Atoalhados Alta Absorção Premium Bege*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$27*\n\n👉 *Pegar promoção:* https://meli.la/2JL2rTA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603329-MLB111718886580_062026-P.webp",
+  "link": "https://meli.la/2JL2rTA",
+  "produto": "MLB4741351719",
   "publico": null,
-  "preco": 189.59,
-  "cupom": null
+  "preco": 38.9,
+  "cupom": {
+   "codigo": "MAISOFERTAS30",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  },
  {
-  "id": "3297376",
-  "quando": "2026-12-05T19:36:27.437634",
-  "titulo": "Tênis Flyer Runner Mesh Feminino Puma",
-  "texto": "*Tênis Flyer Runner Mesh Feminino Puma*\n\nDe ~R$249~\nPor *R$200* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1p3QMzX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745008-MLA107265285199_022026-P.webp",
-  "link": "https://meli.la/1p3QMzX",
-  "produto": "MLB65637634",
-  "publico": "feminino",
-  "preco": 199.99,
-  "cupom": {
-   "codigo": "CORREAQUIML25",
-   "id": "73228",
-   "publicado": "2026-12-04T12:56:11-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
+  "id": "3297330",
+  "quando": "2026-12-05T20:11:36.304311",
+  "titulo": "Ventilador Turbo Mallory 6 Pás 30cm Mesa Compact Silencioso Preto 3 Velocidades",
+  "texto": "*Ventilador Turbo Mallory 6 Pás 30cm Mesa Compact Silencioso Preto 3 Velocidades*\n\nDe ~R$145~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1dGK6J6\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644518-MLA106668641167_022026-P.webp",
+  "link": "https://meli.la/1dGK6J6",
+  "produto": "MLB65323737",
+  "publico": null,
+  "preco": 99.9,
+  "cupom": null
  }
 ]
