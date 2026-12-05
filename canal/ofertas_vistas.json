@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T16:30:26.320292",
+  "quando": "2026-12-05T17:00:29.581718",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24532,14 +24532,7 @@
    436104412,
    18296981146
   ],
-  "cupom": null,
-  "msg": "PsrGxSqy43ytFDU-whoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrGxSqy43ytFDU-whoBq53jF1LjNQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Desodorante Twist Antitranspirante Herbíssimo Clinical Rosa 45G (3 unidades)*\n\nDe ~R$33~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMvZyUl05",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz6lnaw6k75t83",
-  "conferido": "2026-12-04T15:34:00.402877"
+  "cupom": null
  },
  "3287089": {
   "quando": "2026-12-02T16:33:46.923362",
@@ -24553,14 +24546,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PspM7KCq.7yz7nI-wvIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspM7KCq.7yz7nI-wvIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq.lYd8TlBvtTE-188Bq53iqHP95g-BZw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Básica Masculina Slim Koenig 100% Algodão Atacado*\n\nDe ~R$49~\nPor *R$35* 🔥\n\n🎟️ Cupom: *GARIMPEI*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/25zAsg8\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_797538-MLB98163310072_112025-P.webp"
+  }
  },
  "3288764": {
   "quando": "2026-12-02T17:00:36.792117",
@@ -24574,15 +24560,7 @@
    1557380446,
    21698273657
   ],
-  "cupom": null,
-  "msg": "PsqHDp6W756YnK4-wukBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqHDp6W756YnK4-wukBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsprKgfP2L2ShYw-12wBq53iqHP95g-BZ0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*111/120/125 Pcs Kit de Balões Dinossauro Arco Desconstruído Festa Bexiga Menino Completo M1203*\n\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qlX5jAEst",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw1-mdcoiay2ta2od1",
-  "conferido": "2026-12-04T15:34:02.110424"
+  "cupom": null
  },
  "3288185": {
   "quando": "2026-12-02T17:01:45.917139",
@@ -27117,7 +27095,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop Spray Com Reservatório Esfregão Vassoura Mágica*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LDzNIfdz2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvez7i0di6te6d",
-  "conferido": "2026-12-05T13:30:31.955528"
+  "conferido": "2026-12-05T17:01:37.855923"
  },
  "3294353": {
   "quando": "2026-12-04T13:30:35.759890",
@@ -28073,7 +28051,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Biquíni Fio Cortininha Com Bojo Removível Estampado*\n\nDe ~R$74~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnsyJE6C4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff",
-  "conferido": "2026-12-05T13:30:32.207470"
+  "conferido": "2026-12-05T17:01:38.320022"
  },
  "cupom:VALEAPENANOMELI25": {
   "quando": "2026-12-05T11:00:30.885647",
@@ -28428,5 +28406,19 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Necessaire de Viagem Grande com Separação entre Seco e Molhado, 2 Compartimentos e Visor Translúcido - T12*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qe8yD8pdf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvfrzjjsbmrn2c"
+ },
+ "cupom:CHEGUEIML25": {
+  "quando": "2026-12-05T17:00:31.036634",
+  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73227",
+  "publicado": "2026-12-04T12:56:11-03:00",
+  "ate": "2026-12-20T23:59:59-0300",
+  "msg": "Psoaib2bbMGtiJQ-wqEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoaib2bbMGtiJQ-wqEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq3srb2qOG7pro-1ygBq53iqHP95g-BjQ"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *CHEGUEIML25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
  }
 }
