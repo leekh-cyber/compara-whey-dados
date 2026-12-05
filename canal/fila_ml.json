@@ -17,23 +17,6 @@
   }
  },
  {
-  "id": "3297154",
-  "quando": "2026-12-05T17:16:34.143198",
-  "titulo": "Essencial Exclusivo Deo Parfum Natura Perfume Masculino Original 100ml",
-  "texto": "*Essencial Exclusivo Deo Parfum Natura Perfume Masculino Original 100ml*\n\nDe ~R$259~\nPor *R$153* 🔥 no pix\n\n🎟️ Cupom: *GMMELI*\n💸 Com o cupom: *R$130*\n\n👉 *Pegar promoção:* https://meli.la/2kKX1mF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_718083-MLB91018075623_082025-P.webp",
-  "link": "https://meli.la/2kKX1mF",
-  "produto": "MLB4918177590",
-  "publico": "masculino",
-  "preco": 152.9,
-  "cupom": {
-   "codigo": "GMMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3297226",
   "quando": "2026-12-05T17:16:41.526725",
   "titulo": "Carrinho Elétrico Jipe Maxi Toys 12V Bluetooth Controle Remoto",
@@ -61,5 +44,73 @@
   "publico": null,
   "preco": 59.9,
   "cupom": null
+ },
+ {
+  "id": "3297292",
+  "quando": "2026-12-05T17:51:05.950633",
+  "titulo": "Kit 3 Sutiã Premium Tomara Que Caia Sem Costura Top Faixa",
+  "texto": "*Kit 3 Sutiã Premium Tomara Que Caia Sem Costura Top Faixa Sortidas G-44*\n\nDe ~R$59~\nPor *R$42* 🔥\n\n🎟️ Cupom: *SONOMELI*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/2rH5dQx",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901820-MLB112012072085_052026-P.webp",
+  "link": "https://meli.la/2rH5dQx",
+  "produto": "MLB4699512163",
+  "publico": "feminino",
+  "preco": 41.99,
+  "cupom": {
+   "codigo": "SONOMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3297289",
+  "quando": "2026-12-05T17:51:19.402366",
+  "titulo": "Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia",
+  "texto": "*Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia*\n\nDe ~R$99~\nPor *R$72* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/16UEK6u",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949957-MLB115601154336_092026-P.webp",
+  "link": "https://meli.la/16UEK6u",
+  "produto": "MLB5877188254",
+  "publico": "masculino",
+  "preco": 71.9,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3297285",
+  "quando": "2026-12-05T17:51:28.383364",
+  "titulo": "Caixa De Som Bluetooth Potente 50w Rgb Tws Usb Fm Portátil",
+  "texto": "*Caixa De Som Bluetooth Potente 50w Rgb Tws Usb Fm Portátil Preto 127/220v*\n\nDe ~R$204~\nPor *R$109* 🔥 no pix\n\n🎟️ Cupom: *LARCONECTADO* (8% OFF, até R$100)\n\n👉 *Pegar promoção:* https://meli.la/2GoXtzC\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756332-MLB119172473980_112026-P.webp",
+  "link": "https://meli.la/2GoXtzC",
+  "produto": "MLB3980178293",
+  "publico": null,
+  "preco": 108.8,
+  "cupom": {
+   "codigo": "LARCONECTADO",
+   "id": "73272",
+   "publicado": "2026-12-05T09:06:03-03:00",
+   "ate": "2026-12-05T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297271",
+  "quando": "2026-12-05T17:51:39.919188",
+  "titulo": "Moto Elétrica Scooter Mila Bateria 6v Verde - Bang Toys",
+  "texto": "*Moto Elétrica Scooter Mila Bateria 6v Verde - Bang Toys*\n\nDe ~R$433~\nPor *R$283* 🔥\n\n🎟️ Cupom: *MELIZA*\n💸 Com o cupom: *R$241*\n\n👉 *Pegar promoção:* https://meli.la/18itD1Q\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_697704-MLA116380825076_092026-P.webp",
+  "link": "https://meli.la/18itD1Q",
+  "produto": "MLB79562897",
+  "publico": null,
+  "preco": 282.99,
+  "cupom": {
+   "codigo": "MELIZA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
