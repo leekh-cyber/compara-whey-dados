@@ -1,47 +1,5 @@
 [
  {
-  "id": "3282770",
-  "quando": "2026-12-01T08:00:06.051616",
-  "motivo": "R$146.90 -> R$159.90",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612294-MLB110503494039_042026-P.webp"
- },
- {
-  "id": "3282880",
-  "quando": "2026-12-01T08:00:07.494107",
-  "motivo": "R$72.86 -> R$119.51",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_909631-MLA104279306615_012026-P.webp"
- },
- {
-  "id": "3282958",
-  "quando": "2026-12-01T08:00:08.988270",
-  "motivo": "R$39.58 -> R$78.95",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900639-MLB118561920109_102026-P.webp"
- },
- {
-  "id": "3282974",
-  "quando": "2026-12-01T08:00:09.831418",
-  "motivo": "R$33.15 -> R$34.90",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689670-MLB114724646843_072026-P.webp"
- },
- {
-  "id": "3282988",
-  "quando": "2026-12-01T08:35:06.034429",
-  "motivo": "R$64.60 -> R$79.85",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_688635-MLB117056683854_102026-P.webp"
- },
- {
-  "id": "3285127",
-  "quando": "2026-12-02T08:00:06.554553",
-  "motivo": "R$101.75 -> R$144.90",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_754106-MLA121226667587_112026-P.webp"
- },
- {
-  "id": "3285019",
-  "quando": "2026-12-02T08:35:06.538928",
-  "motivo": "R$239.99 -> R$259.99",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744015-MLB116813944771_082026-P.webp"
- },
- {
   "id": "3286920",
   "quando": "2026-12-03T20:53:53.187602",
   "motivo": "R$199.99 -> R$237.49",
@@ -70,5 +28,11 @@
   "quando": "2026-12-03T21:14:33.805625",
   "motivo": "R$36.90 -> R$38.90",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_907811-MLA112159861189_052026-P.webp"
+ },
+ {
+  "id": "3292705",
+  "quando": "2026-12-05T17:16:16.166215",
+  "motivo": "R$98.00 -> R$118.00",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_758062-MLA118667279815_102026-P.webp"
  }
 ]
