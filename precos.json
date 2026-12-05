@@ -1885,7 +1885,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
           "valor": 299.9,
-          "data": "2026-12-04",
+          "data": "2026-12-05",
           "embalagem": 1000,
           "historico": [
             {
@@ -2006,6 +2006,10 @@
             },
             {
               "data": "2026-12-04",
+              "valor": 299.9
+            },
+            {
+              "data": "2026-12-05",
               "valor": 299.9
             }
           ]
@@ -18092,7 +18096,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/3-whey-protein-1kg-growth-supplements-p985944",
           "valor": 239.9,
-          "data": "2026-12-04",
+          "data": "2026-12-05",
           "embalagem": 1000,
           "historico": [
             {
@@ -18214,6 +18218,10 @@
             {
               "data": "2026-12-04",
               "valor": 239.9
+            },
+            {
+              "data": "2026-12-05",
+              "valor": 239.9
             }
           ]
         }
@@ -18254,7 +18262,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/whey-protein-hidrolisado-1kg-sabor-natural-growth-supplements-p985872",
           "valor": 399.9,
-          "data": "2026-12-04",
+          "data": "2026-12-05",
           "embalagem": 1000,
           "historico": [
             {
@@ -18376,6 +18384,10 @@
             {
               "data": "2026-12-04",
               "valor": 399.9
+            },
+            {
+              "data": "2026-12-05",
+              "valor": 399.9
             }
           ]
         }
@@ -18401,7 +18413,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/whey-protein-zero-lactose",
           "valor": 259.9,
-          "data": "2026-12-04",
+          "data": "2026-12-05",
           "embalagem": 1000,
           "historico": [
             {
@@ -18522,6 +18534,10 @@
             },
             {
               "data": "2026-12-04",
+              "valor": 259.9
+            },
+            {
+              "data": "2026-12-05",
               "valor": 259.9
             }
           ]
@@ -18794,7 +18810,7 @@
           "loja": "Growth (oficial)",
           "url": "https://www.gsuplementos.com.br/medium-whey-protein-1kg-growth-supplements-p986001",
           "valor": 129.9,
-          "data": "2026-12-04",
+          "data": "2026-12-05",
           "embalagem": 1000,
           "historico": [
             {
@@ -18915,6 +18931,10 @@
             },
             {
               "data": "2026-12-04",
+              "valor": 129.9
+            },
+            {
+              "data": "2026-12-05",
               "valor": 129.9
             }
           ]
