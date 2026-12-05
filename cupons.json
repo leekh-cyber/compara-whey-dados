@@ -1,19 +1,7 @@
 {
-  "atualizado": "2026-12-04T15:00-03:00",
+  "atualizado": "2026-12-05T15:01-03:00",
   "fonte": "Promobit",
   "cupons": [
-    {
-      "codigo": "OFERTAJA35",
-      "pct": 35,
-      "fixo": null,
-      "minimo": 1.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": "2026-12-23T23:59:59-03:00",
-      "publicado": "2026-12-03T13:06-03:00"
-    },
     {
       "codigo": "CHEGUEIML30",
       "pct": 30,
@@ -73,6 +61,18 @@
       "automatico": false,
       "ate": "2026-12-31T23:59:59-03:00",
       "publicado": "2026-12-04T12:56-03:00"
+    },
+    {
+      "codigo": "MAISPORMENOS25",
+      "pct": 25,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-26T23:59:59-03:00",
+      "publicado": "2026-12-04T13:06-03:00"
     }
   ]
 }
