@@ -46,40 +46,6 @@
   "cupom": null
  },
  {
-  "id": "3297292",
-  "quando": "2026-12-05T17:51:05.950633",
-  "titulo": "Kit 3 Sutiã Premium Tomara Que Caia Sem Costura Top Faixa",
-  "texto": "*Kit 3 Sutiã Premium Tomara Que Caia Sem Costura Top Faixa Sortidas G-44*\n\nDe ~R$59~\nPor *R$42* 🔥\n\n🎟️ Cupom: *SONOMELI*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/2rH5dQx",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901820-MLB112012072085_052026-P.webp",
-  "link": "https://meli.la/2rH5dQx",
-  "produto": "MLB4699512163",
-  "publico": "feminino",
-  "preco": 41.99,
-  "cupom": {
-   "codigo": "SONOMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3297289",
-  "quando": "2026-12-05T17:51:19.402366",
-  "titulo": "Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia",
-  "texto": "*Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia*\n\nDe ~R$99~\nPor *R$72* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/16UEK6u",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949957-MLB115601154336_092026-P.webp",
-  "link": "https://meli.la/16UEK6u",
-  "produto": "MLB5877188254",
-  "publico": "masculino",
-  "preco": 71.9,
-  "cupom": {
-   "codigo": "MELISUPERCLUB",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3297285",
   "quando": "2026-12-05T17:51:28.383364",
   "titulo": "Caixa De Som Bluetooth Potente 50w Rgb Tws Usb Fm Portátil",
@@ -112,5 +78,63 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3297151",
+  "quando": "2026-12-05T18:27:00.700182",
+  "titulo": "Perfume Ralph Lauren Polo Blue 125ml",
+  "texto": "*Perfume Masculino Eau de Toilette Ralph Lauren Polo Blue 125 ml*\n\nDe ~R$829~\nPor *R$483* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zjnGuL\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_722811-MLA118846579875_102026-P.webp",
+  "link": "https://meli.la/2zjnGuL",
+  "produto": "MLB6093095",
+  "publico": null,
+  "preco": 482.59,
+  "cupom": null
+ },
+ {
+  "id": "3297328",
+  "quando": "2026-12-05T18:27:12.245921",
+  "titulo": "Camisa Masculina Slim Fit Polo Wear",
+  "texto": "*Camisa Masculina Slim Fit Polo Wear Branco M*\n\nPor *R$64* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1qoUFB7\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600125-MLB105300022756_012026-P.webp",
+  "link": "https://meli.la/1qoUFB7",
+  "produto": "MLB6200411058",
+  "publico": "masculino",
+  "preco": 64.29,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297345",
+  "quando": "2026-12-05T18:27:19.988508",
+  "titulo": "Tênis Aramis Masculino Leve Urbano Resistente Antiderrapante",
+  "texto": "*Tênis Aramis Masculino Leve Urbano Resistente Antiderrapante*\n\nDe ~R$299~\nPor *R$176* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1tzS7FR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756297-MLB114600397082_082026-P.webp",
+  "link": "https://meli.la/1tzS7FR",
+  "produto": "MLB5356574800",
+  "publico": "masculino",
+  "preco": 175.74,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297301",
+  "quando": "2026-12-05T18:27:32.385018",
+  "titulo": "Cafeteira Filtro Arno Preferita Cfpf Inox 750ml",
+  "texto": "*Cafeteira Filtro Arno Preferita Cfpf Inox 750ml*\n\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/161qmnK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768991-MLA99989609387_112025-P.webp",
+  "link": "https://meli.la/161qmnK",
+  "produto": "MLB15295245",
+  "publico": null,
+  "preco": 119.99,
+  "cupom": null
  }
 ]
