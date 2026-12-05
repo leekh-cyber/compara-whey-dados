@@ -165,23 +165,6 @@
   }
  },
  {
-  "id": "3297416",
-  "quando": "2026-12-05T20:11:06.290644",
-  "titulo": "Kit 5 Panos De Prato Luxo Atoalhados Alta Absorção Premium",
-  "texto": "*Kit 5 Panos De Prato Luxo Atoalhados Alta Absorção Premium Bege*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$27*\n\n👉 *Pegar promoção:* https://meli.la/2JL2rTA",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603329-MLB111718886580_062026-P.webp",
-  "link": "https://meli.la/2JL2rTA",
-  "produto": "MLB4741351719",
-  "publico": null,
-  "preco": 38.9,
-  "cupom": {
-   "codigo": "MAISOFERTAS30",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3297330",
   "quando": "2026-12-05T20:11:36.304311",
   "titulo": "Ventilador Turbo Mallory 6 Pás 30cm Mesa Compact Silencioso Preto 3 Velocidades",
@@ -191,6 +174,18 @@
   "produto": "MLB65323737",
   "publico": null,
   "preco": 99.9,
+  "cupom": null
+ },
+ {
+  "id": "3297468",
+  "quando": "2026-12-05T20:46:08.477761",
+  "titulo": "Relógio Dumont Berlim Analógico Masculino De Aço Prata E Preto",
+  "texto": "*Relógio Dumont Berlim Analógico Masculino de Aço Prata e Preto*\n\nDe ~R$279~\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KHUneP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_671915-MLA99935642639_112025-P.webp",
+  "link": "https://meli.la/2KHUneP",
+  "produto": "MLB19976235",
+  "publico": "masculino",
+  "preco": 129.99,
   "cupom": null
  }
 ]
