@@ -128,23 +128,6 @@
   "cupom": null
  },
  {
-  "id": "3298084",
-  "quando": "2026-12-06T12:05:04.300181",
-  "titulo": "Kit 3 Shorts Alfaiataria Com Cinto",
-  "texto": "*Kit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde*\n\nDe ~R$102~\nPor *R$80* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1shNzfD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_753025-MLB108657959810_032026-P.webp",
-  "link": "https://meli.la/1shNzfD",
-  "produto": "MLB6512920592",
-  "publico": "feminino",
-  "preco": 79.9,
-  "cupom": {
-   "codigo": "CORREAQUIML25",
-   "id": "73228",
-   "publicado": "2026-12-04T12:56:11-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3298109",
   "quando": "2026-12-06T12:05:13.298307",
   "titulo": "Kit Com 5 Cuecas Boxer Microfibra",
@@ -177,5 +160,17 @@
    "publicado": "2026-12-06T09:06:02-03:00",
    "ate": "2026-12-06T23:59:59-0300"
   }
+ },
+ {
+  "id": "3298182",
+  "quando": "2026-12-06T12:40:05.289372",
+  "titulo": "Corporal Natura Essencial Elixir Masculino 100ml",
+  "texto": "*Corporal Natura Essencial Elixir Masculino 100ml*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HvDCj5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_906020-MLU75482323946_042024-P.webp",
+  "link": "https://meli.la/2HvDCj5",
+  "produto": "MLB35430809",
+  "publico": "masculino",
+  "preco": 29.16,
+  "cupom": null
  }
 ]
