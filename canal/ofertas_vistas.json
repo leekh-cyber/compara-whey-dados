@@ -598,7 +598,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-05T20:30:25.156546",
+  "quando": "2026-12-05T21:00:31.719733",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24796,14 +24796,7 @@
   "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73083",
   "publicado": "2026-12-02T13:06:36-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "PsrG_.lztRYNLug-wjoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrG_.lztRYNLug-wjoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrM0iF.7XPbyow-15ABq53iqHP95g-Ba0"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *MELIACHA30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "cupom:AQUITEMCUPOM30": {
   "quando": "2026-12-02T22:30:40.547758",
@@ -27063,7 +27056,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Puff Dobrável  3 em 1 Que Vira Cama Colchão Solteiro Com Bau -Banqueta Estofado Cinza- Resistente*\n\nDe ~R$631~\nPor *R$360* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30q4fCgMa2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mv7iftcbp2iq65",
-  "conferido": "2026-12-05T18:02:47.049317"
+  "conferido": "2026-12-05T21:02:50.264889"
  },
  "3294474": {
   "quando": "2026-12-04T14:30:48.105577",
@@ -28214,7 +28207,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inova Fone de ouvido Headphone Bluetooth 6.0 alto-falantes de 40 mm HiFi Conecte 2 dispositivos*\n\nDe ~R$149~\nA partir de *R$85* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VtpjEQ5q8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mlr4ru8fruvbf3",
-  "conferido": "2026-12-05T18:02:47.388014"
+  "conferido": "2026-12-05T21:02:50.542351",
+  "encerrada": "2026-12-05T21:03:00.385662"
  },
  "3297059": {
   "quando": "2026-12-05T15:01:57.617094",
@@ -28236,7 +28230,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Puxa Saco Parede Casinha Mdf Organizador de Sacolas Casa Madeira*\n\nDe ~R$24~\nPor *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30q6KEVRyy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mchzf5wo3bwh68",
-  "conferido": "2026-12-05T18:02:47.565283"
+  "conferido": "2026-12-05T21:03:00.385694"
  },
  "cupom:CORREPROAPP25": {
   "quando": "2026-12-05T15:30:27.752779",
@@ -28642,5 +28636,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Panos De Prato Luxo Atoalhados Alta Absorção Premium Bege*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$27*\n\n👉 *Pegar promoção:* https://meli.la/2JL2rTA",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_603329-MLB111718886580_062026-P.webp"
+ },
+ "3297468": {
+  "quando": "2026-12-05T21:00:36.698545",
+  "titulo": "Relógio Dumont Berlim Analógico Masculino De Aço Prata E Preto",
+  "link": "https://meli.la/2KHUneP",
+  "publico": "masculino",
+  "produto": "MLB19976235",
+  "preco": 129.99,
+  "cupom": null,
+  "msg": "PspuH1nSgvXKS84-wu0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspuH1nSgvXKS84-wu0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsodPFQcm6oz7r8-1yABq53iqHP95g-BkU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Dumont Berlim Analógico Masculino de Aço Prata e Preto*\n\nDe ~R$279~\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KHUneP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_671915-MLA99935642639_112025-P.webp"
+ },
+ "3297352": {
+  "quando": "2026-12-05T21:01:43.780271",
+  "titulo": "Bota Adventure Masculina Coturno Botina Oferta Limitada",
+  "link": "https://meli.la/2HSDgPi",
+  "publico": "masculino",
+  "produto": "MLB2777210484",
+  "preco": 64.51,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PspPpRuY2DwRLxw-wl8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspPpRuY2DwRLxw-wl8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspAlTIHHxyD4vQ-138Bq53iqHP95g-BkY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bota Adventure Masculina Coturno Botina Oferta Limitada*\n\nDe ~R$119~\nPor *R$65* 🔥 no pix\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2HSDgPi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.webp"
  }
 }
