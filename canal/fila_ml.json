@@ -128,23 +128,6 @@
   "cupom": null
  },
  {
-  "id": "3298109",
-  "quando": "2026-12-06T12:05:13.298307",
-  "titulo": "Kit Com 5 Cuecas Boxer Microfibra",
-  "texto": "*Kit Com 5 Cuecas Boxer Masculina Microfibra Original*\n\nDe ~R$69~\nPor *R$50* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$39*\n\n👉 *Pegar promoção:* https://meli.la/2Pv8qny\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724220-MLB105700958883_012026-P.webp",
-  "link": "https://meli.la/2Pv8qny",
-  "produto": "MLB2758900183",
-  "publico": "masculino",
-  "preco": 49.9,
-  "cupom": {
-   "codigo": "MELISUPERCLUB",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3298100",
   "quando": "2026-12-06T12:05:24.648863",
   "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
@@ -171,6 +154,18 @@
   "produto": "MLB35430809",
   "publico": "masculino",
   "preco": 29.16,
+  "cupom": null
+ },
+ {
+  "id": "3298258",
+  "quando": "2026-12-06T13:15:13.975977",
+  "titulo": "Perfume Banderas The Secret Eau de Toilette 200ml",
+  "texto": "*Perfume Masculino Banderas The Secret EDT 200 ml*\n\nDe ~R$329~\nPor *R$189* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2gfQmdd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662524-MLA80089375935_102024-P.webp",
+  "link": "https://meli.la/2gfQmdd",
+  "produto": "MLB1019175924",
+  "publico": null,
+  "preco": 188.6,
   "cupom": null
  }
 ]
