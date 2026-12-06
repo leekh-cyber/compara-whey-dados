@@ -1,17 +1,5 @@
 [
  {
-  "id": "3297575",
-  "quando": "2026-12-05T21:56:20.843107",
-  "titulo": "O Boticário Quasar Blue Desodorante Colônia 100ml",
-  "texto": "*O Boticário Quasar Blue Desodorante Colônia 100ml*\n\nDe ~R$189~\nPor *R$85* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21b5RWZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645686-MLA82876911341_032025-P.webp",
-  "link": "https://meli.la/21b5RWZ",
-  "produto": "MLB39016247",
-  "publico": null,
-  "preco": 84.9,
-  "cupom": null
- },
- {
   "id": "3297622",
   "quando": "2026-12-05T22:31:07.257122",
   "titulo": "Fone TWS Esportivo JSKJ A520 - Bluetooth 5.3",
@@ -26,23 +14,6 @@
    "id": "73272",
    "publicado": "2026-12-05T09:06:03-03:00",
    "ate": "2026-12-05T23:59:59-0300"
-  }
- },
- {
-  "id": "3297685",
-  "quando": "2026-12-06T08:00:18.757329",
-  "titulo": "Kit 3 Shorts 2 Em 1 Duplo Bolso",
-  "texto": "*Kit 3 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida*\n\nDe ~R$102~\nPor *R$69* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2GLnyR5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.webp",
-  "link": "https://meli.la/2GLnyR5",
-  "produto": "MLB6216002052",
-  "publico": "masculino",
-  "preco": 68.99,
-  "cupom": {
-   "codigo": "PAGUEMENOS",
-   "id": null,
-   "publicado": null,
-   "ate": null
   }
  },
  {
@@ -166,6 +137,35 @@
   "produto": "MLB37640138",
   "publico": "feminino",
   "preco": 349.0,
+  "cupom": {
+   "codigo": "9LMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3297933",
+  "quando": "2026-12-06T10:20:08.054168",
+  "titulo": "Calvin Klein Ck Be Unissex - Edt 100ml Beleza Na Web",
+  "texto": "*Calvin Klein Ck Be Unissex - Edt 100ml Beleza Na Web Única*\n\nPor *R$199* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zFR9qJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_752503-MLB121465569133_112026-P.webp",
+  "link": "https://meli.la/1zFR9qJ",
+  "produto": "MLB1321638947",
+  "publico": null,
+  "preco": 199.0,
+  "cupom": null
+ },
+ {
+  "id": "3297911",
+  "quando": "2026-12-06T10:20:22.024061",
+  "titulo": "Perfume Arabe Sabah al Ward Garden Of Eden 100ML",
+  "texto": "*Perfume Arabe Feminino Sabah al Ward Garden Of Eden EDP 100ML*\n\nDe ~R$358~\nPor *R$186* 🔥 no pix\n\n🎟️ Cupom: *9LMELI*\n💸 Com o cupom: *R$157*\n\n👉 *Pegar promoção:* https://meli.la/2BxttGX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_943633-MLA122800418213_112026-P.webp",
+  "link": "https://meli.la/2BxttGX",
+  "produto": "MLB84916717",
+  "publico": null,
+  "preco": 185.67,
   "cupom": {
    "codigo": "9LMELI",
    "id": null,
