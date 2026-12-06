@@ -51,23 +51,6 @@
   }
  },
  {
-  "id": "3297345",
-  "quando": "2026-12-05T18:27:19.988508",
-  "titulo": "Tênis Aramis Masculino Leve Urbano Resistente Antiderrapante",
-  "texto": "*Tênis Aramis Masculino Leve Urbano Resistente Antiderrapante*\n\nDe ~R$299~\nPor *R$176* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1tzS7FR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756297-MLB114600397082_082026-P.webp",
-  "link": "https://meli.la/1tzS7FR",
-  "produto": "MLB5356574800",
-  "publico": "masculino",
-  "preco": 175.74,
-  "cupom": {
-   "codigo": "CORREAQUIML25",
-   "id": "73228",
-   "publicado": "2026-12-04T12:56:11-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3297301",
   "quando": "2026-12-05T18:27:32.385018",
   "titulo": "Cafeteira Filtro Arno Preferita Cfpf Inox 750ml",
@@ -187,5 +170,17 @@
    "publicado": "2026-12-05T09:06:03-03:00",
    "ate": "2026-12-05T23:59:59-0300"
   }
+ },
+ {
+  "id": "3297601",
+  "quando": "2026-12-05T23:06:06.919868",
+  "titulo": "Kit Braé Stages Blonding Shampoo 250ml + Condicionador 250ml",
+  "texto": "*Kit Braé Stages Blonding Shampoo 250ml + Condicionador 250ml*\n\nDe ~R$127~\nPor *R$75* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33CwFPQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_706719-MLA119925929090_112026-P.webp",
+  "link": "https://meli.la/33CwFPQ",
+  "produto": "MLB38455712",
+  "publico": null,
+  "preco": 74.9,
+  "cupom": null
  }
 ]
