@@ -1,57 +1,4 @@
 {
- "cupom:ECONOMIZEI": {
-  "quando": "2026-11-06T15:00:01.871660",
-  "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 30% OFF"
- },
- "3180561": {
-  "quando": "2026-11-06T15:01:08.482844",
-  "titulo": "Lavadora Lava Jato Portátil De Alta Pressão Com 2 Baterias"
- },
- "3180506": {
-  "quando": "2026-11-06T15:01:09.551541",
-  "titulo": "Perfume Árabe Lattafa Fakhar Black EDP 100ml"
- },
- "3180566": {
-  "quando": "2026-11-06T15:01:10.654707",
-  "titulo": "Jogo de Panelas Brinox Ceramic Life Smart Plus 8 Peças"
- },
- "3180511": {
-  "quando": "2026-11-06T15:01:11.672957",
-  "titulo": "Máscara Wella Fusion Reconstrutora 500ml Cabelo Forte e Revitalizado"
- },
- "3180556": {
-  "quando": "2026-11-06T15:01:12.673068",
-  "titulo": "Calça Com Regulagem Esporte Fino Alfaiataria Masculina!"
- },
- "3180538": {
-  "quando": "2026-11-06T15:01:13.637833",
-  "titulo": "Fresh Whey Dux Nutrition Pistache E Chocolate Branco X 450g"
- },
- "3180554": {
-  "quando": "2026-11-06T15:01:14.650217",
-  "titulo": "Perfume Attar Árabe Al Wesal Wataniah EDP 100ml"
- },
- "3180552": {
-  "quando": "2026-11-06T15:01:15.749226",
-  "titulo": "Perfume Árabe Fakhar Rose Lattafa Feminino 100ml"
- },
- "3180564": {
-  "quando": "2026-11-06T15:01:16.944481",
-  "titulo": "Egeo Choc High Desodorante Colônia 90ml"
- },
- "3180558": {
-  "quando": "2026-11-06T15:01:18.059976",
-  "titulo": "Smartphone Samsung Galaxy A36 5G 128GB, 6GB RAM, Câmera 50MP, Selfie 12MP, IP67, Super AMOLED 6,7\" Branco"
- },
- "3180568": {
-  "quando": "2026-11-06T15:01:19.043248",
-  "titulo": "Aspirador de Pó e Água WAP GTW 10 1400W"
- },
- "3180557": {
-  "quando": "2026-11-06T15:01:20.206761",
-  "titulo": "Tênis Sapatênis Masculino Sandrini Evoke Lite Couro",
-  "link": "https://meli.la/1uycwnF"
- },
  "3181543": {
   "quando": "2026-11-06T18:52:40.069267",
   "titulo": "Pulverizador Elétrico Snow Foam Para Carro, Moto E Jardim – 2 L"
@@ -458,7 +405,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T14:30:25.167911",
+  "quando": "2026-12-06T15:00:28.958760",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25275,15 +25222,7 @@
    386693545,
    19907992820
   ],
-  "cupom": null,
-  "msg": "PspoK71ttUe.hy0-wnsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspoK71ttUe.hy0-wnsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqYgdGlXfoZcro-188Bq53iqHP95g-Bcs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mesinha Didática Infantil Educativa Sensorial Bebê Mesa Divertida Atividades*\n\nDe ~R$80~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B20WVsTIL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mpcjwqe3u8zlbb",
-  "conferido": "2026-12-05T13:01:47.389817"
+  "cupom": null
  },
  "3291317": {
   "quando": "2026-12-03T15:01:58.104979",
@@ -25297,15 +25236,7 @@
    314461634,
    18073561727
   ],
-  "cupom": null,
-  "msg": "Pspfj2bh1uIxzKM-wrYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspfj2bh1uIxzKM-wrYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqtxJ_0hHfpRnk-16kBq53iqHP95g-Bcw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Infantil Escola Macio Confortável Sola Antiderrapante Blogueira*\n\nDe ~R$109~\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MBtnoSuA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvp03bpx6r5u35",
-  "conferido": "2026-12-05T13:01:48.182384"
+  "cupom": null
  },
  "cupom:OFERTAS35": {
   "quando": "2026-12-03T15:30:29.122227",
@@ -27570,7 +27501,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Biquíni Fio Cortininha Com Bojo Removível Estampado*\n\nDe ~R$74~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnsyJE6C4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff",
-  "conferido": "2026-12-06T11:32:47.113356"
+  "conferido": "2026-12-06T15:02:55.902309",
+  "encerrada": "2026-12-06T15:03:05.752413"
  },
  "cupom:VALEAPENANOMELI25": {
   "quando": "2026-12-05T11:00:30.885647",
@@ -27629,7 +27561,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 02 unidades Panettone Frutas Cristalizadas 400g Bauducco*\n\nDe ~R$70~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BGz4HJ4JU",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-msee2azdzj0n55",
-  "conferido": "2026-12-06T11:32:48.290865"
+  "conferido": "2026-12-06T15:03:06.828313"
  },
  "3296724": {
   "quando": "2026-12-05T11:30:27.632581",
@@ -27797,7 +27729,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente Automática 16L Recarregável USB com Sensor, Abertura Automática para Cozinha, Banheiro e Escritório*\n\nDe ~R$166~\nA partir de *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUT0VpcDB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mv9zjydp9yip21",
-  "conferido": "2026-12-06T11:32:48.095698"
+  "conferido": "2026-12-06T15:03:06.486498"
  },
  "3296982": {
   "quando": "2026-12-05T14:01:45.682077",
@@ -27824,7 +27756,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo + Condicionador SOS Bomba Original Salon Line 200ml*\n\nDe ~R$28~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qe8tvSHuY",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-msbwy1o9n30qbe",
-  "conferido": "2026-12-06T11:32:48.524738"
+  "conferido": "2026-12-06T15:03:07.073987"
  },
  "3292914": {
   "quando": "2026-12-05T15:00:44.282049",
@@ -27968,7 +27900,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*cortina 300 Leds 3x3 Metros Festa Casamento Eventos Natal Luz Amarelo*\n\nDe ~R$49~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60Ti3wbNbl",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22110-8ujg3jx0fpjv55",
-  "conferido": "2026-12-06T11:32:47.793045"
+  "conferido": "2026-12-06T15:03:06.009631"
  },
  "3297154": {
   "quando": "2026-12-05T17:31:37.698722",
@@ -28257,7 +28189,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Geladeira Electrolux Frost Free 380L AutoSense Inverter Black Inox Look (IF41B)*\n\nDe ~R$3102~\nPor *R$2699* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LE1T5c8fr",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82634-mlqtugu9kkxx37",
-  "conferido": "2026-12-06T11:32:47.364896"
+  "conferido": "2026-12-06T15:03:05.752444"
  },
  "3297416": {
   "quando": "2026-12-05T20:31:43.870083",
@@ -28535,7 +28467,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Braço Suporte Pedestal De Mesa Articulado Para Microfones*\n\nDe ~R$49~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqsf8v9xz",
   "imagem": "https://cf.shopee.com.br/file/61a1f88255796162e765d825c5ac18c0",
-  "conferido": "2026-12-06T11:32:48.971329"
+  "conferido": "2026-12-06T15:03:07.485221"
  },
  "3297769": {
   "quando": "2026-12-06T08:31:40.797141",
@@ -28906,7 +28838,8 @@
    "120363413729895221@g.us": "PsrDrY353.XsIH4-wooBq53jF1LjNQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mesa de Jantar com 4 Cadeiras Tampo MDF Espanha Yescasa Chocolate/Off White/Animale Marrom*\n\nDe ~R$1047~\nPor *R$775* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmOJal3M4",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b9-mv6bpsgu43cxaf"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b9-mv6bpsgu43cxaf",
+  "conferido": "2026-12-06T15:03:07.746068"
  },
  "3297812": {
   "quando": "2026-12-06T12:02:47.599138",
@@ -29147,5 +29080,62 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Portátil Basike Bluetooth 200W Com Graves Reforçados e À Prova D'Água*\n\nDe ~R$1128~\nPor *R$624* 🔥 no pix\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n💸 Com o cupom: *R$574*\n\n👉 *Pegar promoção:* https://meli.la/23FFdZx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988733-MLA113024360659_062026-P.webp"
+ },
+ "3298131": {
+  "quando": "2026-12-06T15:00:40.666047",
+  "titulo": "Monitor Gamer LG UltraGear 27 FHD 144Hz IPS 27G411B-B",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fjQHm6Gqc",
+  "publico": null,
+  "produto": "shopee:40084160591",
+  "preco": 745.9,
+  "shopee": [
+   1343318906,
+   40084160591
+  ],
+  "cupom": null,
+  "msg": "PspVcoJ5LayTCHI-wiABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspVcoJ5LayTCHI-wiABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqT7ZC.eyu270A-18cBq53iqHP95g-Bm4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor Gamer LG UltraGear 27\" FHD 144Hz IPS - 27G411B-B*\n\nDe ~R$1183~\nPor *R$746* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjQHm6Gqc",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msmwwza1qebpc7"
+ },
+ "3298148": {
+  "quando": "2026-12-06T15:00:35.979510",
+  "titulo": "Placa de Video XFX Radeon RX 9060 XT Swift Triple Fan OC, 16GB, GDDR6, 128-bit",
+  "loja": "shopee"
+ },
+ "3298078": {
+  "quando": "2026-12-06T15:00:37.648377",
+  "titulo": "Fonte Gigabyte P650G PG5 650W Gold PCIe5.0",
+  "loja": "shopee"
+ },
+ "3298150": {
+  "quando": "2026-12-06T15:00:39.020256",
+  "titulo": "Notebook ASUS Vivobook Go 15 Ryzen 5-7520U, 8GB RAM, SSD 256GB, Tela 15,6\" Full HD, Linux",
+  "loja": "shopee"
+ },
+ "3298100": {
+  "quando": "2026-12-06T15:01:49.706109",
+  "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
+  "link": "https://meli.la/1nGw6TB",
+  "publico": null,
+  "produto": "MLB38650498",
+  "preco": 1224.0,
+  "cupom": {
+   "codigo": "PROMOTECH",
+   "id": "73274",
+   "publicado": "2026-12-06T09:06:02-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  },
+  "msg": "PspiPyzqDEs5Sy0-wssBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspiPyzqDEs5Sy0-wssBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspQRwkbvG_KUgw-1xgBq53iqHP95g-Bm8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza*\n\nDe ~R$2999~\nPor *R$1224* 🔥\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n💸 Com o cupom: *R$1126*\n\n👉 *Pegar promoção:* https://meli.la/1nGw6TB",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.webp"
  }
 }
