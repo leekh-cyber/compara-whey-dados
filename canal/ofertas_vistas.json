@@ -376,7 +376,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T20:00:32.432230",
+  "quando": "2026-12-06T20:30:39.256535",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25582,15 +25582,7 @@
    1628808691,
    58207818265
   ],
-  "cupom": null,
-  "msg": "PsqXRsBWCr6cTaM-wvABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqXRsBWCr6cTaM-wvABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqMFvERsTRs5E4-13gBq53iqHP95g-BeI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Roma 70x50 Orgânico com Moldura em Couro Luxo*\n\nDe ~R$139~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AY9eWDCsS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mpmah2cvg3cw63",
-  "conferido": "2026-12-05T19:02:53.360357"
+  "cupom": null
  },
  "3292542": {
   "quando": "2026-12-03T20:31:50.966941",
@@ -29122,7 +29114,8 @@
    "120363411869793766@newsletter": "PsqaYgmIHfu8Yhk-174Bq53iqHP95g-Bng"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Colônia Kaiak Miniatura Masculino 25ml*\n\nDe ~R$66~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeAhBIDWY",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17",
+  "conferido": "2026-12-06T20:30:40.444011"
  },
  "3298632": {
   "quando": "2026-12-06T17:31:38.433739",
