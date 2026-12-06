@@ -479,7 +479,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T10:00:37.944220",
+  "quando": "2026-12-06T10:30:27.140560",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25001,15 +25001,7 @@
    1571321922,
    23799196672
   ],
-  "cupom": null,
-  "msg": "Psq7uGrQaVj06HU-wuQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq7uGrQaVj06HU-wuQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq13jaZhk5CVME-15EBq53iqHP95g-Bbo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Fusca 53 Herbie Vintage Unissex | Camisa Carro Clássico Volkswagen Estampa Exclusiva, Fusca*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LaM2aKMsf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi1mzru0k64ib9",
-  "conferido": "2026-12-05T08:30:37.502390"
+  "cupom": null
  },
  "3289985": {
   "quando": "2026-12-03T10:31:48.385950",
@@ -25024,14 +25016,6 @@
    28945469566
   ],
   "cupom": null,
-  "msg": "Psrr6kg6DGJo7cU-wqoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrr6kg6DGJo7cU-wqoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrhMQ0MxMu.CLo-18UBq53iqHP95g-Bbs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smart TV 50\" 4K TCL P7L QLED Google TV 120Hz Dolby Vision*\n\nDe ~R$3196~\nPor *R$2110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8hrIyf5D",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mrg4mk560emcbe",
-  "conferido": "2026-12-03T17:32:53.258172",
   "encerrada": "2026-12-03T17:33:00.875327"
  },
  "3286999": {
@@ -28868,5 +28852,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida*\n\nDe ~R$102~\nPor *R$69* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2GLnyR5",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.webp"
+ },
+ "3297876": {
+  "quando": "2026-12-06T10:30:31.642876",
+  "titulo": "Manicrem Pasta De Amendoim Integral 100% Amendoim - 1kg",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1LhtdQ7YbW",
+  "publico": null,
+  "produto": "shopee:5083234596",
+  "preco": 19.26,
+  "shopee": [
+   409969707,
+   5083234596
+  ],
+  "cupom": null,
+  "msg": "Psq0CQf6Q1H20kk-wmABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq0CQf6Q1H20kk-wmABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspvxi3xl9ciWzU-11gBq53iqHP95g-Blo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Manicrem Pasta De Amendoim Integral 100% Amendoim - 1kg*\n\nDe ~R$35~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LhtdQ7YbW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsmu3092h72l8b"
+ },
+ "3297911": {
+  "quando": "2026-12-06T10:31:40.997570",
+  "titulo": "Perfume Arabe Sabah al Ward Garden Of Eden 100ML",
+  "link": "https://meli.la/2BxttGX",
+  "publico": null,
+  "produto": "MLB84916717",
+  "preco": 185.67,
+  "cupom": {
+   "codigo": "9LMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psrv99dj7w9Tgvs-wvcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrv99dj7w9Tgvs-wvcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoxjkpXK244Bi4-1_MBq53iqHP95g-Bls"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Arabe Feminino Sabah al Ward Garden Of Eden EDP 100ML*\n\nDe ~R$358~\nPor *R$186* 🔥 no pix\n\n🎟️ Cupom: *9LMELI*\n💸 Com o cupom: *R$157*\n\n👉 *Pegar promoção:* https://meli.la/2BxttGX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_943633-MLA122800418213_112026-P.webp"
  }
 }
