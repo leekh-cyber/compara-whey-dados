@@ -479,7 +479,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T09:30:35.779225",
+  "quando": "2026-12-06T10:00:37.944220",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -24952,15 +24952,7 @@
    811034337,
    58261060170
   ],
-  "cupom": null,
-  "msg": "Psos6jtdlqDz9Jo-wtABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psos6jtdlqDz9Jo-wtABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqvvOxZHhbN.6A-1z0Bq53iqHP95g-Bbk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A*\n\nDe ~R$808~\nPor *R$380* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAEAzQnZW",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-muxvxel1qfwicd",
-  "conferido": "2026-12-05T08:30:37.102300"
+  "cupom": null
  },
  "3290293": {
   "quando": "2026-12-03T10:00:46.407910",
@@ -28834,5 +28826,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Blusa Nula Manga Feminina Elegante Franzido Assimétric Preto Branco Marrom Nude G*\n\nDe ~R$99~\nPor *R$62* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2SuAtGq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_887354-MLB120429305277_102026-P.webp"
+ },
+ "3297871": {
+  "quando": "2026-12-06T10:00:40.117510",
+  "titulo": "Semente de Girassol Sem Casca Pepita 1kg 500g 250g Natunutri",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/gSCo8zjRy",
+  "publico": null,
+  "produto": "shopee:23494994859",
+  "preco": 15.9,
+  "shopee": [
+   1517600636,
+   23494994859
+  ],
+  "cupom": null,
+  "msg": "Psqzkd7mgH60kFw-wm8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqzkd7mgH60kFw-wm8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp.f.CG2gw9UoM-13EBq53iqHP95g-Blg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Semente de Girassol Sem Casca Pepita 1kg 500g 250g Natunutri*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSCo8zjRy",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mpa7yvkh9xq881"
+ },
+ "3297685": {
+  "quando": "2026-12-06T10:01:51.984570",
+  "titulo": "Kit 3 Shorts 2 Em 1 Duplo Bolso",
+  "link": "https://meli.la/2GLnyR5",
+  "publico": "masculino",
+  "produto": "MLB6216002052",
+  "preco": 68.99,
+  "cupom": {
+   "codigo": "PAGUEMENOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqR2fNR7l1jq0w-whABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqR2fNR7l1jq0w-whABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr1qGyqWeJfNJ8-1wgBq53iqHP95g-Blk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts 2 Em 1 Duplo Bolso Para Academia Treino Corrida*\n\nDe ~R$102~\nPor *R$69* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2GLnyR5",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.webp"
  }
 }
