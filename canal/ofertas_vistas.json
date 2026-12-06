@@ -405,7 +405,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T16:30:30.235572",
+  "quando": "2026-12-06T17:00:30.762985",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25322,14 +25322,7 @@
   "titulo": "Cupom Mercado Livre: 35% OFF em produtos selecionados",
   "id": "73148",
   "publicado": "2026-12-03T12:56:33-03:00",
-  "ate": "2026-12-23T23:59:59-0300",
-  "msg": "Psq0xlNcHlLlD9Q-wmMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq0xlNcHlLlD9Q-wmMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsojLoL7Flf2FYk-14UBq53iqHP95g-BdE"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*35% OFF, até R$500*\n\nCódigo: *SUPERPROMO35*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-23T23:59:59-0300"
  },
  "3291885": {
   "quando": "2026-12-03T17:01:39.561499",
@@ -25348,15 +25341,7 @@
    1668947430,
    58200991581
   ],
-  "cupom": null,
-  "msg": "PsrI9auYLXS525A-wl4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrI9auYLXS525A-wl4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq_PJyf8Yn1EWo-1yIBq53iqHP95g-BdI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Nichos Prateleira Borboleta Para Bebê Infantil Quarto e Sala*\n\nDe ~R$70~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5k3tkKUY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhh06l68d3pefb",
-  "conferido": "2026-12-05T15:03:11.438653"
+  "cupom": null
  },
  "3291929": {
   "quando": "2026-12-03T17:02:50.748845",
@@ -28993,7 +28978,8 @@
    "120363411869793766@newsletter": "PsqVaSm_q63fznU-15kBq53iqHP95g-Bmo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Refil Desodorante Corporal Natura Essencial Atrai Masculino*\n\nDe ~R$56~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkBOXykQd",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lr-mnk67stocg0843"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lr-mnk67stocg0843",
+  "conferido": "2026-12-06T17:02:49.982243"
  },
  "3298266": {
   "quando": "2026-12-06T14:01:43.940362",
@@ -29220,5 +29206,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Algodão Dia Dia Sandrini Básica Conforto Preto/branco/mescla Sortido G Liso*\n\nDe ~R$95~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2udhvEY\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_683225-MLB100382923917_122025-P.webp"
+ },
+ "3298519": {
+  "quando": "2026-12-06T17:00:35.805197",
+  "titulo": "Camiseta Light T-shirt Insider",
+  "loja": "shopee"
+ },
+ "3298591": {
+  "quando": "2026-12-06T17:00:37.478818",
+  "titulo": "Fone Bluetooth Para Capacete De Moto V10 A Prova D'água",
+  "link": "https://meli.la/2CtDw4q",
+  "publico": null,
+  "produto": "MLB54242764",
+  "preco": 34.2,
+  "cupom": null,
+  "msg": "PsppvdcG0uzfcpI-whQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsppvdcG0uzfcpI-whQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsokF3c.asHJr14-1xkBq53iqHP95g-BnY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone Bluetooth Para Capacete de Moto V10 a Prova d'água*\n\nDe ~R$75~\nPor *R$34* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2CtDw4q\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845297-MLA115002507734_082026-P.webp"
+ },
+ "3298434": {
+  "quando": "2026-12-06T17:01:44.494638",
+  "titulo": "Perfume Banderas Her Secret Pink Absolu Eau De Parfum 80 Ml",
+  "link": "https://meli.la/2vWZm5M",
+  "publico": null,
+  "produto": "MLB5967003458",
+  "preco": 153.9,
+  "cupom": null,
+  "msg": "Psokw_mo.k7qEbE-wmcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psokw_mo.k7qEbE-wmcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrel_0iiDnv7CU-1zABq53iqHP95g-Bnc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Banderas Her Secret Pink Absolu Eau De Parfum 80 Ml*\n\nDe ~R$259~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2vWZm5M\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_936657-MLA97640094124_112025-P.webp"
  }
 }
