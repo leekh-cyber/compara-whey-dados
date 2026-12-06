@@ -34,5 +34,17 @@
   "quando": "2026-12-05T17:16:16.166215",
   "motivo": "R$98.00 -> R$118.00",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_758062-MLA118667279815_102026-P.webp"
+ },
+ {
+  "id": "3297468",
+  "quando": "2026-12-06T03:11:06.598090",
+  "motivo": "R$129.99 -> R$159.99",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_671915-MLA99935642639_112025-P.webp"
+ },
+ {
+  "id": "3297352",
+  "quando": "2026-12-06T03:11:07.399197",
+  "motivo": "R$64.51 -> R$75.90",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.webp"
  }
 ]
