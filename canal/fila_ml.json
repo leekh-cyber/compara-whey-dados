@@ -46,23 +46,6 @@
   }
  },
  {
-  "id": "3297704",
-  "quando": "2026-12-06T08:00:25.183066",
-  "titulo": "Kit 2 Calças Jogger Sarja Punho Elástico",
-  "texto": "*Kit 2 Calças Jeans Camuflada Masculina Jogger C/ Punho Lycra*\n\nDe ~R$145~\nPor *R$100* 🔥 no pix\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$82*\n\n👉 *Pegar promoção:* https://meli.la/1nKjU8S\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_793494-MLB54101287323_032023-P.webp",
-  "link": "https://meli.la/1nKjU8S",
-  "produto": "MLB1631473722",
-  "publico": "masculino",
-  "preco": 99.96,
-  "cupom": {
-   "codigo": "PAGUEMENOS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3297783",
   "quando": "2026-12-06T08:00:32.950951",
   "titulo": "Braé Essential Oil Blend Reparação E Proteção Térmica 60ml",
@@ -131,5 +114,63 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3297814",
+  "quando": "2026-12-06T09:10:08.021508",
+  "titulo": "Kit 4 Blusa Nula Manga Feminina Elegante Franzido Assimétrico",
+  "texto": "*Kit 4 Blusa Nula Manga Feminina Elegante Franzido Assimétric Preto Branco Marrom Nude G*\n\nDe ~R$99~\nPor *R$62* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2SuAtGq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_887354-MLB120429305277_102026-P.webp",
+  "link": "https://meli.la/2SuAtGq",
+  "produto": "MLB5127159545",
+  "publico": "feminino",
+  "preco": 61.9,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297812",
+  "quando": "2026-12-06T09:10:14.602866",
+  "titulo": "Wella Invigo Nutri Enrich Kit Shampoo e Condicionador 1L + Mascara 150ml",
+  "texto": "*Wella Invigo Nutri Enrich Kit Shampoo/Condicionador 1l, Máscara 150ml*\n\nDe ~R$629~\nPor *R$348* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tstxVf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_849507-MLA99338394226_112025-P.webp",
+  "link": "https://meli.la/1tstxVf",
+  "produto": "MLB48187462",
+  "publico": null,
+  "preco": 347.71,
+  "cupom": null
+ },
+ {
+  "id": "3297529",
+  "quando": "2026-12-06T09:10:21.131162",
+  "titulo": "Boné Tommy Hilfiger Masculino Classic Cap Flag Tape Vermelho Vermelho",
+  "texto": "*Boné Tommy Hilfiger Masculino Classic Cap Flag Tape Vermelho Vermelho Un*\n\nDe ~R$281~\nPor *R$133* 🔥 no pix\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2neZ6Nv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_813115-MLB90929800475_082025-P.webp",
+  "link": "https://meli.la/2neZ6Nv",
+  "produto": "MLB4176338095",
+  "publico": "masculino",
+  "preco": 132.99,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3297810",
+  "quando": "2026-12-06T09:10:28.439302",
+  "titulo": "Balança Bioimpedância Digital Preta Bluetooth App Gratuito P Android E Ios Cor Preto Antiderrapante",
+  "texto": "*Balança Bioimpedância Digital Preta Bluetooth App Gratuito P/ Android E Ios Cor Preto Antiderrapante Inbody Pediatrica Profissional Academia Nutricionista*\n\nDe ~R$67~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1agA6rR",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826038-MLA101185730539_122025-P.webp",
+  "link": "https://meli.la/1agA6rR",
+  "produto": "MLB63113031",
+  "publico": null,
+  "preco": 28.5,
+  "cupom": null
  }
 ]
