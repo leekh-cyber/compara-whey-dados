@@ -145,27 +145,32 @@
   }
  },
  {
-  "id": "3298434",
-  "quando": "2026-12-06T15:35:54.398655",
-  "titulo": "Perfume Banderas Her Secret Pink Absolu Eau De Parfum 80 Ml",
-  "texto": "*Perfume Banderas Her Secret Pink Absolu Eau De Parfum 80 Ml*\n\nDe ~R$259~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2vWZm5M\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_936657-MLA97640094124_112025-P.webp",
-  "link": "https://meli.la/2vWZm5M",
-  "produto": "MLB5967003458",
+  "id": "3298653",
+  "quando": "2026-12-06T17:20:07.790580",
+  "titulo": "Caixa de Som Bluetooth Monster 30W Subwoofer Portátil",
+  "texto": "*Caixa De Som Bluetooth Portátil Monster 30W Som Subwoofer 15H TWS/TF/USB/Aux Para Festa Exteriore Preto*\n\nPor *R$179* 🔥\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n\n👉 *Pegar promoção:* https://meli.la/2WtwfCC",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830243-MLA83172166245_032025-P.webp",
+  "link": "https://meli.la/2WtwfCC",
+  "produto": "MLB47262907",
   "publico": null,
-  "preco": 153.9,
-  "cupom": null
+  "preco": 178.99,
+  "cupom": {
+   "codigo": "PROMOTECH",
+   "id": "73274",
+   "publicado": "2026-12-06T09:06:02-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  },
  {
-  "id": "3298591",
-  "quando": "2026-12-06T16:45:11.847014",
-  "titulo": "Fone Bluetooth Para Capacete De Moto V10 A Prova D'água",
-  "texto": "*Fone Bluetooth Para Capacete de Moto V10 a Prova d'água*\n\nDe ~R$75~\nPor *R$34* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2CtDw4q\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845297-MLA115002507734_082026-P.webp",
-  "link": "https://meli.la/2CtDw4q",
-  "produto": "MLB54242764",
+  "id": "3298632",
+  "quando": "2026-12-06T17:20:17.201063",
+  "titulo": "Kit Jogo De Soquete Catraca 14 Com 46 Peças Aço Maleta Novo",
+  "texto": "*Kit Jogo De Soquete Catraca 1/4 Com 46 Peças Aço Maleta Novo Prateado*\n\nDe ~R$48~\nPor *R$25* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/156i7KA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_718294-MLB109235935132_042026-P.webp",
+  "link": "https://meli.la/156i7KA",
+  "produto": "MLB4168469409",
   "publico": null,
-  "preco": 34.2,
+  "preco": 24.64,
   "cupom": null
  }
 ]
