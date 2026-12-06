@@ -157,15 +157,20 @@
   "cupom": null
  },
  {
-  "id": "3298266",
-  "quando": "2026-12-06T13:50:04.674666",
-  "titulo": "Kit 5 Camisetas Dry All Alpha",
-  "texto": "*Kit 5 Camisetas Dry All Black Alpha*\n\nDe ~R$249~\nPor *R$122* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/13kaxVf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.webp",
-  "link": "https://meli.la/13kaxVf",
-  "produto": "MLB3981079177",
-  "publico": "masculino",
-  "preco": 121.5,
-  "cupom": null
+  "id": "3298317",
+  "quando": "2026-12-06T14:25:12.345026",
+  "titulo": "Caixa de Som Basike 200W Bluetooth",
+  "texto": "*Caixa de Som Portátil Basike Bluetooth 200W Com Graves Reforçados e À Prova D'Água*\n\nDe ~R$1128~\nPor *R$624* 🔥 no pix\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n💸 Com o cupom: *R$574*\n\n👉 *Pegar promoção:* https://meli.la/23FFdZx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988733-MLA113024360659_062026-P.webp",
+  "link": "https://meli.la/23FFdZx",
+  "produto": "MLB73076146",
+  "publico": null,
+  "preco": 624.11,
+  "cupom": {
+   "codigo": "PROMOTECH",
+   "id": "73274",
+   "publicado": "2026-12-06T09:06:02-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
