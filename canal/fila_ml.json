@@ -157,15 +157,20 @@
   "cupom": null
  },
  {
-  "id": "3298836",
-  "quando": "2026-12-06T19:05:14.907301",
-  "titulo": "Kit 3 Shorts Masculino 2 Em 1 Dry Fit",
-  "texto": "*Kit 3 Shorts Masculino 2 Em 1 Dry Fit Academia Anti Odor*\n\nDe ~R$99~\nPor *R$63* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33Lus13",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_933093-MLB109366735682_042026-P.webp",
-  "link": "https://meli.la/33Lus13",
-  "produto": "MLB4595183595",
-  "publico": "masculino",
-  "preco": 63.48,
-  "cupom": null
+  "id": "3298892",
+  "quando": "2026-12-06T19:40:22.556441",
+  "titulo": "Kit Com 4 Toalha De Banho Gigante 80x1.50",
+  "texto": "*Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm Atacado + Softmax*\n\nDe ~R$154~\nPor *R$75* 🔥\n\n🎟️ Cupom: *PECHINCHA*\n💸 Com o cupom: *R$51*\n\n👉 *Pegar promoção:* https://meli.la/1eeH6gZ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_918725-MLA121779457091_112026-P.webp",
+  "link": "https://meli.la/1eeH6gZ",
+  "produto": "MLB29561684",
+  "publico": null,
+  "preco": 74.99,
+  "cupom": {
+   "codigo": "PECHINCHA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
