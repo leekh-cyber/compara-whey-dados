@@ -160,23 +160,6 @@
   "cupom": null
  },
  {
-  "id": "3297554",
-  "quando": "2026-12-05T21:56:06.214062",
-  "titulo": "Kit 10 Calcinha Fio Dental De Algodão Kyron Tanga Conforto",
-  "texto": "*Kit 10 Calcinha Fio Dental De Algodão Kyron Tanga Conforto*\n\nDe ~R$69~\nPor *R$45* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2FuEpg3",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_663933-MLB98353834959_112025-P.webp",
-  "link": "https://meli.la/2FuEpg3",
-  "produto": "MLB2931942388",
-  "publico": "feminino",
-  "preco": 44.99,
-  "cupom": {
-   "codigo": "CORREAQUIML25",
-   "id": "73228",
-   "publicado": "2026-12-04T12:56:11-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3297575",
   "quando": "2026-12-05T21:56:20.843107",
   "titulo": "O Boticário Quasar Blue Desodorante Colônia 100ml",
@@ -187,5 +170,22 @@
   "publico": null,
   "preco": 84.9,
   "cupom": null
+ },
+ {
+  "id": "3297622",
+  "quando": "2026-12-05T22:31:07.257122",
+  "titulo": "Fone TWS Esportivo JSKJ A520 - Bluetooth 5.3",
+  "texto": "*Fone de Ouvido JSKJ A520 TWS Esportivo Com Bluetooth e Microfone IPX5 Para Corrida*\n\nPor *R$65* 🔥\n\n🎟️ Cupom: *LARCONECTADO* (8% OFF, até R$100)\n\n👉 *Pegar promoção:* https://meli.la/1FnDdBp",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_855957-MLA110530079073_042026-P.webp",
+  "link": "https://meli.la/1FnDdBp",
+  "produto": "MLB68186839",
+  "publico": null,
+  "preco": 64.99,
+  "cupom": {
+   "codigo": "LARCONECTADO",
+   "id": "73272",
+   "publicado": "2026-12-05T09:06:03-03:00",
+   "ate": "2026-12-05T23:59:59-0300"
+  }
  }
 ]
