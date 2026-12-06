@@ -70,18 +70,6 @@
   }
  },
  {
-  "id": "3297812",
-  "quando": "2026-12-06T09:10:14.602866",
-  "titulo": "Wella Invigo Nutri Enrich Kit Shampoo e Condicionador 1L + Mascara 150ml",
-  "texto": "*Wella Invigo Nutri Enrich Kit Shampoo/Condicionador 1l, Máscara 150ml*\n\nDe ~R$629~\nPor *R$348* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tstxVf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_849507-MLA99338394226_112025-P.webp",
-  "link": "https://meli.la/1tstxVf",
-  "produto": "MLB48187462",
-  "publico": null,
-  "preco": 347.71,
-  "cupom": null
- },
- {
   "id": "3297529",
   "quando": "2026-12-06T09:10:21.131162",
   "titulo": "Boné Tommy Hilfiger Masculino Classic Cap Flag Tape Vermelho Vermelho",
@@ -140,32 +128,54 @@
   "cupom": null
  },
  {
-  "id": "3297988",
-  "quando": "2026-12-06T10:55:05.126485",
-  "titulo": "Kit 10 Cuecas Boxer Lupo Algodão",
-  "texto": "*Kit 10 Cuecas Boxer Lupo Algodão Confortável Box Original*\n\nPor *R$180* 🔥\n\n🎟️ Cupom: *9LMELI*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/19jSkDS\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_825030-MLB112935647657_062026-P.webp",
-  "link": "https://meli.la/19jSkDS",
-  "produto": "MLB1473758753",
-  "publico": "masculino",
-  "preco": 179.99,
+  "id": "3298084",
+  "quando": "2026-12-06T12:05:04.300181",
+  "titulo": "Kit 3 Shorts Alfaiataria Com Cinto",
+  "texto": "*Kit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde*\n\nDe ~R$102~\nPor *R$80* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1shNzfD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_753025-MLB108657959810_032026-P.webp",
+  "link": "https://meli.la/1shNzfD",
+  "produto": "MLB6512920592",
+  "publico": "feminino",
+  "preco": 79.9,
   "cupom": {
-   "codigo": "9LMELI",
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3298109",
+  "quando": "2026-12-06T12:05:13.298307",
+  "titulo": "Kit Com 5 Cuecas Boxer Microfibra",
+  "texto": "*Kit Com 5 Cuecas Boxer Masculina Microfibra Original*\n\nDe ~R$69~\nPor *R$50* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$39*\n\n👉 *Pegar promoção:* https://meli.la/2Pv8qny\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724220-MLB105700958883_012026-P.webp",
+  "link": "https://meli.la/2Pv8qny",
+  "produto": "MLB2758900183",
+  "publico": "masculino",
+  "preco": 49.9,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
    "id": null,
    "publicado": null,
    "ate": null
   }
  },
  {
-  "id": "3298018",
-  "quando": "2026-12-06T11:30:04.853138",
-  "titulo": "Perfume Black Caviar Woman Paris Elysees Feminino Intense 100ml",
-  "texto": "*Perfume Black Caviar Woman Paris Elysees Feminino Intense 100ml*\n\nDe ~R$149~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://meli.la/311eegA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935647-MLA108642049563_032026-P.webp",
-  "link": "https://meli.la/311eegA",
-  "produto": "MLB36980175",
-  "publico": "feminino",
-  "preco": 69.04,
-  "cupom": null
+  "id": "3298100",
+  "quando": "2026-12-06T12:05:24.648863",
+  "titulo": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W",
+  "texto": "*Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza*\n\nDe ~R$2999~\nPor *R$1224* 🔥\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n💸 Com o cupom: *R$1126*\n\n👉 *Pegar promoção:* https://meli.la/1nGw6TB",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.webp",
+  "link": "https://meli.la/1nGw6TB",
+  "produto": "MLB38650498",
+  "publico": null,
+  "preco": 1224.0,
+  "cupom": {
+   "codigo": "PROMOTECH",
+   "id": "73274",
+   "publicado": "2026-12-06T09:06:02-03:00",
+   "ate": "2026-12-06T23:59:59-0300"
+  }
  }
 ]
