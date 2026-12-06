@@ -376,7 +376,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T19:30:24.310456",
+  "quando": "2026-12-06T20:00:32.432230",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25520,14 +25520,7 @@
   "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73159",
   "publicado": "2026-12-03T13:06:21-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsohfpeorHKZTH8-wisBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsohfpeorHKZTH8-wisBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psoz0hbwpRyRUBs-1yMBq53iqHP95g-Bd8"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *CORREPROAPP30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "3292196": {
   "quando": "2026-12-03T20:01:39.868950",
@@ -25541,15 +25534,7 @@
    1409759902,
    58266531196
   ],
-  "cupom": null,
-  "msg": "PsrXLC9ysDOGHVU-wkABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrXLC9ysDOGHVU-wkABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqh67oErf_Xev0-16oBq53iqHP95g-BeA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Feminino Kolosh Slip On Sem Cadarço Elástico Calce Fácil Conforto Esportivo Casual*\n\nDe ~R$239~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50b7qhzoBe",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-ms34w2y8nyticd",
-  "conferido": "2026-12-05T18:33:47.220398"
+  "cupom": null
  },
  "3292314": {
   "quando": "2026-12-03T20:02:49.542090",
@@ -25563,15 +25548,7 @@
    618690087,
    22698694363
   ],
-  "cupom": null,
-  "msg": "PspGWF3.VygivaQ-wvEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspGWF3.VygivaQ-wvEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqiBi0xOmIF4uA-1_YBq53iqHP95g-BeE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa de viagem de praia, natação, fitness, multifuncional, Grande capacidade*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AY9cbm96P",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbngjxseydfc8b",
-  "conferido": "2026-12-05T18:33:47.454788"
+  "cupom": null
  },
  "3292546": {
   "quando": "2026-12-03T20:30:32.154563",
@@ -27088,7 +27065,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bluetooth Philips Tax4000 1500W*\n\nDe ~R$939~\nPor *R$789* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LE00RK3fv",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvz-mmrh2rrcw9hcbe",
-  "conferido": "2026-12-06T16:32:53.346686"
+  "conferido": "2026-12-06T20:02:54.973737"
  },
  "3296027": {
   "quando": "2026-12-04T22:30:31.332948",
@@ -27519,7 +27496,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cama Box Baú Solteiro Colchão Espuma D33 Fort 88x188x62cm Cinza / Branco Gazin  - Suporta até 150kg por Pessoa*\n\nDe ~R$1104~\nA partir de *R$917* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MExFMfzv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msegsfbvompz70",
-  "conferido": "2026-12-06T16:32:53.054410"
+  "conferido": "2026-12-06T20:02:54.745926"
  },
  "cupom:BOMDEMAIS25": {
   "quando": "2026-12-05T14:00:38.334359",
@@ -27911,7 +27888,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mouse Gamer Mancer Swaper, RGB, 7200DPI, 5 Botoes, Preto, MCR-SWPR-BL01*\n\nDe ~R$88~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKchM9CWQW",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu9-milqxnh5fu9w6e",
-  "conferido": "2026-12-06T16:32:52.623891"
+  "conferido": "2026-12-06T20:02:54.381049"
  },
  "3297280": {
   "quando": "2026-12-05T19:31:33.982681",
@@ -28461,7 +28438,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Semente de Girassol Sem Casca Pepita 1kg 500g 250g Natunutri*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSCo8zjRy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mpa7yvkh9xq881",
-  "conferido": "2026-12-06T16:32:53.895629"
+  "conferido": "2026-12-06T20:02:55.199578"
  },
  "3297685": {
   "quando": "2026-12-06T10:01:51.984570",
@@ -28504,7 +28481,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Manicrem Pasta De Amendoim Integral 100% Amendoim - 1kg*\n\nDe ~R$35~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LhtdQ7YbW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsmu3092h72l8b",
-  "conferido": "2026-12-06T16:32:54.534645"
+  "conferido": "2026-12-06T20:02:55.622537"
  },
  "3297911": {
   "quando": "2026-12-06T10:31:40.997570",
@@ -28819,7 +28796,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cacheador Britânia 25mm Revestimento Cerâmico BECE01*\n\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qldErGoiH",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mw7fwehobfnn03",
-  "conferido": "2026-12-06T16:32:54.155202"
+  "conferido": "2026-12-06T20:02:55.407685"
  },
  "3298258": {
   "quando": "2026-12-06T13:31:36.024390",
@@ -28857,7 +28834,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Refil Desodorante Corporal Natura Essencial Atrai Masculino*\n\nDe ~R$56~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkBOXykQd",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lr-mnk67stocg0843",
-  "conferido": "2026-12-06T17:02:49.982243"
+  "conferido": "2026-12-06T20:02:55.834088"
  },
  "3298266": {
   "quando": "2026-12-06T14:01:43.940362",
@@ -29330,5 +29307,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts Masculino 2 Em 1 Dry Fit Academia Anti Odor*\n\nDe ~R$99~\nPor *R$63* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33Lus13",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_933093-MLB109366735682_042026-P.webp"
+ },
+ "3298944": {
+  "quando": "2026-12-06T20:00:36.706236",
+  "titulo": "Kit Selagem Orgânica + Hidratação + Brilho Máximo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W8nH2Oko9",
+  "publico": null,
+  "produto": "shopee:19608449740",
+  "preco": 69.8,
+  "shopee": [
+   711956222,
+   19608449740
+  ],
+  "cupom": null,
+  "msg": "PsrWjDl_3Kv.BnQ-wscBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrWjDl_3Kv.BnQ-wscBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoS0me6LAJeC0Y-1_4Bq53iqHP95g-BoI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Selagem Orgânica + Hidratação + Brilho Máximo*\n\nDe ~R$158~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8nH2Oko9",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mm7xaox9fr402d"
+ },
+ "3298853": {
+  "quando": "2026-12-06T20:01:47.931083",
+  "titulo": "Deo Parfum Homem Cor.agio Elixir Perfume Masculino - 100ml",
+  "link": "https://meli.la/18tnKhj",
+  "publico": "masculino",
+  "produto": "MLB80572899",
+  "preco": 193.0,
+  "cupom": null,
+  "msg": "PspiXGJW9woXCw8-whoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspiXGJW9woXCw8-whoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp6VJp7yzcyyIc-18oBq53iqHP95g-BoM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Parfum Homem Cor.agio Elixir Masculino - 100ml*\n\nDe ~R$339~\nPor *R$193* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18tnKhj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_604319-MLA119486912125_102026-P.webp"
  }
 }
