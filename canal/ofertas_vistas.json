@@ -405,7 +405,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T17:00:30.762985",
+  "quando": "2026-12-06T17:30:24.759154",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25360,15 +25360,7 @@
    1223513979,
    58222760112
   ],
-  "cupom": null,
-  "msg": "PsqYoK_MSfB2GCk-wjABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqYoK_MSfB2GCk-wjABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsonMFm_04a31xY-19oBq53iqHP95g-BdM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bateria de Lítio 12V LiFePO4 314Ah 4,0kWh RAIVOLT com Bluetooth e BMS 200A para Energia Solar e Backup Residencial*\n\nDe ~R$3998~\nA partir de *R$1999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9TT42Dzi",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mw9lbwhtsb2k08",
-  "conferido": "2026-12-05T15:34:02.885876"
+  "cupom": null
  },
  "3291869": {
   "quando": "2026-12-03T17:02:53.471926",
@@ -25398,14 +25390,6 @@
    8813850491
   ],
   "cupom": null,
-  "msg": "PsqpMMkl_A2Kd0o-wjoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqpMMkl_A2Kd0o-wjoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso6wVmJ6XF6b3M-190Bq53iqHP95g-BdQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 36 Mini Móveis Casinha De Bonecas  Desmontados - MDF Criativa*\n\nDe ~R$36~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMxEuIDC4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mqndti0w7q4j1d",
-  "conferido": "2026-12-03T20:33:04.325708",
   "encerrada": "2026-12-03T20:33:12.317419"
  },
  "3292026": {
@@ -25426,14 +25410,6 @@
    58202110416
   ],
   "cupom": null,
-  "msg": "PsopSNQp2rbxmHM-wnABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsopSNQp2rbxmHM-wnABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrpdWIxD0rws1s-11ABq53iqHP95g-BdU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Via Marte Flatform Casual Lançamento Feminino 225-003 Plataforma Sneaker Original*\n\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1FVypgKh",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823py-mol6tmyd3fuq53",
-  "conferido": "2026-12-04T08:32:54.253009",
   "encerrada": "2026-12-04T08:33:02.559130"
  },
  "3292275": {
@@ -28694,7 +28670,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível*\n\nDe ~R$71~\nPor *R$44* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LE2Quifb8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mo8d3xtxxj44bc",
-  "conferido": "2026-12-06T14:03:34.066045"
+  "conferido": "2026-12-06T17:32:45.868470"
  },
  "3297986": {
   "quando": "2026-12-06T11:02:52.423161",
@@ -29016,7 +28992,8 @@
    "120363411869793766@newsletter": "PsoVwb0jA8zk5e0-1zoBq53iqHP95g-Bmw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Porta Papel Toalha Triplo Suporte Preto Rolos Para Cozinha 3 em 1*\n\nDe ~R$29~\nPor *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQlEIRHE5",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mr7f0z6nrf2c89"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mr7f0z6nrf2c89",
+  "conferido": "2026-12-06T17:32:46.319091"
  },
  "3298317": {
   "quando": "2026-12-06T14:31:40.026826",
@@ -29243,5 +29220,42 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Banderas Her Secret Pink Absolu Eau De Parfum 80 Ml*\n\nDe ~R$259~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2vWZm5M\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_936657-MLA97640094124_112025-P.webp"
+ },
+ "3298673": {
+  "quando": "2026-12-06T17:30:30.336508",
+  "titulo": "Deo Colônia Kaiak Miniatura Masculino 25ml",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1qeAhBIDWY",
+  "publico": "masculino",
+  "produto": "shopee:58211442575",
+  "preco": 33.1,
+  "shopee": [
+   1785523344,
+   58211442575
+  ],
+  "cupom": null,
+  "msg": "Psq.LdmjikvLMGU-wnQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq.LdmjikvLMGU-wnQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqaYgmIHfu8Yhk-174Bq53iqHP95g-Bng"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Colônia Kaiak Miniatura Masculino 25ml*\n\nDe ~R$66~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeAhBIDWY",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pk-mopv3g8qnk7h17"
+ },
+ "3298632": {
+  "quando": "2026-12-06T17:31:38.433739",
+  "titulo": "Kit Jogo De Soquete Catraca 14 Com 46 Peças Aço Maleta Novo",
+  "link": "https://meli.la/156i7KA",
+  "publico": null,
+  "produto": "MLB4168469409",
+  "preco": 24.64,
+  "cupom": null,
+  "msg": "PsqJePICV8tYiSs-wg0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqJePICV8tYiSs-wg0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp7JiQE7XDnNK0-1xIBq53iqHP95g-Bnk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Soquete Catraca 1/4 Com 46 Peças Aço Maleta Novo Prateado*\n\nDe ~R$48~\nPor *R$25* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/156i7KA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_718294-MLB109235935132_042026-P.webp"
  }
 }
