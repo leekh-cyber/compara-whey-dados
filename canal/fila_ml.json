@@ -157,20 +157,20 @@
   "cupom": null
  },
  {
-  "id": "3298317",
-  "quando": "2026-12-06T14:25:12.345026",
-  "titulo": "Caixa de Som Basike 200W Bluetooth",
-  "texto": "*Caixa de Som Portátil Basike Bluetooth 200W Com Graves Reforçados e À Prova D'Água*\n\nDe ~R$1128~\nPor *R$624* 🔥 no pix\n\n🎟️ Cupom: *PROMOTECH* (8% OFF, até R$100)\n💸 Com o cupom: *R$574*\n\n👉 *Pegar promoção:* https://meli.la/23FFdZx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988733-MLA113024360659_062026-P.webp",
-  "link": "https://meli.la/23FFdZx",
-  "produto": "MLB73076146",
+  "id": "3298378",
+  "quando": "2026-12-06T15:00:23.176023",
+  "titulo": "Caixa de Som Aiwa SP-05-LB 30W Bluetooth IPX5",
+  "texto": "*Caixa De Som Speaker Aiwa SP-05-LB 30w Bluetooth Ipx5*\n\nDe ~R$599~\nPor *R$344* 🔥\n\n🎟️ Cupom: *ESPORTES*\n\n👉 *Pegar promoção:* https://meli.la/2N6PY9n\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931282-MLA99529785692_122025-P.webp",
+  "link": "https://meli.la/2N6PY9n",
+  "produto": "MLB53397326",
   "publico": null,
-  "preco": 624.11,
+  "preco": 344.0,
   "cupom": {
-   "codigo": "PROMOTECH",
-   "id": "73274",
-   "publicado": "2026-12-06T09:06:02-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
+   "codigo": "ESPORTES",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
