@@ -1,22 +1,5 @@
 [
  {
-  "id": "3297622",
-  "quando": "2026-12-05T22:31:07.257122",
-  "titulo": "Fone TWS Esportivo JSKJ A520 - Bluetooth 5.3",
-  "texto": "*Fone de Ouvido JSKJ A520 TWS Esportivo Com Bluetooth e Microfone IPX5 Para Corrida*\n\nPor *R$65* 🔥\n\n🎟️ Cupom: *LARCONECTADO* (8% OFF, até R$100)\n\n👉 *Pegar promoção:* https://meli.la/1FnDdBp",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_855957-MLA110530079073_042026-P.webp",
-  "link": "https://meli.la/1FnDdBp",
-  "produto": "MLB68186839",
-  "publico": null,
-  "preco": 64.99,
-  "cupom": {
-   "codigo": "LARCONECTADO",
-   "id": "73272",
-   "publicado": "2026-12-05T09:06:03-03:00",
-   "ate": "2026-12-05T23:59:59-0300"
-  }
- },
- {
   "id": "3297783",
   "quando": "2026-12-06T08:00:32.950951",
   "titulo": "Braé Essential Oil Blend Reparação E Proteção Térmica 60ml",
@@ -157,20 +140,37 @@
   "cupom": null
  },
  {
-  "id": "3297911",
-  "quando": "2026-12-06T10:20:22.024061",
-  "titulo": "Perfume Arabe Sabah al Ward Garden Of Eden 100ML",
-  "texto": "*Perfume Arabe Feminino Sabah al Ward Garden Of Eden EDP 100ML*\n\nDe ~R$358~\nPor *R$186* 🔥 no pix\n\n🎟️ Cupom: *9LMELI*\n💸 Com o cupom: *R$157*\n\n👉 *Pegar promoção:* https://meli.la/2BxttGX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_943633-MLA122800418213_112026-P.webp",
-  "link": "https://meli.la/2BxttGX",
-  "produto": "MLB84916717",
-  "publico": null,
-  "preco": 185.67,
+  "id": "3297988",
+  "quando": "2026-12-06T10:55:05.126485",
+  "titulo": "Kit 10 Cuecas Boxer Lupo Algodão",
+  "texto": "*Kit 10 Cuecas Boxer Lupo Algodão Confortável Box Original*\n\nPor *R$180* 🔥\n\n🎟️ Cupom: *9LMELI*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/19jSkDS\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_825030-MLB112935647657_062026-P.webp",
+  "link": "https://meli.la/19jSkDS",
+  "produto": "MLB1473758753",
+  "publico": "masculino",
+  "preco": 179.99,
   "cupom": {
    "codigo": "9LMELI",
    "id": null,
    "publicado": null,
    "ate": null
+  }
+ },
+ {
+  "id": "3297986",
+  "quando": "2026-12-06T10:55:47.709552",
+  "titulo": "Kit 4 Camisetas Dry-fit Sandrini",
+  "texto": "*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$60* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
+  "link": "https://meli.la/2pae6io",
+  "produto": "MLB4592320910",
+  "publico": "masculino",
+  "preco": 59.99,
+  "cupom": {
+   "codigo": "CORREAQUIML25",
+   "id": "73228",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
   }
  }
 ]
