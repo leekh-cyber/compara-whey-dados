@@ -1,17 +1,5 @@
 [
  {
-  "id": "3297783",
-  "quando": "2026-12-06T08:00:32.950951",
-  "titulo": "Braé Essential Oil Blend Reparação E Proteção Térmica 60ml",
-  "texto": "*Óleo Braé Essential Oil Blend Reparação Térmica 60ml*\n\nDe ~R$69~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2a8ZLKk",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_747071-MLA112400438167_052026-P.webp",
-  "link": "https://meli.la/2a8ZLKk",
-  "produto": "MLB23637314",
-  "publico": null,
-  "preco": 58.01,
-  "cupom": null
- },
- {
   "id": "3297794",
   "quando": "2026-12-06T08:35:10.949869",
   "titulo": "Secador De Cabelo Stylle Profissional 2000w Taiff",
@@ -145,18 +133,6 @@
   }
  },
  {
-  "id": "3298853",
-  "quando": "2026-12-06T19:05:05.945492",
-  "titulo": "Deo Parfum Homem Cor.agio Elixir Perfume Masculino - 100ml",
-  "texto": "*Deo Parfum Homem Cor.agio Elixir Masculino - 100ml*\n\nDe ~R$339~\nPor *R$193* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18tnKhj",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_604319-MLA119486912125_102026-P.webp",
-  "link": "https://meli.la/18tnKhj",
-  "produto": "MLB80572899",
-  "publico": "masculino",
-  "preco": 193.0,
-  "cupom": null
- },
- {
   "id": "3298892",
   "quando": "2026-12-06T19:40:22.556441",
   "titulo": "Kit Com 4 Toalha De Banho Gigante 80x1.50",
@@ -168,6 +144,40 @@
   "preco": 74.99,
   "cupom": {
    "codigo": "PECHINCHA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3298965",
+  "quando": "2026-12-06T20:15:05.587505",
+  "titulo": "Kit 6 Cuecas Boxer Lupo Microfibra",
+  "texto": "*Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra*\n\nDe ~R$299~\nPor *R$123* 🔥 no pix\n\n🎟️ Cupom: *MELIB5*\n💸 Com o cupom: *R$108*\n\n👉 *Pegar promoção:* https://meli.la/1aXDXnV\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.webp",
+  "link": "https://meli.la/1aXDXnV",
+  "produto": "MLB2794030545",
+  "publico": "masculino",
+  "preco": 122.54,
+  "cupom": {
+   "codigo": "MELIB5",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3298967",
+  "quando": "2026-12-06T20:15:29.352741",
+  "titulo": "Desodorante Colônia O Boticário Clash 100ml",
+  "texto": "*O Boticário Clash Desodorante Colônia 100ml*\n\nDe ~R$179~\nPor *R$130* 🔥\n\n🎟️ Cupom: *MELIB5*\n💸 Com o cupom: *R$114*\n\n👉 *Pegar promoção:* https://meli.la/2QVUjb3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_862837-MLA82613313665_022025-P.webp",
+  "link": "https://meli.la/2QVUjb3",
+  "produto": "MLB46220624",
+  "publico": null,
+  "preco": 129.9,
+  "cupom": {
+   "codigo": "MELIB5",
    "id": null,
    "publicado": null,
    "ate": null
