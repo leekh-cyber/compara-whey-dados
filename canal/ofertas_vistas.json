@@ -296,7 +296,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-07T10:00:33.827463",
+  "quando": "2026-12-07T10:30:29.915763",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25827,15 +25827,7 @@
    873865538,
    22794927027
   ],
-  "cupom": null,
-  "msg": "Psqh.EIfnjydQIg-wlMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqh.EIfnjydQIg-wlMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqt2XeNUVFMkaw-19MBq53iqHP95g-BfY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Celular Xiaomi Poco X8 Pro 512GB / 256GB 5G NFC Versão Global Original e Envio Imediato Com NF*\n\nDe ~R$5261~\nA partir de *R$2999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyINo3fmS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-moo1vcisbrib78",
-  "conferido": "2026-12-06T08:32:49.483727"
+  "cupom": null
  },
  "3293013": {
   "quando": "2026-12-04T10:01:58.877416",
@@ -25859,15 +25851,7 @@
    1062557396,
    23296759926
   ],
-  "cupom": null,
-  "msg": "PsrqwCFYUx4vmxI-ws0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrqwCFYUx4vmxI-ws0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrjyKLx0zkGVV4-18wBq53iqHP95g-Bfc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lenços Umedecidos Pampers Carícia de Bebê 576 unidades*\n\nDe ~R$141~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VesDSz1UK",
-  "imagem": "https://cf.shopee.com.br/file/5b4a2c4487753a6da0ae4e835b39afed",
-  "conferido": "2026-12-06T08:32:49.647639"
+  "cupom": null
  },
  "3293666": {
   "quando": "2026-12-04T10:30:34.766459",
@@ -29360,5 +29344,26 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bóia Infantil Colete Salva Vidas Com Alça de Ombro de 1 a 7 anos Não Fura Kids Premium*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnAx95Hro",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mskmer1d47igcb"
+ },
+ "3300100": {
+  "quando": "2026-12-07T10:30:36.013671",
+  "titulo": "Kit Upgrade Gamer AMD Ryzen 5 3400G A520M",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgTLw61Vc",
+  "publico": null,
+  "produto": "shopee:58214717915",
+  "preco": 881.91,
+  "shopee": [
+   627750190,
+   58214717915
+  ],
+  "cupom": null,
+  "msg": "Psrd6Fy6TMh6Kvo-wsQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrd6Fy6TMh6Kvo-wsQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsruMi7igE5HOlg-18wBq53iqHP95g-Bos"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Upgrade Gamer, AMD Ryzen 5 3400G, A520M*\n\nDe ~R$1494~\nPor *R$882* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgTLw61Vc",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mqxr350kofeuc8"
  }
 }
