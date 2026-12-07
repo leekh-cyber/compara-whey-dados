@@ -296,7 +296,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-07T09:00:47.830636",
+  "quando": "2026-12-07T09:30:25.654393",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25741,14 +25741,7 @@
   "titulo": "Mercado Livre: cupom de 30% OFF em Moda, Esportes e mais",
   "id": "73152",
   "publicado": "2026-12-03T13:06:18-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "Psosk.bgTiELdXA-wgQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psosk.bgTiELdXA-wgQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrjsgdt_Z7383U-1x4Bq53iqHP95g-BfI"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\nem Moda, Esportes e mais\n\nCódigo: *CUPOMDEHOJE30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "3293386": {
   "quando": "2026-12-04T09:31:36.215898",
@@ -25777,15 +25770,7 @@
    1542190387,
    21498274060
   ],
-  "cupom": null,
-  "msg": "PsoAsiay8IxY67U-wj8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoAsiay8IxY67U-wj8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqwbNoEo4vWmoQ-14ABq53iqHP95g-BfM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Árvore de Natal Verde Tradicional luxo 1,50m 1,80m 2,10m 2,40m  - Decoração Festiva Luxuosa para Natal*\n\nDe ~R$399~\nA partir de *R$164* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LaNZR73b7",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e7-mghosqykfimk34",
-  "conferido": "2026-12-06T08:03:58.321338"
+  "cupom": null
  },
  "3293076": {
   "quando": "2026-12-04T09:32:54.422795",
@@ -29339,5 +29324,26 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ar Condicionado TCL Split Hi Wall Elite Inverter 12.000 Btus Tac-12csgv-inv Frio 220v*\n\nDe ~R$3129~\nPor *R$1815* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60TkgoIuih",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meiqxdj3jimb7c"
+ },
+ "3299784": {
+  "quando": "2026-12-07T09:30:30.693148",
+  "titulo": "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Afi6uRXD5",
+  "publico": null,
+  "produto": "shopee:52118993857",
+  "preco": 1944.57,
+  "shopee": [
+   1009975506,
+   52118993857
+  ],
+  "cupom": null,
+  "msg": "PsoN5aAbX0CAtb8-wt4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoN5aAbX0CAtb8-wt4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqG8O7IghT.SsE-17IBq53iqHP95g-Bok"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt*\n\nDe ~R$3411~\nPor *R$1945* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Afi6uRXD5",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mui0shs68qv788"
  }
 }
