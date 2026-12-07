@@ -91,7 +91,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-07T19:30:25.094261",
+  "quando": "2026-12-07T20:00:41.033017",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -26268,29 +26268,14 @@
    561154403,
    50071816711
   ],
-  "cupom": null,
-  "msg": "PsoD2BooXh0KXUs-wjIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoD2BooXh0KXUs-wjIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psob0vtYDp6r1xQ-15kBq53iqHP95g-Bhg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*K.Pro Condicionador Hidra Profissional 1L*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXQ0Nm58M",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mvn76q48k269ea",
-  "conferido": "2026-12-06T18:02:53.315414"
+  "cupom": null
  },
  "cupom:CORREAQUIML30": {
   "quando": "2026-12-04T20:00:33.734769",
   "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73225",
   "publicado": "2026-12-04T12:56:10-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsqK.P8rv77nIgk-wtsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqK.P8rv77nIgk-wtsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqZwcgQM7h_ZZY-13MBq53iqHP95g-Bhk"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *CORREAQUIML30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "cupom:MAISPORMENOS25": {
   "quando": "2026-12-04T21:30:29.295658",
@@ -28896,7 +28881,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bóia Infantil Colete Salva Vidas Com Alça de Ombro de 1 a 7 anos Não Fura Kids Premium*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnAx95Hro",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mskmer1d47igcb",
-  "conferido": "2026-12-07T16:36:28.583154"
+  "conferido": "2026-12-07T20:01:54.856950"
  },
  "3300100": {
   "quando": "2026-12-07T10:30:36.013671",
@@ -29048,7 +29033,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit L'Oréal Paris Solar Expertise Protetor Facial Antirrugas Fps 60 40g - 2 unidades*\n\nDe ~R$109~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKck79snIV",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrvvtdlkmd5326",
-  "conferido": "2026-12-07T16:36:28.309751"
+  "conferido": "2026-12-07T20:01:54.532843"
  },
  "3301153": {
   "quando": "2026-12-07T14:00:50.140179",
@@ -29194,7 +29179,8 @@
    "120363411869793766@newsletter": "Pso_Z40HZSAD2JI-10QBq53iqHP95g-BpY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Potes Herméticos 2L Lavanderia Copo Medidor Bico Dosador Porta Sabão em Pó Amaciante Anti Vazamento*\n\nDe ~R$100~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BH2coLwMs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52",
+  "conferido": "2026-12-07T20:01:53.972833"
  },
  "3301851": {
   "quando": "2026-12-07T16:35:18.514052",
@@ -29215,7 +29201,8 @@
    "120363411869793766@newsletter": "PsrHVvRrqdADC1g-14YBq53iqHP95g-Bpc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Grinch Moods - Escolha A Cor Lançamento 2024 Amora Black*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeCEHTqqm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-m1hbupgivfbc81"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-m1hbupgivfbc81",
+  "conferido": "2026-12-07T20:01:54.248498"
  },
  "3301950": {
   "quando": "2026-12-07T17:00:34.367944",
@@ -29382,5 +29369,31 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Coala Odorizante de Ambientes e Tecidos Chá Branco 260ML*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzu7LooxW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjegkxvsrdaaee"
+ },
+ "3302590": {
+  "quando": "2026-12-07T20:00:45.344156",
+  "titulo": "Fonte ATX MSI MAG A850GL PCIE5 850W 80 Plus Gold 306-7ZP8A39-CE0",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/40ih2N2BT3",
+  "publico": null,
+  "produto": "shopee:53668831167",
+  "preco": 629.9,
+  "shopee": [
+   344381236,
+   53668831167
+  ],
+  "cupom": null,
+  "msg": "Psq.tNnABuG5zEU-whsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq.tNnABuG5zEU-whsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspkCWtPpvr18rc-14cBq53iqHP95g-Bp4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fonte ATX MSI MAG A850GL PCIE5, 850W, 80 Plus Gold 306-7ZP8A39-CE0*\n\nDe ~R$874~\nPor *R$630* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ih2N2BT3",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-mtzqr0e78av7c0"
+ },
+ "3302595": {
+  "quando": "2026-12-07T20:00:44.300398",
+  "titulo": "Fonte ATX MSI MAG A850GL PCIE5, 850W, 80 Plus Gold",
+  "loja": "shopee"
  }
 }
