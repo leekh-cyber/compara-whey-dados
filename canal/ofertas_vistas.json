@@ -296,7 +296,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-07T10:30:29.915763",
+  "quando": "2026-12-07T11:00:40.060921",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25883,14 +25883,7 @@
   "titulo": "30% OFF em Moda, Esportes e mais com cupom Mercado Livre",
   "id": "73151",
   "publicado": "2026-12-03T13:06:17-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "PsrSvR6aoFgycxE-wrEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrSvR6aoFgycxE-wrEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrv9ddRbWdp1QM-130Bq53iqHP95g-Bfg"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\nem Moda, Esportes e mais com cupom Mercado Livre\n\nCódigo: *DESCONTEI30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "3293840": {
   "quando": "2026-12-04T11:02:08.782858",
@@ -29127,7 +29120,8 @@
    "120363411869793766@newsletter": "Psoz3ki83m.HZ.M-1xsBq53iqHP95g-BoQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creme Hidratante Loreal Paris Revitalift Hialurônico Noite*\n\nDe ~R$75~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xbrFPBBZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mpjt6fdqfb4336"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mpjt6fdqfb4336",
+  "conferido": "2026-12-07T11:01:56.403768"
  },
  "3298965": {
   "quando": "2026-12-07T08:01:50.893225",
@@ -29365,5 +29359,31 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Upgrade Gamer, AMD Ryzen 5 3400G, A520M*\n\nDe ~R$1494~\nPor *R$882* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgTLw61Vc",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mqxr350kofeuc8"
+ },
+ "3300342": {
+  "quando": "2026-12-07T11:00:43.921754",
+  "titulo": "Monitor LG UltraFine 27\" 4K UHD IPS - 27U711B",
+  "loja": "shopee"
+ },
+ "3300264": {
+  "quando": "2026-12-07T11:00:45.770845",
+  "titulo": "Conjunto Infantil Blusa e Calça Manga Longa 100% Algodão",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKcjyvRYMB",
+  "publico": null,
+  "produto": "shopee:21997624588",
+  "preco": 21.6,
+  "shopee": [
+   943825335,
+   21997624588
+  ],
+  "cupom": null,
+  "msg": "PspH3hnGJ4NxagI-wgcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspH3hnGJ4NxagI-wgcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqF2LZWha9b8Do-1zsBq53iqHP95g-Bow"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Bebê Infantil Blusa e Calça Manga Longa 100% Algodão Unissex Menina Menino RN ao GG Ref. 2009*\n\nDe ~R$27~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcjyvRYMB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mp2fyxjtbapy2c"
  }
 }
