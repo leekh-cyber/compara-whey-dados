@@ -376,7 +376,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-06T21:00:33.651880",
+  "quando": "2026-12-06T21:30:32.196915",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -25630,15 +25630,7 @@
    1925767631,
    58221150149
   ],
-  "cupom": null,
-  "msg": "PsqkJdMwjE7h5EI-wq0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqkJdMwjE7h5EI-wq0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspjDT6HlzO1Kf0-16kBq53iqHP95g-BeQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ar Condicionado Split Inverter Midea AI Ecomaster 18000 BTUs Frio 220V 38EZVCA18M5*\n\nDe ~R$4747~\nPor *R$3086* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fMxTLYzBE",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mum41x0u5d6q76",
-  "conferido": "2026-12-05T19:32:40.042235"
+  "cupom": null
  },
  "3292658": {
   "quando": "2026-12-03T21:00:45.205287",
@@ -25667,28 +25659,14 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PspZYUeDuft7WDk-wncBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZYUeDuft7WDk-wncBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspJIpsbvCDh_io-17QBq53iqHP95g-BeU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Calça Jeans Masculina Slim Com Lycra Elastano Original*\n\nDe ~R$186~\nPor *R$170* 🔥\n\n🎟️ Cupom: *MEUDESCONTO*\n💸 Com o cupom: *R$139*\n\n👉 *Pegar promoção:* https://meli.la/1cuse1b\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_880488-MLB106040037106_022026-P.webp"
+  }
  },
  "cupom:APROVEITANOML30": {
   "quando": "2026-12-03T21:30:37.921639",
   "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73154",
   "publicado": "2026-12-03T13:06:19-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsoNcMtklXyQdCg-wukBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoNcMtklXyQdCg-wukBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsptVF09CWFUtxc-144Bq53iqHP95g-BeY"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *APROVEITANOML30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "3292626": {
   "quando": "2026-12-03T21:31:44.434231",
@@ -27249,7 +27227,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Super Definição com Creme para Pentear e Gelatina*\n\nDe ~R$88~\nPor *R$71* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHkAuRUK5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mpwwf1r3nwn463",
-  "conferido": "2026-12-06T18:02:53.505359"
+  "conferido": "2026-12-06T21:30:35.187756"
  },
  "3296521": {
   "quando": "2026-12-05T10:01:54.179865",
@@ -27271,7 +27249,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % DECORADA COM BÓTONS PINGENTES EM ABS CONFORTÁVEL*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQjKxZma5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-muardwn5yygx0d",
-  "conferido": "2026-12-06T18:02:53.768518"
+  "conferido": "2026-12-06T21:30:35.412323"
  },
  "3296453": {
   "quando": "2026-12-05T10:30:28.704626",
@@ -28220,7 +28198,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Balão Metalizado 2027 40cm 70cm Feliz Ano Novo Prata Dourado Decoração Ano Novo Réveillon Festa*\n\nDe ~R$32~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpMHMP4Oq",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mueznxcbnair46",
-  "conferido": "2026-12-06T18:02:52.934459"
+  "conferido": "2026-12-06T21:30:34.937246"
  },
  "3297601": {
   "quando": "2026-12-06T08:02:50.982269",
@@ -28899,7 +28877,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor Gamer LG UltraGear 27\" FHD 144Hz IPS - 27G411B-B*\n\nDe ~R$1183~\nPor *R$746* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjQHm6Gqc",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msmwwza1qebpc7",
-  "conferido": "2026-12-06T18:02:53.928720"
+  "conferido": "2026-12-06T21:30:35.631831"
  },
  "3298148": {
   "quando": "2026-12-06T15:00:35.979510",
@@ -29144,7 +29122,8 @@
    "120363411869793766@newsletter": "PsoJ63Nh3yoKcvM-1.8Bq53iqHP95g-Bno"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition*\n\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIXTfAnVF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
+  "conferido": "2026-12-06T21:30:34.460389"
  },
  "3298742": {
   "quando": "2026-12-06T18:01:45.909930",
@@ -29181,7 +29160,8 @@
    "120363411869793766@newsletter": "PsoDmjZ9aUzH6rk-1.YBq53iqHP95g-Bnw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente 16L com Sensor Automático Ideal para Banheiro, Cozinha e Escritório, Recarregável Via USB*\n\nDe ~R$197~\nA partir de *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3btO4ogB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzpwd97babo59"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzpwd97babo59",
+  "conferido": "2026-12-06T21:30:35.843275"
  },
  "3298653": {
   "quando": "2026-12-06T18:31:39.286433",
