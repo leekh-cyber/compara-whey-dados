@@ -1,5 +1,30 @@
 {
-  "atualizado": "2026-12-06T14:54-03:00",
+  "atualizado": "2026-12-07T19:53-03:00",
   "fonte": "Promobit",
-  "cupons": []
+  "cupons": [
+    {
+      "codigo": "VIDASAUDAVEL",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 50.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-11T23:59:59-03:00",
+      "publicado": "2026-12-07T09:06-03:00"
+    },
+    {
+      "codigo": "OFERTATECHCASA",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 199.0,
+      "teto": 150.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-07T23:59:59-03:00",
+      "publicado": "2026-12-07T09:06-03:00"
+    }
+  ]
 }
