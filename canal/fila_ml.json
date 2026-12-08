@@ -347,23 +347,6 @@
   }
  },
  {
-  "id": "3304596",
-  "quando": "2026-12-08T12:06:08.750957",
-  "titulo": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
-  "texto": "*Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi*\n\nDe ~R$69~\nPor *R$53* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2yCEESv\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_951368-MLB107638587427_022026-P.webp",
-  "link": "https://meli.la/2yCEESv",
-  "produto": "MLB4486290011",
-  "publico": "masculino",
-  "preco": 53.12,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3304702",
   "quando": "2026-12-08T12:40:28.990874",
   "titulo": "Bicicleta Ergométrica Spinning LTX Fit Panther-X 6kg de Inércia Fitness",
@@ -424,6 +407,74 @@
    "id": "73319",
    "publicado": "2026-12-07T09:06:09-03:00",
    "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304903",
+  "quando": "2026-12-08T13:15:04.281358",
+  "titulo": "Perfume Armani Si Passione EDP 50ml Feminino",
+  "texto": "*Armani Beauty Perfume Feminino Sì Passione Eau de Parfum 50ml*\n\nDe ~R$909~\nPor *R$426* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/2VVuGG2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993843-MLA114452958753_072026-P.webp",
+  "link": "https://meli.la/2VVuGG2",
+  "produto": "MLB18965803",
+  "publico": "feminino",
+  "preco": 425.88,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304914",
+  "quando": "2026-12-08T13:15:11.407829",
+  "titulo": "Sandália Papete Feminina Rasteira Confortável Strass Brilho",
+  "texto": "*Sandália Papete Feminina Rasteira Confortável Strass Brilho*\n\nDe ~R$78~\nPor *R$39* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1Ffgj85\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619314-MLB116778867729_082026-P.webp",
+  "link": "https://meli.la/1Ffgj85",
+  "produto": "MLB4022703101",
+  "publico": "feminino",
+  "preco": 39.45,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304881",
+  "quando": "2026-12-08T13:15:29.517093",
+  "titulo": "Kit 3 Camiseta Masculina Lisa Básica 100% Algodão",
+  "texto": "*Kit 3 Camiseta Masculina Lisa Básica 100% Algodão*\n\nDe ~R$117~\nPor *R$59* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1aqSmNt",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp",
+  "link": "https://meli.la/1aqSmNt",
+  "produto": "MLB5228870088",
+  "publico": "masculino",
+  "preco": 58.95,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304862",
+  "quando": "2026-12-08T13:15:45.371673",
+  "titulo": "Samsung Galaxy Watch8 44MM BT Preto",
+  "texto": "*Relógio inteligente Samsung Galaxy Watch8 (bluetooth, 44 mm) preto grafite preto milanês preto preto*\n\nPor *R$1259* 🔥 no pix\n\n🎟️ Cupom: *15OFFWATCH*\n💸 Com o cupom: *R$1070*\n\n👉 *Pegar promoção:* https://meli.la/2zHfuA5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.webp",
+  "link": "https://meli.la/2zHfuA5",
+  "produto": "MLB62892112",
+  "publico": null,
+  "preco": 1259.0,
+  "cupom": {
+   "codigo": "15OFFWATCH",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
