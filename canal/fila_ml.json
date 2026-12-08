@@ -301,23 +301,6 @@
   }
  },
  {
-  "id": "3304183",
-  "quando": "2026-12-08T10:55:32.966546",
-  "titulo": "Kit com 2 Camisetas Dudalina",
-  "texto": "*Kit Camisetas Dudalina Malha Verde Listrado E Verde Médio Verde Médio L/g*\n\nDe ~R$289~\nPor *R$188* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$188*\n\n👉 *Pegar promoção:* https://meli.la/1zydLzr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600909-MLB111914252435_052026-P.webp",
-  "link": "https://meli.la/1zydLzr",
-  "produto": "MLB4693647697",
-  "publico": "masculino",
-  "preco": 187.99,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3304216",
   "quando": "2026-12-08T10:56:09.150118",
   "titulo": "Pré Treino Sem Cafeína Beast 300g - Sabor Frutas Vermelhas - Fórmula Exclusiva Com Citrulina, Beta Alanina, Creatina, Água De Coco, Arginina, Taur",
@@ -333,5 +316,46 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3304357",
+  "quando": "2026-12-08T11:30:04.342013",
+  "titulo": "Macaquinho Feminino Fitness Curto Academia Canelado Liso",
+  "texto": "*Macaquinho Feminino Fitness Curto Academia Canelado Liso*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n🎟️ Cupom: *MELIDESCONTEI*\n💸 Com o cupom: *R$42*\n\n👉 *Pegar promoção:* https://meli.la/1dh1YfZ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619103-MLB99849169093_112025-P.webp",
+  "link": "https://meli.la/1dh1YfZ",
+  "produto": "MLB3758625311",
+  "publico": "feminino",
+  "preco": 60.04,
+  "cupom": {
+   "codigo": "MELIDESCONTEI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3304314",
+  "quando": "2026-12-08T11:30:43.313235",
+  "titulo": "Relogio Masculino Dumont Berlim Analogico de Aco Dourado e Preto",
+  "texto": "*Relógio Masculino Dumont Berlim Analógico de Aço Dourado e Preto*\n\nDe ~R$299~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ecT267\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616575-MLA109736128539_032026-P.webp",
+  "link": "https://meli.la/1ecT267",
+  "produto": "MLB24523930",
+  "publico": "masculino",
+  "preco": 119.99,
+  "cupom": null
+ },
+ {
+  "id": "3304382",
+  "quando": "2026-12-08T11:31:00.588083",
+  "titulo": "Relogio Prata Masculino Technos Riviera Original Fundo Azul.",
+  "texto": "*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$899~\nPor *R$377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
+  "link": "https://meli.la/1xposBn",
+  "produto": "MLB23827803",
+  "publico": "masculino",
+  "preco": 377.12,
+  "cupom": null
  }
 ]
