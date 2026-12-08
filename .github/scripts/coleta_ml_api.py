@@ -55,14 +55,14 @@ def token():
 
 
 def produtos():
-    """{whey_id: (url do produto, embalagem)} dos anuncios de catalogo do afiliados.js."""
+    """{whey_id: (url do produto, embalagem, link meli.la)} dos anuncios de catalogo do afiliados.js."""
     js = urllib.request.urlopen(AFILIADOS, timeout=30).read().decode("utf-8")
     itens = {}
-    for m in re.finditer(r'"([\w-]+)":\s*\[\{\s*loja:\s*"Mercado Livre",\s*link:\s*"[^"]+",\s*'
+    for m in re.finditer(r'"([\w-]+)":\s*\[\{\s*loja:\s*"Mercado Livre",\s*link:\s*"([^"]+)",\s*'
                          r'embalagem:\s*(\d+),\s*url:\s*"([^"]+)"', js):
-        itens[m.group(1)] = (m.group(3), int(m.group(2)))
-    for m in re.finditer(r'"([\w-]+)":\s*\["https://meli\.la/[^"]+",\s*"([^"]+)",\s*(\d+),', js):
-        itens[m.group(1)] = (m.group(2), int(m.group(3)))
+        itens[m.group(1)] = (m.group(4), int(m.group(3)), m.group(2))
+    for m in re.finditer(r'"([\w-]+)":\s*\["(https://meli\.la/[^"]+)",\s*"([^"]+)",\s*(\d+),', js):
+        itens[m.group(1)] = (m.group(3), int(m.group(4)), m.group(2))
     return {k: v for k, v in itens.items() if re.search(r"/p/MLB\d+", v[0])}
 
 
@@ -72,6 +72,30 @@ def ler(tok, url):
     if not r.get("results"):
         raise RuntimeError("sem anuncio ativo")
     v = float(r["results"][0]["price"])
+    if not FAIXA[0] <= v <= FAIXA[1]:
+        raise RuntimeError(f"preco fora da faixa: {v}")
+    return v
+
+
+def ler_social(link, url):
+    """Reserva para quando a API recusa (403 PolicyAgent desde 23/11/2026): o preco do produto em
+    destaque na pagina do link meli.la, o mesmo que o PC lia (preco atual, com Pix). Pedido HTTP
+    simples; se o ML pedir verificacao, o produto falha e nada e contornado."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "canal"))
+    from gerar_post import extrair
+    try:
+        d = extrair(link)
+    except SystemExit as e:  # extrair() usa SystemExit para "pagina sem o produto"
+        raise RuntimeError(str(e))
+    final = d.get("url_final") or ""
+    if "captcha" in final or "account-verification" in final:
+        raise RuntimeError("ML pediu verificacao (pulado)")
+    pid = re.search(r"/p/(MLB\d+)", url).group(1)
+    if d.get("produto") and d["produto"] != pid:
+        raise RuntimeError(f"meli.la aponta para outro produto ({d['produto']} != {pid})")
+    if not d.get("por"):
+        raise RuntimeError("sem preco (sem vendedor?)")
+    v = float(d["por"])
     if not FAIXA[0] <= v <= FAIXA[1]:
         raise RuntimeError(f"preco fora da faixa: {v}")
     return v
@@ -139,15 +163,30 @@ def gh(caminho, corpo=None, metodo=None):
 def main():
     teste = "--teste" in sys.argv
     hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).date().isoformat()  # data de Brasilia
-    tok = token()
+    try:
+        tok = token()
+    except Exception as e:
+        print(f"::notice::sem token da API do ML ({str(e)[:80]}); lendo pelo link meli.la")
+        tok = None
     alvos = produtos()
     print(f"===== coleta ML pela API {hoje}: {len(alvos)} produtos =====")
 
     leituras, falhas = [], []
-    for k, (url, emb) in alvos.items():
+    api_fora = tok is None
+    for k, (url, emb, link) in alvos.items():
         for t in range(2):
             try:
-                v = ler(tok, url)
+                if not api_fora:
+                    try:
+                        v = ler(tok, url)
+                    except urllib.error.HTTPError as e:
+                        if e.code != 403:
+                            raise
+                        api_fora = True
+                        print("::notice::API do ML recusou (403); lendo pelo link meli.la nesta execucao")
+                if api_fora:
+                    v = ler_social(link, url)
+                    time.sleep(PAUSA * 2)
                 print(f"  {k} R${v:.2f}")
                 leituras.append((k, url, emb, v))
                 break
