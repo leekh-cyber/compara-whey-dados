@@ -490,23 +490,6 @@
   "cupom": null
  },
  {
-  "id": "3305153",
-  "quando": "2026-12-08T14:25:04.907257",
-  "titulo": "Natura Ilia Dual Deo Parfum 50ml Para Feminino",
-  "texto": "*Natura Ilia Dual Deo Parfum 50ml Para Feminino*\n\nPor *R$109* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1XuxrqK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_965580-MLA110903559869_042026-P.webp",
-  "link": "https://meli.la/1XuxrqK",
-  "produto": "MLB36316139",
-  "publico": "feminino",
-  "preco": 109.0,
-  "cupom": {
-   "codigo": "PELEILUMINADA",
-   "id": "73323",
-   "publicado": "2026-12-07T09:06:11-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3305133",
   "quando": "2026-12-08T14:25:14.017270",
   "titulo": "Camiseta Alive Clássica Rubric Azul Azul",
@@ -554,6 +537,74 @@
    "codigo": "LOOKDODIA",
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305235",
+  "quando": "2026-12-08T15:00:05.057413",
+  "titulo": "Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino",
+  "texto": "*Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino*\n\nDe ~R$399~\nPor *R$196* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/11xddTk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_851424-MLB122937719599_122026-P.webp",
+  "link": "https://meli.la/11xddTk",
+  "produto": "MLB4232439313",
+  "publico": "masculino",
+  "preco": 195.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305273",
+  "quando": "2026-12-08T15:00:12.719010",
+  "titulo": "Camisa De Botão Texturizada Masculina Premium Old Money",
+  "texto": "*Camisa De Botão Texturizada Masculina Premium Old Money Marrom G*\n\nDe ~R$159~\nPor *R$108* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2BY8Pa7",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805746-MLB118067224955_092026-P.webp",
+  "link": "https://meli.la/2BY8Pa7",
+  "produto": "MLB5277575439",
+  "publico": "masculino",
+  "preco": 108.0,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305269",
+  "quando": "2026-12-08T15:00:22.696232",
+  "titulo": "Organizador De Mesa Giratório Para Maquiagem Cosméticos Creme",
+  "texto": "*Organizador De Mesa Giratório Para Maquiagem Cosméticos Creme*\n\nDe ~R$45~\nPor *R$33* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1h7q9YZ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_702800-MLB110550157989_042026-P.webp",
+  "link": "https://meli.la/1h7q9YZ",
+  "produto": "MLB6618154800",
+  "publico": "feminino",
+  "preco": 32.99,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305254",
+  "quando": "2026-12-08T15:00:34.972854",
+  "titulo": "212 Vip Rosé Eau De Parfum 30ml Feminino",
+  "texto": "*212 Vip Rosé Eau De Parfum ( Edp ) 30ml Feminino*\n\nDe ~R$489~\nPor *R$436* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n💸 Com o cupom: *R$416*\n\n👉 *Pegar promoção:* https://meli.la/2faRHpP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621531-MLB94263209007_102025-P.webp",
+  "link": "https://meli.la/2faRHpP",
+  "produto": "MLB717941841",
+  "publico": "feminino",
+  "preco": 436.38,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
    "ate": "2026-12-11T23:59:59-0300"
   }
  }
