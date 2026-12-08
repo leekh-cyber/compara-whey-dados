@@ -221,23 +221,6 @@
   }
  },
  {
-  "id": "3304012",
-  "quando": "2026-12-08T10:20:04.397734",
-  "titulo": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentre 80 ml Feminino",
-  "texto": "*Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino*\n\nDe ~R$1088~\nPor *R$621* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$581*\n\n👉 *Pegar promoção:* https://meli.la/2GaBZUB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769081-MLA84848524423_052025-P.webp",
-  "link": "https://meli.la/2GaBZUB",
-  "produto": "MLB36971508",
-  "publico": "feminino",
-  "preco": 620.64,
-  "cupom": {
-   "codigo": "USMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3303991",
   "quando": "2026-12-08T10:20:16.763650",
   "titulo": "Roku Streaming Stick Para Tv Hdfhd Controle Por Voz",
@@ -347,15 +330,54 @@
   "cupom": null
  },
  {
-  "id": "3304382",
-  "quando": "2026-12-08T11:31:00.588083",
-  "titulo": "Relogio Prata Masculino Technos Riviera Original Fundo Azul.",
-  "texto": "*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$899~\nPor *R$377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
-  "link": "https://meli.la/1xposBn",
-  "produto": "MLB23827803",
+  "id": "3304562",
+  "quando": "2026-12-08T12:05:03.796192",
+  "titulo": "Blusa Feminina Crepinho Renda Frente Única Assimétrica",
+  "texto": "*Blusa Feminina Crepinho Renda Frente Única Assimétrica*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2XZHQp1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_983326-MLB110079643686_042026-P.webp",
+  "link": "https://meli.la/2XZHQp1",
+  "produto": "MLB4531861495",
+  "publico": "feminino",
+  "preco": 49.57,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304591",
+  "quando": "2026-12-08T12:05:52.807119",
+  "titulo": "Alhambra Maison No. 2 Eau De Parfum 80 Ml Em Spray Masculino",
+  "texto": "*Alhambra Maison No. 2 Eau De Parfum 80 Ml Em Spray Masculino*\n\nDe ~R$289~\nPor *R$179* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/14GaefP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776121-MLB108663465894_032026-P.webp",
+  "link": "https://meli.la/14GaefP",
+  "produto": "MLB7913971536",
   "publico": "masculino",
-  "preco": 377.12,
-  "cupom": null
+  "preco": 178.83,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304596",
+  "quando": "2026-12-08T12:06:08.750957",
+  "titulo": "Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi",
+  "texto": "*Camiseta Masculina Básica Slim Algodão - Várias Cores Ogochi*\n\nDe ~R$69~\nPor *R$53* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2yCEESv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_951368-MLB107638587427_022026-P.webp",
+  "link": "https://meli.la/2yCEESv",
+  "produto": "MLB4486290011",
+  "publico": "masculino",
+  "preco": 53.12,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
  }
 ]
