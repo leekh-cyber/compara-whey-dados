@@ -330,23 +330,6 @@
   "cupom": null
  },
  {
-  "id": "3304562",
-  "quando": "2026-12-08T12:05:03.796192",
-  "titulo": "Blusa Feminina Crepinho Renda Frente Única Assimétrica",
-  "texto": "*Blusa Feminina Crepinho Renda Frente Única Assimétrica*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2XZHQp1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_983326-MLB110079643686_042026-P.webp",
-  "link": "https://meli.la/2XZHQp1",
-  "produto": "MLB4531861495",
-  "publico": "feminino",
-  "preco": 49.57,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3304591",
   "quando": "2026-12-08T12:05:52.807119",
   "titulo": "Alhambra Maison No. 2 Eau De Parfum 80 Ml Em Spray Masculino",
@@ -377,6 +360,69 @@
    "codigo": "LOOKDODIA",
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304702",
+  "quando": "2026-12-08T12:40:28.990874",
+  "titulo": "Bicicleta Ergométrica Spinning LTX Fit Panther-X 6kg de Inércia Fitness",
+  "texto": "*Bicicleta Ergométrica Bike Spinning 6kg de inércia Fitness Preto Ltx Fit Para Cardio E Musculação PANTHER-X*\n\nPor *R$480* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Np8xzk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756677-MLA115183841774_082026-P.webp",
+  "link": "https://meli.la/1Np8xzk",
+  "produto": "MLB78083127",
+  "publico": null,
+  "preco": 480.0,
+  "cupom": null
+ },
+ {
+  "id": "3304506",
+  "quando": "2026-12-08T12:40:44.994225",
+  "titulo": "Jogo Com 8 Panelas Antiaderentes De Ceramica Terrara Bege - Oikos",
+  "texto": "*Jogo Com 8 Panelas Antiaderentes De Ceramica Terrara Bege - Oikos*\n\nDe ~R$699~\nPor *R$301* 🔥 no pix\n\n🎟️ Cupom: *CANTONOVO* (8% OFF, até R$30)\n💸 Com o cupom: *R$277*\n\n👉 *Pegar promoção:* https://meli.la/1FVyNDJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_761516-MLA95663127812_102025-P.webp",
+  "link": "https://meli.la/1FVyNDJ",
+  "produto": "MLB44332013",
+  "publico": null,
+  "preco": 301.18,
+  "cupom": {
+   "codigo": "CANTONOVO",
+   "id": "73319",
+   "publicado": "2026-12-07T09:06:09-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304739",
+  "quando": "2026-12-08T12:40:57.251127",
+  "titulo": "Braé Essential Kit Fluido 260ml + Óleo Revival 60ml",
+  "texto": "*Braé Essential Kit Fluido 260ml + Óleo Revival 60ml*\n\nDe ~R$290~\nPor *R$122* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1cQnTip\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_859514-MLA99925683349_112025-P.webp",
+  "link": "https://meli.la/1cQnTip",
+  "produto": "MLB29543047",
+  "publico": null,
+  "preco": 121.54,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304673",
+  "quando": "2026-12-08T12:41:04.992014",
+  "titulo": "Jogo De Panelas Antiaderente Cerâmica Indução Zenith 5 Peças",
+  "texto": "*Jogo de Panelas Antiaderente Cerâmica para Indução Zenith 5 Peças Cinza*\n\nDe ~R$596~\nPor *R$300* 🔥\n\n🎟️ Cupom: *CANTONOVO* (8% OFF, até R$30)\n💸 Com o cupom: *R$276*\n\n👉 *Pegar promoção:* https://meli.la/2B6r9G9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_702625-MLB121301989395_112026-P.webp",
+  "link": "https://meli.la/2B6r9G9",
+  "produto": "MLB61258362",
+  "publico": null,
+  "preco": 299.9,
+  "cupom": {
+   "codigo": "CANTONOVO",
+   "id": "73319",
+   "publicado": "2026-12-07T09:06:09-03:00",
    "ate": "2026-12-11T23:59:59-0300"
   }
  }
