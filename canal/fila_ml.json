@@ -427,23 +427,6 @@
   }
  },
  {
-  "id": "3304914",
-  "quando": "2026-12-08T13:15:11.407829",
-  "titulo": "Sandália Papete Feminina Rasteira Confortável Strass Brilho",
-  "texto": "*Sandália Papete Feminina Rasteira Confortável Strass Brilho*\n\nDe ~R$78~\nPor *R$39* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1Ffgj85\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619314-MLB116778867729_082026-P.webp",
-  "link": "https://meli.la/1Ffgj85",
-  "produto": "MLB4022703101",
-  "publico": "feminino",
-  "preco": 39.45,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3304881",
   "quando": "2026-12-08T13:15:29.517093",
   "titulo": "Kit 3 Camiseta Masculina Lisa Básica 100% Algodão",
@@ -476,5 +459,68 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3304991",
+  "quando": "2026-12-08T13:50:05.217174",
+  "titulo": "Boné Anth Co Aba Reta Water Five Panel Strapback Impermeavel",
+  "texto": "*Boné Anth Co Aba Reta Water Five Panel Strapback Impermeavel*\n\nDe ~R$57~\nPor *R$52* 🔥 no pix\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/33L2bE5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_995580-MLB107188532247_022026-P.webp",
+  "link": "https://meli.la/33L2bE5",
+  "produto": "MLB4725761016",
+  "publico": "masculino",
+  "preco": 52.11,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3304990",
+  "quando": "2026-12-08T13:50:20.676988",
+  "titulo": "Presente Eudora H Tradicional Clássico Masculino",
+  "texto": "*Presente Eudora H Tradicional Clássico Masculino*\n\nPor *R$133* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/2MidZf8",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790853-MLA84558930624_052025-P.webp",
+  "link": "https://meli.la/2MidZf8",
+  "produto": "MLB50144363",
+  "publico": "masculino",
+  "preco": 132.82,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305015",
+  "quando": "2026-12-08T13:50:25.324661",
+  "titulo": "Kit 2 Calças Pantalona Wide Leg Feminino Cintura Alta",
+  "texto": "*Kit 2 Calças Pantalona Wide Leg Feminino Cintura Alta*\n\nDe ~R$129~\nPor *R$116* 🔥\n\n🎟️ Cupom: *DESCONTOJUSTO*\n💸 Com o cupom: *R$87*\n\n👉 *Pegar promoção:* https://meli.la/2fAhEzi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_932321-MLB83993401214_052025-P.webp",
+  "link": "https://meli.la/2fAhEzi",
+  "produto": "MLB4050342567",
+  "publico": "feminino",
+  "preco": 115.69,
+  "cupom": {
+   "codigo": "DESCONTOJUSTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3304977",
+  "quando": "2026-12-08T13:50:34.061914",
+  "titulo": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Pretoa",
+  "texto": "*Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/amarelo*\n\nDe ~R$2290~\nPor *R$960* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2t4RMkA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874975-MLA103430021763_012026-P.webp",
+  "link": "https://meli.la/2t4RMkA",
+  "produto": "MLB34219371",
+  "publico": null,
+  "preco": 960.0,
+  "cupom": null
  }
 ]
