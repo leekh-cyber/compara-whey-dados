@@ -626,23 +626,6 @@
   }
  },
  {
-  "id": "3305583",
-  "quando": "2026-12-08T16:10:04.327763",
-  "titulo": "Sapatilha Feminina Boneca Tela Tira Com Metal Confortável",
-  "texto": "*Sapatilha Feminina Boneca Tela Tira Com Metal Confortável*\n\nDe ~R$169~\nPor *R$152* 🔥\n\n🎟️ Cupom: *OFERTAESPECIAL*\n💸 Com o cupom: *R$114*\n\n👉 *Pegar promoção:* https://meli.la/1xoni6V",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642312-MLB110377302639_042026-P.webp",
-  "link": "https://meli.la/1xoni6V",
-  "produto": "MLB5356020926",
-  "publico": "feminino",
-  "preco": 152.0,
-  "cupom": {
-   "codigo": "OFERTAESPECIAL",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3305621",
   "quando": "2026-12-08T16:10:13.399046",
   "titulo": "Mocassim Masculino Em Camurça Linha Esporte Fino Old Money!",
@@ -657,6 +640,23 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305744",
+  "quando": "2026-12-08T16:45:05.883950",
+  "titulo": "Camisa Gola Polo Tricot Masculina Texturizada Turim Opus",
+  "texto": "*Camisa Gola Polo Tricot Masculina Texturizada Turim Opus*\n\nDe ~R$220~\nPor *R$165* 🔥\n\n🎟️ Cupom: *PEGUEIJA*\n💸 Com o cupom: *R$111*\n\n👉 *Pegar promoção:* https://meli.la/1eGqyU7\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_758501-MLB98350765853_112025-P.webp",
+  "link": "https://meli.la/1eGqyU7",
+  "produto": "MLB5935623692",
+  "publico": "masculino",
+  "preco": 165.0,
+  "cupom": {
+   "codigo": "PEGUEIJA",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
