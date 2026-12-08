@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-08T20:00:31.876982",
+  "quando": "2026-12-08T20:30:26.098240",
   "titulo": "ultima rodada da nuvem"
- },
- "3186861": {
-  "quando": "2026-11-08T20:30:31.184220",
-  "titulo": "Wella Professionals Invigo Nutri-Enrich Máscara Capilar 500ml",
-  "loja": "shopee"
- },
- "3186865": {
-  "quando": "2026-11-08T20:30:33.658120",
-  "titulo": "Wella Professionals Fusion - Máscara Capilar 150ml",
-  "loja": "shopee"
- },
- "3186802": {
-  "quando": "2026-11-08T20:30:34.614969",
-  "titulo": "Ar Condicionado Samsung Split Hi Wall Inverter Windfree Ai 12.000 Btu Frio AR12DYFAAWKNAZ 220V",
-  "loja": "shopee"
- },
- "3186832": {
-  "quando": "2026-11-08T20:30:36.349418",
-  "titulo": "Capacete Moto Aberto Pro Tork Liberty Compact Com Viseira",
-  "loja": "shopee"
- },
- "3186858": {
-  "quando": "2026-11-08T20:30:38.202909",
-  "titulo": "Leave-in de Tratamento com Reparação Imediata Proteção Térmica 10 em 1 L'Oréal Paris Elseve Cicatri Renov 50ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6L5rasktla",
-  "publico": null,
-  "produto": "shopee:58212791053",
-  "preco": 20.0,
-  "shopee": [
-   1855095856,
-   58212791053
-  ]
  },
  "3186888": {
   "quando": "2026-11-08T21:00:38.430382",
@@ -26653,15 +26620,7 @@
    1526836548,
    58206830957
   ],
-  "cupom": null,
-  "msg": "PsoKFWFAUKkg9.s-wqYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoKFWFAUKkg9.s-wqYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqo6KKF3GsPAVw-1ykBq53iqHP95g-BkM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Geladeira Electrolux Frost Free 380L AutoSense Inverter Black Inox Look (IF41B)*\n\nDe ~R$3102~\nPor *R$2699* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LE1T5c8fr",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82634-mlqtugu9kkxx37",
-  "conferido": "2026-12-07T18:33:07.995675"
+  "cupom": null
  },
  "3297416": {
   "quando": "2026-12-05T20:31:43.870083",
@@ -29149,7 +29108,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Apple iPhone 16 (128 GB) - Branco - Distribuidor Autorizado*\n\nDe ~R$8650~\nPor *R$4787* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1RYQoZR\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_809936-MLA96419773842_102025-P.webp",
-  "conferido": "2026-12-08T14:02:57.954773"
+  "conferido": "2026-12-08T20:31:32.930307"
  },
  "3303412": {
   "quando": "2026-12-08T08:30:49.044241",
@@ -30550,5 +30509,19 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Calça Academia Poliamida Elastano Jogger Masculina Preto - Azul Marinho P*\n\nDe ~R$149~\nPor *R$78* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1D4yBPe",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901019-MLB116322737784_092026-P.webp"
+ },
+ "cupom:73393": {
+  "quando": "2026-12-08T20:30:28.611680",
+  "titulo": "25% OFF em produtos de Zeus Lojaofficial com cupom Mercado Livre",
+  "id": "73393",
+  "publicado": "2026-12-08T14:35:54-03:00",
+  "ate": "2026-12-31T23:59:59-0300",
+  "msg": "Psre7OTR7KRQDHY-wuwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psre7OTR7KRQDHY-wuwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp.CloF5SgDnwU-1xQBq53iqHP95g-Bt8"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF acima de R$100*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
  }
 }
