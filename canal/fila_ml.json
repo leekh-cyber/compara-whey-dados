@@ -85,23 +85,6 @@
   }
  },
  {
-  "id": "3303456",
-  "quando": "2026-12-08T08:35:12.843320",
-  "titulo": "Sandália Feminina Casual Enfeite Metalizado Salto Baixo Moda",
-  "texto": "*Sandália Feminina Casual Enfeite Metalizado Salto Baixo Moda*\n\nDe ~R$112~\nPor *R$75* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/18piUhd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716406-MLB112679113071_062026-P.webp",
-  "link": "https://meli.la/18piUhd",
-  "produto": "MLB3884295999",
-  "publico": "feminino",
-  "preco": 74.9,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3303426",
   "quando": "2026-12-08T08:35:36.739363",
   "titulo": "Slide Rider Trace NBA",
@@ -128,6 +111,74 @@
   "produto": "MLB6072991760",
   "publico": "masculino",
   "preco": 59.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303572",
+  "quando": "2026-12-08T09:10:04.591946",
+  "titulo": "Tênis Sandrini Aero Run Academia Caminhada Treino",
+  "texto": "*Tênis Sandrini Aero Run Academia Caminhada Treino*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1f6z18C\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_800756-MLB114124488109_072026-P.webp",
+  "link": "https://meli.la/1f6z18C",
+  "produto": "MLB4113792113",
+  "publico": "masculino",
+  "preco": 39.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303586",
+  "quando": "2026-12-08T09:10:12.214901",
+  "titulo": "Calca Jogger Premium",
+  "texto": "*Calça Tactel Jogger Premium Fitness Academia 2 Bolsos 016 Preto Liso G(42/44)*\n\nDe ~R$64~\nPor *R$32* 🔥\n\n🎟️ Cupom: *ESPECIAL*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/2Frn3cp\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846908-MLB111902440231_052026-P.webp",
+  "link": "https://meli.la/2Frn3cp",
+  "produto": "MLB6039802832",
+  "publico": "masculino",
+  "preco": 32.0,
+  "cupom": {
+   "codigo": "ESPECIAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3303563",
+  "quando": "2026-12-08T09:10:33.534660",
+  "titulo": "Calça Slim Fit Tecnológica Poliamida com Elastano",
+  "texto": "*Calça Masculina Slim Fit Esportiva Fitness Com Elastano*\n\nDe ~R$78~\nPor *R$48* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1F86h7Q",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_913525-MLB86162858338_062025-P.webp",
+  "link": "https://meli.la/1F86h7Q",
+  "produto": "MLB5133625438",
+  "publico": "masculino",
+  "preco": 47.74,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303588",
+  "quando": "2026-12-08T09:10:40.999865",
+  "titulo": "Camiseta Oversized Larga Passeio Treino 100%",
+  "texto": "*Camiseta Oversized Masculina 100% Algodão*\n\nDe ~R$59~\nPor *R$44* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/21Vqq7C\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716094-MLB113400122512_072026-P.webp",
+  "link": "https://meli.la/21Vqq7C",
+  "produto": "MLB7184154526",
+  "publico": "masculino",
+  "preco": 44.25,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
