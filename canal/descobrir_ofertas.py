@@ -76,8 +76,12 @@ REPO = "leekh-cyber/compara-whey-dados"
 ARQ_FILA_ML = os.path.join(PASTA, "fila_ml.json")  # na nuvem: lida do repositorio
 REPO_VISTAS = "canal/ofertas_vistas.json"          # so a nuvem grava (ela e quem posta)
 REPO_FILA_ML = "canal/fila_ml.json"                # so o PC grava
-FILA_ALVO = 12              # posts do ML prontos na fila
-FILA_HORAS = 12             # post da fila mais velho que isso nao sai (o preco pode ter mudado)
+# Desde 07/12/2026 a nuvem confere o preco no ML (pelo link meli.la) antes de postar: a fila pode ser
+# grande e durar mais, e o PC so precisa ficar ligado algumas horas por dia para gerar os links.
+FILA_ALVO = 40              # posts do ML prontos na fila
+FILA_HORAS = 48             # post da fila mais velho que isso nao sai
+FILA_SEM_CONFERIR_H = 12    # se a nuvem nao conseguir ler o ML, so sai sem conferencia o post mais novo que isso
+FOLGA_CONFERIR_FILA = 3     # por rodada, a nuvem confere no maximo (posts a fazer + N) itens da fila
 ACHADOS_POR_DIA = 50        # teto de achados da nuvem (os cupons tem o proprio)
 INTERVALO_MINIMO_NUVEM = 20  # minutos: dois disparos proximos (cron-job.org e a agenda do GitHub) viram uma rodada
 HORARIO_NUVEM = (8, 23)     # a nuvem so posta das 8h as 22h59
@@ -95,12 +99,11 @@ CUPOM_ENCERRADO = "❌ *CUPOM ENCERRADO*\n_Venceu ou esgotou._"
 FONTE_CUPONS = "https://www.promobit.com.br/cupons/loja/mercado-livre/"  # so os cupons no ar (40)
 HORAS_CONFERIR = 48         # confere os achados postados nas ultimas N horas
 CONFERIR_SHOPEE_H = 3       # nuvem: cada post da Shopee e conferido de N em N horas
-CONFERIR_ML_H = 6           # PC: cada post do ML e conferido de N em N horas (pagina do ML, com calma)
+CONFERIR_ML_H = 6           # nuvem: cada post do ML e conferido de N em N horas (pelo link meli.la)
 MAX_CONFERIR_SHOPEE = 15    # por rodada da nuvem
-MAX_CONFERIR_ML = 6         # por rodada do PC
-REPO_ENCERRAR_ML = "canal/encerrar_ml.json"        # so o PC grava; a nuvem edita os posts
+MAX_CONFERIR_ML = 6         # por rodada da nuvem
+REPO_ENCERRAR_ML = "canal/encerrar_ml.json"        # ate 07/12/2026 o PC gravava; a nuvem ainda le o que sobrou
 ARQ_ENCERRAR_ML = os.path.join(PASTA, "encerrar_ml.json")  # na nuvem: lida do repositorio
-ARQ_CONFERIDOS_ML = os.path.join(PASTA, "conferidos_ml.json")  # PC: quando cada post do ML foi conferido
 
 
 def baixar(url, tentativas=1):
@@ -628,13 +631,56 @@ def sem_fila(vistas):
 
 
 def fila_valida(fila, postadas):
-    """Tira da fila o que a nuvem ja postou e o que ficou velho demais."""
+    """Tira da fila o que a nuvem ja postou ou descartou (oferta acabou) e o que ficou velho demais."""
     limite = (datetime.now() - timedelta(hours=FILA_HORAS)).isoformat()
-    return [i for i in fila if i["quando"] >= limite and not postadas.get(i["id"], {}).get("link")]
+    return [i for i in fila if i["quando"] >= limite
+            and not postadas.get(i["id"], {}).get("link") and not postadas.get(i["id"], {}).get("fora")]
+
+
+def conferir_da_fila(i):
+    """Nuvem: le o preco de agora no ML pelo link do post. Devolve ("ok", dados), ("fora", motivo) ou
+    ("sem_leitura", erro)."""
+    try:
+        d = extrair(i["link"])
+    except (OSError, SystemExit, ValueError, LookupError) as e:
+        return "sem_leitura", str(e)[:120]
+    if not d["por"] or not d["url_produto"]:
+        return "fora", "indisponivel"
+    if i.get("produto") and d["produto"] != i["produto"]:
+        return "fora", f"o link passou a mostrar outro produto ({d['produto']})"
+    if i.get("preco") and d["por"] > i["preco"] * (1 + TOLERANCIA_PRECO):
+        return "fora", f"R${i['preco']:.2f} -> R${d['por']:.2f}"
+    return "ok", d
+
+
+def texto_com_preco(texto, d):
+    """Texto do post da fila com o preco de agora. Se o preco mostrado mudou, sai o "com o cupom" (era calculado
+    sobre o preco antigo) e o "De" que deixou de fazer sentido; o codigo do cupom continua."""
+    from gerar_post import reais
+    novo = reais(d["por"], arredondar=True)
+    linhas, mudou = [], False
+    for linha in texto.split("\n"):
+        m = re.match(r"(?:Por|A partir de) \*(R\$\d+)\*", linha)
+        if m and m.group(1) != novo:
+            linha, mudou = linha.replace(m.group(1), novo, 1), True
+        linhas.append(linha)
+    if not mudou:
+        return texto
+    saida = []
+    for linha in linhas:
+        m = re.match(r"De ~R\$(\d+)~", linha)
+        if m and (int(m.group(1)) <= round(d["por"]) or 1 - d["por"] / int(m.group(1)) > DESCONTO_SUSPEITO):
+            continue
+        if linha.startswith("💸 Com o cupom:"):
+            continue
+        saida.append(linha)
+    return "\n".join(saida)
 
 
 def achados_da_fila(vistas, quantos, enviar):
-    """Nuvem: posta ate N achados do ML que o PC deixou prontos, o mais recente primeiro dentro do publico da vez."""
+    """Nuvem: posta ate N achados do ML que o PC deixou prontos, o mais recente primeiro dentro do publico da vez.
+    Antes de postar confere o preco no ML: se subiu ou o produto sumiu, o item e descartado; se mudou pouco,
+    o post sai com o preco de agora."""
     if quantos <= 0:
         return 0
     try:
@@ -647,18 +693,38 @@ def achados_da_fila(vistas, quantos, enviar):
     prontos.sort(key=lambda i: i["quando"], reverse=True)
     prontos.sort(key=lambda i: (na_campanha(i["titulo"]), prioridade(i["publico"], vez)))
     print(f"\nFila do ML: {len(fila)} post(s), {len(prontos)} prontos para postar.")
-    feitos = 0
+    novo = (datetime.now() - timedelta(hours=FILA_SEM_CONFERIR_H)).isoformat()
+    feitos = conferidos = 0
     for i in prontos:
-        if feitos >= quantos:
+        if feitos >= quantos or conferidos >= quantos + FOLGA_CONFERIR_FILA:
             break
         if ja_postado(vistas, i["link"], i["produto"]):
             continue
-        vistas[i["id"]] = {"quando": datetime.now().isoformat(), "titulo": i["titulo"], "link": i["link"],
-                           "publico": i["publico"], "produto": i["produto"], "preco": i.get("preco"),
-                           "cupom": i.get("cupom")}
+        if conferidos:
+            time.sleep(2)
+        conferidos += 1
+        situacao, d = conferir_da_fila(i)
         # posts enfileirados antes de 16/11/2026 ainda trazem o aviso de afiliado (agora na descricao do Canal)
         texto = i["texto"].replace("\n\n_Canal de afiliados: posso ganhar comissão pelos links._", "")
-        publicar(texto, i["imagem"], f"achado da fila | {i['titulo'][:50]}", enviar, registro=vistas[i["id"]])
+        preco, imagem = i.get("preco"), i["imagem"]
+        if situacao == "fora":
+            print(f"[{i['id']}] fora da fila ({d}): {i['titulo'][:50]}")
+            vistas[i["id"]] = {"quando": datetime.now().isoformat(), "titulo": i["titulo"], "fora": d}
+            continue
+        if situacao == "sem_leitura":
+            if i["quando"] < novo:
+                print(f"[{i['id']}] nao consegui ler o ML ({d}); post de mais de {FILA_SEM_CONFERIR_H}h fica para depois")
+                continue
+            print(f"[{i['id']}] nao consegui ler o ML ({d}); post recente sai sem conferencia")
+        else:
+            antes, texto = texto, texto_com_preco(texto, d)
+            if texto != antes and preco:
+                print(f"[{i['id']}] preco mudou de R${preco:.2f} para R${d['por']:.2f}; post atualizado")
+            preco, imagem = d["por"], d["imagem"] or imagem
+        vistas[i["id"]] = {"quando": datetime.now().isoformat(), "titulo": i["titulo"], "link": i["link"],
+                           "publico": i["publico"], "produto": i["produto"], "preco": preco,
+                           "cupom": i.get("cupom")}
+        publicar(texto, imagem, f"achado da fila | {i['titulo'][:50]}", enviar, registro=vistas[i["id"]])
         feitos += 1
     return feitos
 
@@ -825,43 +891,24 @@ def riscar_cupom(v, motivo, enviar, nota="venceu ou esgotou"):
     return True
 
 
-def conferir_ml(vistas):
-    """PC: confere na pagina do ML os posts recentes do ML e grava a lista dos encerrados para a nuvem editar."""
-    try:
-        with open(ARQ_CONFERIDOS_ML, encoding="utf-8") as f:
-            conferidos = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        conferidos = {}
-    marcados = {k: ({**v, "conferido": conferidos[k]} if conferidos.get(k, "") > v.get("quando", "") else v)
-                for k, v in vistas.items()}
-    novos = []
-    for k, v in a_conferir(marcados, CONFERIR_ML_H, lambda v: v.get("loja") != "shopee" and v.get("link"))[:MAX_CONFERIR_ML]:
+def conferir_ml(vistas, enviar):
+    """Nuvem: confere pelo link meli.la o preco dos posts recentes do ML (ate 07/12/2026 era o PC que conferia)."""
+    feitos = 0
+    alvos = a_conferir(vistas, CONFERIR_ML_H, lambda v: v.get("loja") != "shopee" and not v.get("shopee") and v.get("link"))
+    for n, (k, v) in enumerate(alvos[:MAX_CONFERIR_ML]):
+        if n:
+            time.sleep(2)
+        v["conferido"] = datetime.now().isoformat()
         try:
             d = extrair(v["link"])
-        except OSError as e:
-            print(f"[{k}] conferir ML: {e}")
-            if limite_de_pedidos(e) or not internet_ok():
-                break
+        except (OSError, SystemExit, ValueError, LookupError) as e:
+            print(f"[{k}] conferir ML: {str(e)[:120]}; fica para depois")
             continue
-        except SystemExit as e:
-            print(f"[{k}] conferir ML: {e}; fica para depois")
-            continue
-        agora = datetime.now().isoformat()
-        conferidos[k] = agora
         preco = d["por"] if d.get("url_produto") else None
         if acabou(v, preco):
             motivo = "indisponivel" if preco is None else f"R${v['preco']:.2f} -> R${preco:.2f}"
-            print(f"[{k}] oferta encerrada ({motivo}): {v.get('titulo', '')[:50]}")
-            novos.append({"id": k, "quando": agora, "motivo": motivo, "imagem": d.get("imagem")})
-    limite = (datetime.now() - timedelta(hours=HORAS_CONFERIR + 24)).isoformat()
-    with open(ARQ_CONFERIDOS_ML, "w", encoding="utf-8") as f:
-        json.dump({k: q for k, q in conferidos.items() if q >= limite}, f, indent=1)
-    if novos:
-        texto, sha = repo_ler(REPO_ENCERRAR_ML)
-        lista = [e for e in (json.loads(texto) if texto else []) if e["quando"] >= limite] + novos
-        repo_gravar(REPO_ENCERRAR_ML, json.dumps(lista, ensure_ascii=False, indent=1), sha,
-                    f"Canal: {len(novos)} oferta(s) do ML encerrada(s)")
-    return len(novos)
+            feitos += encerrar(v, d.get("imagem"), motivo, enviar)
+    return feitos
 
 
 def rodada_nuvem(a):
@@ -912,7 +959,8 @@ def rodada_nuvem(a):
         # faltou achado do ML na fila: a Shopee completa
         if feitos + feitos_shopee < quantos and feitos_shopee == cota:
             feitos_shopee += rodada_shopee(vistas, quantos - feitos - feitos_shopee, a.enviar)
-        encerradas = conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
+        encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
+                      + conferir_ml(vistas, a.enviar))
         if not a.sem_cupons:
             encerradas += conferir_cupons(vistas, a.enviar)
     finally:
@@ -979,12 +1027,8 @@ def main():
         print(f"Fila da nuvem: {len(fila_ml)} post(s) do ML prontos (alvo {FILA_ALVO}); gerando ate {a.max}.")
         pausa = promobit_em_pausa()
         if pausa:
-            # o Promobit pediu para esperar: so confere os posts do ML (paginas do ML) e limpa a fila
+            # o Promobit pediu para esperar: so limpa a fila
             print(f"Promobit em pausa por mais {pausa} min (429); sem ofertas novas nesta rodada.")
-            try:
-                conferir_ml(postadas)
-            except (OSError, RuntimeError, ValueError) as e:
-                print(f"Conferir ofertas do ML: ERRO {e}")
             if len(fila_ml) != len(fila_antes):
                 repo_gravar(REPO_FILA_ML, json.dumps(fila_ml, ensure_ascii=False, indent=1), sha_fila,
                             f"Fila do canal: {len(fila_ml)} post(s) do ML")
@@ -1019,10 +1063,6 @@ def main():
             print(f"\n===== NA FILA DA NUVEM ({o['desconto'] * 100:.0f}% OFF | {o['titulo'][:50]}) =====\n{texto}")
 
         try:
-            try:
-                conferir_ml(postadas)
-            except (OSError, RuntimeError, ValueError) as e:
-                print(f"Conferir ofertas do ML: ERRO {e}")
             feitos = achados_ml(fila, vistas, a.tag, lista_cupons, a.max, enfileirar)[0] if a.max else 0
             if feitos or len(fila_ml) != len(fila_antes):
                 repo_gravar(REPO_FILA_ML, json.dumps(fila_ml, ensure_ascii=False, indent=1), sha_fila,
