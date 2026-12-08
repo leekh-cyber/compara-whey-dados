@@ -87,7 +87,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-08T10:00:33.662532",
+  "quando": "2026-12-08T10:30:26.282982",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -26513,14 +26513,6 @@
    43779180904
   ],
   "cupom": null,
-  "msg": "Psp8Pmxs0bo51So-wlABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp8Pmxs0bo51So-wlABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqBq4gaG3FeBOw-17oBq53iqHP95g-BiM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Biquíni Fio Cortininha Com Bojo Removível Estampado*\n\nDe ~R$74~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnsyJE6C4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt1ozb89m6mcff",
-  "conferido": "2026-12-06T15:02:55.902309",
   "encerrada": "2026-12-06T15:03:05.752413"
  },
  "cupom:VALEAPENANOMELI25": {
@@ -29970,5 +29962,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Conjunto Fitness  Poliamida Top Duplo  Short Cintura Alta Bordô Lisa P*\n\nDe ~R$129~\nPor *R$74* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2ErBSS9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_624511-MLB121227089634_122026-P.webp"
+ },
+ "3304128": {
+  "quando": "2026-12-08T10:30:31.429056",
+  "titulo": "Kit Cueca Boxer Mash 4 Peças Masculina Algodão Elástico",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUwBk2zruM",
+  "publico": "masculino",
+  "produto": "shopee:19019388889",
+  "preco": 67.06,
+  "shopee": [
+   764761342,
+   19019388889
+  ],
+  "cupom": null,
+  "msg": "PsrULdQmRvbbAs8-wsMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrULdQmRvbbAs8-wsMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrzzp8MObV8ses-1.QBq53iqHP95g-BrM"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Cueca Boxer Mash 4 Peças Masculina Algodão Elástico*\n\nDe ~R$87~\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwBk2zruM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-miern0j37bb71f"
+ },
+ "3304032": {
+  "quando": "2026-12-08T10:31:42.627208",
+  "titulo": "Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino",
+  "link": "https://meli.la/2CSthWc",
+  "publico": "feminino",
+  "produto": "MLB6271498",
+  "preco": 399.99,
+  "cupom": {
+   "codigo": "USMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoH9kNiHnXLWTs-wlYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoH9kNiHnXLWTs-wlYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoOZJ16bWU1vto-140Bq53iqHP95g-BrQ"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino*\n\nDe ~R$526~\nPor *R$400* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$360*\n\n👉 *Pegar promoção:* https://meli.la/2CSthWc\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930373-MLA91156156056_092025-P.webp"
  }
 }
