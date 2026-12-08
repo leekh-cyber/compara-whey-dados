@@ -1,26 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-08T17:30:24.448146",
+  "quando": "2026-12-08T18:00:40.131670",
   "titulo": "ultima rodada da nuvem"
- },
- "3186507": {
-  "quando": "2026-11-08T18:00:38.526929",
-  "titulo": "Placa-Mãe ASUS TUF GAMING A520M-PLUS WIFI AMD AM4 RGB mATX DDR4 Preto - 90MB17F0-M0EAY0",
-  "loja": "shopee"
- },
- "3185598": {
-  "quando": "2026-11-08T18:00:40.292547",
-  "titulo": "Kit Wella Invigo Nutri Enrich (Shampoo 1L, Condicionador 1L, Máscara 150ml)",
-  "link": "https://meli.la/1tstxVf",
-  "publico": null,
-  "produto": "MLB48187462"
- },
- "3185631": {
-  "quando": "2026-11-08T18:01:44.656408",
-  "titulo": "Capa Protetor De Colchão Elástico Queen Impermeável Matelado",
-  "link": "https://meli.la/1UmVHsY",
-  "publico": null,
-  "produto": "MLB4039471005"
  },
  "3186610": {
   "quando": "2026-11-08T19:00:39.296215",
@@ -26520,14 +26501,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqpqVutBJmFH2k-whUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqpqVutBJmFH2k-whUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqvr9DP.1NQEBA-1w4Bq53iqHP95g-Bjc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Sutiã Premium Tomara Que Caia Sem Costura Top Faixa Sortidas G-44*\n\nDe ~R$59~\nPor *R$42* 🔥\n\n🎟️ Cupom: *SONOMELI*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/2rH5dQx",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901820-MLB112012072085_052026-P.webp"
+  }
  },
  "3297289": {
   "quando": "2026-12-05T18:01:40.494949",
@@ -26541,14 +26515,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqnYezbi4uYfYg-wo8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqnYezbi4uYfYg-wo8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoPqJV3IwrYnso-15IBq53iqHP95g-Bjg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia*\n\nDe ~R$99~\nPor *R$72* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/16UEK6u",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949957-MLB115601154336_092026-P.webp"
+  }
  },
  "cupom:CORREAQUIML25": {
   "quando": "2026-12-05T18:30:25.541212",
@@ -28183,7 +28150,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creme Hidratante Loreal Paris Revitalift Hialurônico Noite*\n\nDe ~R$75~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xbrFPBBZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mpjt6fdqfb4336",
-  "conferido": "2026-12-08T14:33:57.699955"
+  "conferido": "2026-12-08T18:03:11.790318"
  },
  "3298965": {
   "quando": "2026-12-07T08:01:50.893225",
@@ -28406,7 +28373,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bóia Infantil Colete Salva Vidas Com Alça de Ombro de 1 a 7 anos Não Fura Kids Premium*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnAx95Hro",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mskmer1d47igcb",
-  "conferido": "2026-12-08T14:33:56.330213"
+  "conferido": "2026-12-08T18:03:02.097396"
  },
  "3300100": {
   "quando": "2026-12-07T10:30:36.013671",
@@ -28428,7 +28395,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Upgrade Gamer, AMD Ryzen 5 3400G, A520M*\n\nDe ~R$1494~\nPor *R$882* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgTLw61Vc",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mqxr350kofeuc8",
-  "conferido": "2026-12-08T14:33:57.197712"
+  "conferido": "2026-12-08T18:03:02.744119",
+  "encerrada": "2026-12-08T18:03:11.569415"
  },
  "3300342": {
   "quando": "2026-12-07T11:00:43.921754",
@@ -28455,7 +28423,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Bebê Infantil Blusa e Calça Manga Longa 100% Algodão Unissex Menina Menino RN ao GG Ref. 2009*\n\nDe ~R$27~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcjyvRYMB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mp2fyxjtbapy2c",
-  "conferido": "2026-12-08T14:33:57.461621"
+  "conferido": "2026-12-08T18:03:11.569443"
  },
  "3300561": {
   "quando": "2026-12-07T11:30:30.755836",
@@ -28583,7 +28551,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Blocos Magnéticos Infantil 3D Natal Natalino Brinquedo Moderno ímã 41pcs Educativo Montagem Criativa*\n\nDe ~R$128~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Lf3kCev",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mumadqcdlgjma3",
-  "conferido": "2026-12-08T14:33:56.968386"
+  "conferido": "2026-12-08T18:03:02.522416"
  },
  "3301228": {
   "quando": "2026-12-07T14:02:01.418983",
@@ -28628,7 +28596,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fralda Pampers Confort Sec Jumbo Plus M com 148un*\n\nDe ~R$226~\nPor *R$136* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zztoj24Vl",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblo-lmypvt6aoboj4c",
-  "conferido": "2026-12-08T14:33:58.009370"
+  "conferido": "2026-12-08T18:03:12.016206"
  },
  "3301461": {
   "quando": "2026-12-07T15:00:34.985736",
@@ -28709,7 +28677,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Potes Herméticos 2L Lavanderia Copo Medidor Bico Dosador Porta Sabão em Pó Amaciante Anti Vazamento*\n\nDe ~R$100~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BH2coLwMs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52",
-  "conferido": "2026-12-08T14:33:55.763447"
+  "conferido": "2026-12-08T18:03:01.661981"
  },
  "3301851": {
   "quando": "2026-12-07T16:35:18.514052",
@@ -28731,7 +28699,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Grinch Moods - Escolha A Cor Lançamento 2024 Amora Black*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeCEHTqqm",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-m1hbupgivfbc81",
-  "conferido": "2026-12-08T14:33:56.027520"
+  "conferido": "2026-12-08T18:03:01.879333"
  },
  "3301950": {
   "quando": "2026-12-07T17:00:34.367944",
@@ -28758,7 +28726,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Pijama Brilha no Escuro Personagens Menina Infantil Minnie Stitch Malha Levinha*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjS2xDO2E",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mru97oytoy6d09",
-  "conferido": "2026-12-08T14:33:56.682519"
+  "conferido": "2026-12-08T18:03:02.299509"
  },
  "3302194": {
   "quando": "2026-12-07T18:00:40.539098",
@@ -28780,7 +28748,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pasta De Amendoim Integral 100% Amendoim Crocante - 1kg Manicrem*\n\nDe ~R$31~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3dSEYQAG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9uxo22dodyb6",
-  "conferido": "2026-12-08T14:33:58.290089"
+  "conferido": "2026-12-08T18:03:12.346627"
  },
  "3302305": {
   "quando": "2026-12-07T18:30:33.894097",
@@ -29283,7 +29251,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT14ei2q3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
-  "conferido": "2026-12-08T14:33:58.571016"
+  "conferido": "2026-12-08T18:03:12.554385"
  },
  "3303505": {
   "quando": "2026-12-08T08:30:35.603982",
@@ -29733,7 +29701,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo), Cache 4MB, 8 Núcleos, 16 Threads, AM4*\n\nDe ~R$1607~\nPor *R$1029* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIaEf9D38",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zug-mikcmoifbbwic3",
-  "conferido": "2026-12-08T14:33:55.480769"
+  "conferido": "2026-12-08T18:03:01.401664"
  },
  "3304012": {
   "quando": "2026-12-08T11:31:49.034507",
@@ -29777,7 +29745,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Caixa de Som Bluetooth JBL Boombox 4 Preta, Bateria de Até 34H,  à Prova d’Água e Resistente a Poeira IP68 e 210W*\n\nDe ~R$3689~\nPor *R$2213* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fc0T2nGOn",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-mr9daxuo07wn1f",
-  "conferido": "2026-12-08T15:02:56.637718"
+  "conferido": "2026-12-08T18:03:13.106540"
  },
  "3304382": {
   "quando": "2026-12-08T12:02:02.881244",
@@ -29793,7 +29761,8 @@
    "120363411869793766@newsletter": "PsoGLHXdQy4V1TM-1w0Bq53iqHP95g-Bro"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$899~\nPor *R$377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
+  "conferido": "2026-12-08T18:03:13.598739"
  },
  "3304544": {
   "quando": "2026-12-08T12:30:42.077207",
@@ -30097,7 +30066,8 @@
    "120363411869793766@newsletter": "PspuUq4NbJzZKqo-1xABq53iqHP95g-BsY"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chave de fenda elétrica recarregável de precisão 46 em 1*\n\nDe ~R$156~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyP5sRxhS",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mu0awolarsow69"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mu0awolarsow69",
+  "conferido": "2026-12-08T18:03:12.798247"
  },
  "3305163": {
   "quando": "2026-12-08T15:01:49.046279",
@@ -30382,5 +30352,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Top Esportivo Feminino Suporte Médio Pocket adidas Vermelho Liso M*\n\nDe ~R$199~\nPor *R$150* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1YVWu6p\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939508-MLB121823181537_112026-P.webp"
+ },
+ "3305994": {
+  "quando": "2026-12-08T18:00:44.824420",
+  "titulo": "Escova Dental Premium com Cerdas de Carvão 5 unidades",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7AfkGq7nTm",
+  "publico": null,
+  "produto": "shopee:22394204960",
+  "preco": 19.9,
+  "shopee": [
+   1577747933,
+   22394204960
+  ],
+  "cupom": null,
+  "msg": "PsqctK3S8MFIbfk-wtUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqctK3S8MFIbfk-wtUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsofcBwSDOltJeg-1wsBq53iqHP95g-BtQ"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*OralGos Escova Premium com Cerdas de Carvão,Cerdas de altadensidade+Pega Antiderrapante*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfkGq7nTm",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454"
+ },
+ "3306021": {
+  "quando": "2026-12-08T18:01:54.564202",
+  "titulo": "Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original.",
+  "link": "https://meli.la/1hMFCii",
+  "publico": "masculino",
+  "produto": "MLB4000406803",
+  "preco": 229.9,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  },
+  "msg": "PsrwvnTs05XvHvs-wt0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrwvnTs05XvHvs-wt0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoqK4.4hYmwRu8-10sBq53iqHP95g-BtU"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original*\n\nDe ~R$399~\nPor *R$230* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1hMFCii",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_799983-MLB82577371735_022025-P.webp"
  }
 }
