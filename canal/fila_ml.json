@@ -238,23 +238,6 @@
   }
  },
  {
-  "id": "3304032",
-  "quando": "2026-12-08T10:20:11.561641",
-  "titulo": "Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino",
-  "texto": "*Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino*\n\nDe ~R$526~\nPor *R$400* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$360*\n\n👉 *Pegar promoção:* https://meli.la/2CSthWc\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930373-MLA91156156056_092025-P.webp",
-  "link": "https://meli.la/2CSthWc",
-  "produto": "MLB6271498",
-  "publico": "feminino",
-  "preco": 399.99,
-  "cupom": {
-   "codigo": "USMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3303991",
   "quando": "2026-12-08T10:20:16.763650",
   "titulo": "Roku Streaming Stick Para Tv Hdfhd Controle Por Voz",
@@ -282,5 +265,73 @@
   "publico": null,
   "preco": 371.29,
   "cupom": null
+ },
+ {
+  "id": "3304221",
+  "quando": "2026-12-08T10:55:04.080476",
+  "titulo": "Kit com 2 Chinelos Antiderrapantes Polo Wear",
+  "texto": "*Kit 2 Chinelos Antiderrapantes Polo Wear Original Sortido 41/42*\n\nPor *R$45* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2JMKG4U\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853175-MLB111000002485_042026-P.webp",
+  "link": "https://meli.la/2JMKG4U",
+  "produto": "MLB4475444825",
+  "publico": "masculino",
+  "preco": 44.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304208",
+  "quando": "2026-12-08T10:55:21.226724",
+  "titulo": "Camisa Treino Sem Mangas Tiro26 Cr Flamengo Adidas",
+  "texto": "*Camisa Treino Sem Mangas Tiro26 Cr Flamengo adidas Marrom M*\n\nDe ~R$249~\nPor *R$150* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$134*\n\n👉 *Pegar promoção:* https://meli.la/2aeDL33\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_795285-MLB118172194404_102026-P.webp",
+  "link": "https://meli.la/2aeDL33",
+  "produto": "MLB7848547564",
+  "publico": "masculino",
+  "preco": 149.99,
+  "cupom": {
+   "codigo": "USMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3304183",
+  "quando": "2026-12-08T10:55:32.966546",
+  "titulo": "Kit com 2 Camisetas Dudalina",
+  "texto": "*Kit Camisetas Dudalina Malha Verde Listrado E Verde Médio Verde Médio L/g*\n\nDe ~R$289~\nPor *R$188* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$188*\n\n👉 *Pegar promoção:* https://meli.la/1zydLzr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600909-MLB111914252435_052026-P.webp",
+  "link": "https://meli.la/1zydLzr",
+  "produto": "MLB4693647697",
+  "publico": "masculino",
+  "preco": 187.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3304216",
+  "quando": "2026-12-08T10:56:09.150118",
+  "titulo": "Pré Treino Sem Cafeína Beast 300g - Sabor Frutas Vermelhas - Fórmula Exclusiva Com Citrulina, Beta Alanina, Creatina, Água De Coco, Arginina, Taur",
+  "texto": "*Pré Treino Sem Cafeína Beast 300g - Sabor Frutas Vermelhas - Fórmula Exclusiva Com Citrulina, Beta Alanina, Creatina, Água De Coco, Arginina, Taurina E Tirosina*\n\nDe ~R$81~\nPor *R$59* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1hVWse9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_658716-MLA100037309369_122025-P.webp",
+  "link": "https://meli.la/1hVWse9",
+  "produto": "MLB53475542",
+  "publico": null,
+  "preco": 58.88,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
