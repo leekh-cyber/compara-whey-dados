@@ -17,18 +17,6 @@
   }
  },
  {
-  "id": "3302865",
-  "quando": "2026-12-07T21:18:15.736750",
-  "titulo": "Apple iPhone 16 (128 GB) - Branco - Distribuidor Autorizado",
-  "texto": "*Apple iPhone 16 (128 GB) - Branco - Distribuidor Autorizado*\n\nDe ~R$8650~\nPor *R$4787* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1RYQoZR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_809936-MLA96419773842_102025-P.webp",
-  "link": "https://meli.la/1RYQoZR",
-  "produto": "MLB1040287791",
-  "publico": null,
-  "preco": 4787.0,
-  "cupom": null
- },
- {
   "id": "3303380",
   "quando": "2026-12-08T08:00:04.223537",
   "titulo": "Kit 6 Pares Meias Lupo Invisível Soquete",
@@ -38,23 +26,6 @@
   "produto": "MLB966130534",
   "publico": "masculino",
   "preco": 48.98,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
-  "id": "3303358",
-  "quando": "2026-12-08T08:00:13.449131",
-  "titulo": "Tênis Corrida Olympikus Marte Masculino Macio Flexível Leve",
-  "texto": "*Tênis Corrida Olympikus Marte Masculino Macio Flexível Leve*\n\nDe ~R$246~\nPor *R$170* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1RSSiPL\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864176-MLB111878145508_062026-P.webp",
-  "link": "https://meli.la/1RSSiPL",
-  "produto": "MLB4201658885",
-  "publico": "masculino",
-  "preco": 169.9,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
@@ -89,6 +60,74 @@
   "produto": "MLB3999187823",
   "publico": "feminino",
   "preco": 39.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303471",
+  "quando": "2026-12-08T08:35:03.809823",
+  "titulo": "Calca Legging Fitness Zero Transparencia Cintura Alta Koenig",
+  "texto": "*Calça Legging Fitness Zero Transparência Cintura Alta Koenig*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n🎟️ Cupom: *LEVEAGORA*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/17wVkZP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.webp",
+  "link": "https://meli.la/17wVkZP",
+  "produto": "MLB4240314159",
+  "publico": "feminino",
+  "preco": 29.9,
+  "cupom": {
+   "codigo": "LEVEAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3303456",
+  "quando": "2026-12-08T08:35:12.843320",
+  "titulo": "Sandália Feminina Casual Enfeite Metalizado Salto Baixo Moda",
+  "texto": "*Sandália Feminina Casual Enfeite Metalizado Salto Baixo Moda*\n\nDe ~R$112~\nPor *R$75* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/18piUhd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716406-MLB112679113071_062026-P.webp",
+  "link": "https://meli.la/18piUhd",
+  "produto": "MLB3884295999",
+  "publico": "feminino",
+  "preco": 74.9,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303426",
+  "quando": "2026-12-08T08:35:36.739363",
+  "titulo": "Slide Rider Trace NBA",
+  "texto": "*Grendene Slide Trace Nba Rider Masculino 12759 Preto/preto/branco Liso 40*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1HpJLJu\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_674297-MLB112550474272_062026-P.webp",
+  "link": "https://meli.la/1HpJLJu",
+  "produto": "MLB7044864162",
+  "publico": "masculino",
+  "preco": 40.01,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303460",
+  "quando": "2026-12-08T08:35:48.758455",
+  "titulo": "Kit com 4 Shorts Tactel Sandrini",
+  "texto": "*Kit 4 Bermuda Shorts Tactel Sandrini Elastano Academia Praia Sortidos Liso G*\n\nDe ~R$124~\nPor *R$60* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1VL4jhG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740026-MLB86614660221_062025-P.webp",
+  "link": "https://meli.la/1VL4jhG",
+  "produto": "MLB6072991760",
+  "publico": "masculino",
+  "preco": 59.99,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
