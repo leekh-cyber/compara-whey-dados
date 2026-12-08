@@ -87,7 +87,7 @@
   "produto": "MLB3964737911"
  },
  "rodada:nuvem": {
-  "quando": "2026-12-08T10:30:26.282982",
+  "quando": "2026-12-08T11:00:31.590537",
   "titulo": "ultima rodada da nuvem"
  },
  "3185690": {
@@ -26520,14 +26520,7 @@
   "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73237",
   "publicado": "2026-12-04T13:06:09-03:00",
-  "ate": "2026-12-24T23:59:59-0300",
-  "msg": "Psr2.1eGUizfofA-wscBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr2.1eGUizfofA-wscBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqTqvtHvZOZdrI-144Bq53iqHP95g-BiQ"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *VALEAPENANOMELI25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-24T23:59:59-0300"
  },
  "3296669": {
   "quando": "2026-12-05T11:01:37.194892",
@@ -26542,14 +26535,6 @@
    58217304298
   ],
   "cupom": null,
-  "msg": "PspfhGnXJhFejhk-wvoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspfhGnXJhFejhk-wvoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr2ramZC40xHcQ-18oBq53iqHP95g-BiU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Body bebe 100% algodão alcinha roupa para bebes para verão estanpado para bebes com os tamanhos de 0 a 12 meses*\n\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LaPGVG3QI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-msk3knguycxzc8",
-  "conferido": "2026-12-06T08:04:00.092909",
   "encerrada": "2026-12-06T08:04:09.094305"
  },
  "3296604": {
@@ -26564,15 +26549,7 @@
    946161700,
    58267081038
   ],
-  "cupom": null,
-  "msg": "PsoYBirQXF18ldU-wgMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoYBirQXF18ldU-wgMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoD.pZcd1lBcLU-12EBq53iqHP95g-BiY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 02 unidades Panettone Frutas Cristalizadas 400g Bauducco*\n\nDe ~R$70~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BGz4HJ4JU",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-msee2azdzj0n55",
-  "conferido": "2026-12-07T08:31:56.254062"
+  "cupom": null
  },
  "3296724": {
   "quando": "2026-12-05T11:30:27.632581",
@@ -29668,7 +29645,8 @@
    "120363411869793766@newsletter": "PsrcDAJnWfxIW_Q-12MBq53iqHP95g-Bqg"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VB7C60oTW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mreq8encuolh62"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mreq8encuolh62",
+  "conferido": "2026-12-08T11:03:17.461330"
  },
  "3302865": {
   "quando": "2026-12-08T08:02:05.539681",
@@ -30004,5 +29982,117 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino*\n\nDe ~R$526~\nPor *R$400* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$360*\n\n👉 *Pegar promoção:* https://meli.la/2CSthWc\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930373-MLA91156156056_092025-P.webp"
+ },
+ "3304054": {
+  "quando": "2026-12-08T11:01:00.439303",
+  "titulo": "Panela de Arroz Elétrica Philco Inox PH10P - 127V",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/50bFE23d1f",
+  "publico": null,
+  "produto": "shopee:54011260262",
+  "preco": 179.9,
+  "shopee": [
+   1343318906,
+   54011260262
+  ],
+  "cupom": null,
+  "msg": "PsocmEN1hnFJnsE-wsUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsocmEN1hnFJnsE-wsUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrA7PZwtR5ahGI-11IBq53iqHP95g-BrU"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Panela de Arroz Elétrica Philco Inox PH10P - 127V*\n\nDe ~R$391~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bFE23d1f",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mor7qm51mwow2c"
+ },
+ "3303964": {
+  "quando": "2026-12-08T11:00:39.432442",
+  "titulo": "Monitor Gamer Pichau Athen V3S 27 Pol IPS FHD 1ms 100Hz HDMIVGA PG-ATH27V3S-BL0",
+  "loja": "shopee"
+ },
+ "3304005": {
+  "quando": "2026-12-08T11:00:41.053259",
+  "titulo": "Cafeteira Espresso Automática Dolce Latte 20 bar Mondial PretoInox - CCL-01",
+  "loja": "shopee"
+ },
+ "3304057": {
+  "quando": "2026-12-08T11:00:42.396550",
+  "titulo": "Ar Condicionado Split Hi Wall Agratto Zen Top Inverter 9.000 Btus Frio 220V R-32",
+  "loja": "shopee"
+ },
+ "3304269": {
+  "quando": "2026-12-08T11:00:43.526742",
+  "titulo": "Smartphone Realme C75 5G Dual Sim 8GB RAM 256GB Dimensity 6300 Tela 6,67 Polegadas",
+  "loja": "shopee"
+ },
+ "3304249": {
+  "quando": "2026-12-08T11:00:45.380523",
+  "titulo": "Realme C75 5G Dual Sim 8GB RAM 256GB Dimensity 6300 Tela 6,67\" 120Hz 50MP 5828mAh 45W I",
+  "loja": "shopee"
+ },
+ "3304134": {
+  "quando": "2026-12-08T11:00:48.012811",
+  "titulo": "Ar Condicionado de Janela Hisense Painel Eletrônico Wi-Fi 8.500 BTUs Frio 127V R-32",
+  "loja": "shopee"
+ },
+ "3304089": {
+  "quando": "2026-12-08T11:00:49.235818",
+  "titulo": "Notebook VAIO FE16 AMD Ryzen 7 5825U, Linux, 8GB RAM 256GB M.2 NVMe 16 IPS",
+  "loja": "shopee"
+ },
+ "3303962": {
+  "quando": "2026-12-08T11:00:50.596780",
+  "titulo": "Smart TV LG 55 LED 4K UHD 55UN85CBPSA HDR10",
+  "loja": "shopee"
+ },
+ "3304041": {
+  "quando": "2026-12-08T11:00:52.178667",
+  "titulo": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
+  "loja": "shopee"
+ },
+ "3304070": {
+  "quando": "2026-12-08T11:00:53.823577",
+  "titulo": "Smart TV 49 Philco UHD 4K DLED Roku P49CRA",
+  "loja": "shopee"
+ },
+ "3304158": {
+  "quando": "2026-12-08T11:00:55.128572",
+  "titulo": "Smart TV Philco 49\" 4K UHD Roku com DLED",
+  "loja": "shopee"
+ },
+ "3303994": {
+  "quando": "2026-12-08T11:00:56.732251",
+  "titulo": "Celular Xiaomi Redmi A5 Dual Sim 64GB 128GB Global",
+  "loja": "shopee"
+ },
+ "3304016": {
+  "quando": "2026-12-08T11:00:57.777736",
+  "titulo": "Monitor Gamer Curvo Haiz 32 Va 180hz Qhd 1ms Freesync R1500",
+  "loja": "shopee"
+ },
+ "3303897": {
+  "quando": "2026-12-08T11:00:59.277773",
+  "titulo": "Notebook Asus Vivobook 15 M1502ya Amd Ryzen 7 5825U 16Gb Ram 512Gb Ssd Linux 15,6 Polegadas Fhd Silver Nj612",
+  "loja": "shopee"
+ },
+ "3304183": {
+  "quando": "2026-12-08T11:02:10.736797",
+  "titulo": "Kit com 2 Camisetas Dudalina",
+  "link": "https://meli.la/1zydLzr",
+  "publico": "masculino",
+  "produto": "MLB4693647697",
+  "preco": 187.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  },
+  "msg": "Pspjr896erUyyPc-wvQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspjr896erUyyPc-wvQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspmX8KgPCjuZ.s-17oBq53iqHP95g-BrY"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Camisetas Dudalina Malha Verde Listrado E Verde Médio Verde Médio L/g*\n\nDe ~R$289~\nPor *R$188* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$188*\n\n👉 *Pegar promoção:* https://meli.la/1zydLzr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600909-MLB111914252435_052026-P.webp"
  }
 }
