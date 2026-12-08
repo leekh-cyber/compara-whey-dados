@@ -609,23 +609,6 @@
   }
  },
  {
-  "id": "3305396",
-  "quando": "2026-12-08T15:35:26.003392",
-  "titulo": "Top Esportivo Feminino Suporte Médio Pocket adidas",
-  "texto": "*Top Esportivo Feminino Suporte Médio Pocket adidas Vermelho Liso M*\n\nDe ~R$199~\nPor *R$150* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1YVWu6p\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939508-MLB121823181537_112026-P.webp",
-  "link": "https://meli.la/1YVWu6p",
-  "produto": "MLB6723020832",
-  "publico": "feminino",
-  "preco": 150.09,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3305621",
   "quando": "2026-12-08T16:10:13.399046",
   "titulo": "Mocassim Masculino Em Camurça Linha Esporte Fino Old Money!",
@@ -652,6 +635,23 @@
   "produto": "MLB4969918141",
   "publico": "masculino",
   "preco": 58.0,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3306021",
+  "quando": "2026-12-08T17:55:04.593694",
+  "titulo": "Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original.",
+  "texto": "*Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original*\n\nDe ~R$399~\nPor *R$230* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1hMFCii",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_799983-MLB82577371735_022025-P.webp",
+  "link": "https://meli.la/1hMFCii",
+  "produto": "MLB4000406803",
+  "publico": "masculino",
+  "preco": 229.9,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
