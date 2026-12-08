@@ -187,23 +187,6 @@
   }
  },
  {
-  "id": "3303822",
-  "quando": "2026-12-08T09:46:03.571757",
-  "titulo": "Conjunto Fitness Poliamida Top Duplo Short Cintura Alta Bordô Lisa P",
-  "texto": "*Conjunto Fitness  Poliamida Top Duplo  Short Cintura Alta Bordô Lisa P*\n\nDe ~R$129~\nPor *R$74* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2ErBSS9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624511-MLB121227089634_122026-P.webp",
-  "link": "https://meli.la/2ErBSS9",
-  "produto": "MLB8065510162",
-  "publico": "feminino",
-  "preco": 73.89,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3303692",
   "quando": "2026-12-08T09:46:42.397820",
   "titulo": "Tênis Fila Masculino Speedrocker Skyfoam Corrida",
@@ -236,5 +219,68 @@
    "publicado": "2026-12-08T09:06:03-03:00",
    "ate": "2026-12-08T23:59:59-0300"
   }
+ },
+ {
+  "id": "3304012",
+  "quando": "2026-12-08T10:20:04.397734",
+  "titulo": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentre 80 ml Feminino",
+  "texto": "*Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino*\n\nDe ~R$1088~\nPor *R$621* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$581*\n\n👉 *Pegar promoção:* https://meli.la/2GaBZUB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769081-MLA84848524423_052025-P.webp",
+  "link": "https://meli.la/2GaBZUB",
+  "produto": "MLB36971508",
+  "publico": "feminino",
+  "preco": 620.64,
+  "cupom": {
+   "codigo": "USMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3304032",
+  "quando": "2026-12-08T10:20:11.561641",
+  "titulo": "Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino",
+  "texto": "*Perfume Carolina Herrera Good Girl Eau de Parfum 30 ml feminino*\n\nDe ~R$526~\nPor *R$400* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$360*\n\n👉 *Pegar promoção:* https://meli.la/2CSthWc\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930373-MLA91156156056_092025-P.webp",
+  "link": "https://meli.la/2CSthWc",
+  "produto": "MLB6271498",
+  "publico": "feminino",
+  "preco": 399.99,
+  "cupom": {
+   "codigo": "USMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3303991",
+  "quando": "2026-12-08T10:20:16.763650",
+  "titulo": "Roku Streaming Stick Para Tv Hdfhd Controle Por Voz",
+  "texto": "*Roku Streaming Stick Para Tv Hd/fhd Controle Por Voz*\n\nDe ~R$399~\nPor *R$190* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$170*\n\n👉 *Pegar promoção:* https://meli.la/2RZhNwW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_947612-MLA99369632726_112025-P.webp",
+  "link": "https://meli.la/2RZhNwW",
+  "produto": "MLB54014512",
+  "publico": null,
+  "preco": 189.91,
+  "cupom": {
+   "codigo": "USMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3303999",
+  "quando": "2026-12-08T10:20:24.970586",
+  "titulo": "Relógio Casio G-shock Ga-2100-1adr Carbon Core Guard Cor da correia Preto",
+  "texto": "*Relógio Casio G-shock Ga-2100-1adr Carbon Core Guard Cor da correia Preto Cor do bisel Preto/Cinza Cor do fundo Preto*\n\nDe ~R$819~\nPor *R$371* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1uLQS94\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612759-MLA99510220700_112025-P.webp",
+  "link": "https://meli.la/1uLQS94",
+  "produto": "MLB17822925",
+  "publico": null,
+  "preco": 371.29,
+  "cupom": null
  }
 ]
