@@ -170,20 +170,71 @@
   }
  },
  {
-  "id": "3303588",
-  "quando": "2026-12-08T09:10:40.999865",
-  "titulo": "Camiseta Oversized Larga Passeio Treino 100%",
-  "texto": "*Camiseta Oversized Masculina 100% Algodão*\n\nDe ~R$59~\nPor *R$44* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/21Vqq7C\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716094-MLB113400122512_072026-P.webp",
-  "link": "https://meli.la/21Vqq7C",
-  "produto": "MLB7184154526",
-  "publico": "masculino",
-  "preco": 44.25,
+  "id": "3303771",
+  "quando": "2026-12-08T09:45:05.779680",
+  "titulo": "Kit com 4 Body Splash Arabe 200ml Feminino",
+  "texto": "*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nDe ~R$129~\nPor *R$54* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp",
+  "link": "https://meli.la/1eAhYA1",
+  "produto": "MLB5418680871",
+  "publico": "feminino",
+  "preco": 53.87,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303822",
+  "quando": "2026-12-08T09:46:03.571757",
+  "titulo": "Conjunto Fitness Poliamida Top Duplo Short Cintura Alta Bordô Lisa P",
+  "texto": "*Conjunto Fitness  Poliamida Top Duplo  Short Cintura Alta Bordô Lisa P*\n\nDe ~R$129~\nPor *R$74* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2ErBSS9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624511-MLB121227089634_122026-P.webp",
+  "link": "https://meli.la/2ErBSS9",
+  "produto": "MLB8065510162",
+  "publico": "feminino",
+  "preco": 73.89,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303692",
+  "quando": "2026-12-08T09:46:42.397820",
+  "titulo": "Tênis Fila Masculino Speedrocker Skyfoam Corrida",
+  "texto": "*Tênis Fila Masculino Speedrocker Skyfoam Corrida Preto/vermelho 37 Br*\n\nDe ~R$849~\nPor *R$600* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$600*\n\n👉 *Pegar promoção:* https://meli.la/2pdVG5T\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_812362-MLB116315233384_092026-P.webp",
+  "link": "https://meli.la/2pdVG5T",
+  "produto": "MLB7657189262",
+  "publico": "masculino",
+  "preco": 599.88,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3303753",
+  "quando": "2026-12-08T09:46:46.583221",
+  "titulo": "Monitor Gamer Samsung Odyssey G5 32 Polegadas QHD 165Hz 1ms Free Preto",
+  "texto": "*Monitor Gamer Samsung Odyssey G5 32'', Qhd, 165hz, 1ms, Free Preto*\n\nDe ~R$2299~\nPor *R$1090* 🔥\n\n🎟️ Cupom: *OFERTAS* (8% OFF, até R$100)\n💸 Com o cupom: *R$1003*\n\n👉 *Pegar promoção:* https://meli.la/2aQHrD7\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_938567-MLB89730203613_082025-P.webp",
+  "link": "https://meli.la/2aQHrD7",
+  "produto": "MLB5348159746",
+  "publico": null,
+  "preco": 1090.0,
+  "cupom": {
+   "codigo": "OFERTAS",
+   "id": "73344",
+   "publicado": "2026-12-08T09:06:03-03:00",
+   "ate": "2026-12-08T23:59:59-0300"
   }
  }
 ]
