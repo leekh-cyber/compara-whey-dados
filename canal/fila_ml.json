@@ -592,23 +592,6 @@
   }
  },
  {
-  "id": "3305475",
-  "quando": "2026-12-08T15:35:12.575784",
-  "titulo": "Tênis Masculino Reserva Go Bora Com Cadarço Comfort Original",
-  "texto": "*Tênis Masculino Reserva Go Bora Com Cadarço Comfort Original*\n\nDe ~R$329~\nPor *R$276* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2NcLy6j\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_816714-MLB82131520149_012025-P.webp",
-  "link": "https://meli.la/2NcLy6j",
-  "produto": "MLB4680984552",
-  "publico": "masculino",
-  "preco": 275.9,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3305428",
   "quando": "2026-12-08T15:35:17.833177",
   "titulo": "Perfume Arabe Lattafa Fakhar Rose 100ml Feminino",
@@ -635,6 +618,40 @@
   "produto": "MLB6723020832",
   "publico": "feminino",
   "preco": 150.09,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3305583",
+  "quando": "2026-12-08T16:10:04.327763",
+  "titulo": "Sapatilha Feminina Boneca Tela Tira Com Metal Confortável",
+  "texto": "*Sapatilha Feminina Boneca Tela Tira Com Metal Confortável*\n\nDe ~R$169~\nPor *R$152* 🔥\n\n🎟️ Cupom: *OFERTAESPECIAL*\n💸 Com o cupom: *R$114*\n\n👉 *Pegar promoção:* https://meli.la/1xoni6V",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642312-MLB110377302639_042026-P.webp",
+  "link": "https://meli.la/1xoni6V",
+  "produto": "MLB5356020926",
+  "publico": "feminino",
+  "preco": 152.0,
+  "cupom": {
+   "codigo": "OFERTAESPECIAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3305621",
+  "quando": "2026-12-08T16:10:13.399046",
+  "titulo": "Mocassim Masculino Em Camurça Linha Esporte Fino Old Money!",
+  "texto": "*Mocassim Masculino Em Camurça Linha Esporte Fino Old Money*\n\nDe ~R$279~\nPor *R$180* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1fjvWSq",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_786973-MLB90750152660_082025-P.webp",
+  "link": "https://meli.la/1fjvWSq",
+  "produto": "MLB4179967533",
+  "publico": "masculino",
+  "preco": 180.18,
   "cupom": {
    "codigo": "LOOKDODIA",
    "id": "73317",
