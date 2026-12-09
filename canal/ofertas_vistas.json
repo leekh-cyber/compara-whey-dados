@@ -1,27 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T18:00:29.981736",
+  "quando": "2026-12-09T18:30:29.392007",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:71748": {
-  "quando": "2026-11-09T18:25:30.583624",
-  "titulo": "Cupom de desconto Mercado Livre oferece R$ 450 OFF em suas compras",
-  "id": "71748",
-  "publicado": "2026-11-09T15:19:17-03:00",
-  "ate": "2026-12-09T23:59:59-0300"
- },
- "3190328": {
-  "quando": "2026-11-09T18:26:36.064092",
-  "titulo": "Lâmpada Canbus T10 37 LED 8W 6000K",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B1OTH09Tr",
-  "publico": null,
-  "produto": "shopee:48619986721",
-  "preco": 20.0,
-  "shopee": [
-   1738547171,
-   48619986721
-  ]
  },
  "3190545": {
   "quando": "2026-11-09T19:00:41.602902",
@@ -26745,15 +26725,7 @@
    1420454053,
    20598275752
   ],
-  "cupom": null,
-  "msg": "PsosYZxCLqKfOrY-wqgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsosYZxCLqKfOrY-wqgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoDmjZ9aUzH6rk-1.YBq53iqHP95g-Bnw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente 16L com Sensor Automático Ideal para Banheiro, Cozinha e Escritório, Recarregável Via USB*\n\nDe ~R$197~\nA partir de *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3btO4ogB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgzpwd97babo59",
-  "conferido": "2026-12-08T16:04:00.147588"
+  "cupom": null
  },
  "3298653": {
   "quando": "2026-12-06T18:31:39.286433",
@@ -26768,15 +26740,7 @@
    "publicado": "2026-12-06T09:06:02-03:00",
    "ate": "2026-12-06T23:59:59-0300",
    "encerrado": "2026-12-07T08:03:24.095195"
-  },
-  "msg": "PsrtmtSFu7DRxa8-wikBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrtmtSFu7DRxa8-wikBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoMAlpbkvWMaYI-1yIBq53iqHP95g-Bn0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bluetooth Portátil Monster 30W Som Subwoofer 15H TWS/TF/USB/Aux Para Festa Exteriore Preto*\n\nPor *R$179* 🔥\n\n🎟️ ~Cupom: PROMOTECH~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2WtwfCC",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830243-MLA83172166245_032025-P.webp",
-  "conferido": "2026-12-08T15:03:00.197667"
+  }
  },
  "3298735": {
   "quando": "2026-12-06T19:00:34.039516",
@@ -28483,7 +28447,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo), Cache 4MB, 8 Núcleos, 16 Threads, AM4*\n\nDe ~R$1607~\nPor *R$1029* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIaEf9D38",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zug-mikcmoifbbwic3",
-  "conferido": "2026-12-09T15:03:01.437992"
+  "conferido": "2026-12-09T18:32:49.305407"
  },
  "3304012": {
   "quando": "2026-12-08T11:31:49.034507",
@@ -29173,7 +29137,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*OralGos Escova Premium com Cerdas de Carvão,Cerdas de altadensidade+Pega Antiderrapante*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfkGq7nTm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454",
-  "conferido": "2026-12-09T15:03:01.174814"
+  "conferido": "2026-12-09T18:32:48.897700"
  },
  "3306021": {
   "quando": "2026-12-08T18:01:54.564202",
@@ -29529,7 +29493,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*[sour] 2026 Nova Luz De Projeção LED Luzes Noturnas Giratórias De Natal Papai Noel Casa Decoração De Férias Boutiq*\n\nDe ~R$97~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9cTDweZS",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mu888sfhtgy0af",
-  "conferido": "2026-12-09T15:03:02.201968"
+  "conferido": "2026-12-09T18:32:49.512750"
  },
  "3305621": {
   "quando": "2026-12-09T08:31:44.537520",
@@ -29935,7 +29899,8 @@
    "120363411869793766@newsletter": "Pso1ZEbcqXgN7QY-1.4Bq53iqHP95g-BvU"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Macaquinho Feminino Fitness Curto Academia Canelado Liso*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n🎟️ Cupom: *MELIDESCONTEI*\n💸 Com o cupom: *R$42*\n\n👉 *Pegar promoção:* https://meli.la/1dh1YfZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619103-MLB99849169093_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_619103-MLB99849169093_112025-P.webp",
+  "conferido": "2026-12-09T18:32:49.996947"
  },
  "3308302": {
   "quando": "2026-12-09T13:00:45.423819",
@@ -30220,7 +30185,8 @@
    "120363411869793766@newsletter": "Psqs7LyI7YqCy_g-100Bq53iqHP95g-BwA"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Gabinete Gamer Aquário Acegeek Mercury R425, Mid-Tower, Lateral de Vidro, Preto, AG-MERCURY-R425-BK*\n\nDe ~R$510~\nPor *R$347* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHqv8G0DW",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxd-ly0wt8yi5ua231"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxd-ly0wt8yi5ua231",
+  "conferido": "2026-12-09T18:32:49.737323"
  },
  "3303381": {
   "quando": "2026-12-09T15:31:46.020594",
@@ -30497,5 +30463,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça Tactel Jogger Premium Fitness Academia 2 Bolsos 016 Preto Liso G(42/44)*\n\nDe ~R$64~\nPor *R$32* 🔥\n\n🎟️ Cupom: *ESPECIAL*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/2Frn3cp\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846908-MLB111902440231_052026-P.webp"
+ },
+ "3309308": {
+  "quando": "2026-12-09T18:30:32.998728",
+  "titulo": "Bicicleta Aro 29 GT Sprint MX7 24V index Freio Disco Alumínio Suspensão Aero MTB",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fjVIrGW5D",
+  "publico": null,
+  "produto": "shopee:16892189215",
+  "preco": 739.0,
+  "shopee": [
+   912905460,
+   16892189215
+  ],
+  "cupom": null,
+  "msg": "PsqqBAq83aOI7IM-wr0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqqBAq83aOI7IM-wr0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psotv64StTUGhyU-13QBq53iqHP95g-Bww"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Bicicleta  Aro 29 GT Sprint MX7 24V index Freio Disco Alumínio Suspensão Aero MTB*\n\nDe ~R$1191~\nA partir de *R$739* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjVIrGW5D",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me910y70d7nmf6"
+ },
+ "3303572": {
+  "quando": "2026-12-09T18:31:42.374581",
+  "titulo": "Tênis Sandrini Aero Run Academia Caminhada Treino",
+  "link": "https://meli.la/1f6z18C",
+  "publico": "masculino",
+  "produto": "MLB4113792113",
+  "preco": 39.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  },
+  "msg": "PspjjhQFk4FBRN8-wkgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspjjhQFk4FBRN8-wkgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsryfmLhgox_LeI-16UBq53iqHP95g-Bw0"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Sandrini Aero Run Academia Caminhada Treino*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1f6z18C\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830195-MLB114125738243_072026-P.webp"
  }
 }
