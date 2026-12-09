@@ -1,38 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T13:00:40.119669",
+  "quando": "2026-12-09T13:30:29.417300",
   "titulo": "ultima rodada da nuvem"
- },
- "3188086": {
-  "quando": "2026-11-09T13:30:32.208447",
-  "titulo": "Bandeja Lyor de Bambu Dobrável para Braço de Sofá 25cm Suporte Flexível para Copos e Pratos na Sala Prática e Resis",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/AKc1UH1bSv",
-  "publico": null,
-  "produto": "shopee:56454752340",
-  "preco": 50.0,
-  "shopee": [
-   869809385,
-   56454752340
-  ]
- },
- "3188001": {
-  "quando": "2026-11-09T13:31:41.594783",
-  "titulo": "Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicionador Litrão Salon Line",
-  "loja": "shopee"
- },
- "3188078": {
-  "quando": "2026-11-09T13:31:43.097812",
-  "titulo": "Conjunto 4 Xícaras Wolff Classic de Vidro 100ml Resistente ao Calor para Café Expresso Chás Cappuccino e Bebidas Quen",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9pfktR6Mrt",
-  "publico": null,
-  "produto": "shopee:29187146849",
-  "preco": 28.0,
-  "shopee": [
-   869809385,
-   29187146849
-  ]
  },
  "3189154": {
   "quando": "2026-11-09T14:00:40.908438",
@@ -26709,15 +26678,7 @@
    811879342,
    23193188032
   ],
-  "cupom": null,
-  "msg": "Psqz34CzmwkizgM-wpQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqz34CzmwkizgM-wpQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso__DUQtU89n28-1.4Bq53iqHP95g-Bmg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cacheador Britânia 25mm Revestimento Cerâmico BECE01*\n\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qldErGoiH",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mw7fwehobfnn03",
-  "conferido": "2026-12-08T12:03:10.969305"
+  "cupom": null
  },
  "3298258": {
   "quando": "2026-12-06T13:31:36.024390",
@@ -26726,15 +26687,7 @@
   "publico": null,
   "produto": "MLB1019175924",
   "preco": 188.6,
-  "cupom": null,
-  "msg": "PsqEDa6Ey_gBzLw-wn4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqEDa6Ey_gBzLw-wn4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspPPNPwTcPHumQ-1ysBq53iqHP95g-Bmk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Banderas The Secret EDT 200 ml*\n\nDe ~R$329~\nPor *R$189* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2gfQmdd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662524-MLA80089375935_102024-P.webp",
-  "conferido": "2026-12-08T10:03:17.300798"
+  "cupom": null
  },
  "3298304": {
   "quando": "2026-12-06T14:00:34.596636",
@@ -30093,7 +30046,9 @@
    "120363411869793766@newsletter": "PsrwzSJehIhA4dM-1.4Bq53iqHP95g-Buw"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Gloss Franciny Ehlke Lip Bunny Triple*\n\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1OcP3MpN",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mverbxbkao015a"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825au-mverbxbkao015a",
+  "conferido": "2026-12-09T13:32:56.878896",
+  "encerrada": "2026-12-09T13:33:04.634926"
  },
  "3305269": {
   "quando": "2026-12-09T10:31:45.604361",
@@ -30350,5 +30305,57 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Alive Clássica Rubric Azul Azul G*\n\nPor *R$49* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1EA8tPw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960311-MLB113398962326_072026-P.webp"
+ },
+ "3308336": {
+  "quando": "2026-12-09T13:30:38.971813",
+  "titulo": "Gabinete Gamer Aquário Mancer CV700L Mid Tower Lateral De Vidro Preto MCR-CV700L-BK",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7pvSMPH4DM",
+  "publico": null,
+  "produto": "shopee:23892996530",
+  "preco": 352.9,
+  "shopee": [
+   627750190,
+   23892996530
+  ],
+  "cupom": null,
+  "msg": "Pso8GA4o.jnQylc-whUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso8GA4o.jnQylc-whUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrlH6oKcaDkllc-1zIBq53iqHP95g-Bvg"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Gabinete Gamer Aquário Mancer CV700L, Mid Tower, Lateral De Vidro, Preto, MCR-CV700L-BK*\n\nDe ~R$653~\nPor *R$353* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvSMPH4DM",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwp-m0xbq3ndlnay0f"
+ },
+ "3308361": {
+  "quando": "2026-12-09T13:30:36.597098",
+  "titulo": "Water Cooler Cooler Master Elite Liquid 360 ARGB 360mm Branco - ELW-D36M-A21DA-RW",
+  "loja": "shopee"
+ },
+ "3307673": {
+  "quando": "2026-12-09T13:30:37.823994",
+  "titulo": "Chocolate Ao Leite Lindt Lindor Caixa 75g",
+  "loja": "shopee"
+ },
+ "3303771": {
+  "quando": "2026-12-09T13:31:49.375957",
+  "titulo": "Kit com 4 Body Splash Arabe 200ml Feminino",
+  "link": "https://meli.la/1eAhYA1",
+  "publico": "feminino",
+  "produto": "MLB5418680871",
+  "preco": 53.87,
+  "cupom": {
+   "codigo": "PELEILUMINADA",
+   "id": "73323",
+   "publicado": "2026-12-07T09:06:11-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  },
+  "msg": "PsravXHtISxGOr4-wqcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsravXHtISxGOr4-wqcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqVGFbDKjtGZ2Y-13wBq53iqHP95g-Bvk"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nDe ~R$129~\nPor *R$54* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp"
  }
 }
