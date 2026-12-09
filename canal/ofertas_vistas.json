@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T09:00:35.430784",
+  "quando": "2026-12-09T09:30:25.818547",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:NOMELI": {
-  "quando": "2026-11-09T09:30:33.064625",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 99 (até R$ 60) em Automotivo"
- },
- "3187598": {
-  "quando": "2026-11-09T09:31:42.864757",
-  "titulo": "Smart TV 43\" LG Full HD",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7pugFHLu9u",
-  "publico": null,
-  "produto": "shopee:58257621281",
-  "preco": 1729.0,
-  "shopee": [
-   898761179,
-   58257621281
-  ]
- },
- "3187612": {
-  "quando": "2026-11-09T09:31:40.726046",
-  "titulo": "Smart Tv 43\" Philco QLED HDR10 Roku TV P43KRB",
-  "loja": "shopee"
- },
- "3187705": {
-  "quando": "2026-11-09T09:31:41.903358",
-  "titulo": "Cadeira de Escritório Ergonômica Executiva Mesh Premium Presidente 150Kg NR17 Com Apoio",
-  "loja": "shopee"
- },
- "3187504": {
-  "quando": "2026-11-09T09:32:50.076432",
-  "titulo": "Kit com 2 Travesseiros Antiestresse Carbono 50x70cm Camesa",
-  "link": "https://meli.la/1joktek",
-  "publico": null,
-  "produto": "MLB47536758",
-  "preco": 90.0,
-  "encerrada": "2026-11-10T21:03:29.937867"
  },
  "3187783": {
   "quando": "2026-11-09T10:00:37.424895",
@@ -26628,14 +26592,7 @@
   "titulo": "Mercado Livre: cupom de 18% OFF em produtos selecionados",
   "id": "73226",
   "publicado": "2026-12-04T12:56:11-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "Psprl1feYKLuHhE-wv0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psprl1feYKLuHhE-wv0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrkOkZyjdLItHk-130Bq53iqHP95g-BlU"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*18% OFF, até R$500*\n\nCódigo: *PROMOFLASH18*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "3297837": {
   "quando": "2026-12-06T09:31:42.368095",
@@ -26654,15 +26611,7 @@
    1285432434,
    18999661228
   ],
-  "cupom": null,
-  "msg": "Psrz5p7eV019C8Q-wkEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrz5p7eV019C8Q-wkEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqp7cBcmV07EXw-1_oBq53iqHP95g-BlY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mousepad Gamer P/ Desktop Estampa Mapa Mundi 70X35CM Preto*\n\nDe ~R$41~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6An9KGO8h3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
-  "conferido": "2026-12-08T09:04:21.324655"
+  "cupom": null
  },
  "3297814": {
   "quando": "2026-12-06T09:32:50.840912",
@@ -26677,13 +26626,6 @@
    "publicado": "2026-12-04T12:56:11-03:00",
    "ate": "2026-12-20T23:59:59-0300"
   },
-  "msg": "PsrukiUUbQ3hYQ0-wp8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrukiUUbQ3hYQ0-wp8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoyHURpuJXhMzo-16YBq53iqHP95g-Blc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Blusa Nula Manga Feminina Elegante Franzido Assimétric Preto Branco Marrom Nude G*\n\nDe ~R$99~\nPor *R$62* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2SuAtGq\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_887354-MLB120429305277_102026-P.webp",
   "encerrada": "2026-12-07T21:31:46.240207"
  },
  "3297871": {
@@ -28481,7 +28423,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts Masculino Bermuda Linho Verão Envio Imediato*\n\nDe ~R$119~\nPor *R$79* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2wssDsx",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_763679-MLB109838174226_042026-P.webp",
-  "conferido": "2026-12-08T22:01:48.934145"
+  "conferido": "2026-12-09T09:33:02.752475"
  },
  "3302749": {
   "quando": "2026-12-07T21:01:42.048057",
@@ -28503,7 +28445,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional Cor-1 G*\n\nDe ~R$78~\nPor *R$50* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1py2PAJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_996753-MLB89971829846_082025-P.webp",
-  "conferido": "2026-12-08T22:01:51.516400"
+  "conferido": "2026-12-09T09:33:05.674461"
  },
  "3302848": {
   "quando": "2026-12-07T21:29:20.737458",
@@ -28834,7 +28776,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Corrida Olympikus Marte Masculino Macio Flexível Leve*\n\nDe ~R$246~\nPor *R$170* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1RSSiPL\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_864176-MLB111878145508_062026-P.webp",
-  "conferido": "2026-12-08T21:00:41.261392"
+  "conferido": "2026-12-09T09:32:50.162863"
  },
  "aviso:12.12:2026-12-08": {
   "quando": "2026-12-08T09:00:42.405733",
@@ -28902,7 +28844,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Sandália Feminina Casual Enfeite Metalizado Salto Baixo Moda*\n\nDe ~R$112~\nPor *R$75* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/18piUhd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716406-MLB112679113071_062026-P.webp",
-  "conferido": "2026-12-08T22:01:43.510403"
+  "conferido": "2026-12-09T09:32:59.748321"
  },
  "3303735": {
   "quando": "2026-12-08T09:30:38.103450",
@@ -29617,7 +29559,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Bermuda Short Linho Algodão Masculino Bolso*\n\nDe ~R$99~\nPor *R$85* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/19CJeA8",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_620493-MLB120428688711_102026-P.webp",
-  "conferido": "2026-12-08T21:30:57.628579"
+  "conferido": "2026-12-09T09:32:53.283506"
  },
  "3305387": {
   "quando": "2026-12-08T15:30:39.498250",
@@ -29676,7 +29618,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*212 Vip Rosé Eau De Parfum ( Edp ) 30ml Feminino*\n\nDe ~R$489~\nPor *R$436* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n💸 Com o cupom: *R$416*\n\n👉 *Pegar promoção:* https://meli.la/2faRHpP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_621531-MLB94263209007_102025-P.webp",
-  "conferido": "2026-12-08T22:01:40.311531"
+  "conferido": "2026-12-09T09:32:56.145194"
  },
  "cupom:EXCLUSIVONOMELI": {
   "quando": "2026-12-08T16:00:35.942864",
@@ -30333,5 +30275,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Jaqueta Couro Legítimo Masculina Premium Gola Italiana Slim*\n\nPor *R$478* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/14qbkyG",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_973363-MLB111140340983_052026-P.webp"
+ },
+ "3307266": {
+  "quando": "2026-12-09T09:30:30.297921",
+  "titulo": "Controle Gamer Wireless RGB Compativel Nintendo Switch PC e Android Bluetooth",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fyQK66jGd",
+  "publico": null,
+  "produto": "shopee:54807278996",
+  "preco": 119.81,
+  "shopee": [
+   553989679,
+   54807278996
+  ],
+  "cupom": null,
+  "msg": "Psoufcr7rEYJTaA-wm4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoufcr7rEYJTaA-wm4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp9rZhFia2qKuM-1ywBq53iqHP95g-Bug"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Controle Gamer Wireless RGB Compatível Nintendo Switch, PC e Android – Bluetooth Recarregável*\n\nDe ~R$221~\nA partir de *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyQK66jGd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mt3sux00lon9ce"
+ },
+ "3305428": {
+  "quando": "2026-12-09T09:31:43.647903",
+  "titulo": "Perfume Arabe Lattafa Fakhar Rose 100ml Feminino",
+  "link": "https://meli.la/1g7sgXQ",
+  "publico": "feminino",
+  "produto": "MLB28060225",
+  "preco": 214.0,
+  "cupom": {
+   "codigo": "MELIUM",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspK4RA9RYRaYr0-wpABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspK4RA9RYRaYr0-wpABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoVWK2alvbXuSw-13IBq53iqHP95g-Buk"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Árabe Feminino Fakhar Rose Eau De Parfum 100 ML*\n\nDe ~R$454~\nPor *R$214* 🔥\n\n🎟️ Cupom: *MELIUM*\n\n👉 *Pegar promoção:* https://meli.la/1g7sgXQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_854490-MLA77461267045_072024-P.webp"
  }
 }
