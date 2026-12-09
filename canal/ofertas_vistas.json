@@ -1,32 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T19:30:26.329488",
+  "quando": "2026-12-09T20:00:34.634468",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:71749": {
-  "quando": "2026-11-09T20:00:34.949565",
-  "titulo": "Use cupom Mercado Livre e tenha desconto de R$ 330",
-  "id": "71749",
-  "publicado": "2026-11-09T15:20:29-03:00",
-  "ate": "2026-12-09T23:59:59-0300"
- },
- "3190836": {
-  "quando": "2026-11-09T20:01:43.106781",
-  "titulo": "Patinete Elétrico De 350w Com Uma Bateria De Alta Alcança Velocidades De 25-30kmh Com Autonomia De 4-5 Horas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7VHqXvmW0O",
-  "publico": null,
-  "produto": "shopee:58204359689",
-  "preco": 1012.0,
-  "shopee": [
-   1235724103,
-   58204359689
-  ]
- },
- "3190848": {
-  "quando": "2026-11-09T20:01:41.605928",
-  "titulo": "Lâmpada Canbus T10 37 LED 8W 6000K – 2 Unidades",
-  "loja": "shopee"
  },
  "3190865": {
   "quando": "2026-11-09T20:30:30.184696",
@@ -26787,15 +26762,7 @@
    711956222,
    19608449740
   ],
-  "cupom": null,
-  "msg": "PsrWjDl_3Kv.BnQ-wscBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrWjDl_3Kv.BnQ-wscBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoS0me6LAJeC0Y-1_4Bq53iqHP95g-BoI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Selagem Orgânica + Hidratação + Brilho Máximo*\n\nDe ~R$158~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8nH2Oko9",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mm7xaox9fr402d",
-  "conferido": "2026-12-08T19:04:04.424952"
+  "cupom": null
  },
  "3298853": {
   "quando": "2026-12-06T20:01:47.931083",
@@ -26805,14 +26772,6 @@
   "produto": "MLB80572899",
   "preco": 193.0,
   "cupom": null,
-  "msg": "PspiXGJW9woXCw8-whoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspiXGJW9woXCw8-whoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp6VJp7yzcyyIc-18oBq53iqHP95g-BoM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Parfum Homem Cor.agio Elixir Masculino - 100ml*\n\nDe ~R$339~\nPor *R$193* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18tnKhj",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_604319-MLA119486912125_102026-P.webp",
-  "conferido": "2026-12-08T08:33:31.204982",
   "encerrada": "2026-12-08T08:33:39.629492"
  },
  "3299078": {
@@ -29384,7 +29343,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Atualizado Projetor Smart HY 320 Android Full HD 1080x720 Bluetooth Wi-fi Dibea*\n\nA partir de *R$220* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJMm246xN",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-mtg21hdm7rb9a6",
-  "conferido": "2026-12-09T17:03:00.502151"
+  "conferido": "2026-12-09T20:03:05.257303"
  },
  "3306229": {
   "quando": "2026-12-09T08:01:50.848056",
@@ -29406,7 +29365,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Luna Rubi Natura Deo Parfum Feminino - 50ml*\n\nDe ~R$219~\nPor *R$107* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/2gGFVPN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_751536-MLA108924134966_032026-P.webp",
-  "conferido": "2026-12-09T14:02:56.569435"
+  "conferido": "2026-12-09T20:03:11.618894"
  },
  "3307081": {
   "quando": "2026-12-09T08:30:34.304773",
@@ -29575,7 +29534,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Antena Digital Interna Externa Full Hdtv 4K Cabo Grande*\n\nDe ~R$41~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzwhy0qy0",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mvepapsw89372e",
-  "conferido": "2026-12-09T16:32:58.327265"
+  "conferido": "2026-12-09T20:03:03.692002"
  },
  "3305273": {
   "quando": "2026-12-09T10:01:50.032213",
@@ -29669,7 +29628,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Cadeira Balanço Elétrica Multifuncional Bebê Com Mosquiteiro*\n\nDe ~R$569~\nPor *R$296* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDM2bmxIj",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvlf8e2s34zn56",
-  "conferido": "2026-12-09T17:03:00.011407"
+  "conferido": "2026-12-09T20:03:04.751344"
  },
  "3305235": {
   "quando": "2026-12-09T11:01:48.432201",
@@ -29911,7 +29870,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Gabinete Gamer Aquário Mancer CV700L, Mid Tower, Lateral De Vidro, Preto, MCR-CV700L-BK*\n\nDe ~R$653~\nPor *R$353* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvSMPH4DM",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwp-m0xbq3ndlnay0f",
-  "conferido": "2026-12-09T16:32:58.801197"
+  "conferido": "2026-12-09T20:03:04.116556"
  },
  "3308361": {
   "quando": "2026-12-09T13:30:36.597098",
@@ -29970,7 +29929,8 @@
    "120363411869793766@newsletter": "PsooRunMEZRUlcU-1xoBq53iqHP95g-Bvo"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Camiseta Masculina Lisa Básica 100% Algodão*\n\nDe ~R$117~\nPor *R$59* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1aqSmNt",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp",
+  "conferido": "2026-12-09T20:03:05.497947"
  },
  "3304591": {
   "quando": "2026-12-09T14:01:49.065757",
@@ -29991,7 +29951,8 @@
    "120363411869793766@newsletter": "PsqL9F1hzyVdfAc-19gBq53iqHP95g-Bvs"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Alhambra Maison No. 2 Eau De Parfum 80 Ml Em Spray Masculino*\n\nDe ~R$289~\nPor *R$179* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/14GaefP\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776121-MLB108663465894_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776121-MLB108663465894_032026-P.webp",
+  "conferido": "2026-12-09T20:03:08.571487"
  },
  "3308566": {
   "quando": "2026-12-09T14:30:29.562581",
@@ -30267,7 +30228,8 @@
    "120363411869793766@newsletter": "PsqdmfISJPBPed8-1x8Bq53iqHP95g-BwY"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Placa Mãe Gigabyte B550M Aorus Elite, DDR4, AMD AM4, mATX, Chipset B550, 9MB55MAEL-00-G13*\n\nDe ~R$1041~\nPor *R$750* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3gZtalhz",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mor3rtrrv668e3"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mor3rtrrv668e3",
+  "conferido": "2026-12-09T20:03:04.360127"
  },
  "3299082": {
   "quando": "2026-12-09T17:00:40.945757",
@@ -30534,5 +30496,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex*\n\nDe ~R$82~\nPor *R$49* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2WFKiQQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633001-MLB79675473627_092024-P.webp"
+ },
+ "3309520": {
+  "quando": "2026-12-09T20:00:40.831192",
+  "titulo": "Colchão Luuna Essential Firme D28, 10 Anos Garantia",
+  "loja": "shopee"
+ },
+ "3309309": {
+  "quando": "2026-12-09T20:00:42.794589",
+  "titulo": "Controle GameSir T4 Nova Lite Sem Fio para PC Switch Android iOS Celular Steam com Hall Effect",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g5tpXMH6d",
+  "publico": null,
+  "produto": "shopee:58261864970",
+  "preco": 192.0,
+  "shopee": [
+   1793507407,
+   58261864970
+  ],
+  "cupom": null,
+  "msg": "PsprZUoCWKW6WJs-ws4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsprZUoCWKW6WJs-ws4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrAPty_0qvyc_I-1xEBq53iqHP95g-BxI"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Controle GameSir T4 Nova Lite Sem Fio para PC Switch Android iOS Celular Steam com Hall Effect*\n\nDe ~R$249~\nA partir de *R$192* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5tpXMH6d",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mq36yggsrlz5a9"
+ },
+ "3309485": {
+  "quando": "2026-12-09T20:01:55.015822",
+  "titulo": "Kit 4 Camiseta Oversized Streetwear Basica Gola Alta Algodao",
+  "link": "https://meli.la/1zN1BC6",
+  "publico": "masculino",
+  "produto": "MLB5522563658",
+  "preco": 136.49,
+  "cupom": null,
+  "msg": "PspI_VVRkkV22L8-wqwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspI_VVRkkV22L8-wqwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoWb5x_vVxDSSQ-1y0Bq53iqHP95g-BxM"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Camiseta Oversized Streetwear Básica Gola Alta Algodão*\n\nDe ~R$189~\nPor *R$136* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zN1BC6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_891083-MLB111529017397_052026-P.webp"
  }
 }
