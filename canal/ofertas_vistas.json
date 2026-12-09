@@ -1,32 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T10:30:29.013360",
+  "quando": "2026-12-09T11:00:31.182293",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFFNAMODA": {
-  "quando": "2026-11-09T11:00:36.152918",
-  "titulo": "Cupom Mercado Livre: 15% OFF acima de R$ 79 (até R$ 60) em Moda"
- },
- "3188031": {
-  "quando": "2026-11-09T11:01:42.913765",
-  "titulo": "Calça Legging Fitness Feminina Canelada Cintura Alta Modeladora com Brilho",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80E6XlcHhp",
-  "publico": "feminino",
-  "produto": "shopee:23198570477",
-  "preco": 53.0,
-  "shopee": [
-   417489596,
-   23198570477
-  ]
- },
- "3187545": {
-  "quando": "2026-11-09T11:02:51.465137",
-  "titulo": "Cama Box Baú Queen Ortobom Airtech Molas Ensacadas Bege Com Suede",
-  "link": "https://meli.la/145guLw",
-  "publico": null,
-  "produto": "MLB37262591",
-  "preco": 1481.0
  },
  "3188047": {
   "quando": "2026-11-09T11:30:31.454711",
@@ -26645,14 +26620,7 @@
   "titulo": "15% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73239",
   "publicado": "2026-12-04T13:06:09-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "Psp6TpfORTUGPtE-wiIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp6TpfORTUGPtE-wiIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp5URMQYlv1c8k-16ABq53iqHP95g-Blw"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*15% OFF, até R$500*\n\nCódigo: *PROMOFLASH15*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "3297872": {
   "quando": "2026-12-06T11:01:40.373527",
@@ -26676,15 +26644,7 @@
    408653169,
    22992916408
   ],
-  "cupom": null,
-  "msg": "PspbdSWvSsQzUdc-wiwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspbdSWvSsQzUdc-wiwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoA4RncfPYalrc-15wBq53iqHP95g-Bl0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível*\n\nDe ~R$71~\nPor *R$44* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LE2Quifb8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mo8d3xtxxj44bc",
-  "conferido": "2026-12-08T08:33:07.114152"
+  "cupom": null
  },
  "3297986": {
   "quando": "2026-12-06T11:02:52.423161",
@@ -26698,15 +26658,7 @@
    "id": "73228",
    "publicado": "2026-12-04T12:56:11-03:00",
    "ate": "2026-12-20T23:59:59-0300"
-  },
-  "msg": "PsrrxSB1z920SCo-wtQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrrxSB1z920SCo-wtQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psoh95_4sb9VoWw-1xwBq53iqHP95g-Bl4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$60* 🔥\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
-  "conferido": "2026-12-08T09:32:59.269623"
+  }
  },
  "3298047": {
   "quando": "2026-12-06T11:30:27.138865",
@@ -30084,7 +30036,8 @@
    "120363411869793766@newsletter": "PsqfJ_Bm8fmBe8Q-1ywBq53iqHP95g-BuE"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Atualizado Projetor Smart HY 320 Android Full HD 1080x720 Bluetooth Wi-fi Dibea*\n\nA partir de *R$220* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJMm246xN",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-mtg21hdm7rb9a6"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-mtg21hdm7rb9a6",
+  "conferido": "2026-12-09T11:02:54.808942"
  },
  "3306229": {
   "quando": "2026-12-09T08:01:50.848056",
@@ -30330,5 +30283,52 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Organizador De Mesa Giratório Para Maquiagem Cosméticos Creme*\n\nDe ~R$45~\nPor *R$33* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1h7q9YZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_702800-MLB110550157989_042026-P.webp"
+ },
+ "3307627": {
+  "quando": "2026-12-09T11:00:34.969951",
+  "titulo": "Fonte ATX Gamemax 600W GS600 com Cabo PFC Ativo 80 Plus White Preto",
+  "loja": "shopee"
+ },
+ "3307656": {
+  "quando": "2026-12-09T11:00:36.481179",
+  "titulo": "Cadeira Balanço Elétrica Multifuncional Bebê Com Mosquiteiro",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gDM2bmxIj",
+  "publico": null,
+  "produto": "shopee:58273169568",
+  "preco": 296.0,
+  "shopee": [
+   1812393645,
+   58273169568
+  ],
+  "cupom": null,
+  "msg": "Psrjxx3lXYnyOMQ-wt8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrjxx3lXYnyOMQ-wt8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso2NznQgnb3ASk-10kBq53iqHP95g-Bu4"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Cadeira Balanço Elétrica Multifuncional Bebê Com Mosquiteiro*\n\nDe ~R$569~\nPor *R$296* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDM2bmxIj",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvlf8e2s34zn56"
+ },
+ "3305235": {
+  "quando": "2026-12-09T11:01:48.432201",
+  "titulo": "Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino",
+  "link": "https://meli.la/11xddTk",
+  "publico": "masculino",
+  "produto": "MLB4232439313",
+  "preco": 195.99,
+  "cupom": {
+   "codigo": "LOOKDODIA",
+   "id": "73317",
+   "publicado": "2026-12-07T09:06:08-03:00",
+   "ate": "2026-12-11T23:59:59-0300"
+  },
+  "msg": "PsrR1_c_rPIgsy8-wjABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrR1_c_rPIgsy8-wjABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspjyZWfG7aNPAM-13MBq53iqHP95g-Bu8"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino*\n\nDe ~R$399~\nPor *R$196* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/11xddTk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_851424-MLB122937719599_122026-P.webp"
  }
 }
