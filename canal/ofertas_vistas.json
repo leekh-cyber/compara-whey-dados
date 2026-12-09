@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-08T21:00:34.409816",
+  "quando": "2026-12-08T21:30:36.585069",
   "titulo": "ultima rodada da nuvem"
- },
- "3186923": {
-  "quando": "2026-11-08T21:01:50.694217",
-  "titulo": "Caixa de som Portátil LG XBOOM XG9S Bluetooth - 24 horas de bateria - IP67",
-  "loja": "shopee"
- },
- "3186899": {
-  "quando": "2026-11-08T21:01:52.481228",
-  "titulo": "Mesinha Infantil Portátil Com Porta Objetos Mesa De Colo Estudo Lanche Suporte Tablet E Atividades",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2BGIfN3opc",
-  "publico": null,
-  "produto": "shopee:52658576440",
-  "preco": 42.0,
-  "shopee": [
-   1592831479,
-   52658576440
-  ]
- },
- "3186926": {
-  "quando": "2026-11-08T21:30:33.104427",
-  "titulo": "Soundbar JBL Bluetooth Cinema SB180 2.1 Canais Subwoofer de 6,5\" Sem Fio 110W RMS",
-  "loja": "shopee"
- },
- "3186903": {
-  "quando": "2026-11-08T21:30:35.020584",
-  "titulo": "SUPORTE BOTIJÃO DE GÁS PAREDE C 2 PARAFUSOS E BUCHAS REFORÇADO KIT",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1LhBhoJJ3s",
-  "publico": null,
-  "produto": "shopee:58209305993",
-  "preco": 20.0,
-  "shopee": [
-   672880157,
-   58209305993
-  ]
  },
  "3186907": {
   "quando": "2026-11-08T21:31:44.642612",
@@ -26646,13 +26610,6 @@
    "publicado": "2026-12-04T12:56:11-03:00",
    "ate": "2026-12-20T23:59:59-0300"
   },
-  "msg": "PspPpRuY2DwRLxw-wl8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspPpRuY2DwRLxw-wl8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspAlTIHHxyD4vQ-138Bq53iqHP95g-BkY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bota Adventure Masculina Coturno Botina Oferta Limitada*\n\nDe ~R$119~\nPor *R$65* 🔥 no pix\n\n🎟️ Cupom: *CORREAQUIML25* (25% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2HSDgPi\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.webp",
   "encerrada": "2026-12-06T08:04:24.437081"
  },
  "cupom:MAISOFERTAS22": {
@@ -26660,14 +26617,7 @@
   "titulo": "Garanta 22% OFF em Casa, Moda e mais com cupom Mercado Livre",
   "id": "73233",
   "publicado": "2026-12-04T12:56:14-03:00",
-  "ate": "2026-12-20T23:59:59-0300",
-  "msg": "PsqeeSLgGshQdEI-wvABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqeeSLgGshQdEI-wvABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqjgak8oIUxtUs-1.wBq53iqHP95g-Bkc"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*22% OFF, até R$500*\nem Casa, Moda e mais com cupom Mercado Livre\n\nCódigo: *MAISOFERTAS22*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-20T23:59:59-0300"
  },
  "3297501": {
   "quando": "2026-12-05T21:31:33.083469",
@@ -28002,7 +27952,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creme Hidratante Loreal Paris Revitalift Hialurônico Noite*\n\nDe ~R$75~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xbrFPBBZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mpjt6fdqfb4336",
-  "conferido": "2026-12-08T18:03:11.790318"
+  "conferido": "2026-12-08T21:30:41.361186"
  },
  "3298965": {
   "quando": "2026-12-07T08:01:50.893225",
@@ -28225,7 +28175,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bóia Infantil Colete Salva Vidas Com Alça de Ombro de 1 a 7 anos Não Fura Kids Premium*\n\nDe ~R$60~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnAx95Hro",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mskmer1d47igcb",
-  "conferido": "2026-12-08T18:03:02.097396"
+  "conferido": "2026-12-08T21:30:40.154903"
  },
  "3300100": {
   "quando": "2026-12-07T10:30:36.013671",
@@ -28275,7 +28225,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Bebê Infantil Blusa e Calça Manga Longa 100% Algodão Unissex Menina Menino RN ao GG Ref. 2009*\n\nDe ~R$27~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcjyvRYMB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mp2fyxjtbapy2c",
-  "conferido": "2026-12-08T18:03:11.569443"
+  "conferido": "2026-12-08T21:30:41.140398"
  },
  "3300561": {
   "quando": "2026-12-07T11:30:30.755836",
@@ -28403,7 +28353,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Blocos Magnéticos Infantil 3D Natal Natalino Brinquedo Moderno ímã 41pcs Educativo Montagem Criativa*\n\nDe ~R$128~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Lf3kCev",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mumadqcdlgjma3",
-  "conferido": "2026-12-08T18:03:02.522416"
+  "conferido": "2026-12-08T21:30:40.681601"
  },
  "3301228": {
   "quando": "2026-12-07T14:02:01.418983",
@@ -28448,7 +28398,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fralda Pampers Confort Sec Jumbo Plus M com 148un*\n\nDe ~R$226~\nPor *R$136* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zztoj24Vl",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rblo-lmypvt6aoboj4c",
-  "conferido": "2026-12-08T18:03:12.016206"
+  "conferido": "2026-12-08T21:30:41.618638"
  },
  "3301461": {
   "quando": "2026-12-07T15:00:34.985736",
@@ -28529,7 +28479,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Potes Herméticos 2L Lavanderia Copo Medidor Bico Dosador Porta Sabão em Pó Amaciante Anti Vazamento*\n\nDe ~R$100~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BH2coLwMs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mosc7lrooo3n52",
-  "conferido": "2026-12-08T18:03:01.661981"
+  "conferido": "2026-12-08T21:30:39.686944"
  },
  "3301851": {
   "quando": "2026-12-07T16:35:18.514052",
@@ -28551,7 +28501,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Grinch Moods - Escolha A Cor Lançamento 2024 Amora Black*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeCEHTqqm",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-m1hbupgivfbc81",
-  "conferido": "2026-12-08T18:03:01.879333"
+  "conferido": "2026-12-08T21:30:39.919242"
  },
  "3301950": {
   "quando": "2026-12-07T17:00:34.367944",
@@ -28578,7 +28528,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Pijama Brilha no Escuro Personagens Menina Infantil Minnie Stitch Malha Levinha*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjS2xDO2E",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mru97oytoy6d09",
-  "conferido": "2026-12-08T18:03:02.299509"
+  "conferido": "2026-12-08T21:30:40.387474"
  },
  "3302194": {
   "quando": "2026-12-07T18:00:40.539098",
@@ -28600,7 +28550,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pasta De Amendoim Integral 100% Amendoim Crocante - 1kg Manicrem*\n\nDe ~R$31~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3dSEYQAG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9uxo22dodyb6",
-  "conferido": "2026-12-08T18:03:12.346627"
+  "conferido": "2026-12-08T21:30:41.882366",
+  "encerrada": "2026-12-08T21:30:49.792716"
  },
  "3302305": {
   "quando": "2026-12-07T18:30:33.894097",
@@ -29103,7 +29054,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT14ei2q3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
-  "conferido": "2026-12-08T18:03:12.554385"
+  "conferido": "2026-12-08T21:30:49.792746"
  },
  "3303505": {
   "quando": "2026-12-08T08:30:35.603982",
@@ -29553,7 +29504,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo), Cache 4MB, 8 Núcleos, 16 Threads, AM4*\n\nDe ~R$1607~\nPor *R$1029* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIaEf9D38",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zug-mikcmoifbbwic3",
-  "conferido": "2026-12-08T18:03:01.401664"
+  "conferido": "2026-12-08T21:30:39.254122"
  },
  "3304012": {
   "quando": "2026-12-08T11:31:49.034507",
@@ -29597,7 +29548,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Caixa de Som Bluetooth JBL Boombox 4 Preta, Bateria de Até 34H,  à Prova d’Água e Resistente a Poeira IP68 e 210W*\n\nDe ~R$3689~\nPor *R$2213* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fc0T2nGOn",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-mr9daxuo07wn1f",
-  "conferido": "2026-12-08T18:03:13.106540"
+  "conferido": "2026-12-08T21:30:50.248132",
+  "encerrada": "2026-12-08T21:30:57.165316"
  },
  "3304382": {
   "quando": "2026-12-08T12:02:02.881244",
@@ -29925,7 +29877,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chave de fenda elétrica recarregável de precisão 46 em 1*\n\nDe ~R$156~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyP5sRxhS",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mu0awolarsow69",
-  "conferido": "2026-12-08T18:03:12.798247"
+  "conferido": "2026-12-08T21:30:50.019391"
  },
  "3305163": {
   "quando": "2026-12-08T15:01:49.046279",
@@ -29946,7 +29898,8 @@
    "120363411869793766@newsletter": "PsqYPYC23AOw0aw-14QBq53iqHP95g-Bsc"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Bermuda Short Linho Algodão Masculino Bolso*\n\nDe ~R$99~\nPor *R$85* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/19CJeA8",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620493-MLB120428688711_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620493-MLB120428688711_102026-P.webp",
+  "conferido": "2026-12-08T21:30:57.628579"
  },
  "3305387": {
   "quando": "2026-12-08T15:30:39.498250",
@@ -30235,7 +30188,8 @@
    "120363411869793766@newsletter": "PsofcBwSDOltJeg-1wsBq53iqHP95g-BtQ"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*OralGos Escova Premium com Cerdas de Carvão,Cerdas de altadensidade+Pega Antiderrapante*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfkGq7nTm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454",
+  "conferido": "2026-12-08T21:30:38.933672"
  },
  "3306021": {
   "quando": "2026-12-08T18:01:54.564202",
@@ -30277,7 +30231,8 @@
    "120363411869793766@newsletter": "Pspm8DG33hnCj3M-16MBq53iqHP95g-BtY"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Novo Guarda Chuva Automático Alta Resistência a Chuvas e Vento Forte Com Proteção UV*\n\nDe ~R$59~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSGYwCWIh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md27szddhb8ye6"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md27szddhb8ye6",
+  "conferido": "2026-12-08T21:30:57.165349"
  },
  "3306054": {
   "quando": "2026-12-08T18:31:50.615851",
