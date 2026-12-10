@@ -1,110 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T10:00:34.349914",
+  "quando": "2026-12-10T10:30:28.927180",
   "titulo": "ultima rodada da nuvem"
- },
- "3192545": {
-  "quando": "2026-11-10T10:30:33.230348",
-  "titulo": "Gabinete Gamer Mancer CV450 Mini-Tower Lateral de Vidro Preto, MCR-CV450-BK",
-  "loja": "shopee"
- },
- "3192578": {
-  "quando": "2026-11-10T10:30:52.372560",
-  "titulo": "Fonte ATX Gamemax 600W GS600 com Cabo PFC Ativo 80 Plus White Preto",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4LKpjnd7fa",
-  "publico": null,
-  "produto": "shopee:46856458828",
-  "preco": 241.0,
-  "shopee": [
-   344381236,
-   46856458828
-  ],
-  "encerrada": "2026-11-12T10:03:46.324744"
- },
- "3192567": {
-  "quando": "2026-11-10T10:30:35.958705",
-  "titulo": "Cadeira Presidente Ergonomica Escritorio Mesh Reclinavel Com Apoio De Pes Retratil E Apoio De Cabeça",
-  "loja": "shopee"
- },
- "3192517": {
-  "quando": "2026-11-10T10:30:36.741055",
-  "titulo": "Monitor Gamer Duex Pro 27 QHD 180Hz 05ms 2hdmi 2dp Preto",
-  "loja": "shopee"
- },
- "3192471": {
-  "quando": "2026-11-10T10:30:37.494288",
-  "titulo": "Monitor Gamer Mancer Horizon Z2, 27 Pol, VA, FHD, 100Hz, 1ms, HDMIVGA, MCR-HZN27-BL2",
-  "loja": "shopee"
- },
- "3192470": {
-  "quando": "2026-11-10T10:30:38.711194",
-  "titulo": "Fonte Cougar Atlas 650W 80 Plus Bronze ATX 3.1 PFC Ativo Preto - 31AA065001P01",
-  "loja": "shopee"
- },
- "3192557": {
-  "quando": "2026-11-10T10:30:40.809574",
-  "titulo": "Water Cooler Gamer Ninja Yuki, ARGB, 360mm, Intel-AMD, Controladora, Black, GN-WC-YK360RB",
-  "loja": "shopee"
- },
- "3192499": {
-  "quando": "2026-11-10T10:30:41.633142",
-  "titulo": "Kit Ventoinhas TGT Striker, Rainbow, 5x120mm, TGT-STK5-BLRBW",
-  "loja": "shopee"
- },
- "3192550": {
-  "quando": "2026-11-10T10:30:42.457470",
-  "titulo": "PowerBank Baseus FC51 Bipow2 Pro 10000mAh20000mAh 22.5W com Cabo Integrado e Display Digital EnerFill",
-  "loja": "shopee"
- },
- "3192528": {
-  "quando": "2026-11-10T10:30:43.317112",
-  "titulo": "PowerBank Baseus FC51 Bipow2 Pro 20000mAh 22.5W com Cabo Integrado e Display Digital En",
-  "loja": "shopee"
- },
- "3192602": {
-  "quando": "2026-11-10T10:30:44.605569",
-  "titulo": "Máquina Lavar Brastemp 14Kg Ciclo Tira Manchas Branca",
-  "loja": "shopee"
- },
- "3192502": {
-  "quando": "2026-11-10T10:30:46.740787",
-  "titulo": "Gabinete Gamer Mancer CV450 Mini-Tower Lateral de Vidro Com 9 Fans Preto MCR-CV450",
-  "loja": "shopee"
- },
- "3192526": {
-  "quando": "2026-11-10T10:30:47.520677",
-  "titulo": "Gabinete Gamer Aquário em Vidro Com 4 Fans RGB GB1796",
-  "loja": "shopee"
- },
- "3192516": {
-  "quando": "2026-11-10T10:30:48.561877",
-  "titulo": "Headset Gamer Havit Fuxi-H5D P2 3.5Mm Drivers De 50Mm Preto Multiplataforma",
-  "loja": "shopee"
- },
- "3192540": {
-  "quando": "2026-11-10T10:30:49.321447",
-  "titulo": "Monitor Gamer Haiz 25'' 144hz 0.5ms 1920x1080 HDR10 Resolução FHD HDMIDP Painel IPS VE",
-  "loja": "shopee"
- },
- "3192464": {
-  "quando": "2026-11-10T10:30:50.376585",
-  "titulo": "PC Home Essential S, Intel Core i3, 8GB DE RAM, SSD 120GB",
-  "loja": "shopee"
- },
- "3192524": {
-  "quando": "2026-11-10T10:30:51.077201",
-  "titulo": "iPhone 17 Pro  17 Pro Max, 256GB, 12GB RAM, 5G, Tela OLED de 6,9”",
-  "loja": "shopee"
- },
- "3192072": {
-  "quando": "2026-11-10T10:32:04.970825",
-  "titulo": "Ar Condicionado Portátil Haier 12000 Btus Frio 110v R32 Branco 110v",
-  "link": "https://meli.la/1MXTP9J",
-  "publico": null,
-  "produto": "MLB78717889",
-  "preco": 1651.0,
-  "encerrada": "2026-11-10T21:34:15.790277"
  },
  "cupom:ECONOMIZE": {
   "quando": "2026-11-10T11:00:36.807698",
@@ -26675,14 +26572,6 @@
    58214717915
   ],
   "cupom": null,
-  "msg": "Psrd6Fy6TMh6Kvo-wsQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrd6Fy6TMh6Kvo-wsQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsruMi7igE5HOlg-18wBq53iqHP95g-Bos"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Upgrade Gamer, AMD Ryzen 5 3400G, A520M*\n\nDe ~R$1494~\nPor *R$882* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgTLw61Vc",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mqxr350kofeuc8",
-  "conferido": "2026-12-08T18:03:02.744119",
   "encerrada": "2026-12-08T18:03:11.569415"
  },
  "3300342": {
@@ -28051,7 +27940,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$899~\nPor *R$377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
-  "conferido": "2026-12-09T21:30:39.656315"
+  "conferido": "2026-12-10T10:32:58.166142"
  },
  "3304544": {
   "quando": "2026-12-08T12:30:42.077207",
@@ -28120,7 +28009,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Blusa Feminina Crepinho Renda Frente Única Assimétrica*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2XZHQp1",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983326-MLB110079643686_042026-P.webp",
-  "conferido": "2026-12-09T21:30:45.105030"
+  "conferido": "2026-12-10T10:33:03.931470"
  },
  "3304723": {
   "quando": "2026-12-08T13:00:38.174502",
@@ -28701,7 +28590,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original*\n\nDe ~R$399~\nPor *R$230* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1hMFCii",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_799983-MLB82577371735_022025-P.webp",
-  "conferido": "2026-12-09T21:30:34.094835"
+  "conferido": "2026-12-10T10:32:52.282523"
  },
  "3305999": {
   "quando": "2026-12-08T18:30:28.888502",
@@ -28745,7 +28634,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 50ml*\n\nDe ~R$969~\nPor *R$459* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/32x4ii5\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_622832-MLA122887183925_122026-P.webp",
-  "conferido": "2026-12-09T21:30:42.384195"
+  "conferido": "2026-12-10T10:33:01.156673"
  },
  "cupom:73391": {
   "quando": "2026-12-08T19:00:38.629632",
@@ -28813,7 +28702,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$58* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-09T21:30:47.894135"
+  "conferido": "2026-12-10T10:33:06.796167"
  },
  "3306044": {
   "quando": "2026-12-08T19:21:57.812752",
@@ -29693,7 +29582,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camisa Treino Sem Mangas Tiro26 Cr Flamengo adidas Marrom M*\n\nDe ~R$249~\nPor *R$150* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$134*\n\n👉 *Pegar promoção:* https://meli.la/2aeDL33\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_795285-MLB118172194404_102026-P.webp",
-  "conferido": "2026-12-09T21:30:36.962358"
+  "conferido": "2026-12-10T10:32:55.341789"
  },
  "3308768": {
   "quando": "2026-12-09T15:30:31.604176",
@@ -30484,5 +30373,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Regata De Linho Feminina Decote V Hering*\n\nDe ~R$159~\nPor *R$75* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1rFdKZL\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_785473-MLB105982975550_022026-P.webp"
+ },
+ "3310693": {
+  "quando": "2026-12-10T10:30:33.526735",
+  "titulo": "Body Feminino Fivela bicolor casual verão moda praia",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6L6fyApo3m",
+  "publico": "feminino",
+  "produto": "shopee:58269594849",
+  "preco": 35.9,
+  "shopee": [
+   1251353809,
+   58269594849
+  ],
+  "cupom": null,
+  "msg": "PsqsbUIBsYatuco-wooBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqsbUIBsYatuco-wooBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspHnA4VU5XaEHs-16kBq53iqHP95g-Bx8"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Body Feminino Fivela bicolor casual verão moda praia*\n\nDe ~R$62~\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6fyApo3m",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mttj2rjfbjsyed"
+ },
+ "3310888": {
+  "quando": "2026-12-10T10:31:45.733348",
+  "titulo": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
+  "link": "https://meli.la/28quE5a",
+  "publico": "masculino",
+  "produto": "MLB3443829616",
+  "preco": 67.77,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsrAyn2eFIWYaNo-wvoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrAyn2eFIWYaNo-wvoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqm2wZ6YYNbWjM-11YBq53iqHP95g-ByA"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$68* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp"
  }
 }
