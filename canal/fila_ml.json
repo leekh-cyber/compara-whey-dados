@@ -458,18 +458,6 @@
   }
  },
  {
-  "id": "3311327",
-  "quando": "2026-12-10T12:05:06.136280",
-  "titulo": "Tênis Feminino Grand Court 3.0 adidas",
-  "texto": "*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp",
-  "link": "https://meli.la/25CsEK1",
-  "produto": "MLB47557140",
-  "publico": "feminino",
-  "preco": 163.18,
-  "cupom": null
- },
- {
   "id": "3311339",
   "quando": "2026-12-10T12:05:30.440390",
   "titulo": "Kit 3 Camisetas Esportivas Basicas Polo Wear",
@@ -514,5 +502,73 @@
   "publico": null,
   "preco": 79.95,
   "cupom": null
+ },
+ {
+  "id": "3311495",
+  "quando": "2026-12-10T12:40:04.814865",
+  "titulo": "Essencial Intenso Deo Parfum Masculino 100 Ml",
+  "texto": "*Essencial Intenso Deo Parfum Masculino 100 Ml*\n\nDe ~R$289~\nPor *R$170* 🔥 no pix\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$111*\n\n👉 *Pegar promoção:* https://meli.la/1sEksMK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744705-MLB80989498678_122024-P.webp",
+  "link": "https://meli.la/1sEksMK",
+  "produto": "MLB3897195091",
+  "publico": "masculino",
+  "preco": 169.59,
+  "cupom": {
+   "codigo": "2OMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3311486",
+  "quando": "2026-12-10T12:40:13.419592",
+  "titulo": "Tenis Masculino Response Runner 2 adidas Azul Liso 40 Br",
+  "texto": "*Tênis Masculino Response Runner 2 adidas Azul Liso 40 Br*\n\nDe ~R$399~\nPor *R$229* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$183*\n\n👉 *Pegar promoção:* https://meli.la/2GMaS3B\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-P.webp",
+  "link": "https://meli.la/2GMaS3B",
+  "produto": "MLB7645819580",
+  "publico": "masculino",
+  "preco": 229.06,
+  "cupom": {
+   "codigo": "2OMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3311491",
+  "quando": "2026-12-10T12:40:17.848166",
+  "titulo": "Tenis Corrida Duramo Rc2 adidas Vermelho Escuro 37 Br",
+  "texto": "*Tênis Corrida Duramo Rc2 adidas Vermelho Escuro 37 Br*\n\nDe ~R$379~\nPor *R$270* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$198*\n\n👉 *Pegar promoção:* https://meli.la/1mvYZxF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_819701-MLB115647024965_082026-P.webp",
+  "link": "https://meli.la/1mvYZxF",
+  "produto": "MLB4699341205",
+  "publico": "masculino",
+  "preco": 269.99,
+  "cupom": {
+   "codigo": "2OMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3311468",
+  "quando": "2026-12-10T12:40:25.953021",
+  "titulo": "Tênis Nike Ebernon Low Premium (38 ao 44)",
+  "texto": "*Tênis Kappa Park 2.0*\n\nPor *R$85* 🔥\n\n🎟️ Cupom: *2OMELI*\n\n👉 *Pegar promoção:* https://meli.la/2oec9yr",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869607-MLA118808103080_102026-P.webp",
+  "link": "https://meli.la/2oec9yr",
+  "produto": "MLB81298671",
+  "publico": "masculino",
+  "preco": 84.9,
+  "cupom": {
+   "codigo": "2OMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
