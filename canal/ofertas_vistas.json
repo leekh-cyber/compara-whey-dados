@@ -1,33 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T16:30:29.813046",
+  "quando": "2026-12-10T17:00:30.516783",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:ULTIMASCHANCES": {
-  "quando": "2026-11-10T17:00:38.975407",
-  "titulo": "Cupom Mercado Livre: 15% OFF acima de R$ 79 (até R$ 100) em Selecionados",
-  "id": "71803",
-  "publicado": "2026-11-10T11:16:16-03:00",
-  "ate": "2026-11-10T23:59:59-0300",
-  "encerrada": "2026-11-11T08:05:02.583496"
- },
- "3194848": {
-  "quando": "2026-11-10T17:01:46.328029",
-  "titulo": "Bicicleta Elétrica Urbana e Off-Road 750W Velocidade 32kmh Autonomia 70km",
-  "loja": "shopee"
- },
- "3194839": {
-  "quando": "2026-11-10T17:01:48.302067",
-  "titulo": "Mordedor Bebê Chocalho Safari Látex Natural",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/AUvTVyqJb3",
-  "publico": null,
-  "produto": "shopee:58209312972",
-  "preco": 22.0,
-  "shopee": [
-   526029865,
-   58209312972
-  ]
  },
  "3195146": {
   "quando": "2026-11-10T18:00:36.951463",
@@ -26462,15 +26436,7 @@
    1371317288,
    23397971163
   ],
-  "cupom": null,
-  "msg": "PspAHfWWt_JmwnY-wpUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspAHfWWt_JmwnY-wpUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrHVvRrqdADC1g-14YBq53iqHP95g-Bpc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camiseta Grinch Moods - Escolha A Cor Lançamento 2024 Amora Black*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeCEHTqqm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-m1hbupgivfbc81",
-  "conferido": "2026-12-09T15:33:00.590075"
+  "cupom": null
  },
  "3301950": {
   "quando": "2026-12-07T17:00:34.367944",
@@ -28185,7 +28151,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original*\n\nDe ~R$399~\nPor *R$230* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1hMFCii",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_799983-MLB82577371735_022025-P.webp",
-  "conferido": "2026-12-10T10:32:52.282523"
+  "conferido": "2026-12-10T17:02:53.867492"
  },
  "3305999": {
   "quando": "2026-12-08T18:30:28.888502",
@@ -28229,7 +28195,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 50ml*\n\nDe ~R$969~\nPor *R$459* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/32x4ii5\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_622832-MLA122887183925_122026-P.webp",
-  "conferido": "2026-12-10T10:33:01.156673"
+  "conferido": "2026-12-10T17:02:58.827136"
  },
  "cupom:73391": {
   "quando": "2026-12-08T19:00:38.629632",
@@ -28297,7 +28263,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$58* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-10T10:33:06.796167"
+  "conferido": "2026-12-10T17:03:01.381504"
  },
  "3306044": {
   "quando": "2026-12-08T19:21:57.812752",
@@ -29178,7 +29144,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camisa Treino Sem Mangas Tiro26 Cr Flamengo adidas Marrom M*\n\nDe ~R$249~\nPor *R$150* 🔥\n\n🎟️ Cupom: *USMELI*\n💸 Com o cupom: *R$134*\n\n👉 *Pegar promoção:* https://meli.la/2aeDL33\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_795285-MLB118172194404_102026-P.webp",
-  "conferido": "2026-12-10T10:32:55.341789"
+  "conferido": "2026-12-10T17:02:56.346314"
  },
  "3308768": {
   "quando": "2026-12-09T15:30:31.604176",
@@ -30024,7 +29990,8 @@
    "120363411869793766@newsletter": "Psqm2wZ6YYNbWjM-11YBq53iqHP95g-ByA"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$68* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
+  "conferido": "2026-12-10T17:02:51.231935"
  },
  "3310957": {
   "quando": "2026-12-10T11:00:37.423174",
@@ -30142,7 +30109,8 @@
    "120363411869793766@newsletter": "Psp5uJHFXZDrqSE-14UBq53iqHP95g-ByI"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Para Cabelo Carolina Herrera 212 VIP Rosé Feminino 30ml*\n\nDe ~R$268~\nPor *R$225* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (5% OFF acima de R$129, até R$20)\n💸 Com o cupom: *R$214*\n\n👉 *Pegar promoção:* https://meli.la/1JS1RQF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_766916-MLA96671819209_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_766916-MLA96671819209_102025-P.webp",
+  "conferido": "2026-12-10T17:03:03.791993"
  },
  "3311104": {
   "quando": "2026-12-10T11:26:10.766656",
@@ -30453,7 +30421,8 @@
    "120363411869793766@newsletter": "Psp3Xq4rLUr4anc-1zwBq53iqHP95g-By0"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq*\n\nDe ~R$40~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT4bBr0dI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m64s0jsdnhc526"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m64s0jsdnhc526",
+  "conferido": "2026-12-10T17:02:50.784538"
  },
  "3311719": {
   "quando": "2026-12-10T14:02:01.085236",
@@ -30675,5 +30644,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Sedutor Árabe Sabah 100ml Original Feminino*\n\nDe ~R$199~\nPor *R$133* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2HVqvg8\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616706-MLB95602323080_102025-P.webp"
+ },
+ "3312302": {
+  "quando": "2026-12-10T17:00:34.052374",
+  "titulo": "Tênis Unissex Esportivo Macio Respirável para Caminhada Corrida Academia Trabalho e Dia a Dia",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/BW33ckp1n",
+  "publico": "masculino",
+  "produto": "shopee:58268755471",
+  "preco": 29.9,
+  "shopee": [
+   1664564950,
+   58268755471
+  ],
+  "cupom": null,
+  "msg": "PspzMamTjS2COks-wgoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspzMamTjS2COks-wgoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsriiAYiy7pk8sk-1x8Bq53iqHP95g-Bzk"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Unissex Esportivo Macio Respirável para Caminhada Corrida Academia Trabalho e Dia a Dia*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BW33ckp1n",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-mtfloa2t89ol43"
+ },
+ "3311067": {
+  "quando": "2026-12-10T17:01:42.708579",
+  "titulo": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
+  "link": "https://meli.la/21XPoBJ",
+  "publico": "feminino",
+  "produto": "MLB5395837382",
+  "preco": 36.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PspfQFzVcZ2SjZ4-wpcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspfQFzVcZ2SjZ4-wpcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq0SftDCfUg3Xk-12ABq53iqHP95g-Bzo"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante*\n\nDe ~R$78~\nPor *R$37* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/21XPoBJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843124-MLB93304054552_092025-P.webp"
  }
 }
