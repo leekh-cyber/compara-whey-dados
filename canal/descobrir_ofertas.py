@@ -818,12 +818,30 @@ def acabou(v, agora):
     return agora is None or agora > v["preco"] * (1 + TOLERANCIA_PRECO)
 
 
-def editar_post(v, texto, imagem):
+MAX_REENVIOS_RODADA = 2     # grupo sem Canal: ofertas encerradas reenviadas com o aviso, por rodada
+_REENVIOS = {"feitos": 0}
+
+
+def editar_post(v, texto, imagem, reenviar=False):
     """Edita o post em cada destino em que saiu. Grupo: o WhatsApp so aceita editar nos primeiros 15 min,
-    entao so o Canal recebe a marcacao. True se alguma edicao foi aceita."""
+    entao so o Canal recebe a marcacao. reenviar: post que saiu so em grupo (nicho) e reenviado com o texto
+    novo, como resposta ao post original (pedido do usuario em 09/12/2026). True se alguma edicao foi aceita."""
     import whapi
     msgs = v.get("msgs") or {whapi.config()["canal"]: v["msg"]}  # posts de antes do grupo: so o Canal
     ok = False
+    if reenviar and not any(d.endswith("@newsletter") for d in msgs):
+        if _REENVIOS["feitos"] >= MAX_REENVIOS_RODADA:
+            print("Limite de reenvios desta rodada; fica para a proxima.")
+            return False
+        for destino, mid in msgs.items():
+            try:
+                print(destino, whapi.postar(texto, imagem, para=destino, citar=mid))
+                ok = True
+                time.sleep(PAUSA_ENTRE_POSTS)
+            except BaseException as e:
+                print(f"ERRO ao reenviar em {destino}: {e}")
+        _REENVIOS["feitos"] += ok
+        return ok
     for destino, mid in msgs.items():
         if not destino.endswith("@newsletter"):
             continue
@@ -840,7 +858,7 @@ def encerrar(v, imagem, motivo, enviar, aviso=ENCERRADA):
     """Edita o post: o aviso no topo e o texto original embaixo (o link continua, para quem quiser conferir)."""
     texto = f"{aviso}\n\n{v['texto']}"
     print(f"\n===== OFERTA ENCERRADA ({motivo}) | {v.get('titulo', '')[:50]} =====")
-    if enviar and not editar_post(v, texto, imagem or v.get("imagem")):
+    if enviar and not editar_post(v, texto, imagem or v.get("imagem"), reenviar=bool(NICHO)):
         return False
     v["encerrada"] = datetime.now().isoformat()
     return True
@@ -1043,12 +1061,12 @@ def rodada_nuvem(a):
             # escolha do usuario no nicho: completa com achados antigos que ainda estao com desconto de verdade
             reposts = repostar(vistas, quantos - feitos - feitos_shopee, a.enviar)
         encerradas = 0
-        # so o Canal aceita editar posts antigos; num nicho so com grupo nao ha o que marcar
-        if tem_canal or not a.enviar:
-            encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
-                          + conferir_ml(vistas, a.enviar))
-            if not a.sem_cupons:
-                encerradas += conferir_cupons(vistas, a.enviar)
+        # nicho so com grupo: a oferta encerrada e reenviada com o aviso (o grupo nao aceita editar post antigo)
+        encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
+                      + conferir_ml(vistas, a.enviar))
+        # cupom riscado so por edicao (no grupo nao vale um post novo so para isso)
+        if not a.sem_cupons and (tem_canal or not a.enviar):
+            encerradas += conferir_cupons(vistas, a.enviar)
     finally:
         salvar_vistas(vistas)
     print(f"\n{feitos} achado(s) do ML (fila), {feitos_shopee} da Shopee, {reposts} repost(s) e {feitos_cupom} cupom(ns). "
