@@ -441,23 +441,6 @@
   }
  },
  {
-  "id": "3311233",
-  "quando": "2026-12-10T11:31:09.037304",
-  "titulo": "Kit com Bota Adventure Leve Com Chinelo",
-  "texto": "*Kit Bota Adventure Leve Casual Botina Masculina Com Chinelo*\n\nDe ~R$129~\nPor *R$85* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2XcdwGD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_911067-MLB90047204846_082025-P.webp",
-  "link": "https://meli.la/2XcdwGD",
-  "produto": "MLB4167684809",
-  "publico": "masculino",
-  "preco": 85.27,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": "73388",
-   "publicado": "2026-12-08T14:29:24-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3311202",
   "quando": "2026-12-10T11:31:33.340569",
   "titulo": "Kit com 10 Potes de Vidro Herméticos 370ml",
@@ -473,5 +456,63 @@
    "publicado": "2026-12-08T14:29:24-03:00",
    "ate": "2026-12-20T23:59:59-0300"
   }
+ },
+ {
+  "id": "3311327",
+  "quando": "2026-12-10T12:05:06.136280",
+  "titulo": "Tênis Feminino Grand Court 3.0 adidas",
+  "texto": "*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp",
+  "link": "https://meli.la/25CsEK1",
+  "produto": "MLB47557140",
+  "publico": "feminino",
+  "preco": 163.18,
+  "cupom": null
+ },
+ {
+  "id": "3311339",
+  "quando": "2026-12-10T12:05:30.440390",
+  "titulo": "Kit 3 Camisetas Esportivas Basicas Polo Wear",
+  "texto": "*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
+  "link": "https://meli.la/1fNFDXQ",
+  "produto": "MLB7891243132",
+  "publico": "masculino",
+  "preco": 99.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3311366",
+  "quando": "2026-12-10T12:05:42.502159",
+  "titulo": "Short Volei Logo Polo Wear Lateral",
+  "texto": "*Short Vôlei Logo Polo Wear Lateral*\n\nDe ~R$89~\nPor *R$60* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/12NeukN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp",
+  "link": "https://meli.la/12NeukN",
+  "produto": "MLB5292275479",
+  "publico": "masculino",
+  "preco": 59.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3311105",
+  "quando": "2026-12-10T12:05:54.562954",
+  "titulo": "ParafusadeiraFuradeira 2 Baterias 12v Bivolt Lith",
+  "texto": "*Parafusadeira/furadeira 2 Baterias 12v Bivolt Lith*\n\nPor *R$80* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1KTTBsT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.webp",
+  "link": "https://meli.la/1KTTBsT",
+  "produto": "MLB5496735768",
+  "publico": null,
+  "preco": 79.95,
+  "cupom": null
  }
 ]
