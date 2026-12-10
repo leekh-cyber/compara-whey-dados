@@ -86,6 +86,77 @@ ACHADOS_POR_DIA = 50        # teto de achados da nuvem (os cupons tem o proprio)
 INTERVALO_MINIMO_NUVEM = 20  # minutos: dois disparos proximos (cron-job.org e a agenda do GitHub) viram uma rodada
 HORARIO_NUVEM = (8, 23)     # a nuvem so posta das 8h as 22h59
 
+# ---- Grupos de nicho (desde 09/12/2026): mesmo robo, outro registro, outra fila e outro destino ----
+# PC: o --abastecer do canal geral chama em seguida o --abastecer de cada nicho (mesma tarefa agendada).
+# Nuvem: canal.yml roda "--nuvem --nicho carro" depois da rodada do canal geral. Sem destino, o nicho nao posta.
+NICHOS = {
+    "carro": {
+        "fonte": "https://www.promobit.com.br/promocoes/pecas-e-acessorios-para-automoveis/",
+        "categoria": "pecas-e-acessorios-para-automoveis",
+        # ofertas de outras categorias que tambem sao de carro (ex.: produto de limpeza em "casa")
+        "palavras": re.compile(
+            r"automotiv|veicular|\bcarros?\b|\bpneus?\b|\bfar[oó]is\b|\bfarol\b|palheta|limpador de para|para-?brisa"
+            r"|\bcera (automotiva|l[ií]quida|em pasta)|vonixx|vintex|\bpolidor|\bpoliment|\bextintor|\bmacaco (hidr|sanfona|jacar)"
+            r"|\bcalibrador|compressor de ar|\bestepe|central multim[ií]dia|alto[- ]falante|subwoofer automotivo|\bdash ?cam"
+            r"|c[aâ]mera de r[eé]|sensor de estacionamento|\bengate\b|capa (para |de )?banco|\b[oó]leo (de )?motor"
+            r"|\baditivo (de |para )?radiador|fluido de freio|\bvelas? de igni|filtro de (ar|[oó]leo|combust[ií]vel)"
+            r"|\bmoura\b|\bheliar\b|lava ?jato|\bshampoo automotivo|\bpretinho|\bcheirinho", re.I),
+        "excluir": re.compile(r"infantil|brinquedo|controle remoto|miniatura|hot ?wheels|\blego\b|carrinho de"
+                              r"|\bbeb[eê]\b|\bmoto(cicleta)? el[eé]trica infantil", re.I),
+        "achados_por_dia": 20,      # escolha do usuario: ~10 ofertas novas por dia + reposts com desconto real
+        "idade_horas": 30,          # o nicho tem poucas ofertas: aceita as do ultimo dia e pouco
+        "max_redirects": 4,         # pedidos ao Promobit por rodada do PC, alem dos do canal geral
+        "max_abastecer": 2,         # posts do ML por rodada do PC
+        "destinos_env": "WHAPI_DESTINOS_CARRO",
+    },
+}
+NICHO = None                # nicho em uso nesta execucao (None = canal geral)
+_NICHO_PAGINA = {}
+
+
+def usar_nicho(nome):
+    """Troca registro, fila, fontes, limites e destino para o nicho. Devolve False se ele nao tem destino."""
+    global NICHO, ARQ_VISTAS, ARQ_FILA, REPO_VISTAS, REPO_FILA_ML, ARQ_FILA_ML, ACHADOS_POR_DIA, ACHADOS_PICO
+    global IDADE_MAXIMA_HORAS, MAX_REDIRECTS_RODADA
+    NICHO = NICHOS[nome]
+    ARQ_VISTAS = os.path.join(PASTA, f"ofertas_vistas_{nome}.json")
+    ARQ_FILA = os.path.join(PASTA, f"fila_posts_{nome}.txt")
+    REPO_VISTAS = f"canal/ofertas_vistas_{nome}.json"
+    REPO_FILA_ML = f"canal/fila_ml_{nome}.json"
+    ARQ_FILA_ML = os.path.join(PASTA, f"fila_ml_{nome}.json")
+    ACHADOS_POR_DIA = ACHADOS_PICO = NICHO["achados_por_dia"]
+    IDADE_MAXIMA_HORAS = NICHO["idade_horas"]
+    MAX_REDIRECTS_RODADA = NICHO["max_redirects"]
+    destinos = os.environ.get(NICHO["destinos_env"], "").strip()
+    # o whapi.py le WHAPI_DESTINOS: sem destino proprio, o nicho cairia no canal geral
+    os.environ["WHAPI_DESTINOS"] = destinos
+    return bool(destinos)
+
+
+def do_nicho(o):
+    return o["categoria"] == NICHO["categoria"] or bool(NICHO["palavras"].search(o["titulo"])
+                                                         and not NICHO["excluir"].search(o["titulo"]))
+
+
+def ofertas_da_rodada(pp, loja):
+    """Ofertas da loja na pagina dela; no nicho, so as do nicho, mais as da pagina da categoria do nicho."""
+    lista = ofertas_promobit(pp, loja)
+    if not NICHO:
+        return lista
+    lista = [o for o in lista if do_nicho(o)]
+    if "pp" not in _NICHO_PAGINA:
+        try:
+            _NICHO_PAGINA["pp"] = next_data(baixar(NICHO["fonte"], tentativas=2))
+        except (OSError, RuntimeError, ValueError) as e:
+            print(f"Pagina da categoria do nicho: ERRO {e}")
+            _NICHO_PAGINA["pp"] = None
+    if _NICHO_PAGINA["pp"]:
+        ids = {o["id"] for o in lista}
+        lista += [o for o in ofertas_promobit(_NICHO_PAGINA["pp"], loja)
+                  if o["id"] not in ids and not NICHO["excluir"].search(o["titulo"])]
+    return lista
+
+
 # ---- Datas comemorativas e grandes promocoes (datas.json) ----
 ARQ_DATAS = os.path.join(PASTA, "datas.json")
 ACHADOS_PICO = 80           # teto de achados nos dias de pico ("pico": true)
@@ -435,7 +506,7 @@ def rodada_shopee(vistas, quantos, enviar):
     except (OSError, RuntimeError, ValueError) as e:
         print(f"Shopee: ERRO ao ler o Promobit: {e}")
         return 0
-    todas = ofertas_promobit(pp, "shopee")
+    todas = ofertas_da_rodada(pp, "shopee")
     candidatas, folga = filtrar(todas, vistas, False)
     print(f"\n{len(todas)} ofertas da Shopee no Promobit, {len(candidatas)} passaram nos filtros, {len(folga)} de reserva.")
     vez = publico_da_vez(vistas)
@@ -920,6 +991,9 @@ def rodada_nuvem(a):
     if not HORARIO_NUVEM[0] <= agora.hour < HORARIO_NUVEM[1]:
         print(f"Fora do horario de postagem ({HORARIO_NUVEM[0]}h-{HORARIO_NUVEM[1]}h).")
         return
+    if NICHO and a.enviar and not os.environ.get("WHAPI_DESTINOS"):
+        print(f"Nicho sem destino ({NICHO['destinos_env']} vazio no canal.yml); nada a postar.")
+        return
     vistas = sem_fila(carregar_vistas())
     ultima = vistas.get("rodada:nuvem", {}).get("quando")
     if a.enviar and ultima and agora - datetime.fromisoformat(ultima) < timedelta(minutes=INTERVALO_MINIMO_NUVEM):
@@ -939,15 +1013,21 @@ def rodada_nuvem(a):
     hoje = agora.date().isoformat()
     achados_hoje = sum(1 for k, v in vistas.items() if v.get("link") and v.get("quando", "")[:10] == hoje)
     quantos = max(0, min(a.max, teto - achados_hoje))
-    feitos = feitos_shopee = feitos_cupom = 0
+    if NICHO:
+        # poucos posts por dia: espalha das 8h as 23h em vez de bater o teto no comeco da tarde
+        horas = agora.hour + agora.minute / 60 - HORARIO_NUVEM[0] + 0.5
+        quantos = max(0, min(quantos, -(-teto * horas // (HORARIO_NUVEM[1] - HORARIO_NUVEM[0])) - achados_hoje))
+        quantos = int(quantos)
+    feitos = feitos_shopee = feitos_cupom = reposts = 0
+    tem_canal = not NICHO or "@newsletter" in os.environ.get("WHAPI_DESTINOS", "")
     try:
-        if agora.hour >= HORA_AVISOS:
+        if agora.hour >= HORA_AVISOS and not NICHO:
             for chave, texto in avisos_do_dia():
                 if chave not in vistas:
                     vistas[chave] = {"quando": agora.isoformat(), "titulo": chave}
                     publicar(texto, None, f"aviso | {chave}", a.enviar)
                     break  # um aviso por rodada; outra campanha no mesmo dia sai na proxima
-        if not a.sem_cupons:
+        if not a.sem_cupons and not NICHO:
             try:
                 lista_cupons = cupons.cupons_validos(next_data(baixar(FONTE, tentativas=3)))
                 feitos_cupom = posts_de_cupom(lista_cupons, vistas, a.enviar, False)
@@ -959,14 +1039,20 @@ def rodada_nuvem(a):
         # faltou achado do ML na fila: a Shopee completa
         if feitos + feitos_shopee < quantos and feitos_shopee == cota:
             feitos_shopee += rodada_shopee(vistas, quantos - feitos - feitos_shopee, a.enviar)
-        encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
-                      + conferir_ml(vistas, a.enviar))
-        if not a.sem_cupons:
-            encerradas += conferir_cupons(vistas, a.enviar)
+        if NICHO and feitos + feitos_shopee < quantos:
+            # escolha do usuario no nicho: completa com achados antigos que ainda estao com desconto de verdade
+            reposts = repostar(vistas, quantos - feitos - feitos_shopee, a.enviar)
+        encerradas = 0
+        # so o Canal aceita editar posts antigos; num nicho so com grupo nao ha o que marcar
+        if tem_canal or not a.enviar:
+            encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
+                          + conferir_ml(vistas, a.enviar))
+            if not a.sem_cupons:
+                encerradas += conferir_cupons(vistas, a.enviar)
     finally:
         salvar_vistas(vistas)
-    print(f"\n{feitos} achado(s) do ML (fila), {feitos_shopee} da Shopee e {feitos_cupom} cupom(ns). "
-          f"Achados hoje: {achados_hoje + feitos + feitos_shopee}/{teto}. Ofertas encerradas nesta rodada: {encerradas}.")
+    print(f"\n{feitos} achado(s) do ML (fila), {feitos_shopee} da Shopee, {reposts} repost(s) e {feitos_cupom} cupom(ns). "
+          f"Achados hoje: {achados_hoje + feitos + feitos_shopee + reposts}/{teto}. Ofertas encerradas nesta rodada: {encerradas}.")
 
 
 def posts_de_cupom(lista, vistas, enviar, listar):
@@ -1004,9 +1090,34 @@ def main():
     ap.add_argument("--sem-cupons", action="store_true", help="nao gera posts proprios de cupom")
     ap.add_argument("--abastecer", action="store_true", help="PC: gera os links do ML e deixa os posts na fila da nuvem")
     ap.add_argument("--nuvem", action="store_true", help="GitHub Actions: cupom, Shopee e os posts do ML da fila")
+    ap.add_argument("--nicho", choices=sorted(NICHOS), help="grupo de nicho (registro, fila e destino proprios)")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    if a.enviar and datetime.now().date().isoformat() >= DOBRAR_DESDE:
+    if a.abastecer and not a.nicho:
+        try:
+            return executar(a)
+        finally:
+            abastecer_nichos(a)
+    return executar(a)
+
+
+def abastecer_nichos(a):
+    """PC: depois da fila do canal geral, abastece a fila de cada nicho (processo separado: outros arquivos)."""
+    for nome, n in NICHOS.items():
+        print(f"\n########## Nicho: {nome} ##########", flush=True)
+        cmd = [sys.executable, os.path.abspath(__file__), "--abastecer", "--nicho", nome, "--max", str(n["max_abastecer"])]
+        if a.tag:
+            cmd += ["--tag", a.tag]
+        try:
+            subprocess.run(cmd, timeout=1200)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            print(f"Nicho {nome}: ERRO {e}")
+
+
+def executar(a):
+    if a.nicho:
+        usar_nicho(a.nicho)
+    if a.enviar and not a.nicho and datetime.now().date().isoformat() >= DOBRAR_DESDE:
         a.max *= 2
         cupons.CUPONS_POR_DIA *= 2
         cupons.INTERVALO_CUPOM_HORAS = 1.1  # rodadas a cada 35 min: 1 cupom a cada 2 rodadas
@@ -1035,7 +1146,7 @@ def main():
             return
     pp = next_data(baixar(FONTE, tentativas=3))
     lista_cupons = cupons.cupons_validos(pp)
-    todas = ofertas_promobit(pp)
+    todas = ofertas_da_rodada(pp, "mercado-livre")
     candidatas, folga = filtrar(todas, vistas, a.listar)
     print(f"\n{len(todas)} ofertas do ML no Promobit, {len(candidatas)} passaram nos filtros, {len(folga)} de reserva.")
     if a.listar:
