@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T11:26:07.087051",
+  "quando": "2026-12-10T12:00:32.592462",
   "titulo": "ultima rodada da nuvem"
- },
- "3193068": {
-  "quando": "2026-11-10T11:30:34.812712",
-  "titulo": "Kit 8442 Enfeites Decoração Para Arvore De Natal Bolinha Tambor Papai Noel Laços Presente Bengala Pendentes Natalina",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/50aWb7vehe",
-  "publico": null,
-  "produto": "shopee:23697969853",
-  "preco": 33.0,
-  "shopee": [
-   275804987,
-   23697969853
-  ],
-  "encerrada": "2026-11-11T09:05:20.962900"
- },
- "3193172": {
-  "quando": "2026-11-10T12:00:41.863112",
-  "titulo": "Chocolate Trento Mousse De Maracujá Com 16 Unidades De 29g",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4VeG2HBmTJ",
-  "publico": null,
-  "produto": "shopee:23593395687",
-  "preco": 38.0,
-  "shopee": [
-   1192511758,
-   23593395687
-  ]
- },
- "3193260": {
-  "quando": "2026-11-10T12:01:54.858349",
-  "titulo": "Cadeira Gamer Pichau Donek Signature Tecido Indigo PCH-DKSE-IDO",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1LhEGXUXyz",
-  "publico": null,
-  "produto": "shopee:23293653632",
-  "preco": 900.0,
-  "shopee": [
-   627750190,
-   23293653632
-  ]
  },
  "cupom:DESCONTO": {
   "quando": "2026-11-10T12:30:31.235404",
@@ -26536,14 +26496,6 @@
    58219972030
   ],
   "cupom": null,
-  "msg": "Pso7awUC.pwgpjI-wlIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso7awUC.pwgpjI-wlIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspNtlZduyA5yKw-170Bq53iqHP95g-Bo0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz*\n\nDe ~R$115~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bDfAR0f3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
-  "conferido": "2026-12-08T08:03:37.835929",
   "encerrada": "2026-12-08T08:03:45.143133"
  },
  "3300465": {
@@ -26569,14 +26521,6 @@
    58212624057
   ],
   "cupom": null,
-  "msg": "PsrmZnOuwgt32gk-wpMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrmZnOuwgt32gk-wpMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr227Gz8nVe.VE-13gBq53iqHP95g-Bo4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creme Hidratante Facial Antirugas Diurno, FPS 20, Melhora a Firmeza, L'Oréal Paris Revitalift Hialurônico 49g*\n\nDe ~R$74~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnwGHieJs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mpjt9v0tyjgg4b",
-  "conferido": "2026-12-08T09:04:10.766198",
   "encerrada": "2026-12-08T09:04:18.267715"
  },
  "3300663": {
@@ -26591,15 +26535,7 @@
    1832068582,
    58273296466
   ],
-  "cupom": null,
-  "msg": "Psq.JVmfhkER2nE-wroBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq.JVmfhkER2nE-wroBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp_53dJEiPqrJg-1.EBq53iqHP95g-Bo8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Eletrica Dobravel TOP-A 400W ,Bateria de Litio 48V 6Ah, Ate 25 km/h eFreios a Disco*\n\nDe ~R$3282~\nA partir de *R$2199* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907MSftKfr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mv3bei58fo5e55",
-  "conferido": "2026-12-09T09:04:03.769813"
+  "cupom": null
  },
  "3300622": {
   "quando": "2026-12-07T12:01:53.210261",
@@ -27963,7 +27899,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Carregador Rápido A'Gold 4.1A 2 USB + Cabo TIPO-C | Android | Bivolt | Anatel - A'Gold CA22-3*\n\nDe ~R$39~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B28Migh8V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mwh9x6369ds2b4",
-  "conferido": "2026-12-10T08:32:56.864336"
+  "conferido": "2026-12-10T12:02:58.622437"
  },
  "3304596": {
   "quando": "2026-12-08T13:01:52.455079",
@@ -28022,7 +27958,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Termômetro G-Tech Digital Original Uso Adulto Infantil Alta Precisão*\n\nDe ~R$29~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLYb58Mma",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mr1k5ivdsx6tcb",
-  "conferido": "2026-12-10T08:32:57.795099"
+  "conferido": "2026-12-10T12:02:59.430188"
  },
  "3304914": {
   "quando": "2026-12-08T13:31:45.194816",
@@ -28129,7 +28065,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar  Braço Retrátil*\n\nDe ~R$501~\nA partir de *R$366* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Aufens9Jc",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mv6qx4hhxm9ud0",
-  "conferido": "2026-12-10T08:32:58.833459"
+  "conferido": "2026-12-10T12:03:00.234249"
  },
  "3305153": {
   "quando": "2026-12-08T14:32:48.899726",
@@ -28334,7 +28270,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nPor *R$307* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fqwNsx2En",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc",
-  "conferido": "2026-12-10T08:32:57.541708"
+  "conferido": "2026-12-10T12:02:59.182295"
  },
  "3305583": {
   "quando": "2026-12-08T16:31:41.551347",
@@ -28378,7 +28314,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Babuche Infantil Sorvete Donut Confortável Leve Antiderrapante Cano Fechado Praia Piscina Uso Diário Presente Menina*\n\nDe ~R$79~\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907OO4qJiZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820l9-mur7gxd5g4jke5",
-  "conferido": "2026-12-10T08:32:57.982919"
+  "conferido": "2026-12-10T12:02:59.615179"
  },
  "3305744": {
   "quando": "2026-12-08T17:01:45.042141",
@@ -28446,7 +28382,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Vinho Chileno Roseé Doce Frisante Concha Y Toro Spritzer 750ml*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5s4PN9rB",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-mrbjsri0t6v41b",
-  "conferido": "2026-12-10T08:32:58.406549"
+  "conferido": "2026-12-10T12:03:00.011525"
  },
  "3305396": {
   "quando": "2026-12-08T17:32:48.469942",
@@ -28490,7 +28426,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*OralGos Escova Premium com Cerdas de Carvão,Cerdas de altadensidade+Pega Antiderrapante*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfkGq7nTm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mo7xe5vymf4454",
-  "conferido": "2026-12-10T08:32:59.115178"
+  "conferido": "2026-12-10T12:03:00.479709"
  },
  "3306021": {
   "quando": "2026-12-08T18:01:54.564202",
@@ -28725,7 +28661,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Whey Core 70% de Proteína Concentrada 900g*\n\nDe ~R$158~\nPor *R$122* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPIQwm0EY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mvw59vu1uvia00",
-  "conferido": "2026-12-10T08:32:57.334478"
+  "conferido": "2026-12-10T12:02:58.836143"
  },
  "3306316": {
   "quando": "2026-12-08T20:01:47.564616",
@@ -29477,7 +29413,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Body Splash Natura Tododia Maçã Caramelada e Baunilha 200 ml*\n\nDe ~R$97~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80EsetBnBv",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lk-mnk6472o0b2852",
-  "conferido": "2026-12-10T08:32:56.427243"
+  "conferido": "2026-12-10T12:02:58.421036"
  },
  "3304314": {
   "quando": "2026-12-09T15:01:46.293044",
@@ -29782,7 +29718,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*GABINETE GAMER PICHAU APUS WHITE MID-TOWER LATERAL DE VIDRO TEMPERADO COM 3 FANS BRANCO PG-APS-WHT01*\n\nDe ~R$644~\nPor *R$258* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8pnzqnB2CY",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd40-lviytqdm45udc6",
-  "conferido": "2026-12-10T08:32:56.037143"
+  "conferido": "2026-12-10T12:02:58.124070"
  },
  "3309225": {
   "quando": "2026-12-09T18:00:36.502635",
@@ -30090,7 +30026,8 @@
    "120363411869793766@newsletter": "PsolqtaNCQOpb1k-18EBq53iqHP95g-BxY"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tabua Queijos e Frios + Kit Espátulas 04 Peças*\n\nDe ~R$79~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXYqPNXoS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb3x9qwfo6mnd3"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb3x9qwfo6mnd3",
+  "conferido": "2026-12-10T12:02:57.661101"
  },
  "3310332": {
   "quando": "2026-12-10T08:31:49.041045",
@@ -30141,7 +30078,8 @@
    "120363411869793766@newsletter": "PsqTkOSBnbywbnU-19MBq53iqHP95g-Bxk"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v*\n\nDe ~R$3012~\nPor *R$1597* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BH6uQYpEC",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mr1rdis8dlvrdc"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mr1rdis8dlvrdc",
+  "conferido": "2026-12-10T12:03:00.679913"
  },
  "3310476": {
   "quando": "2026-12-10T09:01:44.222336",
@@ -30523,5 +30461,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/18Ya1ec",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-P.webp"
+ },
+ "3311315": {
+  "quando": "2026-12-10T12:00:38.334581",
+  "titulo": "Cinta Modeladora Espartilho Emagrecimento",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6AnFs3SyLv",
+  "publico": "feminino",
+  "produto": "shopee:12958829882",
+  "preco": 26.8,
+  "shopee": [
+   430550829,
+   12958829882
+  ],
+  "cupom": null,
+  "msg": "Pspc.Q7to3LT_Uk-wtcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspc.Q7to3LT_Uk-wtcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspwq8WUJyPRx0s-13QBq53iqHP95g-ByU"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Cinta Modeladora Espartilho De Emagrecimento-ENVIO IMEDIATO --8888*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnFs3SyLv",
+  "imagem": "https://cf.shopee.com.br/file/696dbf8561cdb0c9b1615e949ff98f15"
+ },
+ "3311233": {
+  "quando": "2026-12-10T12:01:49.595396",
+  "titulo": "Kit com Bota Adventure Leve Com Chinelo",
+  "link": "https://meli.la/2XcdwGD",
+  "publico": "masculino",
+  "produto": "MLB4167684809",
+  "preco": 85.27,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsrSEC8.8Sk8x64-wsQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSEC8.8Sk8x64-wsQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspmlV25i4vjFHk-1_gBq53iqHP95g-ByY"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Bota Adventure Leve Casual Botina Masculina Com Chinelo*\n\nDe ~R$129~\nPor *R$85* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2XcdwGD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_911067-MLB90047204846_082025-P.webp"
  }
 }
