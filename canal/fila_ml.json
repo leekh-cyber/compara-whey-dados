@@ -298,18 +298,6 @@
   }
  },
  {
-  "id": "3310489",
-  "quando": "2026-12-10T09:10:05.111875",
-  "titulo": "Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino",
-  "texto": "*Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino*\n\nDe ~R$438~\nPor *R$266* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1q8sZ2Y\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716866-MLA50224269753_062022-P.webp",
-  "link": "https://meli.la/1q8sZ2Y",
-  "produto": "MLB19147871",
-  "publico": "feminino",
-  "preco": 265.86,
-  "cupom": null
- },
- {
   "id": "3310454",
   "quando": "2026-12-10T09:10:13.049549",
   "titulo": "Relógio Luxo Poedagar Masculino Pulseira Em Couro Funcional",
@@ -353,6 +341,69 @@
    "id": "73388",
    "publicado": "2026-12-08T14:29:24-03:00",
    "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310617",
+  "quando": "2026-12-10T09:45:05.394339",
+  "titulo": "Esteira Elétrica Northmarch Rs7 com Bluetooth, Dobrável e Amortecimento",
+  "texto": "*Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial*\n\nPor *R$1299* 🔥\n\n🎟️ Cupom: *MELIXD*\n💸 Com o cupom: *R$1139*\n\n👉 *Pegar promoção:* https://meli.la/2Ny1pL4",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp",
+  "link": "https://meli.la/2Ny1pL4",
+  "produto": "MLB75731013",
+  "publico": null,
+  "preco": 1299.0,
+  "cupom": {
+   "codigo": "MELIXD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3310677",
+  "quando": "2026-12-10T09:45:26.128207",
+  "titulo": "Creatina Integralmédica Monohidratada Hardcore em pó sabor Limão x 350g",
+  "texto": "*Creatina Integralmédica Monohidratada Hardcore em pó sabor Limão x 350g*\n\nPor *R$32* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1Gwemc6\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850696-MLA99470524832_112025-P.webp",
+  "link": "https://meli.la/1Gwemc6",
+  "produto": "MLB52934752",
+  "publico": null,
+  "preco": 31.92,
+  "cupom": null
+ },
+ {
+  "id": "3310655",
+  "quando": "2026-12-10T09:45:34.243326",
+  "titulo": "Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto",
+  "texto": "*Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto*\n\nDe ~R$1699~\nPor *R$796* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n💸 Com o cupom: *R$716*\n\n👉 *Pegar promoção:* https://meli.la/2QPQup9",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-P.webp",
+  "link": "https://meli.la/2QPQup9",
+  "produto": "MLB61762688",
+  "publico": null,
+  "preco": 796.17,
+  "cupom": {
+   "codigo": "OFFHOJE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3310625",
+  "quando": "2026-12-10T09:45:41.793695",
+  "titulo": "Perfume French Avenue Vulcan Feu Extrait EDP 100ml",
+  "texto": "*Perfume Arabe Vulcan Feu French Avenue EDP 100ML Masculino Feminino com NF*\n\nDe ~R$599~\nPor *R$275* 🔥 no pix\n\n🎟️ Cupom: *MELI2Z*\n💸 Com o cupom: *R$256*\n\n👉 *Pegar promoção:* https://meli.la/1P9kHBQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_796104-MLA121340927804_122026-P.webp",
+  "link": "https://meli.la/1P9kHBQ",
+  "produto": "MLB80630141",
+  "publico": null,
+  "preco": 275.18,
+  "cupom": {
+   "codigo": "MELI2Z",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
