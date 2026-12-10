@@ -201,18 +201,6 @@
   "cupom": null
  },
  {
-  "id": "3309475",
-  "quando": "2026-12-09T19:40:32.325263",
-  "titulo": "Kit 8 Camisas Sandrini Dry-Fit Masculina Caminhada Academia",
-  "texto": "*Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia*\n\nDe ~R$249~\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pZBV33\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp",
-  "link": "https://meli.la/2pZBV33",
-  "produto": "MLB3919297417",
-  "publico": "masculino",
-  "preco": 129.99,
-  "cupom": null
- },
- {
   "id": "3309483",
   "quando": "2026-12-09T19:40:45.168205",
   "titulo": "Fone de Ouvido Basike TWS",
@@ -227,23 +215,6 @@
    "id": "73409",
    "publicado": "2026-12-09T09:06:03-03:00",
    "ate": "2026-12-09T23:59:59-0300"
-  }
- },
- {
-  "id": "3310332",
-  "quando": "2026-12-10T08:00:04.992875",
-  "titulo": "Conjunto Linho Feminino Camisa E Short Linha Premium",
-  "texto": "*Conjunto Linho Feminino Camisa E Short Linha Premium*\n\nDe ~R$156~\nPor *R$64* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/15wy2bQ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_837707-MLB89364631929_082025-P.webp",
-  "link": "https://meli.la/15wy2bQ",
-  "produto": "MLB5538382542",
-  "publico": "feminino",
-  "preco": 63.97,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": "73388",
-   "publicado": "2026-12-08T14:29:24-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
   }
  },
  {
@@ -290,6 +261,74 @@
    "id": null,
    "publicado": null,
    "ate": null
+  }
+ },
+ {
+  "id": "3310342",
+  "quando": "2026-12-10T08:35:05.070152",
+  "titulo": "Camisa Camiseta Polo Masculina Texturizada Sem Botão",
+  "texto": "*Camisa Camiseta Polo Masculina Texturizada Sem Botão*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1A1LSyk",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_889711-MLB119839273230_112026-P.webp",
+  "link": "https://meli.la/1A1LSyk",
+  "produto": "MLB4119206697",
+  "publico": "masculino",
+  "preco": 49.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310368",
+  "quando": "2026-12-10T08:35:12.625560",
+  "titulo": "Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store",
+  "texto": "*Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store*\n\nDe ~R$139~\nPor *R$63* 🔥\n\n🎟️ Cupom: *CHEGUEIML25* (25% OFF, até R$500)\n💸 Com o cupom: *R$48*\n\n👉 *Pegar promoção:* https://meli.la/32YJ31C",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642464-MLB107259300646_032026-P.webp",
+  "link": "https://meli.la/32YJ31C",
+  "produto": "MLB4498345462",
+  "publico": "feminino",
+  "preco": 63.42,
+  "cupom": {
+   "codigo": "CHEGUEIML25",
+   "id": "73227",
+   "publicado": "2026-12-04T12:56:11-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310337",
+  "quando": "2026-12-10T08:35:55.046057",
+  "titulo": "Regata De Linho Feminina Decote V Hering",
+  "texto": "*Regata De Linho Feminina Decote V Hering*\n\nDe ~R$159~\nPor *R$80* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1rFdKZL\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_785473-MLB105982975550_022026-P.webp",
+  "link": "https://meli.la/1rFdKZL",
+  "produto": "MLB2801100614",
+  "publico": "feminino",
+  "preco": 79.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310390",
+  "quando": "2026-12-10T08:36:00.032877",
+  "titulo": "Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico",
+  "texto": "*Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico*\n\nDe ~R$175~\nPor *R$85* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2PGCzs1\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652591-MLA121820152845_112026-P.webp",
+  "link": "https://meli.la/2PGCzs1",
+  "produto": "MLB44160351",
+  "publico": null,
+  "preco": 84.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
   }
  }
 ]
