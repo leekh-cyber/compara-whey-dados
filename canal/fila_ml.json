@@ -92,23 +92,6 @@
   }
  },
  {
-  "id": "3310368",
-  "quando": "2026-12-10T08:35:12.625560",
-  "titulo": "Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store",
-  "texto": "*Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store*\n\nDe ~R$139~\nPor *R$63* 🔥\n\n🎟️ Cupom: *CHEGUEIML25* (25% OFF, até R$500)\n💸 Com o cupom: *R$48*\n\n👉 *Pegar promoção:* https://meli.la/32YJ31C",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642464-MLB107259300646_032026-P.webp",
-  "link": "https://meli.la/32YJ31C",
-  "produto": "MLB4498345462",
-  "publico": "feminino",
-  "preco": 63.42,
-  "cupom": {
-   "codigo": "CHEGUEIML25",
-   "id": "73227",
-   "publicado": "2026-12-04T12:56:11-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3310390",
   "quando": "2026-12-10T08:36:00.032877",
   "titulo": "Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico",
@@ -628,5 +611,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3312554",
+  "quando": "2026-12-10T17:55:05.006267",
+  "titulo": "Camiseta Polo Manga Longa Com Zíper Lançamento",
+  "texto": "*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
+  "link": "https://meli.la/16Ehvgs",
+  "produto": "MLB3584439087",
+  "publico": "masculino",
+  "preco": 42.51,
+  "cupom": null
  }
 ]
