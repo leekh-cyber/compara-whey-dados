@@ -613,15 +613,20 @@
   }
  },
  {
-  "id": "3312554",
-  "quando": "2026-12-10T17:55:05.006267",
-  "titulo": "Camiseta Polo Manga Longa Com Zíper Lançamento",
-  "texto": "*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
-  "link": "https://meli.la/16Ehvgs",
-  "produto": "MLB3584439087",
-  "publico": "masculino",
-  "preco": 42.51,
-  "cupom": null
+  "id": "3312656",
+  "quando": "2026-12-10T18:30:05.307812",
+  "titulo": "Short Legging Sem Costura Zero Transparência",
+  "texto": "*Short Gkd Sem Costura Na Frente Zero Transparência Original*\n\nDe ~R$39~\nPor *R$31* 🔥 no pix\n\n🎟️ Cupom: *SUPERDESCONTO*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2oUX6pX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.webp",
+  "link": "https://meli.la/2oUX6pX",
+  "produto": "MLB6258109596",
+  "publico": "feminino",
+  "preco": 31.34,
+  "cupom": {
+   "codigo": "SUPERDESCONTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
