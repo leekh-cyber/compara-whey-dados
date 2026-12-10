@@ -1,82 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T19:00:41.303094",
+  "quando": "2026-12-10T19:30:33.995733",
   "titulo": "ultima rodada da nuvem"
- },
- "aviso:11.11:2026-11-10": {
-  "quando": "2026-11-10T19:30:28.772108",
-  "titulo": "aviso:11.11:2026-11-10"
- },
- "3195796": {
-  "quando": "2026-11-10T19:31:36.409575",
-  "titulo": "Mousepad Gamer Preto Sem Desenho Extra Grande 90 X 40 Cm",
-  "loja": "shopee"
- },
- "3195738": {
-  "quando": "2026-11-10T19:31:38.311626",
-  "titulo": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
-  "loja": "shopee"
- },
- "3195799": {
-  "quando": "2026-11-10T19:31:39.332320",
-  "titulo": "Bombom Sonho De Valsa 20G Pc 1Kg",
-  "loja": "shopee"
- },
- "3195786": {
-  "quando": "2026-11-10T19:31:40.761518",
-  "titulo": "Ar-Condicionado de Janela Consul 10.000 BTUs Frio Mecânico CCB10GB com Design Moderno",
-  "loja": "shopee"
- },
- "3195744": {
-  "quando": "2026-11-10T19:31:42.118196",
-  "titulo": "Basike Ventilador portátil mini refrigeração display digital 10000mAh，Ventilador USB 20000RPM Alta potência ，fan330",
-  "loja": "shopee"
- },
- "3195737": {
-  "quando": "2026-11-10T19:31:42.918795",
-  "titulo": "KIT NIVEA Sabonete Líquido Óleo de Banho 200ml - 2 unidades",
-  "loja": "shopee"
- },
- "3195800": {
-  "quando": "2026-11-10T19:31:44.232855",
-  "titulo": "Kit Nivea 2 Hidratante Milk Pele Seca e Extraseca - 400ml",
-  "loja": "shopee"
- },
- "3195687": {
-  "quando": "2026-11-10T19:31:45.627795",
-  "titulo": "Xiaomi Redmi 17 4G – Versão Global, 128GB256GB",
-  "loja": "shopee"
- },
- "3195803": {
-  "quando": "2026-11-10T19:31:46.523814",
-  "titulo": "Amend KIT Seca Sem Frizz Leave-in 180g + Acidificante Máscara Equilíbrio do PH 250g",
-  "loja": "shopee"
- },
- "3195802": {
-  "quando": "2026-11-10T19:31:47.855433",
-  "titulo": "Nutella Ferrero Creme de Avelã 700g",
-  "loja": "shopee"
- },
- "3195753": {
-  "quando": "2026-11-10T19:31:49.237272",
-  "titulo": "Hub USB Type C 8 Em 1 5 EM 1 Com Leitor De Cartão",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3LSJ96wvD3",
-  "publico": null,
-  "produto": "shopee:58252023833",
-  "preco": 20.0,
-  "shopee": [
-   1374288201,
-   58252023833
-  ]
- },
- "3195439": {
-  "quando": "2026-11-10T19:32:56.206935",
-  "titulo": "Camiseta Light T-shirt Insider (3 cores)",
-  "link": "https://meli.la/1CjD331",
-  "publico": "masculino",
-  "produto": "MLB4085597457",
-  "preco": 59.0
  },
  "cupom:CHEGOUCUPOM30": {
   "quando": "2026-11-10T20:00:35.429346",
@@ -30268,7 +30193,9 @@
    "120363411869793766@newsletter": "PspdTw844Oa40Ds-1xQBq53iqHP95g-Byw"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Flexfocus Lite Modern Bdp Branco 41 Br*\n\nDe ~R$349~\nPor *R$280* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$229*\n\n👉 *Pegar promoção:* https://meli.la/2nDnABd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_861116-MLB119747319264_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_861116-MLB119747319264_112026-P.webp",
+  "conferido": "2026-12-10T19:32:57.673588",
+  "encerrada": "2026-12-10T19:34:11.273957"
  },
  "3311749": {
   "quando": "2026-12-10T14:00:45.876516",
@@ -30514,7 +30441,8 @@
    "120363411869793766@newsletter": "Psr68UHueztwpWM-18wBq53iqHP95g-Bzc"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Banco Selim De Mobilete Selim Xr Refactor Com Presilha de Fixação*\n\nDe ~R$82~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qWoCT8hwM",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mtzo2yuztqtka2"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mtzo2yuztqtka2",
+  "conferido": "2026-12-10T19:32:57.388485"
  },
  "3311935": {
   "quando": "2026-12-10T16:31:48.929936",
@@ -30751,5 +30679,42 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz*\n\nDe ~R$180~\nPor *R$85* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$63*\n\n👉 *Pegar promoção:* https://meli.la/13sBWLX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp"
+ },
+ "3312819": {
+  "quando": "2026-12-10T19:30:38.533311",
+  "titulo": "Short Feminino Listrado em Tricot Modal Premium com Bolsos e Cordão na Cintura Verão 2027",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/115ADSeZZz",
+  "publico": "feminino",
+  "produto": "shopee:58270545403",
+  "preco": 29.99,
+  "shopee": [
+   274526732,
+   58270545403
+  ],
+  "cupom": null,
+  "msg": "PsqvkmPzMI6Jqvg-wtUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqvkmPzMI6Jqvg-wtUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqRnKIgdKq7XDM-10QBq53iqHP95g-B0M"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Feminino Listrado em Tricot Modal Premium com Bolsos e Cordão na Cintura Verão 2027*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115ADSeZZz",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-muc5vk9oh2ps46"
+ },
+ "3312781": {
+  "quando": "2026-12-10T19:31:47.589792",
+  "titulo": "Chinelo Top Times Flamengo Havaianas",
+  "link": "https://meli.la/2aAHWAw",
+  "publico": "masculino",
+  "produto": "MLB7126855988",
+  "preco": 37.79,
+  "cupom": null,
+  "msg": "Psp36_DiUefLwxg-wiEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp36_DiUefLwxg-wiEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq.F31xP7xsMwg-1zwBq53iqHP95g-B0Q"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Chinelo Top Times Flamengo Havaianas Preto Estampado 45.6 Br*\n\nDe ~R$64~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2aAHWAw\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959428-MLB112813397460_072026-P.webp"
  }
 }
