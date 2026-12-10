@@ -1,39 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T18:00:33.222936",
+  "quando": "2026-12-10T18:30:26.154212",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTAMELIMAIS1011": {
-  "quando": "2026-11-10T18:30:32.782964",
-  "titulo": "Cupom Mercado Livre: 100% OFF acima de R$ 799 (até R$ 100) em Selecionados",
-  "id": "71832",
-  "publicado": "2026-11-10T17:26:02-03:00",
-  "ate": "2026-11-10T23:59:59-0300",
-  "encerrada": "2026-11-11T08:05:08.382910"
- },
- "3195360": {
-  "quando": "2026-11-10T18:31:39.592952",
-  "titulo": "Monitor Gamer Gigabyte 23.8 Pol, Full HD, IPS, 144Hz",
-  "loja": "shopee"
- },
- "3195450": {
-  "quando": "2026-11-10T18:31:44.445677",
-  "titulo": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4qH6rk6lUm",
-  "publico": null,
-  "produto": "shopee:58261060170",
-  "preco": 320.0,
-  "shopee": [
-   811034337,
-   58261060170
-  ],
-  "encerrada": "2026-11-12T08:32:54.450306"
- },
- "3195451": {
-  "quando": "2026-11-10T18:31:43.343304",
-  "titulo": "Kit 2 Pneus 18560 R15 XBRI Fastway F1 84H Aro 15 Novos",
-  "loja": "shopee"
  },
  "3195580": {
   "quando": "2026-11-10T19:00:45.301549",
@@ -26499,15 +26467,7 @@
    321128579,
    17422129005
   ],
-  "cupom": null,
-  "msg": "PspE4cPOiLa9jss-wgEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspE4cPOiLa9jss-wgEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspfOpVEPEDhTfU-1.ABq53iqHP95g-Bpo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit com 5 - Lenço Umedecido Turminha da Bagunça Toalha Umedecida 48 Unidades*\n\nDe ~R$32~\nPor *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80EphXSA1F",
-  "imagem": "https://cf.shopee.com.br/file/9b199edd69decf68968dd4b9309e9f87",
-  "conferido": "2026-12-09T15:33:02.765177"
+  "cupom": null
  },
  "3302369": {
   "quando": "2026-12-07T18:31:53.425441",
@@ -26527,14 +26487,6 @@
    58217401385
   ],
   "cupom": null,
-  "msg": "PspGMw7DL0GADfA-wp0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspGMw7DL0GADfA-wp0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq4phW0HwCnTUk-1xoBq53iqHP95g-Bps"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smart TV AIWA 43” Android Full HD Borda Ultrafina HDR10 Dolby Áudio AWS-TV-43-BL-02-A*\n\nDe ~R$1907~\nPor *R$1488* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q2sJTqa5U",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-msmm0pl9fy82a6",
-  "conferido": "2026-12-07T22:03:01.561907",
   "encerrada": "2026-12-07T22:03:10.059855"
  },
  "3302329": {
@@ -30280,7 +30232,8 @@
    "120363411869793766@newsletter": "PsppMqgU585RUVE-1xcBq53iqHP95g-Byg"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp",
+  "conferido": "2026-12-10T18:32:50.547003"
  },
  "3311508": {
   "quando": "2026-12-10T13:00:41.696147",
@@ -30521,7 +30474,8 @@
    "120363411869793766@newsletter": "PsqJJRmeGZke57Q-11sBq53iqHP95g-BzM"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*QCY MeloBuds N20 Fones De Ouvido Sem Fio Híbridos Com Cancelamento De Ruído*\n\nDe ~R$270~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Ccl8lhFX",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mie4hehf7u9vdf"
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mie4hehf7u9vdf",
+  "conferido": "2026-12-10T18:32:49.519960"
  },
  "3311959": {
   "quando": "2026-12-10T15:31:47.077597",
@@ -30758,5 +30712,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp"
+ },
+ "3312666": {
+  "quando": "2026-12-10T18:30:31.342894",
+  "titulo": "Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3VmV7vWvfn",
+  "publico": null,
+  "produto": "shopee:58251378277",
+  "preco": 27.99,
+  "shopee": [
+   1082756918,
+   58251378277
+  ],
+  "cupom": null,
+  "msg": "Psq7qBIyewjhVcw-wosBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq7qBIyewjhVcw-wosBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr.sMcT0QRtb.Q-10oBq53iqHP95g-Bz8"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmV7vWvfn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvxcok4q3zeq2e"
+ },
+ "3312656": {
+  "quando": "2026-12-10T18:31:42.228556",
+  "titulo": "Short Legging Sem Costura Zero Transparência",
+  "link": "https://meli.la/2oUX6pX",
+  "publico": "feminino",
+  "produto": "MLB6258109596",
+  "preco": 31.34,
+  "cupom": {
+   "codigo": "SUPERDESCONTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Pso1GHD1RWn4G_w-wtQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso1GHD1RWn4G_w-wtQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspdlHJVgrPCd9k-10gBq53iqHP95g-B0A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Gkd Sem Costura Na Frente Zero Transparência Original*\n\nDe ~R$39~\nPor *R$31* 🔥 no pix\n\n🎟️ Cupom: *SUPERDESCONTO*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2oUX6pX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.webp"
  }
 }
