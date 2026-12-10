@@ -818,39 +818,37 @@ def acabou(v, agora):
     return agora is None or agora > v["preco"] * (1 + TOLERANCIA_PRECO)
 
 
-MAX_REENVIOS_RODADA = 2     # grupo sem Canal: ofertas encerradas reenviadas com o aviso, por rodada
+MAX_REENVIOS_RODADA = 2     # ofertas encerradas reenviadas com o aviso nos grupos, por rodada
 _REENVIOS = {"feitos": 0}
 
 
 def editar_post(v, texto, imagem, reenviar=False):
-    """Edita o post em cada destino em que saiu. Grupo: o WhatsApp so aceita editar nos primeiros 15 min,
-    entao so o Canal recebe a marcacao. reenviar: post que saiu so em grupo (nicho) e reenviado com o texto
-    novo, como resposta ao post original (pedido do usuario em 09/12/2026). True se alguma edicao foi aceita."""
+    """Edita o post em cada Canal em que saiu (o Canal aceita editar post antigo). Grupo: o WhatsApp so aceita
+    editar nos primeiros 15 min; com reenviar, o grupo recebe o texto novo como resposta ao post original
+    (pedido do usuario em 09/12/2026: grupo de carro e depois o grupo do canal geral). True se algo foi aceito."""
     import whapi
     msgs = v.get("msgs") or {whapi.config()["canal"]: v["msg"]}  # posts de antes do grupo: so o Canal
+    grupos = {d: m for d, m in msgs.items() if not d.endswith("@newsletter")} if reenviar else {}
+    if grupos and _REENVIOS["feitos"] >= MAX_REENVIOS_RODADA:
+        # nem edita o Canal: se marcasse agora, o grupo nunca receberia o aviso
+        print("Limite de reenvios desta rodada; fica para a proxima.")
+        return False
     ok = False
-    if reenviar and not any(d.endswith("@newsletter") for d in msgs):
-        if _REENVIOS["feitos"] >= MAX_REENVIOS_RODADA:
-            print("Limite de reenvios desta rodada; fica para a proxima.")
-            return False
-        for destino, mid in msgs.items():
-            try:
-                print(destino, whapi.postar(texto, imagem, para=destino, citar=mid))
-                ok = True
-                time.sleep(PAUSA_ENTRE_POSTS)
-            except BaseException as e:
-                print(f"ERRO ao reenviar em {destino}: {e}")
-        _REENVIOS["feitos"] += ok
-        return ok
     for destino, mid in msgs.items():
-        if not destino.endswith("@newsletter"):
-            continue
         try:
-            print(destino, whapi.postar(texto, imagem, editar=mid, para=destino))
+            if destino.endswith("@newsletter"):
+                print(destino, whapi.postar(texto, imagem, editar=mid, para=destino))
+                time.sleep(5)
+            elif destino in grupos:
+                print(destino, whapi.postar(texto, imagem, para=destino, citar=mid))
+                time.sleep(PAUSA_ENTRE_POSTS)
+            else:
+                continue
             ok = True
-            time.sleep(5)
         except BaseException as e:
-            print(f"ERRO ao editar em {destino}: {e}")
+            print(f"ERRO ao marcar em {destino}: {e}")
+    if grupos and ok:
+        _REENVIOS["feitos"] += 1
     return ok
 
 
@@ -858,7 +856,7 @@ def encerrar(v, imagem, motivo, enviar, aviso=ENCERRADA):
     """Edita o post: o aviso no topo e o texto original embaixo (o link continua, para quem quiser conferir)."""
     texto = f"{aviso}\n\n{v['texto']}"
     print(f"\n===== OFERTA ENCERRADA ({motivo}) | {v.get('titulo', '')[:50]} =====")
-    if enviar and not editar_post(v, texto, imagem or v.get("imagem"), reenviar=bool(NICHO)):
+    if enviar and not editar_post(v, texto, imagem or v.get("imagem"), reenviar=True):
         return False
     v["encerrada"] = datetime.now().isoformat()
     return True
