@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T13:30:27.683466",
+  "quando": "2026-12-10T14:00:44.133824",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PROMOPRACONSTRU": {
-  "quando": "2026-11-10T14:00:36.286013",
-  "titulo": "Cupom Mercado Livre: 20% OFF acima de R$ 79 (até R$ 80) em Ferramentas e Construção",
-  "id": "71797",
-  "publicado": "2026-11-10T08:16:10-03:00",
-  "ate": "2026-11-10T23:59:59-0300",
-  "encerrada": "2026-11-11T08:04:50.984803"
- },
- "3193818": {
-  "quando": "2026-11-10T14:01:41.142082",
-  "titulo": "Mesa Dobrável Vira Maleta Alumínio Com Alça Camping Pesca Jardim Branco LuvinCo",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8VAOvvzdcv",
-  "publico": null,
-  "produto": "shopee:52653471245",
-  "preco": 100.0,
-  "shopee": [
-   1495626487,
-   52653471245
-  ]
- },
- "3193829": {
-  "quando": "2026-11-10T14:02:51.466625",
-  "titulo": "Pasta De Amendoim Integral Vários Sabores Maniforce",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/W87PJSDE1",
-  "publico": null,
-  "produto": "shopee:8337843814",
-  "preco": 17.0,
-  "shopee": [
-   409969707,
-   8337843814
-  ]
  },
  "3193838": {
   "quando": "2026-11-10T14:30:34.559822",
@@ -26515,15 +26481,7 @@
    1715291727,
    58221128749
   ],
-  "cupom": null,
-  "msg": "PsqobZDbWIhE7PA-wjEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqobZDbWIhE7PA-wjEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrDG7oc3HHdv_M-1_cBq53iqHP95g-BpE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Blocos Magnéticos Infantil 3D Natal Natalino Brinquedo Moderno ímã 41pcs Educativo Montagem Criativa*\n\nDe ~R$128~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Lf3kCev",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mumadqcdlgjma3",
-  "conferido": "2026-12-09T12:03:01.380249"
+  "cupom": null
  },
  "3301228": {
   "quando": "2026-12-07T14:02:01.418983",
@@ -26538,14 +26496,6 @@
    58218795947
   ],
   "cupom": null,
-  "msg": "PsrtqEI9ZiOMs44-wtEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrtqEI9ZiOMs44-wtEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqDdqajfBHFPCg-1.wBq53iqHP95g-BpI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piano dobrável de 61 teclas, piano elétrico sensível ao toque para iniciantes, teclado portátil, com suporte para partit*\n\nPor *R$560* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwANgDuO4",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mtgeeohp0l4y93",
-  "conferido": "2026-12-08T08:03:29.093165",
   "encerrada": "2026-12-08T08:03:36.662345"
  },
  "3301260": {
@@ -29923,7 +29873,8 @@
    "120363411869793766@newsletter": "Psr7cgpR.cE1u0Q-1_EBq53iqHP95g-BxU"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia*\n\nDe ~R$249~\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pZBV33\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp",
+  "conferido": "2026-12-10T14:03:08.460853"
  },
  "3310344": {
   "quando": "2026-12-10T08:30:30.932110",
@@ -30249,7 +30200,8 @@
    "120363411869793766@newsletter": "PsqcTCX2yYxdq_M-18sBq53iqHP95g-ByE"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Smartphone Xiaomi Redmi 17C 4G 8GB RAM 256GB/128GB Tela 6,88\" 120Hz Bateria 5160mAh Global Celular*\n\nDe ~R$2283~\nPor *R$1279* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4Vf1otJ80Z",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mve2ryy1ujnmb1"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mve2ryy1ujnmb1",
+  "conferido": "2026-12-10T14:03:07.910751"
  },
  "3310820": {
   "quando": "2026-12-10T11:00:41.730321",
@@ -30606,5 +30558,57 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Flexfocus Lite Modern Bdp Branco 41 Br*\n\nDe ~R$349~\nPor *R$280* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$229*\n\n👉 *Pegar promoção:* https://meli.la/2nDnABd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_861116-MLB119747319264_112026-P.webp"
+ },
+ "3311749": {
+  "quando": "2026-12-10T14:00:45.876516",
+  "titulo": "Cadeira de Balanço Dupla Reclinável para Adultos",
+  "loja": "shopee"
+ },
+ "3310744": {
+  "quando": "2026-12-10T14:00:46.894511",
+  "titulo": "Monitor LG UltraWide 29 IPS Full HD 100Hz HDR10",
+  "loja": "shopee"
+ },
+ "3311781": {
+  "quando": "2026-12-10T14:00:47.963023",
+  "titulo": "Robô Inteligente Aspirador de Pó Automático Limpeza Doméstico Sensores Anti- queda com Controle",
+  "loja": "shopee"
+ },
+ "3311646": {
+  "quando": "2026-12-10T14:00:48.846212",
+  "titulo": "Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3LT4bBr0dI",
+  "publico": null,
+  "produto": "shopee:22993575049",
+  "preco": 18.9,
+  "shopee": [
+   813109218,
+   22993575049
+  ],
+  "cupom": null,
+  "msg": "PsoQJssYCXBzbH0-woQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoQJssYCXBzbH0-woQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp3Xq4rLUr4anc-1zwBq53iqHP95g-By0"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq*\n\nDe ~R$40~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT4bBr0dI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m64s0jsdnhc526"
+ },
+ "3311719": {
+  "quando": "2026-12-10T14:02:01.085236",
+  "titulo": "O Boticário Celebre Agora Feminino Kit Presente (2 Itens)",
+  "link": "https://meli.la/2Fq1i4A",
+  "publico": "feminino",
+  "produto": "MLB4271994243",
+  "preco": 119.9,
+  "cupom": null,
+  "msg": "PspOx2RkYFS.7kw-wj8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspOx2RkYFS.7kw-wj8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrsbY9kJQTzw_E-1xIBq53iqHP95g-By4"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp"
  }
 }
