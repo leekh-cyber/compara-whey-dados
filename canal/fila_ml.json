@@ -1,22 +1,5 @@
 [
  {
-  "id": "3303426",
-  "quando": "2026-12-08T08:35:36.739363",
-  "titulo": "Slide Rider Trace NBA",
-  "texto": "*Grendene Slide Trace Nba Rider Masculino 12759 Preto/preto/branco Liso 40*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1HpJLJu\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_674297-MLB112550474272_062026-P.webp",
-  "link": "https://meli.la/1HpJLJu",
-  "produto": "MLB7044864162",
-  "publico": "masculino",
-  "preco": 40.01,
-  "cupom": {
-   "codigo": "LOOKDODIA",
-   "id": "73317",
-   "publicado": "2026-12-07T09:06:08-03:00",
-   "ate": "2026-12-11T23:59:59-0300"
-  }
- },
- {
   "id": "3303753",
   "quando": "2026-12-08T09:46:46.583221",
   "titulo": "Monitor Gamer Samsung Odyssey G5 32 Polegadas QHD 165Hz 1ms Free Preto",
@@ -264,23 +247,6 @@
   }
  },
  {
-  "id": "3310342",
-  "quando": "2026-12-10T08:35:05.070152",
-  "titulo": "Camisa Camiseta Polo Masculina Texturizada Sem Botão",
-  "texto": "*Camisa Camiseta Polo Masculina Texturizada Sem Botão*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1A1LSyk",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_889711-MLB119839273230_112026-P.webp",
-  "link": "https://meli.la/1A1LSyk",
-  "produto": "MLB4119206697",
-  "publico": "masculino",
-  "preco": 49.99,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": "73388",
-   "publicado": "2026-12-08T14:29:24-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3310368",
   "quando": "2026-12-10T08:35:12.625560",
   "titulo": "Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store",
@@ -324,6 +290,64 @@
   "produto": "MLB44160351",
   "publico": null,
   "preco": 84.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310489",
+  "quando": "2026-12-10T09:10:05.111875",
+  "titulo": "Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino",
+  "texto": "*Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino*\n\nDe ~R$438~\nPor *R$266* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1q8sZ2Y\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716866-MLA50224269753_062022-P.webp",
+  "link": "https://meli.la/1q8sZ2Y",
+  "produto": "MLB19147871",
+  "publico": "feminino",
+  "preco": 265.86,
+  "cupom": null
+ },
+ {
+  "id": "3310454",
+  "quando": "2026-12-10T09:10:13.049549",
+  "titulo": "Relógio Luxo Poedagar Masculino Pulseira Em Couro Funcional",
+  "texto": "*Relógio Luxo Poedagar Masculino Pulseira Em Couro Funcional*\n\nPor *R$116* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qzva4s",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632932-MLB105966928572_022026-P.webp",
+  "link": "https://meli.la/1qzva4s",
+  "produto": "MLB4176446999",
+  "publico": "masculino",
+  "preco": 115.99,
+  "cupom": null
+ },
+ {
+  "id": "3310490",
+  "quando": "2026-12-10T09:10:17.318727",
+  "titulo": "Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia",
+  "texto": "*Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia 1 De Cada Cor G*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1pmu8wg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp",
+  "link": "https://meli.la/1pmu8wg",
+  "produto": "MLB6037755720",
+  "publico": "masculino",
+  "preco": 68.36,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3310486",
+  "quando": "2026-12-10T09:10:25.457388",
+  "titulo": "4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit",
+  "texto": "*4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/18Ya1ec",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-P.webp",
+  "link": "https://meli.la/18Ya1ec",
+  "produto": "MLB4582996670",
+  "publico": "masculino",
+  "preco": 68.35,
   "cupom": {
    "codigo": "EXCLUSIVONOMELI",
    "id": "73388",
