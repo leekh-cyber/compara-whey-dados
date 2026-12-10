@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T18:23-03:00",
+  "atualizado": "2026-12-09T21:07-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
@@ -18,8 +18,8 @@
       "codigo": "SUPERPROMO35",
       "pct": 35,
       "fixo": null,
-      "minimo": 0.0,
-      "teto": null,
+      "minimo": 1.0,
+      "teto": 500.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
