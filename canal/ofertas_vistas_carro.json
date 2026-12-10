@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-09T21:30:50.778207",
+  "quando": "2026-12-09T22:01:01.117575",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -22,5 +22,25 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol 500ml Vonixx Original*\n\nDe ~R$35~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qD7BCwxp",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msm4muswq3gkcd"
+ },
+ "3306909": {
+  "quando": "2026-12-09T22:01:01.694130",
+  "titulo": "Rastreador Gps Veicular Android Inteligente",
+  "link": "https://meli.la/1vou7TN",
+  "publico": null,
+  "produto": "MLB4268465255",
+  "preco": 119.25,
+  "cupom": {
+   "codigo": "GANHEDESCONTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psro.rIj9CrewDA-wiYBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psro.rIj9CrewDA-wiYBq53n_rQM5A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Rastreador Gps Veicular Android Inteligente*\n\nDe ~R$184~\nPor *R$119* 🔥\n\n🎟️ Cupom: *GANHEDESCONTO*\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/1vou7TN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644148-MLB116890408214_092026-P.webp"
  }
 }
