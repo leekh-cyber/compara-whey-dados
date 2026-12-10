@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T13:03:00.888528",
+  "quando": "2026-12-10T13:32:55.768958",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -60,5 +60,25 @@
   "texto": "🔥 *ESQUENTA 12.12*\n\n*3 Câmera Automotiva Veicular Carro Hd Noturna 1080p*\n\nPor *R$76* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1Xo2sD6",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985060-MLB118222114722_102026-P.webp",
   "conferido": "2026-12-10T08:05:23.124989"
+ },
+ "3311646": {
+  "quando": "2026-12-10T13:33:00.691440",
+  "titulo": "Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3LT4bBr0dI",
+  "publico": null,
+  "produto": "shopee:22993575049",
+  "preco": 18.9,
+  "shopee": [
+   813109218,
+   22993575049
+  ],
+  "cupom": null,
+  "msg": "PsoLR55T1zTRnhw-whoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoLR55T1zTRnhw-whoBq53n_rQM5A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq*\n\nDe ~R$40~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT4bBr0dI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m64s0jsdnhc526"
  }
 }
