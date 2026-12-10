@@ -572,23 +572,6 @@
   "cupom": null
  },
  {
-  "id": "3311850",
-  "quando": "2026-12-10T14:25:17.424161",
-  "titulo": "Kit com 2 Camisetas Crew-neck Calvin Klein",
-  "texto": "*Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein Preto Liso Gg Lisa*\n\nDe ~R$289~\nPor *R$187* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2opeAyx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_784849-MLB87269859183_072025-P.webp",
-  "link": "https://meli.la/2opeAyx",
-  "produto": "MLB6222558286",
-  "publico": "masculino",
-  "preco": 187.42,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": "73388",
-   "publicado": "2026-12-08T14:29:24-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3311820",
   "quando": "2026-12-10T14:25:38.930801",
   "titulo": "Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo",
@@ -616,5 +599,29 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3311935",
+  "quando": "2026-12-10T15:00:06.143251",
+  "titulo": "Perfume Árabe Al Wataniah Sabah 100ml Feminino",
+  "texto": "*Perfume Sedutor Árabe Sabah 100ml Original Feminino*\n\nDe ~R$199~\nPor *R$133* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2HVqvg8\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616706-MLB95602323080_102025-P.webp",
+  "link": "https://meli.la/2HVqvg8",
+  "produto": "MLB4339049133",
+  "publico": "feminino",
+  "preco": 133.11,
+  "cupom": null
+ },
+ {
+  "id": "3311959",
+  "quando": "2026-12-10T15:00:20.413187",
+  "titulo": "Perfume Árabe Durrat Al Aroos 85ml EDP Feminino",
+  "texto": "*Perfume Árabe Durrat Al Aroos Feminino 85ml Edp Original*\n\nDe ~R$219~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2DFwQmd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715459-MLB100776588921_122025-P.webp",
+  "link": "https://meli.la/2DFwQmd",
+  "produto": "MLB6416778118",
+  "publico": "feminino",
+  "preco": 148.88,
+  "cupom": null
  }
 ]
