@@ -613,15 +613,20 @@
   "cupom": null
  },
  {
-  "id": "3312074",
-  "quando": "2026-12-10T15:35:13.665181",
-  "titulo": "Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash",
-  "texto": "*Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash*\n\nDe ~R$330~\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FTctBF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841912-MLB79136618978_092024-P.webp",
-  "link": "https://meli.la/1FTctBF",
-  "produto": "MLB1931982151",
+  "id": "3312195",
+  "quando": "2026-12-10T16:10:06.179770",
+  "titulo": "Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso",
+  "texto": "*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp",
+  "link": "https://meli.la/2oRmwr2",
+  "produto": "MLB6777009498",
   "publico": "masculino",
-  "preco": 165.99,
-  "cupom": null
+  "preco": 158.03,
+  "cupom": {
+   "codigo": "FASHION",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
