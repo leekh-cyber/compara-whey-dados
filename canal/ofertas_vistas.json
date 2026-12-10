@@ -1,12 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-10T12:30:31.974881",
+  "quando": "2026-12-10T13:00:39.655270",
   "titulo": "ultima rodada da nuvem"
- },
- "3193423": {
-  "quando": "2026-11-10T13:00:43.570086",
-  "titulo": "Monitor Gamer 34\" Curvo Branco 1ms 165Hz UltraWide (QHD) - 3440x1440 AMD FreeSync HD",
-  "loja": "shopee"
  },
  "3193572": {
   "quando": "2026-11-10T13:30:36.797279",
@@ -26519,14 +26514,6 @@
    57716019590
   ],
   "cupom": null,
-  "msg": "PsrZAiNvDyiaHkk-wtABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrZAiNvDyiaHkk-wtABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq_Ef2v_k12OMI-13IBq53iqHP95g-BpA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit L'Oréal Paris Solar Expertise Protetor Facial Antirrugas Fps 60 40g - 2 unidades*\n\nDe ~R$109~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKck79snIV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrvvtdlkmd5326",
-  "conferido": "2026-12-08T08:03:21.168143",
   "encerrada": "2026-12-08T08:03:28.151408"
  },
  "3301153": {
@@ -30179,7 +30166,8 @@
    "120363411869793766@newsletter": "PsqKHLNtIvFgRGA-134Bq53iqHP95g-Bx0"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Heavy Oversized 20.1 100% Algodão – BRUNX*\n\nDe ~R$129~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDNZNp4Rf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j3sunt329l4e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9j3sunt329l4e",
+  "conferido": "2026-12-10T13:02:59.600215"
  },
  "3310337": {
   "quando": "2026-12-10T10:01:52.551246",
@@ -30551,5 +30539,42 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp"
+ },
+ "3311508": {
+  "quando": "2026-12-10T13:00:41.696147",
+  "titulo": "Tênis Qiaodan Leili 2.0 GT Unissex",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9zzyVDqVVy",
+  "publico": "masculino",
+  "produto": "shopee:49866024521",
+  "preco": 438.0,
+  "shopee": [
+   1883948371,
+   49866024521
+  ],
+  "cupom": null,
+  "msg": "Pspue8t8jOOcXfU-wuMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspue8t8jOOcXfU-wuMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqpIzps00q2ePU-1.YBq53iqHP95g-Byk"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Qiaodan TG 2.0 GT Maratona Homens Tênis De Corrida Leve Desempenho Max Almofada QDB023264275*\n\nDe ~R$995~\nA partir de *R$438* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzyVDqVVy",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlghw4wwfszdc"
+ },
+ "3311062": {
+  "quando": "2026-12-10T13:01:52.378968",
+  "titulo": "Fixador de Maquiagem Power Finish 120ml by Franciny Ehlke",
+  "link": "https://meli.la/1uBB7mJ",
+  "publico": "feminino",
+  "produto": "MLB23765218",
+  "preco": 40.23,
+  "cupom": null,
+  "msg": "Psoo18dkaTDvhfk-wg8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoo18dkaTDvhfk-wg8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqaiul1vHLgx2s-17IBq53iqHP95g-Byo"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Fixador de Maquiagem Power Finish 120ml by Franciny Ehlke*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uBB7mJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_713959-MLU74730478784_032024-P.webp"
  }
 }
