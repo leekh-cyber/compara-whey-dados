@@ -32,6 +32,8 @@ jobs:
       # grupo "Ofertas imperdiveis" primeiro; o Canal recebe o mesmo post (30/11/2026)
       WHAPI_DESTINOS: "120363413729895221@g.us,120363411869793766@newsletter"
       WHAPI_MODO: link
+      # grupo de nicho de carro (09/12/2026): vazio = o nicho nao posta. Preencher com o id ...@g.us do grupo.
+      WHAPI_DESTINOS_CARRO: ""
       SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
       SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
     steps:
@@ -49,16 +51,20 @@ jobs:
         if: ${{ inputs.teste }}
         run: |
           python canal/descobrir_ofertas.py --nuvem --max 2
+          python canal/descobrir_ofertas.py --nuvem --nicho carro --max 2
           python -c "import sys; sys.path.insert(0, 'canal'); import whapi; f = whapi.foto_quadrada('https://http2.mlstatic.com/D_NQ_NP_833803-MLB118685362969_102026-F.jpg'); print('foto quadrada:', 'ok' if f else 'falhou', len(f or ''))"
       - name: Rodada
         if: ${{ !inputs.teste }}
         run: python canal/descobrir_ofertas.py --nuvem --enviar --max 1
+      - name: Rodada do grupo de carro
+        if: ${{ always() && !inputs.teste }}
+        run: python canal/descobrir_ofertas.py --nuvem --nicho carro --enviar --max 1
       - name: Gravar o registro dos posts
         if: ${{ always() && !inputs.teste }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add canal/ofertas_vistas.json
+          git add canal/ofertas_vistas*.json
           git diff --cached --quiet && exit 0
           git commit -m "Canal: registro da rodada"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
