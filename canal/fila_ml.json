@@ -1,22 +1,5 @@
 [
  {
-  "id": "3304862",
-  "quando": "2026-12-08T13:15:45.371673",
-  "titulo": "Samsung Galaxy Watch8 44MM BT Preto",
-  "texto": "*Relógio inteligente Samsung Galaxy Watch8 (bluetooth, 44 mm) preto grafite preto milanês preto preto*\n\nPor *R$1259* 🔥 no pix\n\n🎟️ Cupom: *15OFFWATCH*\n💸 Com o cupom: *R$1070*\n\n👉 *Pegar promoção:* https://meli.la/2zHfuA5\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.webp",
-  "link": "https://meli.la/2zHfuA5",
-  "produto": "MLB62892112",
-  "publico": null,
-  "preco": 1259.0,
-  "cupom": {
-   "codigo": "15OFFWATCH",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3304977",
   "quando": "2026-12-08T13:50:34.061914",
   "titulo": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Pretoa",
@@ -543,20 +526,61 @@
   }
  },
  {
-  "id": "3311552",
-  "quando": "2026-12-10T13:15:26.762467",
-  "titulo": "Tenis Flexfocus Lite Modern Bdp Branco 41 Br",
-  "texto": "*Tênis Flexfocus Lite Modern Bdp Branco 41 Br*\n\nDe ~R$349~\nPor *R$280* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$229*\n\n👉 *Pegar promoção:* https://meli.la/2nDnABd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_861116-MLB119747319264_112026-P.webp",
-  "link": "https://meli.la/2nDnABd",
-  "produto": "MLB7991241538",
+  "id": "3311719",
+  "quando": "2026-12-10T13:50:22.290601",
+  "titulo": "O Boticário Celebre Agora Feminino Kit Presente (2 Itens)",
+  "texto": "*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
+  "link": "https://meli.la/2Fq1i4A",
+  "produto": "MLB4271994243",
+  "publico": "feminino",
+  "preco": 119.9,
+  "cupom": null
+ },
+ {
+  "id": "3311705",
+  "quando": "2026-12-10T13:50:36.463552",
+  "titulo": "Calça Slim Fit Tecnológica Poliamida com Elastano",
+  "texto": "*Calça Esportiva Fitness Masculina Slim Fit Com Elastano St*\n\nDe ~R$78~\nPor *R$34* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1hvwihf",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_932078-MLB84393151529_052025-P.webp",
+  "link": "https://meli.la/1hvwihf",
+  "produto": "MLB5189508456",
   "publico": "masculino",
-  "preco": 279.99,
+  "preco": 33.93,
   "cupom": {
-   "codigo": "2OMELI",
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3311696",
+  "quando": "2026-12-10T13:50:45.708211",
+  "titulo": "Cama Elastica Pula Pula Infantil Trampolim 1,4m",
+  "texto": "*Cama Elástica Pula Pula Infantil Trampolim 1,4 Metros Atentu*\n\nPor *R$252* 🔥 no pix\n\n🎟️ Cupom: *ATENTU12*\n💸 Com o cupom: *R$195*\n\n👉 *Pegar promoção:* https://meli.la/1YAuMok\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_917104-MLA96155675715_102025-P.webp",
+  "link": "https://meli.la/1YAuMok",
+  "produto": "MLB28717101",
+  "publico": null,
+  "preco": 251.91,
+  "cupom": {
+   "codigo": "ATENTU12",
    "id": null,
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3311729",
+  "quando": "2026-12-10T13:50:58.520506",
+  "titulo": "Tênis Coca-cola Charm Town Casual Urbano Trabalho Passeio",
+  "texto": "*Tênis Coca-cola Charm Town Casual Urbano Trabalho Passeio Off White 36 Br*\n\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Z8eLf4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_711337-MLB114767031226_082026-P.webp",
+  "link": "https://meli.la/2Z8eLf4",
+  "produto": "MLB5056259001",
+  "publico": null,
+  "preco": 159.93,
+  "cupom": null
  }
 ]
