@@ -269,23 +269,6 @@
   }
  },
  {
-  "id": "3311067",
-  "quando": "2026-12-10T10:55:05.543512",
-  "titulo": "Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante",
-  "texto": "*Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante*\n\nDe ~R$78~\nPor *R$37* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/21XPoBJ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843124-MLB93304054552_092025-P.webp",
-  "link": "https://meli.la/21XPoBJ",
-  "produto": "MLB5395837382",
-  "publico": "feminino",
-  "preco": 36.99,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": "73388",
-   "publicado": "2026-12-08T14:29:24-03:00",
-   "ate": "2026-12-20T23:59:59-0300"
-  }
- },
- {
   "id": "3311095",
   "quando": "2026-12-10T10:55:39.072079",
   "titulo": "Mochila Grande Alça Reforçada Resistente Faculdade Trabalho",
@@ -628,5 +611,22 @@
   "publico": "masculino",
   "preco": 78.9,
   "cupom": null
+ },
+ {
+  "id": "3312413",
+  "quando": "2026-12-10T17:20:05.434770",
+  "titulo": "Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz",
+  "texto": "*Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz*\n\nDe ~R$180~\nPor *R$85* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$63*\n\n👉 *Pegar promoção:* https://meli.la/13sBWLX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp",
+  "link": "https://meli.la/13sBWLX",
+  "produto": "MLB4012769899",
+  "publico": "masculino",
+  "preco": 84.58,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
