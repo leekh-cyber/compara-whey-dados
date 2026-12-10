@@ -33,7 +33,7 @@ jobs:
       WHAPI_DESTINOS: "120363413729895221@g.us,120363411869793766@newsletter"
       WHAPI_MODO: link
       # grupo de nicho de carro (09/12/2026): vazio = o nicho nao posta. Preencher com o id ...@g.us do grupo.
-      WHAPI_DESTINOS_CARRO: ""
+      WHAPI_DESTINOS_CARRO: "120363434791668964@g.us"   # "Achados para carro"
       SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
       SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
     steps:
