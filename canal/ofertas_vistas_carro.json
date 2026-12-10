@@ -1,1 +1,26 @@
-{}
+{
+ "rodada:nuvem": {
+  "quando": "2026-12-09T21:30:50.778207",
+  "titulo": "ultima rodada da nuvem"
+ },
+ "3306583": {
+  "quando": "2026-12-09T21:30:54.775051",
+  "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol 500ml Vonixx Original",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/30qD7BCwxp",
+  "publico": null,
+  "produto": "shopee:58267388813",
+  "preco": 26.9,
+  "shopee": [
+   1301888923,
+   58267388813
+  ],
+  "cupom": null,
+  "msg": "PsqO3mNbWrcFsb4-wtIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqO3mNbWrcFsb4-wtIBq53n_rQM5A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol 500ml Vonixx Original*\n\nDe ~R$35~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qD7BCwxp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-msm4muswq3gkcd"
+ }
+}
