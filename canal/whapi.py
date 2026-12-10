@@ -152,14 +152,24 @@ def destinos(cfg=None):
     return lista
 
 
-def postar(texto, imagem=None, editar=None, para=None):
+def postar(texto, imagem=None, editar=None, para=None, citar=None):
     """Posta em um destino (para; sem ele, o primeiro de destinos()). Modo link: card com foto que abre o link + texto.
     Modo imagem: foto + legenda. Sem imagem: so texto.
     editar: id de um post ja enviado; o Canal troca o texto dele (testado em post de 31h em 10/11/2026).
-    Em grupo o WhatsApp so aceita editar nos primeiros 15 minutos."""
+    Em grupo o WhatsApp so aceita editar nos primeiros 15 minutos.
+    citar: id de um post; a mensagem nova sai como resposta a ele (se o WhatsApp recusar, sai sem a citacao)."""
+    if citar:
+        try:
+            return postar_(texto, imagem, para=para, _extra={"quoted": citar})
+        except RuntimeError as e:
+            print(f"Resposta ao post recusada ({e}); enviando sem citar.")
+    return postar_(texto, imagem, editar, para)
+
+
+def postar_(texto, imagem=None, editar=None, para=None, _extra=None):
     cfg = config()
     para = para or destinos(cfg)[0]
-    extra = {"edit": editar} if editar else {}
+    extra = {"edit": editar} if editar else dict(_extra or {})
     if cfg["modo"] == "link" and imagem and "https://" in texto:
         # O Whapi exige title; em branco o card mostra so a foto e o dominio (meli.la).
         card = {"to": para, "body": texto, "title": " ", **extra}
