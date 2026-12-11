@@ -1,142 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T15:00:46.934123",
+  "quando": "2026-12-11T15:30:28.875890",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PECHINCHA": {
-  "quando": "2026-11-11T15:30:29.643049",
-  "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 30% OFF",
-  "id": "71914",
-  "publicado": "2026-11-11T13:10:23-03:00",
-  "ate": "2026-12-31T23:59:59-0300"
- },
- "3201739": {
-  "quando": "2026-11-11T15:31:34.555396",
-  "titulo": "Processador Amd (AM4) Ryzen 5 5500 4,2 Ghz",
-  "loja": "shopee"
- },
- "3201687": {
-  "quando": "2026-11-11T15:31:39.124010",
-  "titulo": "Cadeira De Escritório Ergonômica Yesop Com Apoio Lombar E De Pernas Assento Zero Gravit",
-  "loja": "shopee"
- },
- "3201689": {
-  "quando": "2026-11-11T15:32:04.711231",
-  "titulo": "Bicicleta Aro 29 Ksw 21 Velocidades Cambio Shimano Alumínio Xlt 100 Mtb aero freio",
-  "loja": "shopee"
- },
- "3201661": {
-  "quando": "2026-11-11T15:32:05.626985",
-  "titulo": "Cadeira De Descanso Para Bebê Musical Vibratória Modo Balanço Reclinável 18kg",
-  "loja": "shopee"
- },
- "3201677": {
-  "quando": "2026-11-11T15:32:06.804829",
-  "titulo": "Monitor Gamer Pichau Athen V4 Ultra 27 Pol VA QHD 1ms 165Hz HDMIDP PG-ATH27V4U",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/114PhFihKC",
-  "publico": null,
-  "produto": "shopee:58254360533",
-  "preco": 955.07,
-  "shopee": [
-   627750190,
-   58254360533
-  ],
-  "cupom": {
-   "codigo": "C4RR1NH0CH310",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3201658": {
-  "quando": "2026-11-11T15:33:13.272259",
-  "titulo": "Monitor Gamer Mancer Horizon Z2 27 Pol VA FHD 100Hz 1ms HDMIVGA MCR-HZN27-BL2",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5LDOrI8aDo",
-  "publico": null,
-  "produto": "shopee:23498005822",
-  "preco": 666.86,
-  "shopee": [
-   627750190,
-   23498005822
-  ],
-  "cupom": {
-   "codigo": "1C4RR1NH0CH310",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3201688": {
-  "quando": "2026-11-11T15:31:47.851724",
-  "titulo": "Memória DDR4 Spectrum Blitz 8GB 3200MHz Preto ST-RM-BZ8G32C16WD4",
-  "loja": "shopee"
- },
- "3201684": {
-  "quando": "2026-11-11T15:31:48.910274",
-  "titulo": "Controle Playstation 5 Sem Fio DualSense Branco Edição Limitada Marathon - PS5",
-  "loja": "shopee"
- },
- "3201696": {
-  "quando": "2026-11-11T15:31:50.190632",
-  "titulo": "Fralda Pampers Confort Sec Ultra M 196 Unidades",
-  "loja": "shopee"
- },
- "3201628": {
-  "quando": "2026-11-11T15:31:51.192428",
-  "titulo": "Fralda Pampers Confort Sec Ultra XXG 148 Unidades",
-  "loja": "shopee"
- },
- "3201736": {
-  "quando": "2026-11-11T15:31:52.192414",
-  "titulo": "Controle para Xbox Sem Fio Pulse Red",
-  "loja": "shopee"
- },
- "3201675": {
-  "quando": "2026-11-11T15:31:54.558699",
-  "titulo": "Controle para Xbox Sem Fio Pulse Red",
-  "loja": "shopee"
- },
- "3201706": {
-  "quando": "2026-11-11T15:31:55.596478",
-  "titulo": "Mesa Dynamica 180X60X75cm",
-  "loja": "shopee"
- },
- "3201666": {
-  "quando": "2026-11-11T15:31:56.520141",
-  "titulo": "Memoria Ram DDR4 16GB 3200MHZ 2666MHZ para Notebook AdataSmartZeliaSamsung SODIMM 1X",
-  "loja": "shopee"
- },
- "3201678": {
-  "quando": "2026-11-11T15:31:57.512038",
-  "titulo": "Memoria Ram DDR4 16GB 3200MHZ 2666MHZ para Notebook AdataSmartZeliaSamsung SODIMM 1X16",
-  "loja": "shopee"
- },
- "3201652": {
-  "quando": "2026-11-11T15:31:59.809776",
-  "titulo": "Micro-ondas Philco 33L Pintura Limpa Fácil Pm36",
-  "loja": "shopee"
- },
- "3201651": {
-  "quando": "2026-11-11T15:32:00.722770",
-  "titulo": "PC Home Essential S Intel Core i3 8GB DE RAM SSD 120GB",
-  "loja": "shopee"
- },
- "3201731": {
-  "quando": "2026-11-11T15:32:01.679496",
-  "titulo": "Monitor Gamer Acer Ek241y Gbi 23.8\" Full Hd Ips 120Hz 1ms Hdmi Vga Preto",
-  "loja": "shopee"
- },
- "3201657": {
-  "quando": "2026-11-11T15:32:02.664665",
-  "titulo": "Micro-ondas Britânia 28L Espelhado Pintura Limpa Fácil Bmo30",
-  "loja": "shopee"
- },
- "3201722": {
-  "quando": "2026-11-11T15:32:03.701889",
-  "titulo": "Memória Ram Next-Bit DDR4 16GB 3200MHz 2666MHz (1x16)",
-  "loja": "shopee"
  },
  "3201873": {
   "quando": "2026-11-11T16:00:33.636245",
@@ -25675,15 +25540,7 @@
    1046010418,
    58209705072
   ],
-  "cupom": null,
-  "msg": "PsqfArREIu08_S0-wtgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqfArREIu08_S0-wtgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspUoPSBSMKAF_o-164Bq53iqHP95g-Bsg"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas*\n\nDe ~R$31~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKclsMGcha",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
-  "conferido": "2026-12-10T12:33:18.511473"
+  "cupom": null
  },
  "3305254": {
   "quando": "2026-12-08T15:31:53.668441",
@@ -25697,15 +25554,7 @@
    "id": "73323",
    "publicado": "2026-12-07T09:06:11-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsoRYyU5F80ja88-wl8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoRYyU5F80ja88-wl8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqX.lzwYClVexY-1zkBq53iqHP95g-Bsk"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*212 Vip Rosé Eau De Parfum ( Edp ) 30ml Feminino*\n\nDe ~R$489~\nPor *R$436* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n💸 Com o cupom: *R$416*\n\n👉 *Pegar promoção:* https://meli.la/2faRHpP\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621531-MLB94263209007_102025-P.webp",
-  "conferido": "2026-12-10T14:32:57.278755"
+  }
  },
  "cupom:EXCLUSIVONOMELI": {
   "quando": "2026-12-08T16:00:35.942864",
@@ -27065,7 +26914,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Chinelos Antiderrapantes Polo Wear Original Sortido 41/42*\n\nPor *R$45* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2JMKG4U\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_853175-MLB111000002485_042026-P.webp",
-  "conferido": "2026-12-11T09:06:22.660846"
+  "conferido": "2026-12-11T15:32:57.639929"
  },
  "3308989": {
   "quando": "2026-12-09T16:30:39.549221",
@@ -27995,7 +27844,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/18Ya1ec",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-P.webp",
-  "conferido": "2026-12-11T09:06:20.011168"
+  "conferido": "2026-12-11T15:32:54.729209"
  },
  "3311315": {
   "quando": "2026-12-10T12:00:38.334581",
@@ -28039,7 +27888,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Bota Adventure Leve Casual Botina Masculina Com Chinelo*\n\nDe ~R$129~\nPor *R$85* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2XcdwGD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_911067-MLB90047204846_082025-P.webp",
-  "conferido": "2026-12-11T09:06:30.317901"
+  "conferido": "2026-12-11T15:33:02.719044",
+  "encerrada": "2026-12-11T15:34:14.971084"
  },
  "3311398": {
   "quando": "2026-12-10T12:30:58.625724",
@@ -28622,7 +28472,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
-  "conferido": "2026-12-11T09:06:25.134159"
+  "conferido": "2026-12-11T15:33:00.192034"
  },
  "3312666": {
   "quando": "2026-12-10T18:30:31.342894",
@@ -28666,7 +28516,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Gkd Sem Costura Na Frente Zero Transparência Original*\n\nDe ~R$39~\nPor *R$31* 🔥 no pix\n\n🎟️ Cupom: *SUPERDESCONTO*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2oUX6pX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.webp",
-  "conferido": "2026-12-11T09:06:32.788052"
+  "conferido": "2026-12-11T15:34:16.971214",
+  "encerrada": "2026-12-11T15:35:28.292201"
  },
  "3312752": {
   "quando": "2026-12-10T19:00:43.146294",
@@ -29006,7 +28857,8 @@
    "120363411869793766@newsletter": "Pso45KD1yGGct.0-1yABq53iqHP95g-B1E"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp",
+  "conferido": "2026-12-11T15:35:30.292395"
  },
  "3314253": {
   "quando": "2026-12-11T10:00:37.821856",
@@ -29295,7 +29147,8 @@
    "120363411869793766@newsletter": "PsoFOHxrUhuym7o-11QBq53iqHP95g-B14"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Fone de Ouvido Bluetooth M10 TWS 5.3 Sem Fio com Display LED Microfone Áudio Estéreo para Música e Chamadas*\n\nDe ~R$48~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SsH9iLa",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5",
+  "conferido": "2026-12-11T15:32:54.102433"
  },
  "3311486": {
   "quando": "2026-12-11T12:32:43.939239",
@@ -29621,5 +29474,72 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis adidas Duramo Rc2 Caminhada Treino Academia*\n\nPor *R$220* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2P4ko6K\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.webp"
+ },
+ "3315329": {
+  "quando": "2026-12-11T15:30:39.660214",
+  "titulo": "iPhone 17 Pro 256GB",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fjYIHikrj",
+  "publico": null,
+  "produto": "shopee:22594542431",
+  "preco": 8597.5,
+  "shopee": [
+   873865538,
+   22594542431
+  ],
+  "cupom": null,
+  "msg": "PsrZym9eeuqy1mE-wpwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrZym9eeuqy1mE-wpwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqYuv_1M4e1OVs-14gBq53iqHP95g-B2s"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*iPhone 17 Pro / 17 Pro Max 256GB • Novo Original NF Lacrado*\n\nDe ~R$15921~\nA partir de *R$8598* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjYIHikrj",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcaeeg33imda2"
+ },
+ "3315392": {
+  "quando": "2026-12-11T15:30:35.625469",
+  "titulo": "Kit 369 Carrinhos de Friccao Patrulha Canina",
+  "loja": "shopee"
+ },
+ "3315330": {
+  "quando": "2026-12-11T15:30:36.493884",
+  "titulo": "Smart TV 50\" Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
+  "loja": "shopee"
+ },
+ "3315193": {
+  "quando": "2026-12-11T15:30:37.266423",
+  "titulo": "Kit Gamer Teclado A BNT2 LED Multicolorido com Controle de Volume e Mouse 1600 DPI USB com Fio",
+  "loja": "shopee"
+ },
+ "3313694": {
+  "quando": "2026-12-11T15:30:38.080540",
+  "titulo": "Smart TV LG 55\" LED 4K UHD 55UN85CBPSA HDR10",
+  "loja": "shopee"
+ },
+ "3315204": {
+  "quando": "2026-12-11T15:30:38.831578",
+  "titulo": "Almofada Ergonômica Multiuso Suporte Lombar",
+  "loja": "shopee"
+ },
+ "3310490": {
+  "quando": "2026-12-11T15:31:47.616094",
+  "titulo": "Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia",
+  "link": "https://meli.la/1pmu8wg",
+  "publico": "masculino",
+  "produto": "MLB6037755720",
+  "preco": 68.36,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsrN39j4ecGcplU-wnkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrN39j4ecGcplU-wnkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspRcRbxUPnKCCE-16YBq53iqHP95g-B2w"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia 1 De Cada Cor G*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1pmu8wg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp"
  }
 }
