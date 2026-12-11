@@ -1,75 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T13:30:29.769285",
+  "quando": "2026-12-11T14:00:32.712748",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:APROVEITAAGORA": {
-  "quando": "2026-11-11T14:00:34.760239",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 79 (até R$ 30) em Selecionados",
-  "id": "71915",
-  "publicado": "2026-11-11T13:16:20-03:00",
-  "ate": "2026-11-11T23:59:59-0300",
-  "encerrada": "2026-11-12T08:04:41.359246"
- },
- "3200871": {
-  "quando": "2026-11-11T14:01:40.173679",
-  "titulo": "Cadeira de Escritório Presidente Ultra Ergonômica LARUNO Alto Padrão Luxo Espuma Certificada Homologada NR17 Cinza",
-  "loja": "shopee"
- },
- "3201044": {
-  "quando": "2026-11-11T14:01:44.354532",
-  "titulo": "Carrinho de Bebê EasyGo cCesto 3 Rodas Passeio Até 15kgs KaBaby (4 Cores)",
-  "loja": "shopee"
- },
- "3200758": {
-  "quando": "2026-11-11T14:01:53.461200",
-  "titulo": "Placa-mãe ASUS pAMD AM4 B550M-Plus TUF Gaming 4xDDR4 mATX",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gCda7QLew",
-  "publico": null,
-  "produto": "shopee:23293788558",
-  "preco": 748.99,
-  "shopee": [
-   344381236,
-   23293788558
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-11T20:34:03.798110"
- },
- "3201004": {
-  "quando": "2026-11-11T14:02:59.806322",
-  "titulo": "Maxi Baby Cadeira de Descanso Musical FunTime Azul",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2LZnBaCOlM",
-  "publico": null,
-  "produto": "shopee:22494292223",
-  "preco": 154.9,
-  "shopee": [
-   624228750,
-   22494292223
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T09:03:05.016627"
- },
- "3200939": {
-  "quando": "2026-11-11T14:01:48.292144",
-  "titulo": "Memoria Ram DDR5 8GB 4800mhz 5600mhz NOTEBOOKS AdataSk HynixSamsungZilia SODIMM",
-  "loja": "shopee"
- },
- "3200919": {
-  "quando": "2026-11-11T14:01:49.394481",
-  "titulo": "Smartphone Xiaomi Redmi 17 4G 4GB RAM 128GB 6GB 256GB Tela 6,9 120Hz Bateria 7500mAh 50MP Preto Azul Verde",
-  "loja": "shopee"
- },
- "3200988": {
-  "quando": "2026-11-11T14:01:50.987459",
-  "titulo": "Crimson Desert - PS5",
-  "loja": "shopee"
- },
- "3201007": {
-  "quando": "2026-11-11T14:01:51.894536",
-  "titulo": "Placa mãe Gigabyte X870M AORUS ELITE WIFI7 ICE DDR5 Socket AMD AM5 mATX Chipset X87",
-  "loja": "shopee"
  },
  "3200134": {
   "quando": "2026-11-11T14:04:06.326794",
@@ -25832,15 +25764,7 @@
    "id": "73323",
    "publicado": "2026-12-07T09:06:11-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PspZoDPhHQyjo4A-wn4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZoDPhHQyjo4A-wn4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoSSc7zi3OK7P8-1xsBq53iqHP95g-BsE"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Presente Eudora H Tradicional Clássico Masculino*\n\nPor *R$133* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/2MidZf8",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790853-MLA84558930624_052025-P.webp",
-  "conferido": "2026-12-10T11:28:34.701387"
+  }
  },
  "3304991": {
   "quando": "2026-12-08T14:01:51.377966",
@@ -25854,15 +25778,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psr0qUDhzuTQ8iA-wm8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr0qUDhzuTQ8iA-wm8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoCrTvzgtP_RqI-1xYBq53iqHP95g-BsI"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Boné Anth Co Aba Reta Water Five Panel Strapback Impermeavel*\n\nDe ~R$57~\nPor *R$52* 🔥 no pix\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/33L2bE5\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_995580-MLB107188532247_022026-P.webp",
-  "conferido": "2026-12-10T11:28:37.504498"
+  }
  },
  "cupom:SOECONOMIA": {
   "quando": "2026-12-08T14:30:29.666195",
@@ -29447,7 +29363,8 @@
    "120363411869793766@newsletter": "PsoNOtC1e4QaZqY-13wBq53iqHP95g-B1c"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Copo Térmico Infantil 500ml em Aço Inoxidável de Grau Médico com Tampa - Mantém Bebidas Quentes e Frias*\n\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzzxwJpPS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f",
+  "conferido": "2026-12-11T14:02:58.256430"
  },
  "3311542": {
   "quando": "2026-12-11T11:02:52.286586",
@@ -29773,5 +29690,67 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Vôlei Logo Polo Wear Lateral*\n\nDe ~R$89~\nPor *R$60* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/12NeukN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp"
+ },
+ "3315208": {
+  "quando": "2026-12-11T14:00:36.251564",
+  "titulo": "Monitor Gamer LG 27 UltraGear Full HD 240Hz 1ms HDMI DP IPS HDR10 Freesync - 27GN750-B.AWZ",
+  "loja": "shopee"
+ },
+ "3315223": {
+  "quando": "2026-12-11T14:00:37.654601",
+  "titulo": "Monitor Gamer LG UltraGear 27 240Hz IPS",
+  "loja": "shopee"
+ },
+ "3315220": {
+  "quando": "2026-12-11T14:00:38.812296",
+  "titulo": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
+  "loja": "shopee"
+ },
+ "3315197": {
+  "quando": "2026-12-11T14:00:39.951283",
+  "titulo": "Monitor Gamer Samsung 27 120Hz S3",
+  "loja": "shopee"
+ },
+ "3315311": {
+  "quando": "2026-12-11T14:00:41.032270",
+  "titulo": "Kit 369 Carrinhos de Friccao Patrulha Canina",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKcqYqRWxE",
+  "publico": null,
+  "produto": "shopee:58208134820",
+  "preco": 27.65,
+  "shopee": [
+   1786172990,
+   58208134820
+  ],
+  "cupom": null,
+  "msg": "Psosi1Broquo9Uc-ws8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psosi1Broquo9Uc-ws8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso693V3nYS3Vik-14UBq53iqHP95g-B2Q"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3/6/9 Carrinho Patrulha Canina Brinquedo Coleção Fricção Brinquedos Corrida Infantil Criança - Envio Imediato*\n\nDe ~R$49~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcqYqRWxE",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mskoqz5ngcue33"
+ },
+ "3311339": {
+  "quando": "2026-12-11T14:01:51.830931",
+  "titulo": "Kit 3 Camisetas Esportivas Basicas Polo Wear",
+  "link": "https://meli.la/1fNFDXQ",
+  "publico": "masculino",
+  "produto": "MLB7891243132",
+  "preco": 99.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsqnW5N9Hmm5_Ks-whsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqnW5N9Hmm5_Ks-whsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspyqcTvuOhhnn0-1xkBq53iqHP95g-B2U"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp"
  }
 }
