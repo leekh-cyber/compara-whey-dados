@@ -1,84 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T11:59:25.718311",
+  "quando": "2026-12-11T12:30:27.010175",
   "titulo": "ultima rodada da nuvem"
- },
- "3200036": {
-  "quando": "2026-11-11T12:01:59.695947",
-  "titulo": "Jogo 4 Pneus Bridgestone Aro 15 Ecopia 18565R15",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/LoifbC2x1",
-  "publico": null,
-  "produto": "shopee:20999560676",
-  "preco": 1519.66,
-  "shopee": [
-   549724933,
-   20999560676
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T10:03:12.714526"
- },
- "cupom:OFERTASML30": {
-  "quando": "2026-11-11T12:30:35.485435",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "71880",
-  "publicado": "2026-11-11T10:16:12-03:00",
-  "ate": "2026-12-11T23:59:59-0300"
- },
- "3200317": {
-  "quando": "2026-11-11T12:31:51.220352",
-  "titulo": "Cadeira Presidente Ergonomica Escritorio Mesh Reclinavel Com Apoio De Pes Retratil E Apoio De Cabeça",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3VlkTT6Mse",
-  "publico": null,
-  "produto": "shopee:43133305384",
-  "preco": 529.49,
-  "shopee": [
-   1251322845,
-   43133305384
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-11T15:34:31.363017"
- },
- "3200221": {
-  "quando": "2026-11-11T12:33:03.373959",
-  "titulo": "Cadeira Presidente Ergonomica Escritorio Mesh Reclinavel Com Apoio De Pes Retratil E Ap",
-  "loja": "shopee"
- },
- "3200321": {
-  "quando": "2026-11-11T12:33:05.260429",
-  "titulo": "Barril 5L Cerveja Premium Heineken",
-  "loja": "shopee"
- },
- "3200281": {
-  "quando": "2026-11-11T12:33:06.272794",
-  "titulo": "Controle Playstation 5 Sem Fio Dualsense Branco - PS5",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1W0g5sTQJS",
-  "publico": null,
-  "produto": "shopee:22195061065",
-  "preco": 389.0,
-  "shopee": [
-   829012010,
-   22195061065
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-11T15:34:38.537885"
- },
- "3200178": {
-  "quando": "2026-11-11T12:31:47.390403",
-  "titulo": "Kit 2 Pneus Continental 21560R17 ContiCrossContact",
-  "loja": "shopee"
- },
- "3200326": {
-  "quando": "2026-11-11T12:31:48.657434",
-  "titulo": "Pneu Continental Aro 14 17565R14 82T",
-  "loja": "shopee"
- },
- "3200232": {
-  "quando": "2026-11-11T12:31:49.638269",
-  "titulo": "Placa-Mãe MSI B550M Gaming Plus WiFi6E AMD AM4 DDR4 Wi-Fi 6E Bluetooth 5.2 Preto e",
-  "loja": "shopee"
  },
  "3199047": {
   "quando": "2026-11-11T12:34:12.754360",
@@ -26044,15 +25967,7 @@
   "publico": "masculino",
   "produto": "MLB23827803",
   "preco": 377.12,
-  "cupom": null,
-  "msg": "Psq2fjMAOBPY5WU-wkkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq2fjMAOBPY5WU-wkkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoGLHXdQy4V1TM-1w0Bq53iqHP95g-Bro"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Relógio Prata Masculino Technos Riviera 2350ai/1a*\n\nDe ~R$899~\nPor *R$377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
-  "conferido": "2026-12-10T10:32:58.166142"
+  "cupom": null
  },
  "3304544": {
   "quando": "2026-12-08T12:30:42.077207",
@@ -26066,15 +25981,7 @@
    1795138086,
    58221118145
   ],
-  "cupom": null,
-  "msg": "Pso9Lr..6t7J0ac-wv8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso9Lr..6t7J0ac-wv8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqGG_xU8rBaENA-10UBq53iqHP95g-Brs"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Sapatilha Aquática Infantil Menino Com Solado Antiderrapante*\n\nDe ~R$39~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgV54klxW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mumcyjkv8ge858",
-  "conferido": "2026-12-10T11:03:14.378692"
+  "cupom": null
  },
  "3304704": {
   "quando": "2026-12-08T12:30:35.193430",
@@ -26113,15 +26020,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsqMHYer__mJjZI-wvcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqMHYer__mJjZI-wvcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspZu9p6K.56t7g-10oBq53iqHP95g-Brw"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Blusa Feminina Crepinho Renda Frente Única Assimétrica*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2XZHQp1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_983326-MLB110079643686_042026-P.webp",
-  "conferido": "2026-12-10T10:33:03.931470"
+  }
  },
  "3304723": {
   "quando": "2026-12-08T13:00:38.174502",
@@ -27738,7 +27637,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Gabinete Gamer Aquário Acegeek Mercury R425, Mid-Tower, Lateral de Vidro, Preto, AG-MERCURY-R425-BK*\n\nDe ~R$510~\nPor *R$347* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHqv8G0DW",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxd-ly0wt8yi5ua231",
-  "conferido": "2026-12-11T09:06:18.725526"
+  "conferido": "2026-12-11T12:33:50.222959"
  },
  "3303381": {
   "quando": "2026-12-09T15:31:46.020594",
@@ -27782,7 +27681,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Conjunto 3 Quadros Decorativos Menina Orando Ovelhinha Rosa Quarto Infantil Frases de Fé*\n\nDe ~R$79~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3gVlm82f",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-muwnmb0bqk8w83",
-  "conferido": "2026-12-11T09:06:19.499960"
+  "conferido": "2026-12-11T12:33:50.642282"
  },
  "3304221": {
   "quando": "2026-12-09T16:01:48.043811",
@@ -28094,7 +27993,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Máquina de Lavar 14 Kg Philco Preto PLR14B 12 Programas de Lavagem*\n\nDe ~R$2743~\nA partir de *R$1728* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2AMKZmpV",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfh8-m30yjunizkvbd0",
-  "conferido": "2026-12-11T09:06:18.974137"
+  "conferido": "2026-12-11T12:33:50.420315"
  },
  "3303460": {
   "quando": "2026-12-09T19:01:48.475174",
@@ -28885,7 +28784,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Qiaodan TG 2.0 GT Maratona Homens Tênis De Corrida Leve Desempenho Max Almofada QDB023264275*\n\nDe ~R$995~\nA partir de *R$438* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzyVDqVVy",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlghw4wwfszdc",
-  "conferido": "2026-12-11T09:06:19.749119"
+  "conferido": "2026-12-11T12:33:50.849624"
  },
  "3311062": {
   "quando": "2026-12-10T13:01:52.378968",
@@ -29153,7 +29052,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chuveiro Fria Para Piscina Jardim Quintal Com Ducha Cromada*\n\nDe ~R$56~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1QZxPp5n",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mr7h9yvu42km09",
-  "conferido": "2026-12-11T09:06:18.279522"
+  "conferido": "2026-12-11T12:33:49.962065"
  },
  "3312074": {
   "quando": "2026-12-10T16:01:49.351768",
@@ -29427,7 +29326,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis De Corrida Masculino Qiaodan TG 2.0 SE Almofada Rocker Grossa Leve Treinamento De Longa Distância LEILI*\n\nDe ~R$615~\nA partir de *R$375* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MNKQuNK4",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvo276d4jpj875",
-  "conferido": "2026-12-11T09:05:07.746426"
+  "conferido": "2026-12-11T12:33:49.631012"
  },
  "3312413": {
   "quando": "2026-12-10T19:01:52.879183",
@@ -29720,7 +29619,8 @@
    "120363411869793766@newsletter": "Psov5DJghaXUKc0-13oBq53iqHP95g-B1A"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*kit com 10 Calcinha infantil Kids*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Rk8M6x2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de",
+  "conferido": "2026-12-11T12:33:51.130904"
  },
  "3312195": {
   "quando": "2026-12-11T09:32:47.853735",
@@ -29991,5 +29891,61 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Corrida Duramo Rc2 adidas Vermelho Escuro 37 Br*\n\nDe ~R$379~\nPor *R$270* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$198*\n\n👉 *Pegar promoção:* https://meli.la/1mvYZxF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_819701-MLB115647024965_082026-P.webp"
+ },
+ "cupom:MELIMAIS": {
+  "quando": "2026-12-11T12:30:28.903955",
+  "titulo": "Mercado Livre: cupom de R$ 100 OFF no site todo acima de R$ 799",
+  "id": "73483",
+  "publicado": "2026-12-11T10:00:07-03:00",
+  "ate": null,
+  "msg": "Psq36J4XzB4DnfY-wqIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq36J4XzB4DnfY-wqIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoIwgs7uMnI8MY-120Bq53iqHP95g-B10"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*R$100 OFF acima de R$799*\n\nCódigo: *MELIMAIS*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3314639": {
+  "quando": "2026-12-11T12:31:35.319928",
+  "titulo": "Fone de Ouvido M10 TWS Bluetooth 5.3 com Display LED",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/907SsH9iLa",
+  "publico": null,
+  "produto": "shopee:21499903313",
+  "preco": 26.98,
+  "shopee": [
+   1606190083,
+   21499903313
+  ],
+  "cupom": null,
+  "msg": "PspV5LqxjNCaeKw-whQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspV5LqxjNCaeKw-whQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoFOHxrUhuym7o-11QBq53iqHP95g-B14"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Fone de Ouvido Bluetooth M10 TWS 5.3 Sem Fio com Display LED Microfone Áudio Estéreo para Música e Chamadas*\n\nDe ~R$48~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SsH9iLa",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5"
+ },
+ "3311486": {
+  "quando": "2026-12-11T12:32:43.939239",
+  "titulo": "Tenis Masculino Response Runner 2 adidas Azul Liso 40 Br",
+  "link": "https://meli.la/2GMaS3B",
+  "publico": "masculino",
+  "produto": "MLB7645819580",
+  "preco": 229.06,
+  "cupom": {
+   "codigo": "2OMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoRHvJ26aY_FcA-wpwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoRHvJ26aY_FcA-wpwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psoo0FTZCpUz_dw-14gBq53iqHP95g-B18"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Masculino Response Runner 2 adidas Azul Liso 40 Br*\n\nDe ~R$399~\nPor *R$229* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$183*\n\n👉 *Pegar promoção:* https://meli.la/2GMaS3B\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-P.webp"
  }
 }
