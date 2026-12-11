@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T17:00:31.521763",
+  "quando": "2026-12-11T17:30:27.276393",
   "titulo": "ultima rodada da nuvem"
  },
  "3202732": {
@@ -25341,14 +25341,7 @@
   "titulo": "Cupom Mercado Livre: 40% OFF em produtos de New-era Brasil",
   "id": "73390",
   "publicado": "2026-12-08T14:31:35-03:00",
-  "ate": "2026-12-14T23:59:59-0300",
-  "msg": "PsqrWlWLs3qVJXk-wh0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqrWlWLs3qVJXk-wh0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqFfieondVfedI-14UBq53iqHP95g-BtE"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*40% OFF*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-14T23:59:59-0300"
  },
  "3305904": {
   "quando": "2026-12-08T17:31:34.478957",
@@ -25372,15 +25365,7 @@
    1614205847,
    47413363317
   ],
-  "cupom": null,
-  "msg": "Pso5Vrl9OS9PNq0-wuABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso5Vrl9OS9PNq0-wuABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspj6f5asZfYE7U-1wsBq53iqHP95g-BtI"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Vinho Chileno Roseé Doce Frisante Concha Y Toro Spritzer 750ml*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5s4PN9rB",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-mrbjsri0t6v41b",
-  "conferido": "2026-12-10T15:32:55.827287"
+  "cupom": null
  },
  "3305396": {
   "quando": "2026-12-08T17:32:48.469942",
@@ -25394,15 +25379,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsoLdHCf9v8bAqs-wpkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoLdHCf9v8bAqs-wpkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrqBsg2CPj9YY4-11sBq53iqHP95g-BtM"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Top Esportivo Feminino Suporte Médio Pocket adidas Vermelho Liso M*\n\nDe ~R$199~\nPor *R$150* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1YVWu6p\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939508-MLB121823181537_112026-P.webp",
-  "conferido": "2026-12-10T16:34:26.288075"
+  }
  },
  "3305994": {
   "quando": "2026-12-08T18:00:44.824420",
@@ -26816,7 +26793,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Sandrini Aero Run Academia Caminhada Treino*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1f6z18C\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830195-MLB114125738243_072026-P.webp",
-  "conferido": "2026-12-11T11:05:13.694794"
+  "conferido": "2026-12-11T17:32:53.686578",
+  "encerrada": "2026-12-11T17:34:06.558732"
  },
  "3309323": {
   "quando": "2026-12-09T19:00:39.106793",
@@ -26860,7 +26838,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Bermuda Shorts Tactel Sandrini Elastano Academia Praia Sortidos Liso G*\n\nDe ~R$124~\nPor *R$60* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1VL4jhG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740026-MLB86614660221_062025-P.webp",
-  "conferido": "2026-12-11T11:05:21.258881"
+  "conferido": "2026-12-11T17:34:11.807553"
  },
  "3309495": {
   "quando": "2026-12-09T19:30:30.705797",
@@ -27200,7 +27178,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino*\n\nDe ~R$438~\nPor *R$266* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1q8sZ2Y\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716866-MLA50224269753_062022-P.webp",
-  "conferido": "2026-12-11T11:05:23.656878"
+  "conferido": "2026-12-11T17:34:14.670048"
  },
  "3310671": {
   "quando": "2026-12-10T10:00:40.178794",
@@ -27915,7 +27893,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash*\n\nDe ~R$330~\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FTctBF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841912-MLB79136618978_092024-P.webp",
-  "conferido": "2026-12-11T11:05:18.778934"
+  "conferido": "2026-12-11T17:34:08.558882"
  },
  "3312273": {
   "quando": "2026-12-10T16:30:34.898978",
@@ -28691,7 +28669,8 @@
    "120363411869793766@newsletter": "PsqQRNuySUWz4bs-1zABq53iqHP95g-B1o"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Kappa Park 2.0*\n\nPor *R$85* 🔥\n\n🎟️ Cupom: *2OMELI*\n\n👉 *Pegar promoção:* https://meli.la/2oec9yr",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869607-MLA118808103080_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869607-MLA118808103080_102026-P.webp",
+  "conferido": "2026-12-11T17:34:17.616848"
  },
  "3314750": {
   "quando": "2026-12-11T11:59:29.050655",
@@ -29050,7 +29029,8 @@
    "120363411869793766@newsletter": "PsrUZtEp54KjoS4-16QBq53iqHP95g-B2c"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Hub USB Tipo C 8 Em 1 /4 EM 1 Com Leitor De Cartão Divisor 3.0 2.0 SD TF Audio 3.5mm Docking Station*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VBCPbKmoN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw6zyx9f35z551"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw6zyx9f35z551",
+  "conferido": "2026-12-11T17:32:53.445384"
  },
  "3311231": {
   "quando": "2026-12-11T14:32:48.656927",
@@ -29311,5 +29291,47 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Coca-cola Charm Town Casual Urbano Trabalho Passeio Off White 36 Br*\n\nPor *R$156* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Z8eLf4\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711337-MLB114767031226_082026-P.webp"
+ },
+ "3316149": {
+  "quando": "2026-12-11T17:30:32.462560",
+  "titulo": "Fone Bluetooth Philips TAT1420",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1W1SH1YTcA",
+  "publico": null,
+  "produto": "shopee:42368039269",
+  "preco": 65.99,
+  "shopee": [
+   883240645,
+   42368039269
+  ],
+  "cupom": null,
+  "msg": "PspmbMShbw1VvhY-wtkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspmbMShbw1VvhY-wtkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrR7bZSlFHbtLc-1.sBq53iqHP95g-B3I"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Bluetooth Fone De Ouvido Sem Fio TAT1420 TWS Mini Fones 6.0 IPX4 À Prova D'água Para Esportes*\n\nA partir de *R$66* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1SH1YTcA",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mgw44nl6bpjh82"
+ },
+ "3311696": {
+  "quando": "2026-12-11T17:31:47.020344",
+  "titulo": "Cama Elastica Pula Pula Infantil Trampolim 1,4m",
+  "link": "https://meli.la/1YAuMok",
+  "publico": null,
+  "produto": "MLB28717101",
+  "preco": 239.9,
+  "cupom": {
+   "codigo": "ATENTU12",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqZM9n7aKJGo08-wmMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqZM9n7aKJGo08-wmMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoXHnPE39qIer4-14cBq53iqHP95g-B3M"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Cama Elástica Pula Pula Infantil Trampolim 1,4 Metros Atentu*\n\nPor *R$240* 🔥 no pix\n\n🎟️ Cupom: *ATENTU12*\n\n👉 *Pegar promoção:* https://meli.la/1YAuMok\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_917104-MLA96155675715_102025-P.webp"
  }
 }
