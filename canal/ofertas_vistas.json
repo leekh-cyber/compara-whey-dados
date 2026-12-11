@@ -1,66 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T20:00:36.045661",
+  "quando": "2026-12-11T20:30:28.456497",
   "titulo": "ultima rodada da nuvem"
- },
- "3202252": {
-  "quando": "2026-11-11T20:03:57.531745",
-  "titulo": "Kit com 6 Cueca Polo Wear Sem Costura Boxer Microfibra",
-  "link": "https://meli.la/26C9cKK",
-  "publico": "masculino",
-  "produto": "MLB4689433023",
-  "preco": 54.99,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  },
-  "encerrada": "2026-11-12T20:31:44.098539"
- },
- "3203626": {
-  "quando": "2026-11-11T20:30:28.357913",
-  "titulo": "Kit 2 ELM327 V1.5 Scanner Automotivo OBD2 Bluetooth 12V Leitor de Falhas e Parâmetros do Motor",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3g5BCdwR5F",
-  "publico": null,
-  "produto": "shopee:58220867862",
-  "preco": 25.99,
-  "shopee": [
-   1620609719,
-   58220867862
-  ],
-  "cupom": null
- },
- "3203633": {
-  "quando": "2026-11-11T20:31:40.279401",
-  "titulo": "Fralda Pampers Pants Premium Care Jumbo M 78 Unidades",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2LZncH89bx",
-  "publico": null,
-  "produto": "shopee:22792263798",
-  "preco": 93.95,
-  "shopee": [
-   1062557396,
-   22792263798
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T08:33:09.739923"
- },
- "3203629": {
-  "quando": "2026-11-11T20:31:36.807855",
-  "titulo": "Kit Whey Core 70% de Proteína Concentrada 900g",
-  "loja": "shopee"
- },
- "3203647": {
-  "quando": "2026-11-11T20:31:37.876762",
-  "titulo": "Placa de Vídeo Nvidia GeForce Zotac Gaming Rtx5060 8GB Twin Edge Oc",
-  "loja": "shopee"
- },
- "3203621": {
-  "quando": "2026-11-11T20:31:38.900791",
-  "titulo": "Smartphone Xiaomi Redmi 15 256GB 128GB Versão Global Original Envio Imediato (PELÍCULA",
-  "loja": "shopee"
  },
  "3203510": {
   "quando": "2026-11-11T20:32:46.676110",
@@ -25222,14 +25163,7 @@
   "titulo": "25% OFF em produtos de Zeus Lojaofficial com cupom Mercado Livre",
   "id": "73393",
   "publicado": "2026-12-08T14:35:54-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "Psre7OTR7KRQDHY-wuwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psre7OTR7KRQDHY-wuwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.CloF5SgDnwU-1xQBq53iqHP95g-Bt8"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF acima de R$100*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "cupom:73392": {
   "quando": "2026-12-08T22:00:35.690284",
@@ -28093,7 +28027,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Jogo até 24 Talheres Inox Com Brinde Suporte Gaveteiro Talher Premium Promocao*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MOMIMySP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mge2tohl30ulf0",
-  "conferido": "2026-12-11T17:04:13.332804"
+  "conferido": "2026-12-11T20:30:31.155902",
+  "encerrada": "2026-12-11T20:31:46.589463"
  },
  "3311705": {
   "quando": "2026-12-11T10:31:51.753449",
@@ -28156,7 +28091,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Copo Térmico Infantil 500ml em Aço Inoxidável de Grau Médico com Tampa - Mantém Bebidas Quentes e Frias*\n\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzzxwJpPS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f",
-  "conferido": "2026-12-11T17:04:13.846960"
+  "conferido": "2026-12-11T20:31:46.943209"
  },
  "3311542": {
   "quando": "2026-12-11T11:02:52.286586",
@@ -28534,7 +28469,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3/6/9 Carrinho Patrulha Canina Brinquedo Coleção Fricção Brinquedos Corrida Infantil Criança - Envio Imediato*\n\nDe ~R$49~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcqYqRWxE",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mskoqz5ngcue33",
-  "conferido": "2026-12-11T17:04:13.614995"
+  "conferido": "2026-12-11T20:31:46.589490"
  },
  "3311339": {
   "quando": "2026-12-11T14:01:51.830931",
