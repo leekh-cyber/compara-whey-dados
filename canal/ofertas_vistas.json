@@ -1,54 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T19:30:38.409676",
+  "quando": "2026-12-11T20:00:36.045661",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:AGORAPROMO": {
-  "quando": "2026-11-11T20:00:31.715647",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 149 (até R$ 40) em Selecionados",
-  "id": "71934",
-  "publicado": "2026-11-11T16:16:21-03:00",
-  "ate": "2026-11-11T23:59:59-0300",
-  "encerrada": "2026-11-12T08:04:52.703863"
- },
- "3203363": {
-  "quando": "2026-11-11T20:01:37.018275",
-  "titulo": "Camiseta Daily T-shirt Insider",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6q2CwTuKai",
-  "publico": "masculino",
-  "produto": "shopee:23793879757",
-  "preco": 54.0,
-  "shopee": [
-   1462595809,
-   23793879757
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T11:32:53.305068"
- },
- "3203460": {
-  "quando": "2026-11-11T20:02:49.809330",
-  "titulo": "Roupão Infantil Menina Unicórnio (Tam.2 ao 12 em 2 Cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3VlkyRDrxo",
-  "publico": null,
-  "produto": "shopee:11669697095",
-  "preco": 90.93,
-  "shopee": [
-   482063902,
-   11669697095
-  ],
-  "cupom": {
-   "codigo": "BABYPROMOTQAF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3203477": {
-  "quando": "2026-11-11T20:02:48.358555",
-  "titulo": "Placa de Vídeo Husky Alpha RTX 3070 NVIDIA 8GB GDDR6 256-Bit Dual Fan HDMI 3x Di",
-  "loja": "shopee"
  },
  "3202252": {
   "quando": "2026-11-11T20:03:57.531745",
@@ -25248,15 +25201,7 @@
    347988064,
    46972148320
   ],
-  "cupom": null,
-  "msg": "PspV5AWmwFvAMZU-wucBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspV5AWmwFvAMZU-wucBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrxErqf_xsQD74-19cBq53iqHP95g-Bt0"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Whey Core 70% de Proteína Concentrada 900g*\n\nDe ~R$158~\nPor *R$122* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPIQwm0EY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mvw59vu1uvia00",
-  "conferido": "2026-12-10T18:03:13.175892"
+  "cupom": null
  },
  "3306316": {
   "quando": "2026-12-08T20:01:47.564616",
@@ -25270,15 +25215,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "Psr4VzXTCi6n.hM-wmcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr4VzXTCi6n.hM-wmcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspnvy6d8SfquCM-1xgBq53iqHP95g-Bt4"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Calça Academia Poliamida Elastano Jogger Masculina Preto - Azul Marinho P*\n\nDe ~R$149~\nPor *R$78* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1D4yBPe",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901019-MLB116322737784_092026-P.webp",
-  "conferido": "2026-12-10T17:33:09.905730"
+  }
  },
  "cupom:73393": {
   "quando": "2026-12-08T20:30:28.611680",
@@ -28618,7 +28555,8 @@
    "120363411869793766@newsletter": "PspyqcTvuOhhnn0-1xkBq53iqHP95g-B2U"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
+  "conferido": "2026-12-11T20:03:04.844700"
  },
  "cupom:MELHORESPRECOS": {
   "quando": "2026-12-11T14:30:30.664917",
@@ -28897,7 +28835,8 @@
    "120363411869793766@newsletter": "PsrjRNU7TM2PY2U-11oBq53iqHP95g-B3E"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Brinquedo Pistola lança  água  – arminha Tubarão e Sapo divertido para crianças infantil*\n\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Li22f751m",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mv7phhywhz41e0"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mv7phhywhz41e0",
+  "conferido": "2026-12-11T20:03:04.339080"
  },
  "3311820": {
   "quando": "2026-12-11T17:02:28.585543",
@@ -29183,5 +29122,52 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial*\n\nPor *R$1249* 🔥\n\n🎟️ Cupom: *MELIXD*\n\n👉 *Pegar promoção:* https://meli.la/2Ny1pL4",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp"
+ },
+ "3316661": {
+  "quando": "2026-12-11T20:00:40.082472",
+  "titulo": "Bolsa Praia Verão Compartimento Térmico",
+  "loja": "shopee"
+ },
+ "3316676": {
+  "quando": "2026-12-11T20:00:41.308536",
+  "titulo": "Kit Automotivo Flanela de Microfibra 30x40cm + 05 Pincel Detalhamento + Luva Microfibra",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgaMeHLNM",
+  "publico": null,
+  "produto": "shopee:58252525557",
+  "preco": 23.99,
+  "shopee": [
+   375659718,
+   58252525557
+  ],
+  "cupom": null,
+  "msg": "Psr0UaT3CeD3e8w-wikBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr0UaT3CeD3e8w-wikBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqvuw_fHLBJQgk-1zsBq53iqHP95g-B3w"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Automotivo Flanela de Microfibra 30x40cm + 05 Pincel Detalhamento + Luva Microfibra*\n\nDe ~R$29~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgaMeHLNM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miuq8n7zwf7n9b"
+ },
+ "3310390": {
+  "quando": "2026-12-11T20:01:57.970369",
+  "titulo": "Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico",
+  "link": "https://meli.la/2PGCzs1",
+  "publico": null,
+  "produto": "MLB44160351",
+  "preco": 84.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PspXYSTUZs3HjwE-wswBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspXYSTUZs3HjwE-wswBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspk9wX1BoSepTQ-10UBq53iqHP95g-B30"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico*\n\nDe ~R$175~\nPor *R$85* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2PGCzs1\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652591-MLA121820152845_112026-P.webp"
  }
 }

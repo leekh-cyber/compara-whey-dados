@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T19:33:11.999818",
+  "quando": "2026-12-11T20:03:07.150858",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -124,5 +124,25 @@
   "quando": "2026-12-11T08:34:26.595644",
   "titulo": "Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo",
   "fora": "R$123.24 -> R$144.99"
+ },
+ "3316676": {
+  "quando": "2026-12-11T20:03:09.924302",
+  "titulo": "Kit Automotivo Flanela de Microfibra 30x40cm + 05 Pincel Detalhamento + Luva Microfibra",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgaMeHLNM",
+  "publico": null,
+  "produto": "shopee:58252525557",
+  "preco": 23.99,
+  "shopee": [
+   375659718,
+   58252525557
+  ],
+  "cupom": null,
+  "msg": "PsoZUjDWttTgxZg-wpwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoZUjDWttTgxZg-wpwBq53n_rQM5A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Automotivo Flanela de Microfibra 30x40cm + 05 Pincel Detalhamento + Luva Microfibra*\n\nDe ~R$29~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgaMeHLNM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miuq8n7zwf7n9b"
  }
 }
