@@ -1,52 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T18:30:26.042161",
+  "quando": "2026-12-11T19:00:34.032801",
   "titulo": "ultima rodada da nuvem"
- },
- "3203146": {
-  "quando": "2026-11-11T19:00:33.407291",
-  "titulo": "Monitor Gamer Philips Evnia 27 Ips 144hz 0,5ms Full Hd Preto",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3LSKhr2l2o",
-  "publico": null,
-  "produto": "shopee:58213540346",
-  "preco": 679.0,
-  "shopee": [
-   285615675,
-   58213540346
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T10:03:30.852105"
- },
- "3202694": {
-  "quando": "2026-11-11T19:01:40.253947",
-  "titulo": "Perfume Lattafa Yara Moi 100ml Edp Feminino",
-  "link": "https://meli.la/2fLFV6t",
-  "publico": "feminino",
-  "produto": "MLB62978984",
-  "preco": 129.63,
-  "cupom": {
-   "codigo": "BELEZASEMPRE",
-   "id": "71889",
-   "publicado": "2026-11-11T12:16:05-03:00",
-   "ate": "2026-11-11T23:59:59-0300",
-   "encerrado": "2026-11-12T08:05:43.331069"
-  },
-  "encerrada": "2026-11-12T09:03:43.954355"
- },
- "3202514": {
-  "quando": "2026-11-11T19:02:44.795361",
-  "titulo": "Kit 3 Calças Masculina Tactel Leve Bolso Zíper Premium",
-  "link": "https://meli.la/245GRxD",
-  "publico": "masculino",
-  "produto": "MLB5024787607",
-  "preco": 79.9,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  }
  },
  "3203299": {
   "quando": "2026-11-11T19:31:58.166435",
@@ -25257,14 +25212,7 @@
   "titulo": "30% OFF em BOSCH com cupom Mercado Livre",
   "id": "73391",
   "publicado": "2026-12-08T14:33:29-03:00",
-  "ate": "2027-01-07T23:59:59-0300",
-  "msg": "PsqEZC6RhEttvD0-wnMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqEZC6RhEttvD0-wnMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrqye7l03qjJQg-10IBq53iqHP95g-Btg"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF acima de R$100*\nem BOSCH com cupom Mercado Livre\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2027-01-07T23:59:59-0300"
  },
  "3306165": {
   "quando": "2026-12-08T19:01:44.123339",
@@ -25288,15 +25236,7 @@
    1477438268,
    23899314572
   ],
-  "cupom": null,
-  "msg": "PsqftxtiyF1O5tA-wgsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqftxtiyF1O5tA-wgsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspemoUoQ6zeguE-1yYBq53iqHP95g-Btk"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Patinete Elétrico Adulto 350W – Alta Velocidade, Bateria Longa e Suporta Até 150kg*\n\nDe ~R$2000~\nPor *R$1140* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpQCTLBAH",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261h-mk3v2sfwjoqw23",
-  "conferido": "2026-12-10T16:02:56.750319"
+  "cupom": null
  },
  "3305841": {
   "quando": "2026-12-08T19:02:56.282587",
@@ -25310,15 +25250,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsoGjR6gD3arh2Q-wg0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoGjR6gD3arh2Q-wg0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqEitYo2hlRzgg-13MBq53iqHP95g-Bto"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$58* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-10T17:03:01.381504"
+  }
  },
  "3306044": {
   "quando": "2026-12-08T19:21:57.812752",
@@ -28623,7 +28555,8 @@
    "120363411869793766@newsletter": "PspffQLQ53OpcfA-10oBq53iqHP95g-B2E"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Essencial Intenso Deo Parfum Masculino 100 Ml*\n\nDe ~R$289~\nPor *R$170* 🔥 no pix\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$111*\n\n👉 *Pegar promoção:* https://meli.la/1sEksMK\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744705-MLB80989498678_122024-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_744705-MLB80989498678_122024-P.webp",
+  "conferido": "2026-12-11T19:03:02.501470"
  },
  "3315135": {
   "quando": "2026-12-11T13:30:35.206761",
@@ -29245,5 +29178,52 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Placa mãe Gigabyte Ultra Durable A520M K V2*\n\nPor *R$389* 🔥\n\n🎟️ Cupom: *OFFHOJE*\n\n👉 *Pegar promoção:* https://meli.la/2Y92kNh",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.webp"
+ },
+ "3316430": {
+  "quando": "2026-12-11T19:00:37.495556",
+  "titulo": "Capa para Galaxy S23 S24 S25 FE S26 FE Plus Ultra Magnética MagSafe Translúcida Antichoque Aro Metálico",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Afp7cpdsi",
+  "publico": null,
+  "produto": "shopee:23398697975",
+  "preco": 26.88,
+  "shopee": [
+   1016009887,
+   23398697975
+  ],
+  "cupom": null,
+  "msg": "PspXsRsSTon6dDQ-wpEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspXsRsSTon6dDQ-wpEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsonFwAQIErcETk-12QBq53iqHP95g-B3g"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Capa para Galaxy S23 S24 S25 FE S26 FE Plus Ultra Magnética MagSafe Translúcida Antichoque Aro Metálico*\n\nDe ~R$49~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Afp7cpdsi",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mln09gn82txk8b"
+ },
+ "3310673": {
+  "quando": "2026-12-11T19:01:53.965713",
+  "titulo": "Fechadura Intelbras FX 1500 Preto",
+  "fora": "R$107.87 -> R$128.10"
+ },
+ "3310858": {
+  "quando": "2026-12-11T19:01:56.663200",
+  "titulo": "Smartphone Samsung Galaxy A27 5g 128gb 6gb, Super Amoled 6.7'', Câmera Tripla 50mp Selfie 12mp, 5000 Mah, Ip64, Nfc, Dual Sim, Recursos Ia - Preto",
+  "link": "https://meli.la/2AwKuaq",
+  "publico": null,
+  "produto": "MLB75638608",
+  "preco": 1279.0,
+  "cupom": {
+   "codigo": "OFFHOJE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psq2lSc3NJXn_wA-wrcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq2lSc3NJXn_wA-wrcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspDqbPAGVhWV1E-1wwBq53iqHP95g-B3k"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dual Sim, Recursos IA - Azul*\n\nDe ~R$2399~\nPor *R$1279* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n\n👉 *Pegar promoção:* https://meli.la/2AwKuaq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.webp"
  }
 }
