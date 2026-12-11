@@ -1,157 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T10:30:37.707295",
+  "quando": "2026-12-11T11:00:32.295836",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:VALEAGORA30": {
-  "quando": "2026-11-11T11:00:34.249625",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "71881",
-  "publicado": "2026-11-11T10:16:13-03:00",
-  "ate": "2026-12-11T23:59:59-0300"
- },
- "3199496": {
-  "quando": "2026-11-11T11:01:40.523209",
-  "titulo": "Xiaomi Poco X8 Pro Max 5G, Versão Global, Processador Dimensity 9500s, Bateria 8500 mAh 256GB + 12GB RAM",
-  "loja": "shopee"
- },
- "3199603": {
-  "quando": "2026-11-11T11:02:07.785467",
-  "titulo": "Gabinete Gamer Pichau Osiris PRO Mid-Tower Lateral de Vidro Preto PG-OSIP-BK",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVIPBARFB",
-  "publico": null,
-  "produto": "shopee:58267067138",
-  "preco": 298.34,
-  "shopee": [
-   627750190,
-   58267067138
-  ],
-  "cupom": {
-   "codigo": "C0M3C0U35",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3199586": {
-  "quando": "2026-11-11T11:03:15.199985",
-  "titulo": "Processador AMD Ryzen 7 5700 3.7 GHz (4.6GHz Max Turbo) Cache 4 MB 8 Núcleos 16 Thread",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/114POn0ung",
-  "publico": null,
-  "produto": "shopee:58218836342",
-  "preco": 1159.9,
-  "shopee": [
-   552933286,
-   58218836342
-  ],
-  "cupom": {
-   "codigo": "300DATADUPLAAF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-12T22:30:49.754832"
- },
- "3199600": {
-  "quando": "2026-11-11T11:01:48.407588",
-  "titulo": "Placa-Mãe AMD AM4 Asus TUF GAMING B550M-Plus - 90MB14A0-C1BAY0",
-  "loja": "shopee"
- },
- "3199575": {
-  "quando": "2026-11-11T11:01:49.573730",
-  "titulo": "Nintendo Switch OLED Bundle Mario Bros. Wonder + NSO 3 Meses",
-  "loja": "shopee"
- },
- "3199616": {
-  "quando": "2026-11-11T11:01:50.527080",
-  "titulo": "Smart TV AIWA 50 Android 4K Borda Ultrafina HDR10 Dolby Áudio AWS-TV-50-BL-02-A",
-  "loja": "shopee"
- },
- "3199621": {
-  "quando": "2026-11-11T11:01:51.965593",
-  "titulo": "Smart TV AIWA 50” 4K Borda Ultrafina HDR Dolby Áudio",
-  "loja": "shopee"
- },
- "3199624": {
-  "quando": "2026-11-11T11:01:53.248123",
-  "titulo": "Smart TV AIWA 50 Android 4K Borda Ultrafina HDR10 Dolby Áudio AWS-TV-50-BL-02-A",
-  "loja": "shopee"
- },
- "3199484": {
-  "quando": "2026-11-11T11:01:54.608667",
-  "titulo": "Controle PS5 Dualsense Midnight Black Sony Original",
-  "loja": "shopee"
- },
- "3199497": {
-  "quando": "2026-11-11T11:01:55.979788",
-  "titulo": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon, 8GB, GDDR6",
-  "loja": "shopee"
- },
- "3199498": {
-  "quando": "2026-11-11T11:01:56.880931",
-  "titulo": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon, 8GB, GDDR6, Triple Fan 90-GA62ZZ-00UANF",
-  "loja": "shopee"
- },
- "3199502": {
-  "quando": "2026-11-11T11:01:58.194033",
-  "titulo": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon 8GB GDDR6 Triple Fan - 90-GA62ZZ-00UANF",
-  "loja": "shopee"
- },
- "3199590": {
-  "quando": "2026-11-11T11:01:59.701256",
-  "titulo": "Processador AMD Ryzen 5 5600",
-  "loja": "shopee"
- },
- "3199617": {
-  "quando": "2026-11-11T11:02:01.029506",
-  "titulo": "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B",
-  "loja": "shopee"
- },
- "3199613": {
-  "quando": "2026-11-11T11:02:02.338998",
-  "titulo": "Placa de Vídeo Zotac RTX 5060 Twin Edge OC 8GB GDDR7 DLSS 4",
-  "loja": "shopee"
- },
- "3199592": {
-  "quando": "2026-11-11T11:02:03.727578",
-  "titulo": "Placa de Vídeo Zotac RTX 5060",
-  "loja": "shopee"
- },
- "3199608": {
-  "quando": "2026-11-11T11:02:04.567966",
-  "titulo": "Water Cooler GStorm HX700 ARGB 360mm 320W Intel AMD",
-  "loja": "shopee"
- },
- "3199626": {
-  "quando": "2026-11-11T11:02:05.488580",
-  "titulo": "Ar Condicionado Split 9000 BTUs LG S3NQ09AAQAC - Frio Dual Inverter Compact",
-  "loja": "shopee"
- },
- "3199634": {
-  "quando": "2026-11-11T11:02:06.437665",
-  "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
-  "loja": "shopee"
- },
- "3199689": {
-  "quando": "2026-11-11T11:04:24.862771",
-  "titulo": "Kit 10 Cuecas Boxer Algodão Masculino Usee Brasil",
-  "loja": "shopee"
- },
- "3199738": {
-  "quando": "2026-11-11T11:04:26.612469",
-  "titulo": "Kit 4 peças Macaquinho de Bebê 100% Algodão",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5fqExRh3wQ",
-  "publico": null,
-  "produto": "shopee:23898691486",
-  "preco": 31.98,
-  "shopee": [
-   391301937,
-   23898691486
-  ],
-  "cupom": null
  },
  "3199728": {
   "quando": "2026-11-11T11:33:05.204014",
@@ -26185,15 +26035,7 @@
    1343318906,
    54011260262
   ],
-  "cupom": null,
-  "msg": "PsocmEN1hnFJnsE-wsUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsocmEN1hnFJnsE-wsUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrA7PZwtR5ahGI-11IBq53iqHP95g-BrU"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Panela de Arroz Elétrica Philco Inox PH10P - 127V*\n\nDe ~R$391~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bFE23d1f",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mor7qm51mwow2c",
-  "conferido": "2026-12-10T08:32:58.641117"
+  "cupom": null
  },
  "3303964": {
   "quando": "2026-12-08T11:00:39.432442",
@@ -26278,14 +26120,6 @@
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
   },
-  "msg": "Pspjr896erUyyPc-wvQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspjr896erUyyPc-wvQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspmX8KgPCjuZ.s-17oBq53iqHP95g-BrY"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Camisetas Dudalina Malha Verde Listrado E Verde Médio Verde Médio L/g*\n\nDe ~R$289~\nPor *R$188* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$188*\n\n👉 *Pegar promoção:* https://meli.la/1zydLzr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600909-MLB111914252435_052026-P.webp",
-  "conferido": "2026-12-08T17:02:52.337859",
   "encerrada": "2026-12-08T17:03:00.850209"
  },
  "3304285": {
@@ -27713,7 +27547,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Olympikus Marte Masculino Confortável Original*\n\nDe ~R$249~\nPor *R$161* 🔥 no pix\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2EQLFJt",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_753677-MLB115663207229_082026-P.webp",
-  "conferido": "2026-12-10T22:00:45.496080"
+  "conferido": "2026-12-11T11:04:01.048451",
+  "encerrada": "2026-12-11T11:05:11.694647"
  },
  "3308184": {
   "quando": "2026-12-09T12:30:31.764022",
@@ -27767,7 +27602,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Macaquinho Feminino Fitness Curto Academia Canelado Liso*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n🎟️ Cupom: *MELIDESCONTEI*\n💸 Com o cupom: *R$42*\n\n👉 *Pegar promoção:* https://meli.la/1dh1YfZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_619103-MLB99849169093_112025-P.webp",
-  "conferido": "2026-12-10T22:30:36.774440"
+  "conferido": "2026-12-11T11:05:16.271556"
  },
  "3308302": {
   "quando": "2026-12-09T13:00:45.423819",
@@ -28394,7 +28229,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Sandrini Aero Run Academia Caminhada Treino*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1f6z18C\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830195-MLB114125738243_072026-P.webp",
-  "conferido": "2026-12-10T22:00:48.015605"
+  "conferido": "2026-12-11T11:05:13.694794"
  },
  "3309323": {
   "quando": "2026-12-09T19:00:39.106793",
@@ -28438,7 +28273,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Bermuda Shorts Tactel Sandrini Elastano Academia Praia Sortidos Liso G*\n\nDe ~R$124~\nPor *R$60* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1VL4jhG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740026-MLB86614660221_062025-P.webp",
-  "conferido": "2026-12-10T22:30:42.997813"
+  "conferido": "2026-12-11T11:05:21.258881"
  },
  "3309495": {
   "quando": "2026-12-09T19:30:30.705797",
@@ -28778,7 +28613,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Versace Crystal Noir Eau de Toilette 30ml Perfume Feminino*\n\nDe ~R$438~\nPor *R$266* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1q8sZ2Y\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716866-MLA50224269753_062022-P.webp",
-  "conferido": "2026-12-10T22:30:46.655834"
+  "conferido": "2026-12-11T11:05:23.656878"
  },
  "3310671": {
   "quando": "2026-12-10T10:00:40.178794",
@@ -29492,7 +29327,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash*\n\nDe ~R$330~\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FTctBF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841912-MLB79136618978_092024-P.webp",
-  "conferido": "2026-12-10T22:30:39.924740"
+  "conferido": "2026-12-11T11:05:18.778934"
  },
  "3312273": {
   "quando": "2026-12-10T16:30:34.898978",
@@ -29900,7 +29735,8 @@
    "120363411869793766@newsletter": "PsoEDaQfyZ4BVL4-1y4Bq53iqHP95g-B0g"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Pijama Baby Doll Malha Fria Tecido Fresquinho Roupa De Dormir Lingerie Confortável  Molinho  Sensual Renda*\n\nDe ~R$54~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SZlBPJn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mm0pqa1jlhq89e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mm0pqa1jlhq89e",
+  "conferido": "2026-12-11T11:04:00.686247"
  },
  "3313075": {
   "quando": "2026-12-11T08:03:07.112534",
@@ -30150,5 +29986,66 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Dropset Control Trainer adidas*\n\nDe ~R$699~\nPor *R$402* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$352*\n\n👉 *Pegar promoção:* https://meli.la/1vsGVzn\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896617-MLB114278073908_082026-P.webp"
+ },
+ "cupom:SELECAODEOFERTAS": {
+  "quando": "2026-12-11T11:00:34.016033",
+  "titulo": "Mercado Livre: cupom de 30% OFF em produtos selecionados",
+  "id": "73447",
+  "publicado": "2026-12-11T00:00:05-03:00",
+  "ate": null,
+  "msg": "PspvTtZ8HwMHHfQ-wh4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspvTtZ8HwMHHfQ-wh4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoCrhDM9fdqrKs-10QBq53iqHP95g-B1Y"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *SELECAODEOFERTAS*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3314450": {
+  "quando": "2026-12-11T11:01:41.056097",
+  "titulo": "Copo Térmico Infantil 500ml em Aço Inoxidável",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9zzzxwJpPS",
+  "publico": null,
+  "produto": "shopee:22694875885",
+  "preco": 49.99,
+  "shopee": [
+   1521502810,
+   22694875885
+  ],
+  "cupom": null,
+  "msg": "Psob4I4BS3n.D1Q-wsYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psob4I4BS3n.D1Q-wsYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoNOtC1e4QaZqY-13wBq53iqHP95g-B1c"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Copo Térmico Infantil 500ml em Aço Inoxidável de Grau Médico com Tampa - Mantém Bebidas Quentes e Frias*\n\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzzxwJpPS",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f"
+ },
+ "3311542": {
+  "quando": "2026-12-11T11:02:52.286586",
+  "titulo": "Barbeador Elétrico Kemei Km-6558 3 Em 1 Profissional Shaver; Aparador; Barba; Bigode, Nariz Recarregável Sem Fio USB",
+  "fora": "R$45.34 -> R$53.34"
+ },
+ "3311609": {
+  "quando": "2026-12-11T11:02:54.696864",
+  "titulo": "Kit 6 Pares Meias Lupo Algodão Cano Médio Alto Original",
+  "link": "https://meli.la/2Vkg8rC",
+  "publico": "masculino",
+  "produto": "MLB7894689642",
+  "preco": 49.99,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  },
+  "msg": "PsoB8CBgC.Z.0Ok-wt0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoB8CBgC.Z.0Ok-wt0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoTbHwq.JLHm2c-138Bq53iqHP95g-B1g"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 6 Pares Meias Lupo Algodão Cano Médio Alto Original Todas Pretas G - 41-44*\n\nPor *R$50* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2Vkg8rC\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805567-MLB50611838276_072022-P.webp"
  }
 }
