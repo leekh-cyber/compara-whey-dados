@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "wheys": {
     "integralmedica-100-pure": {
       "oferta": {
@@ -259,8 +259,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/proteina-integralmedica-whey-100-pure-em-po-sabor-chocolate-x-900g/p/MLB18218400",
-          "valor": 161.19,
-          "data": "2026-12-09",
+          "valor": 149.9,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -402,6 +402,10 @@
             {
               "data": "2026-12-09",
               "valor": 161.19
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 149.9
             }
           ]
         },
@@ -957,7 +961,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/100-whey-protein-concentrado-900g-max-titanium-sabor-chocolate/p/MLB18418075",
           "valor": 179.9,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -1094,6 +1098,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 179.9
+            },
+            {
+              "data": "2026-12-11",
               "valor": 179.9
             }
           ]
@@ -1289,9 +1297,9 @@
     },
     "growth-concentrado": {
       "oferta": {
-        "valor": 161.5,
+        "valor": 158.0,
         "loja": "Mercado Livre",
-        "data": "2026-12-09",
+        "data": "2026-12-11",
         "url": "https://www.mercadolivre.com.br/whey-concentrado-80-whey-protein-1kg-growth-supplements-sabor-chocolate/p/MLB19049038",
         "afiliado": ""
       },
@@ -1483,6 +1491,11 @@
           "data": "2026-12-09",
           "valor": 161.5,
           "loja": "Mercado Livre"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 158.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -1647,8 +1660,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-concentrado-80-whey-protein-1kg-growth-supplements-sabor-chocolate/p/MLB19049038",
-          "valor": 161.5,
-          "data": "2026-12-09",
+          "valor": 158.0,
+          "data": "2026-12-11",
           "embalagem": 1000,
           "historico": [
             {
@@ -1790,6 +1803,10 @@
             {
               "data": "2026-12-09",
               "valor": 161.5
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 158.0
             }
           ]
         },
@@ -1913,8 +1930,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-isolado-1kg-growth-supplements-chocolate/p/MLB26879184",
-          "valor": 329.9,
-          "data": "2026-12-09",
+          "valor": 399.9,
+          "data": "2026-12-11",
           "embalagem": 1000,
           "historico": [
             {
@@ -2056,6 +2073,10 @@
             {
               "data": "2026-12-09",
               "valor": 329.9
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 399.9
             }
           ]
         },
@@ -2349,10 +2370,10 @@
     },
     "on-gold-standard": {
       "oferta": {
-        "valor": 349.99,
-        "loja": "Araújo",
-        "data": "2026-12-10",
-        "url": "https://www.araujo.com.br/whey-protein-gold-standard-optimum-baunilha-907g/p",
+        "valor": 309.9,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/suplemento-em-po-optimum-nutrition-proteina-gold-standard-100-whey-sabor-double-rich-chocolate-em-pote-de-907g/p/MLB6088697",
         "afiliado": ""
       },
       "historico": [
@@ -2623,6 +2644,11 @@
           "data": "2026-12-10",
           "valor": 349.99,
           "loja": "Araújo"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 309.9,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -2630,7 +2656,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/suplemento-em-po-optimum-nutrition-proteina-gold-standard-100-whey-sabor-double-rich-chocolate-em-pote-de-907g/p/MLB6088697",
           "valor": 309.9,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 907,
           "historico": [
             {
@@ -2771,6 +2797,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 309.9
+            },
+            {
+              "data": "2026-12-11",
               "valor": 309.9
             }
           ]
@@ -3418,8 +3448,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/hi-whey-375g-essential-nutrition-sabor-sem-sabor/p/MLB19548978",
-          "valor": 288.36,
-          "data": "2026-12-09",
+          "valor": 309.9,
+          "data": "2026-12-11",
           "embalagem": 375,
           "historico": [
             {
@@ -3545,6 +3575,10 @@
             {
               "data": "2026-12-09",
               "valor": 288.36
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 309.9
             }
           ]
         },
@@ -4211,7 +4245,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/suplemento-em-po-probiotica-100-pure-whey-sabor-chocolate-pote-de-900g/p/MLB6254051",
           "valor": 165.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -4360,6 +4394,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 165.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 165.0
             }
           ]
@@ -4630,10 +4668,10 @@
     },
     "dux-concentrado": {
       "oferta": {
-        "valor": 289.25,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/whey-protein-concentrado-pote-900g-sabor-capuccino-882688.html",
+        "valor": 222.0,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/dux-human-health-whey-protein-concentrado-suplemento-900g-sabor-chocolate/p/MLB23853955",
         "afiliado": ""
       },
       "historico": [
@@ -4904,6 +4942,11 @@
           "data": "2026-12-10",
           "valor": 289.25,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 222.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -4911,7 +4954,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/dux-human-health-whey-protein-concentrado-suplemento-900g-sabor-chocolate/p/MLB23853955",
           "valor": 222.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -5068,6 +5111,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 222.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 222.0
             }
           ]
@@ -5339,10 +5386,10 @@
     },
     "max-top-whey-3w": {
       "oferta": {
-        "valor": 225.9,
-        "loja": "Droga Raia",
-        "data": "2026-12-10",
-        "url": "https://www.drogaraia.com.br/top-whey-3w-mais-performance-900g-max-titanium-fresh-lemon-632773.html",
+        "valor": 212.9,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/top-whey-3w-mais-performance-900g-max-titanium-chocolate/up/MLBU3559164075",
         "afiliado": ""
       },
       "historico": [
@@ -5613,6 +5660,11 @@
           "data": "2026-12-10",
           "valor": 225.9,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 212.9,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -5993,8 +6045,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/top-whey-3w-mais-performance-900g-max-titanium-chocolate/up/MLBU3559164075",
-          "valor": 209.9,
-          "data": "2026-12-09",
+          "valor": 212.9,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -6112,6 +6164,10 @@
             {
               "data": "2026-12-09",
               "valor": 209.9
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 212.9
             }
           ]
         },
@@ -6256,10 +6312,10 @@
     },
     "atlhetica-best-whey": {
       "oferta": {
-        "valor": 265.83,
-        "loja": "Droga Raia",
-        "data": "2026-12-10",
-        "url": "https://www.drogaraia.com.br/best-whey-900g-sabor-original-1008905.html",
+        "valor": 229.0,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/atlhetica-nutrition-best-whey-en-pote-sabor-original-900g/p/MLB15054380",
         "afiliado": ""
       },
       "historico": [
@@ -6530,6 +6586,11 @@
           "data": "2026-12-10",
           "valor": 265.83,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 229.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -6734,7 +6795,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/atlhetica-nutrition-best-whey-en-pote-sabor-original-900g/p/MLB15054380",
           "valor": 229.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -6871,6 +6932,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 229.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 229.0
             }
           ]
@@ -7645,8 +7710,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-isolado-isofort-chocolate-pote-900g-vitafor/p/MLB18625908",
-          "valor": 281.88,
-          "data": "2026-12-09",
+          "valor": 313.0,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -7780,6 +7845,10 @@
             {
               "data": "2026-12-09",
               "valor": 281.88
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 313.0
             }
           ]
         },
@@ -7961,10 +8030,10 @@
     },
     "adaptogen-tasty-iso": {
       "oferta": {
-        "valor": 373.9,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/tasty-iso-whey-isolado-pote-900g-sabor-trufa-de-chocolate-864108.html",
+        "valor": 368.59,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/tasty-iso-proteina-isolada-hidrolisada-adaptogen-900g-whey-sabor-doce-de-leite/p/MLB51911002",
         "afiliado": ""
       },
       "historico": [
@@ -8226,6 +8295,11 @@
           "data": "2026-12-10",
           "valor": 373.9,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 368.59,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -8233,7 +8307,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/tasty-iso-proteina-isolada-hidrolisada-adaptogen-900g-whey-sabor-doce-de-leite/p/MLB51911002",
           "valor": 368.59,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -8358,6 +8432,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 368.59
+            },
+            {
+              "data": "2026-12-11",
               "valor": 368.59
             }
           ]
@@ -8647,10 +8725,10 @@
     },
     "under-labz-crush": {
       "oferta": {
-        "valor": 149.0,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/100-whey-crush-concentrada-900g-cocobear-under-labz-1462363.html",
+        "valor": 129.0,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/whey-protein-crush-alpine-900g-under-labz-cookie-milk-cream/p/MLB59184491",
         "afiliado": ""
       },
       "historico": [
@@ -8916,6 +8994,11 @@
           "data": "2026-12-10",
           "valor": 149.0,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 129.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -9120,7 +9203,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-crush-alpine-900g-under-labz-cookie-milk-cream/p/MLB59184491",
           "valor": 129.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -9245,6 +9328,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 129.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 129.0
             }
           ]
@@ -10568,8 +10655,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/nutri-whey-protein-baunilha-refil-900g-integral-medica/p/MLB18537209",
-          "valor": 159.9,
-          "data": "2026-12-09",
+          "valor": 197.0,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -10707,6 +10794,10 @@
             {
               "data": "2026-12-09",
               "valor": 159.9
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 197.0
             }
           ]
         },
@@ -11247,7 +11338,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/integralmedica-iso-triple-zero-whey-protein-isolado-sabor-baunilha-suplemento-alimentar-proteico-pote-900g/p/MLB13088510",
           "valor": 294.1,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -11388,6 +11479,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 294.1
+            },
+            {
+              "data": "2026-12-11",
               "valor": 294.1
             }
           ]
@@ -11567,10 +11662,10 @@
     },
     "max-iso-whey": {
       "oferta": {
-        "valor": 313.28,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/iso-whey-pote-900g-sabor-morango-max-titanium-1002827.html",
+        "valor": 271.99,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/whey-protein-900g-iso-whey-max-titanium-baunilha-proteina-isolada/p/MLB20609445",
         "afiliado": ""
       },
       "historico": [
@@ -11773,14 +11868,19 @@
           "data": "2026-12-10",
           "valor": 313.28,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 271.99,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-900g-iso-whey-max-titanium-baunilha-proteina-isolada/p/MLB20609445",
-          "valor": 299.0,
-          "data": "2026-12-09",
+          "valor": 271.99,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -11906,6 +12006,10 @@
             {
               "data": "2026-12-09",
               "valor": 299.0
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 271.99
             }
           ]
         },
@@ -12488,7 +12592,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/proteina-black-skull-whey-100-hd-em-po-sabor-cookies-and-cream-x-900g/p/MLB18995414",
           "valor": 119.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -12633,6 +12737,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 119.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 119.0
             }
           ]
@@ -12828,10 +12936,10 @@
     },
     "dux-isolado": {
       "oferta": {
-        "valor": 413.73,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/whey-protein-isolado-dux-nutrition-pote-900g-chocolate-1002785.html",
+        "valor": 358.15,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/proteina-dux-nutrition-whey-protein-isolado-em-po-sabor-baunilha-x-900g/p/MLB18512109",
         "afiliado": ""
       },
       "historico": [
@@ -13079,14 +13187,19 @@
           "data": "2026-12-10",
           "valor": 413.73,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 358.15,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/proteina-dux-nutrition-whey-protein-isolado-em-po-sabor-baunilha-x-900g/p/MLB18512109",
-          "valor": 352.0,
-          "data": "2026-12-09",
+          "valor": 358.15,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -13212,6 +13325,10 @@
             {
               "data": "2026-12-09",
               "valor": 352.0
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 358.15
             }
           ]
         },
@@ -13779,8 +13896,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-hydro-900g-dux-nutrition-sabor-baunilha/p/MLB19549763",
-          "valor": 499.99,
-          "data": "2026-12-09",
+          "valor": 499.9,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -13906,6 +14023,10 @@
             {
               "data": "2026-12-09",
               "valor": 499.99
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 499.9
             }
           ]
         },
@@ -14336,7 +14457,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-3w-concentrada-isolada-hidrolisada-900g-probiotica-sabor-chocolate/p/MLB58829714",
           "valor": 324.86,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -14461,6 +14582,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 324.86
+            },
+            {
+              "data": "2026-12-11",
               "valor": 324.86
             }
           ]
@@ -14884,10 +15009,10 @@
     },
     "probiotica-iso-pro": {
       "oferta": {
-        "valor": 456.98,
-        "loja": "Droga Raia",
-        "data": "2026-12-10",
-        "url": "https://www.drogaraia.com.br/iso-pro-whey-900g-sabor-baunilha-883647.html",
+        "valor": 284.0,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-whey-900g-iso-pro-whey-proteina-isolada-em-po-sabor-chocolate/p/MLB58817889",
         "afiliado": ""
       },
       "historico": [
@@ -15140,6 +15265,11 @@
           "data": "2026-12-10",
           "valor": 456.98,
           "loja": "Droga Raia"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 284.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -15147,7 +15277,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-isolado-probiotica-iso-whey-900g-iso-pro-whey-proteina-isolada-em-po-sabor-chocolate/p/MLB58817889",
           "valor": 284.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -15268,6 +15398,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 284.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 284.0
             }
           ]
@@ -16074,7 +16208,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/best-whey-iso-whey-protein-isolado-atlhetica-nutrition-900g-baunilha/p/MLB19561624",
           "valor": 399.0,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -16191,6 +16325,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 399.0
+            },
+            {
+              "data": "2026-12-11",
               "valor": 399.0
             }
           ]
@@ -16589,7 +16727,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/suplemento-alimentar-whey-fort-3w-sabor-frutas-vermelhas-900g-vitafor/p/MLB19772622",
           "valor": 200.51,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -16714,6 +16852,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 200.51
+            },
+            {
+              "data": "2026-12-11",
               "valor": 200.51
             }
           ]
@@ -17697,7 +17839,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-100-900g-concentrado-new-millen-sabor-doce-de-leite/p/MLB37037483",
           "valor": 314.7,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -17823,6 +17965,10 @@
             {
               "data": "2026-12-09",
               "valor": 314.7
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 314.7
             }
           ]
         },
@@ -17887,10 +18033,10 @@
     },
     "adaptogen-tasty-whey-3w": {
       "oferta": {
-        "valor": 219.0,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/tasty-whey-adaptogen-900g-whey-protein-3w-proteina-concentrada-isolada-hidrolisada-chocomaltine-1408979.html",
+        "valor": 190.08,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sem-sabor-x-900g/p/MLB61630221",
         "afiliado": ""
       },
       "historico": [
@@ -18138,6 +18284,11 @@
           "data": "2026-12-10",
           "valor": 219.0,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 190.08,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -18518,8 +18669,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sem-sabor-x-900g/p/MLB61630221",
-          "valor": 198.72,
-          "data": "2026-12-09",
+          "valor": 190.08,
+          "data": "2026-12-11",
           "embalagem": 900,
           "historico": [
             {
@@ -18645,6 +18796,10 @@
             {
               "data": "2026-12-09",
               "valor": 198.72
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 190.08
             }
           ]
         },
@@ -18789,10 +18944,10 @@
     },
     "essential-cacao-whey": {
       "oferta": {
-        "valor": 297.0,
-        "loja": "Drogasil",
-        "data": "2026-12-10",
-        "url": "https://www.drogasil.com.br/cacao-whey-essential-nutrition-420g-948525.html",
+        "valor": 294.64,
+        "loja": "Mercado Livre",
+        "data": "2026-12-11",
+        "url": "https://www.mercadolivre.com.br/cacao-whey-protein-isolado-e-hidrolisado-420g-essential-nutrition/p/MLB29712868",
         "afiliado": ""
       },
       "historico": [
@@ -19035,6 +19190,11 @@
           "data": "2026-12-10",
           "valor": 297.0,
           "loja": "Drogasil"
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 294.64,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -19234,8 +19394,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/cacao-whey-protein-isolado-e-hidrolisado-420g-essential-nutrition/p/MLB29712868",
-          "valor": 239.83,
-          "data": "2026-12-09",
+          "valor": 294.64,
+          "data": "2026-12-11",
           "embalagem": 420,
           "historico": [
             {
@@ -19361,6 +19521,10 @@
             {
               "data": "2026-12-09",
               "valor": 239.83
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 294.64
             }
           ]
         },
@@ -20037,8 +20201,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-concentrado-zero-lactose-1kg-growth-supplements-morango/p/MLB74916619",
-          "valor": 289.9,
-          "data": "2026-12-09",
+          "valor": 275.4,
+          "data": "2026-12-11",
           "embalagem": 1000,
           "historico": [
             {
@@ -20164,6 +20328,10 @@
             {
               "data": "2026-12-09",
               "valor": 289.9
+            },
+            {
+              "data": "2026-12-11",
+              "valor": 275.4
             }
           ]
         },
@@ -20491,7 +20659,7 @@
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-medium-1kg-growth-supplementos-chocolate/p/MLB23982703",
           "valor": 139.9,
-          "data": "2026-12-09",
+          "data": "2026-12-11",
           "embalagem": 1000,
           "historico": [
             {
@@ -20628,6 +20796,10 @@
             },
             {
               "data": "2026-12-09",
+              "valor": 139.9
+            },
+            {
+              "data": "2026-12-11",
               "valor": 139.9
             }
           ]
