@@ -1,123 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T09:00:33.017132",
+  "quando": "2026-12-11T09:30:28.650355",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTAJA30": {
-  "quando": "2026-11-11T09:30:30.052864",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "71843",
-  "publicado": "2026-11-10T19:16:15-03:00",
-  "ate": "2026-12-10T23:59:59-0300"
- },
- "3198937": {
-  "quando": "2026-11-11T09:32:00.868497",
-  "titulo": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8AXZph36ku",
-  "publico": null,
-  "produto": "shopee:58219972030",
-  "preco": 49.9,
-  "shopee": [
-   1855095856,
-   58219972030
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-11T12:35:29.699315"
- },
- "3198871": {
-  "quando": "2026-11-11T09:31:36.203231",
-  "titulo": "Smart TV LG 55\" 4K UHD HDR10 Pro AI Gen8 webOS 25",
-  "loja": "shopee"
- },
- "3198878": {
-  "quando": "2026-11-11T09:31:37.282975",
-  "titulo": "Smart TV LG 55\" 4K UHD HDR10 Pro AI Gen8 webOS 25",
-  "loja": "shopee"
- },
- "3198969": {
-  "quando": "2026-11-11T09:33:07.613601",
-  "titulo": "Nebulizador Portátil Mesh Adulto e Infantil",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6L5veOuWZK",
-  "publico": null,
-  "produto": "shopee:58254687779",
-  "preco": 23.99,
-  "shopee": [
-   1721810104,
-   58254687779
-  ],
-  "cupom": null
- },
- "3198719": {
-  "quando": "2026-11-11T09:31:40.104306",
-  "titulo": "Sabão em Pó Todo Ciclo Omo 5,6Kg",
-  "loja": "shopee"
- },
- "3198912": {
-  "quando": "2026-11-11T09:31:42.020095",
-  "titulo": "Cerveja Premium 5L Barril Heineken",
-  "loja": "shopee"
- },
- "3198864": {
-  "quando": "2026-11-11T09:31:44.087125",
-  "titulo": "HUAWEI WATCH GT 7 SERIES | 41mm 46mm | Smartwatch Relógio | GPS Integrado | AMOLED 1,47\" | 5 ATM + IP69",
-  "loja": "shopee"
- },
- "3198987": {
-  "quando": "2026-11-11T09:31:45.347120",
-  "titulo": "Óleo Capilar Oil Reflections Wella 100ml",
-  "loja": "shopee"
- },
- "3198970": {
-  "quando": "2026-11-11T09:31:46.219130",
-  "titulo": "Fralda Pampers Pants Ajuste Total Jumbo M 84 Unidades",
-  "loja": "shopee"
- },
- "3198935": {
-  "quando": "2026-11-11T09:31:47.372898",
-  "titulo": "KIT 01 und Panettone Frutas Cristalizadas 400g + 01 und Chocottone 400g Bauducco",
-  "loja": "shopee"
- },
- "3198967": {
-  "quando": "2026-11-11T09:31:48.257073",
-  "titulo": "Fralda Pampers Pants Premium Care Jumbo XXG 60 Unidades",
-  "loja": "shopee"
- },
- "3198932": {
-  "quando": "2026-11-11T09:31:49.232270",
-  "titulo": "Fralda Pampers Pants Ajuste Total Jumbo G 72 Unidades",
-  "loja": "shopee"
- },
- "3198921": {
-  "quando": "2026-11-11T09:31:50.496484",
-  "titulo": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
-  "loja": "shopee"
- },
- "3198942": {
-  "quando": "2026-11-11T09:31:51.886380",
-  "titulo": "Console Nintendo Switch 2 + Mario Kart World",
-  "loja": "shopee"
- },
- "3198946": {
-  "quando": "2026-11-11T09:31:53.398511",
-  "titulo": "Kit Coala - Os Favoritos Chá Branco - 4 Itens",
-  "loja": "shopee"
- },
- "3198929": {
-  "quando": "2026-11-11T09:31:54.708357",
-  "titulo": "Fonte Mach1 Steady 750W 80 Plus Bronze",
-  "loja": "shopee"
- },
- "3198955": {
-  "quando": "2026-11-11T09:31:58.124101",
-  "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
-  "loja": "shopee"
- },
- "3198931": {
-  "quando": "2026-11-11T09:31:59.958133",
-  "titulo": "Console Sony PlayStation 5 Edição Digital Slim SSD 825GB Controle DualSense Astro's Playroom Branco - CFI 2114B",
-  "loja": "shopee"
  },
  "3199168": {
   "quando": "2026-11-11T10:00:33.858553",
@@ -26385,15 +26269,7 @@
    1785523344,
    58209719976
   ],
-  "cupom": null,
-  "msg": "PsqrK0Z14pw8YYo-wgUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqrK0Z14pw8YYo-wgUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqh4leuzhmAwlM-120Bq53iqHP95g-Bq8"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml*\n\nDe ~R$78~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VB7IG9IMf",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820m7-mnki5t4s9i4j33",
-  "conferido": "2026-12-10T08:32:56.641749"
+  "cupom": null
  },
  "3303651": {
   "quando": "2026-12-08T09:30:35.895479",
@@ -26412,15 +26288,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsrgdPxYi7VncX8-wm0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrgdPxYi7VncX8-wm0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr0FyxqdapyNYk-1wkBq53iqHP95g-BrA"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Oversized Masculina 100% Algodão*\n\nDe ~R$59~\nPor *R$44* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/21Vqq7C\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716094-MLB113400122512_072026-P.webp",
-  "conferido": "2026-12-10T08:32:59.531365"
+  }
  },
  "3303902": {
   "quando": "2026-12-08T10:00:38.766284",
@@ -29563,7 +29431,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp",
-  "conferido": "2026-12-10T18:32:50.547003"
+  "conferido": "2026-12-11T09:33:54.489750"
  },
  "3311508": {
   "quando": "2026-12-10T13:00:41.696147",
@@ -29602,7 +29470,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Fixador de Maquiagem Power Finish 120ml by Franciny Ehlke*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uBB7mJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713959-MLU74730478784_032024-P.webp",
-  "conferido": "2026-12-10T19:03:02.801054"
+  "conferido": "2026-12-11T09:33:59.925097"
  },
  "3311601": {
   "quando": "2026-12-10T13:30:32.721908",
@@ -29701,7 +29569,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
-  "conferido": "2026-12-10T20:03:02.400987"
+  "conferido": "2026-12-11T09:35:19.115984"
  },
  "3311579": {
   "quando": "2026-12-10T14:30:30.497738",
@@ -30146,7 +30014,8 @@
    "120363411869793766@newsletter": "Pso3NKSig9VtbHA-12QBq53iqHP95g-B0I"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz*\n\nDe ~R$180~\nPor *R$85* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$63*\n\n👉 *Pegar promoção:* https://meli.la/13sBWLX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp",
+  "conferido": "2026-12-11T09:33:57.313081"
  },
  "3312819": {
   "quando": "2026-12-10T19:30:38.533311",
@@ -30184,7 +30053,9 @@
    "120363411869793766@newsletter": "Psq.F31xP7xsMwg-1zwBq53iqHP95g-B0Q"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chinelo Top Times Flamengo Havaianas Preto Estampado 45.6 Br*\n\nDe ~R$64~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2aAHWAw\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959428-MLB112813397460_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959428-MLB112813397460_072026-P.webp",
+  "conferido": "2026-12-11T09:34:02.681943",
+  "encerrada": "2026-12-11T09:35:14.208704"
  },
  "3312885": {
   "quando": "2026-12-10T20:00:37.720322",
@@ -30232,7 +30103,8 @@
    "120363411869793766@newsletter": "PspKPL7rpbb.aZc-1zMBq53iqHP95g-B0Y"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*2 Conjunto Fitness Feminino Top E Short De Academia*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VdeVw4\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.webp",
+  "conferido": "2026-12-11T09:35:16.208861"
  },
  "cupom:MELIGARANTE35": {
   "quando": "2026-12-11T08:00:42.378018",
@@ -30377,5 +30249,61 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Sapato Mocassim Loafer Gugi Tratorado Conforto Premium Leve*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1rQHgxP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959386-MLA106865627165_022026-P.webp"
+ },
+ "cupom:MAISOFERTAS35": {
+  "quando": "2026-12-11T09:30:30.440963",
+  "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73445",
+  "publicado": "2026-12-11T00:00:04-03:00",
+  "ate": null,
+  "msg": "Pspqr2PSSgRaIrY-wusBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspqr2PSSgRaIrY-wusBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqIZ9AFFjHSbHc-12oBq53iqHP95g-B08"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*35% OFF, até R$500*\n\nCódigo: *MAISOFERTAS35*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3314032": {
+  "quando": "2026-12-11T09:31:37.294662",
+  "titulo": "Kit com 10 Calcinha infantil Kids P ao GG",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1W1Rk8M6x2",
+  "publico": "feminino",
+  "produto": "shopee:22392476232",
+  "preco": 22.9,
+  "shopee": [
+   321115312,
+   22392476232
+  ],
+  "cupom": null,
+  "msg": "PsrTEHqSfmPCBiM-wqkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrTEHqSfmPCBiM-wqkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psov5DJghaXUKc0-13oBq53iqHP95g-B1A"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*kit com 10 Calcinha infantil Kids*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Rk8M6x2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de"
+ },
+ "3312195": {
+  "quando": "2026-12-11T09:32:47.853735",
+  "titulo": "Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso",
+  "link": "https://meli.la/2oRmwr2",
+  "publico": "masculino",
+  "produto": "MLB6777009498",
+  "preco": 158.03,
+  "cupom": {
+   "codigo": "FASHION",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqXkcAiCU9x7LE-wjkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqXkcAiCU9x7LE-wjkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso45KD1yGGct.0-1yABq53iqHP95g-B1E"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp"
  }
 }
