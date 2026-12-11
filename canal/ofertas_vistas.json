@@ -1,127 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T16:30:37.836887",
+  "quando": "2026-12-11T17:00:31.521763",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:DESCONTODOML30": {
-  "quando": "2026-11-11T17:00:30.398522",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "71879",
-  "publicado": "2026-11-11T10:16:11-03:00",
-  "ate": "2026-12-11T23:59:59-0300"
- },
- "3202123": {
-  "quando": "2026-11-11T17:01:34.985000",
-  "titulo": "Huawei WiFi Ax2s Roteador Ws7000 V2 Dual Band 4 Antenas 5 GHz Wi-Fi 6",
-  "loja": "shopee"
- },
- "3202316": {
-  "quando": "2026-11-11T17:01:36.380698",
-  "titulo": "Dragon Age The Veilguard",
-  "loja": "shopee"
- },
- "3202350": {
-  "quando": "2026-11-11T17:01:38.277216",
-  "titulo": "Cadeira de Escritório Ergonômica Giratória Presidente com Apoio Lombar, Braços Ajustáveis e Tecido Mesh- Laruno",
-  "loja": "shopee"
- },
- "3202327": {
-  "quando": "2026-11-11T17:01:39.453418",
-  "titulo": "Cadeira de Escritório Ergonômica Giratória Presidente com Apoio Lombar Braços Ajustáve",
-  "loja": "shopee"
- },
- "3202251": {
-  "quando": "2026-11-11T17:01:41.394931",
-  "titulo": "HUAWEI FreeBuds Neo ANC TWS, 55 dB, Hi-Res",
-  "loja": "shopee"
- },
- "3202331": {
-  "quando": "2026-11-11T17:03:01.501044",
-  "titulo": "Kit 03 Unidades Azeite Extra Virgem 500ml Cocinero",
-  "loja": "shopee"
- },
- "3202312": {
-  "quando": "2026-11-11T17:03:02.332970",
-  "titulo": "Kit 3x Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVInxsKfh",
-  "publico": null,
-  "produto": "shopee:58217130098",
-  "preco": 109.9,
-  "shopee": [
-   1614205847,
-   58217130098
-  ],
-  "cupom": {
-   "codigo": "C454LG4RC14100FF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-12T08:33:17.682807"
- },
- "3202267": {
-  "quando": "2026-11-11T17:01:47.127539",
-  "titulo": "Chuveiro Lorenzetti Loren Shower Multi Temperaturas 220V",
-  "loja": "shopee"
- },
- "3202287": {
-  "quando": "2026-11-11T17:01:48.191669",
-  "titulo": "Notebook ASUS Vivobook 15 8GB RAM SSD Windows 11",
-  "loja": "shopee"
- },
- "3202242": {
-  "quando": "2026-11-11T17:01:50.175858",
-  "titulo": "Sonic Racing CrossWorlds Launch Edition PS5 Midia Fisica",
-  "loja": "shopee"
- },
- "3202233": {
-  "quando": "2026-11-11T17:01:51.343922",
-  "titulo": "Xiaomi Poco X8 5g 512GB 256GB Nfc Versão Global Original Envio Imediato",
-  "loja": "shopee"
- },
- "3202288": {
-  "quando": "2026-11-11T17:01:52.177657",
-  "titulo": "Notebook ASUS Vivobook Ryzen 7 5825U 8GB 512GB",
-  "loja": "shopee"
- },
- "3202319": {
-  "quando": "2026-11-11T17:01:53.245845",
-  "titulo": "Back 4 Blood PS5",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/114PnPveEd",
-  "publico": null,
-  "produto": "shopee:55955775703",
-  "preco": 39.97,
-  "shopee": [
-   594422693,
-   55955775703
-  ],
-  "cupom": null
- },
- "3202318": {
-  "quando": "2026-11-11T17:02:59.117069",
-  "titulo": "Naruto to Boruto: Shinobi Striker",
-  "loja": "shopee"
- },
- "3202330": {
-  "quando": "2026-11-11T17:03:00.508396",
-  "titulo": "Notebook ASUS Vivobook Go 15 Ryzen 5 16GB 512GB SSD",
-  "loja": "shopee"
- },
- "3202250": {
-  "quando": "2026-11-11T17:04:08.066389",
-  "titulo": "Tênis Reserva Masculino Casual Cano Baixo Antiderrapante",
-  "link": "https://meli.la/1QnC4jH",
-  "publico": "masculino",
-  "produto": "MLB5330020602",
-  "preco": 287.99,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  }
  },
  "3202732": {
   "quando": "2026-11-11T18:00:41.948354",
@@ -25440,15 +25320,7 @@
    1661022160,
    58221256377
   ],
-  "cupom": null,
-  "msg": "PsrPnGWkvcrkG.0-ws0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrPnGWkvcrkG.0-ws0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqpoZHSSX5jpo0-15ABq53iqHP95g-Bs8"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Babuche Infantil Sorvete Donut Confortável Leve Antiderrapante Cano Fechado Praia Piscina Uso Diário Presente Menina*\n\nDe ~R$79~\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907OO4qJiZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820l9-mur7gxd5g4jke5",
-  "conferido": "2026-12-10T15:32:55.594861"
+  "cupom": null
  },
  "3305744": {
   "quando": "2026-12-08T17:01:45.042141",
@@ -25462,15 +25334,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrtsOb9lZ6vGiI-wgoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrtsOb9lZ6vGiI-wgoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psomd.C.S2vzSI8-10YBq53iqHP95g-BtA"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Camisa Gola Polo Tricot Masculina Texturizada Turim Opus*\n\nDe ~R$220~\nPor *R$165* 🔥\n\n🎟️ Cupom: *PEGUEIJA*\n💸 Com o cupom: *R$111*\n\n👉 *Pegar promoção:* https://meli.la/1eGqyU7\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_758501-MLB98350765853_112025-P.webp",
-  "conferido": "2026-12-10T16:34:23.445313"
+  }
  },
  "cupom:73390": {
   "quando": "2026-12-08T17:30:27.312070",
@@ -26833,7 +26697,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça Masculina Slim Fit Esportiva Fitness Com Elastano*\n\nDe ~R$78~\nPor *R$48* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1F86h7Q",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913525-MLB86162858338_062025-P.webp",
-  "conferido": "2026-12-11T10:33:04.484363"
+  "conferido": "2026-12-11T17:04:14.092323"
  },
  "3309189": {
   "quando": "2026-12-09T18:00:43.860893",
@@ -26907,7 +26771,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça Tactel Jogger Premium Fitness Academia 2 Bolsos 016 Preto Liso G(42/44)*\n\nDe ~R$64~\nPor *R$32* 🔥\n\n🎟️ Cupom: *ESPECIAL*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/2Frn3cp\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846908-MLB111902440231_052026-P.webp",
-  "conferido": "2026-12-11T10:33:16.329415"
+  "conferido": "2026-12-11T17:04:22.483073"
  },
  "3309308": {
   "quando": "2026-12-09T18:30:32.998728",
@@ -27281,7 +27145,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camisa Camiseta Polo Masculina Texturizada Sem Botão*\n\nPor *R$50* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1A1LSyk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_889711-MLB119839273230_112026-P.webp",
-  "conferido": "2026-12-11T10:33:10.289463"
+  "conferido": "2026-12-11T17:04:19.785070"
  },
  "3310542": {
   "quando": "2026-12-10T09:30:37.489679",
@@ -28012,7 +27876,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Árabe Durrat Al Aroos Feminino 85ml Edp Original*\n\nDe ~R$219~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2DFwQmd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_715459-MLB100776588921_122025-P.webp",
-  "conferido": "2026-12-11T10:33:07.405396"
+  "conferido": "2026-12-11T17:04:17.020730"
  },
  "3312125": {
   "quando": "2026-12-10T16:00:36.053707",
@@ -28694,7 +28558,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Jogo até 24 Talheres Inox Com Brinde Suporte Gaveteiro Talher Premium Promocao*\n\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MOMIMySP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mge2tohl30ulf0",
-  "conferido": "2026-12-11T13:33:12.889692"
+  "conferido": "2026-12-11T17:04:13.332804"
  },
  "3311705": {
   "quando": "2026-12-11T10:31:51.753449",
@@ -28757,7 +28621,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Copo Térmico Infantil 500ml em Aço Inoxidável de Grau Médico com Tampa - Mantém Bebidas Quentes e Frias*\n\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzzxwJpPS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f",
-  "conferido": "2026-12-11T14:02:58.256430"
+  "conferido": "2026-12-11T17:04:13.846960"
  },
  "3311542": {
   "quando": "2026-12-11T11:02:52.286586",
@@ -28783,7 +28647,8 @@
    "120363411869793766@newsletter": "PsoTbHwq.JLHm2c-138Bq53iqHP95g-B1g"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 6 Pares Meias Lupo Algodão Cano Médio Alto Original Todas Pretas G - 41-44*\n\nPor *R$50* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2Vkg8rC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805567-MLB50611838276_072022-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805567-MLB50611838276_072022-P.webp",
+  "conferido": "2026-12-11T17:04:25.607153"
  },
  "3314266": {
   "quando": "2026-12-11T11:30:33.358121",
@@ -29128,7 +28993,8 @@
    "120363411869793766@newsletter": "Pso693V3nYS3Vik-14UBq53iqHP95g-B2Q"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3/6/9 Carrinho Patrulha Canina Brinquedo Coleção Fricção Brinquedos Corrida Infantil Criança - Envio Imediato*\n\nDe ~R$49~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcqYqRWxE",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mskoqz5ngcue33"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mskoqz5ngcue33",
+  "conferido": "2026-12-11T17:04:13.614995"
  },
  "3311339": {
   "quando": "2026-12-11T14:01:51.830931",
@@ -29404,5 +29270,46 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Mochila para Notebook Impermeável e Reforçada com Entrada USB – 25 a 40L, Masculina e Feminina*\n\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VSLC1D",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_864453-MLB121128833040_122026-P.webp"
+ },
+ "3315947": {
+  "quando": "2026-12-11T17:00:36.738268",
+  "titulo": "Brinquedo Pistola lanca agua",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1Li22f751m",
+  "publico": null,
+  "produto": "shopee:23999663652",
+  "preco": 25.99,
+  "shopee": [
+   1670236763,
+   23999663652
+  ],
+  "cupom": null,
+  "msg": "PsoG.K376L1vP0s-wugBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoG.K376L1vP0s-wugBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrjRNU7TM2PY2U-11oBq53iqHP95g-B3E"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Brinquedo Pistola lança  água  – arminha Tubarão e Sapo divertido para crianças infantil*\n\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Li22f751m",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mv7phhywhz41e0"
+ },
+ "3311820": {
+  "quando": "2026-12-11T17:02:28.585543",
+  "titulo": "Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo",
+  "fora": "R$123.24 -> R$144.99"
+ },
+ "3311729": {
+  "quando": "2026-12-11T17:02:31.365395",
+  "titulo": "Tênis Coca-cola Charm Town Casual Urbano Trabalho Passeio",
+  "link": "https://meli.la/2Z8eLf4",
+  "publico": null,
+  "produto": "MLB5056259001",
+  "preco": 155.99,
+  "cupom": null,
+  "msg": "PsqVS18nxG60MnQ-wpsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqVS18nxG60MnQ-wpsBq53jF1LjNQ"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Coca-cola Charm Town Casual Urbano Trabalho Passeio Off White 36 Br*\n\nPor *R$156* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Z8eLf4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_711337-MLB114767031226_082026-P.webp"
  }
 }
