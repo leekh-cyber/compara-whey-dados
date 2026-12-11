@@ -1,86 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T19:00:34.032801",
+  "quando": "2026-12-11T19:30:38.409676",
   "titulo": "ultima rodada da nuvem"
- },
- "3203299": {
-  "quando": "2026-11-11T19:31:58.166435",
-  "titulo": "Panettone Lindt Trufado ao Leite 410g",
-  "loja": "shopee"
- },
- "3203328": {
-  "quando": "2026-11-11T19:31:59.527481",
-  "titulo": "Barra Chocolate Lindt Lindor Ao Leite 100g",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6AmW7DmJCY",
-  "publico": null,
-  "produto": "shopee:22894452678",
-  "preco": 33.74,
-  "shopee": [
-   1633726335,
-   22894452678
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T08:04:23.222526"
- },
- "3203268": {
-  "quando": "2026-11-11T19:30:37.957182",
-  "titulo": "Fralda Pampers Confort Sec Jumbo Plus G 128 un",
-  "loja": "shopee"
- },
- "3203232": {
-  "quando": "2026-11-11T19:30:39.188080",
-  "titulo": "Fralda Pampers Confort Sec Jumbo Plus G com 128 unid.",
-  "loja": "shopee"
- },
- "3203273": {
-  "quando": "2026-11-11T19:30:40.929456",
-  "titulo": "DJI Osmo Nano (128GB), Câmera 4K",
-  "loja": "shopee"
- },
- "3203199": {
-  "quando": "2026-11-11T19:30:42.268139",
-  "titulo": "DJI Osmo Nano (128GB) Câmera 4K",
-  "loja": "shopee"
- },
- "3203280": {
-  "quando": "2026-11-11T19:30:43.352784",
-  "titulo": "Kit de Ferramentas 142 Peças + Maleta FST142 - FASTERR",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2BGNLmYl1q",
-  "publico": null,
-  "produto": "shopee:4064221240",
-  "preco": 74.0,
-  "shopee": [
-   340096629,
-   4064221240
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T10:32:49.096241"
- },
- "3203207": {
-  "quando": "2026-11-11T19:31:51.871862",
-  "titulo": "Kit 3 Óleos Corporais Infantis Turminha da Bagunça 100ml",
-  "loja": "shopee"
- },
- "3203257": {
-  "quando": "2026-11-11T19:31:55.587658",
-  "titulo": "Kit 5 Pomadas Prevenção de Assaduras Turminha da Bagunça 45g",
-  "loja": "shopee"
- },
- "3203322": {
-  "quando": "2026-11-11T19:31:56.892070",
-  "titulo": "Kit 10 Toalhas Umedecidas Turminha da Bagunça 120 Folhas",
-  "loja": "shopee"
- },
- "3202271": {
-  "quando": "2026-11-11T19:33:06.365168",
-  "titulo": "RELOGIO ORIENT MASCULINO ANALOGICO PRATEADO MBSS1155A D2SX",
-  "link": "https://meli.la/21Cb9v7",
-  "publico": "masculino",
-  "produto": "MLB17913852",
-  "preco": 284.04,
-  "cupom": null
  },
  "cupom:AGORAPROMO": {
   "quando": "2026-11-11T20:00:31.715647",
@@ -25299,15 +25220,7 @@
    1263417865,
    22399454593
   ],
-  "cupom": null,
-  "msg": "PsoxuzgJm4G1KSc-wnIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoxuzgJm4G1KSc-wnIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrgAJhA6v9eqdU-10sBq53iqHP95g-Bts"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tablet Xiaomi Poco Pad M1 12'1, 256GB e 8GB RAM, Versão Global, Processador Snapdragon® 7s Gen 4, Bateria 12000 mAh*\n\nDe ~R$2994~\nPor *R$2276* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnDAaqE6t",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-muc3p7q36p6q07",
-  "conferido": "2026-12-10T17:32:58.361316"
+  "cupom": null
  },
  "3306235": {
   "quando": "2026-12-08T19:23:20.571491",
@@ -25321,15 +25234,7 @@
    "id": "73323",
    "publicado": "2026-12-07T09:06:11-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsrXfa2QGUZDPX4-wtABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrXfa2QGUZDPX4-wtABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoIojjEYrY.Dxk-11ABq53iqHP95g-Btw"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Desodorante Colônia Luna Girl Feminino Miniatura 25 Ml*\n\nDe ~R$91~\nPor *R$46* 🔥\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/2g1r8yb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_998185-MLB110671477963_042026-P.webp",
-  "conferido": "2026-12-10T17:33:04.092407"
+  }
  },
  "3306245": {
   "quando": "2026-12-08T20:00:37.651995",
@@ -27323,7 +27228,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Qiaodan TG 2.0 GT Maratona Homens Tênis De Corrida Leve Desempenho Max Almofada QDB023264275*\n\nDe ~R$995~\nA partir de *R$438* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzyVDqVVy",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlghw4wwfszdc",
-  "conferido": "2026-12-11T16:03:04.668473"
+  "conferido": "2026-12-11T19:33:08.520700"
  },
  "3311062": {
   "quando": "2026-12-10T13:01:52.378968",
@@ -27591,7 +27496,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chuveiro Fria Para Piscina Jardim Quintal Com Ducha Cromada*\n\nDe ~R$56~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1QZxPp5n",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mr7h9yvu42km09",
-  "conferido": "2026-12-11T16:03:04.212243"
+  "conferido": "2026-12-11T19:33:08.290098"
  },
  "3312074": {
   "quando": "2026-12-10T16:01:49.351768",
@@ -27866,7 +27771,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis De Corrida Masculino Qiaodan TG 2.0 SE Almofada Rocker Grossa Leve Treinamento De Longa Distância LEILI*\n\nDe ~R$615~\nA partir de *R$375* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MNKQuNK4",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvo276d4jpj875",
-  "conferido": "2026-12-11T16:03:03.899811"
+  "conferido": "2026-12-11T19:33:07.987560"
  },
  "3312413": {
   "quando": "2026-12-10T19:01:52.879183",
@@ -28163,7 +28068,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*kit com 10 Calcinha infantil Kids*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Rk8M6x2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyv86epysgb9de",
-  "conferido": "2026-12-11T16:03:04.937519"
+  "conferido": "2026-12-11T19:33:08.773892"
  },
  "3312195": {
   "quando": "2026-12-11T09:32:47.853735",
@@ -28212,7 +28117,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*BOLD WAFER AVELÃ*\n\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1Rm8Bgft",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-822x2-mo9zilqv1hxp6d",
-  "conferido": "2026-12-11T16:03:05.396656"
+  "conferido": "2026-12-11T19:33:09.345960"
  },
  "3312035": {
   "quando": "2026-12-11T10:01:50.781294",
@@ -28534,7 +28439,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Churrasqueira Elétrica De Mesa Grelha Removível Eps-3091*\n\nDe ~R$140~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VtzAKNtkB",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gu-mpe5e7x5ul8ue3",
-  "conferido": "2026-12-11T16:03:05.178117"
+  "conferido": "2026-12-11T19:33:09.043135"
  },
  "3311495": {
   "quando": "2026-12-11T13:01:49.537306",
@@ -28628,7 +28533,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Pista de Carrinho Brinquedo Menino Várias Peças Divertidas Envio Rápido*\n\nDe ~R$68~\nPor *R$44* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUcXjjViK",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mosd5kjxc2dif1",
-  "conferido": "2026-12-11T16:33:01.552589"
+  "conferido": "2026-12-11T19:33:09.611717"
  },
  "3311366": {
   "quando": "2026-12-11T13:32:06.005477",
@@ -28649,7 +28554,8 @@
    "120363411869793766@newsletter": "PspIQXNmesyh9sY-12YBq53iqHP95g-B2M"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Vôlei Logo Polo Wear Lateral*\n\nDe ~R$89~\nPor *R$60* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/12NeukN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp",
+  "conferido": "2026-12-11T19:33:10.150124"
  },
  "3315208": {
   "quando": "2026-12-11T14:00:36.251564",
@@ -29225,5 +29131,57 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip67, NFC, Dual Sim, Recursos IA - Azul*\n\nDe ~R$2399~\nPor *R$1279* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n\n👉 *Pegar promoção:* https://meli.la/2AwKuaq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.webp"
+ },
+ "3310625": {
+  "quando": "2026-12-11T19:30:44.670948",
+  "titulo": "Perfume French Avenue Vulcan Feu Extrait EDP 100ml",
+  "fora": "R$275.18 -> R$289.92"
+ },
+ "3310655": {
+  "quando": "2026-12-11T19:30:47.706415",
+  "titulo": "Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto",
+  "link": "https://meli.la/2QPQup9",
+  "publico": null,
+  "produto": "MLB61762688",
+  "preco": 796.17,
+  "cupom": {
+   "codigo": "OFFHOJE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psqu6hbsWo0p26I-wuoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqu6hbsWo0p26I-wuoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrzBvRjRHi_AG0-140Bq53iqHP95g-B3o"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto*\n\nDe ~R$1699~\nPor *R$796* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n💸 Com o cupom: *R$716*\n\n👉 *Pegar promoção:* https://meli.la/2QPQup9",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-P.webp"
+ },
+ "3310677": {
+  "quando": "2026-12-11T19:31:58.110509",
+  "titulo": "Creatina Integralmédica Monohidratada Hardcore em pó sabor Limão x 350g",
+  "fora": "R$31.92 -> R$43.00"
+ },
+ "3310617": {
+  "quando": "2026-12-11T19:32:01.009822",
+  "titulo": "Esteira Elétrica Northmarch Rs7 com Bluetooth, Dobrável e Amortecimento",
+  "link": "https://meli.la/2Ny1pL4",
+  "publico": null,
+  "produto": "MLB75731013",
+  "preco": 1249.0,
+  "cupom": {
+   "codigo": "MELIXD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psr_LQ5yrb5_hS8-wqMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr_LQ5yrb5_hS8-wqMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqrZ.BuWz979Wo-12UBq53iqHP95g-B3s"
+  },
+  "texto": "🔥 *ESQUENTA 12.12*\n\n*Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial*\n\nPor *R$1249* 🔥\n\n🎟️ Cupom: *MELIXD*\n\n👉 *Pegar promoção:* https://meli.la/2Ny1pL4",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp"
  }
 }
