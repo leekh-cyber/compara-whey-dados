@@ -177,23 +177,6 @@
   }
  },
  {
-  "id": "3321807",
-  "quando": "2026-12-12T19:02:51.485058",
-  "titulo": "Tênis Flyer Runner Mesh Feminino Puma",
-  "texto": "*Tênis Flyer Runner Mesh Feminino Puma*\n\nDe ~R$299~\nPor *R$168* 🔥\n\n🎟️ Cupom: *BTMELI*\n💸 Com o cupom: *R$137*\n\n👉 *Pegar promoção:* https://meli.la/1pfYPiA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939850-MLB85938483009_062025-P.webp",
-  "link": "https://meli.la/1pfYPiA",
-  "produto": "MLB4091855423",
-  "publico": "feminino",
-  "preco": 167.99,
-  "cupom": {
-   "codigo": "BTMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3321845",
   "quando": "2026-12-12T19:03:00.632978",
   "titulo": "Relógio Masculino Saint Germain Murray Full Black De Couro Sintético Preto",
@@ -288,6 +271,69 @@
    "id": "73530",
    "publicado": "2026-12-12T11:00:09-03:00",
    "ate": "2026-12-12T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3322030",
+  "quando": "2026-12-12T20:12:50.986759",
+  "titulo": "Tênis Vibe Roots 3 Cinza Preto",
+  "texto": "*Tênis Vibe Roots 3 Cinza Preto*\n\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GdFLKj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_879736-MLB73780573609_012024-P.webp",
+  "link": "https://meli.la/2GdFLKj",
+  "produto": "MLB3557629001",
+  "publico": "masculino",
+  "preco": 47.99,
+  "cupom": null
+ },
+ {
+  "id": "3322041",
+  "quando": "2026-12-12T20:12:58.925774",
+  "titulo": "Deo Colônia Kaiak O2 Natura Masculino 100 Ml.",
+  "texto": "*Deo Colônia Kaiak O2 Natura Masculino 100 Ml.*\n\nDe ~R$189~\nPor *R$103* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n💸 Com o cupom: *R$76*\n\n👉 *Pegar promoção:* https://meli.la/2Mh9bwz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_814219-MLU73214192105_122023-P.webp",
+  "link": "https://meli.la/2Mh9bwz",
+  "produto": "MLB27801725",
+  "publico": "masculino",
+  "preco": 102.55,
+  "cupom": {
+   "codigo": "DATADUPLAMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322057",
+  "quando": "2026-12-12T20:13:16.262137",
+  "titulo": "Kit 4 Bermudas Masculina De Sarja Brim 36 Ao 46",
+  "texto": "*Kit 4 Bermudas Masculina De Sarja Brim 36 Ao 46*\n\nDe ~R$359~\nPor *R$241* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$217*\n\n👉 *Pegar promoção:* https://meli.la/1Yuuteg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_871648-MLB88067477643_072025-P.webp",
+  "link": "https://meli.la/1Yuuteg",
+  "produto": "MLB5424382872",
+  "publico": "masculino",
+  "preco": 241.13,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322033",
+  "quando": "2026-12-12T20:13:27.252827",
+  "titulo": "Tênis Mormaii Urban Essence Unissex - Diversas Cores",
+  "texto": "*Tênis Mormaii Urban Essence Unissex - Diversas Cores Preto 36 Br*\n\nDe ~R$169~\nPor *R$137* 🔥\n\n🎟️ Cupom: *DATADUPLAMELI*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1ZevDJD\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817078-MLB122198966857_112026-P.webp",
+  "link": "https://meli.la/1ZevDJD",
+  "produto": "MLB8041091828",
+  "publico": "masculino",
+  "preco": 136.99,
+  "cupom": {
+   "codigo": "DATADUPLAMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
   }
  }
 ]
