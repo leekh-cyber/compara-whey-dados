@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T10:05:08.125946",
+  "quando": "2026-12-12T10:33:28.478535",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -199,6 +199,11 @@
  "3317592": {
   "quando": "2026-12-12T08:37:01.288023",
   "titulo": "Kit 4 Pneus 17570R13 Goodyear Kelly Edge Touring 2 82T Aro 13",
+  "loja": "shopee"
+ },
+ "3318763": {
+  "quando": "2026-12-12T10:33:30.855745",
+  "titulo": "Limpador Pneus e Borrachas Vonixx 1,5L",
   "loja": "shopee"
  }
 }
