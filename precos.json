@@ -417,7 +417,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/904040298/18065573844",
           "valor": 189.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -550,6 +550,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 189.99
+            },
+            {
+              "data": "2026-12-12",
               "valor": 189.99
             }
           ]
@@ -1122,7 +1126,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1078998166/58215018767",
           "valor": 199.9,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -1219,6 +1223,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 199.9
+            },
+            {
+              "data": "2026-12-12",
               "valor": 199.9
             }
           ]
@@ -2260,8 +2268,8 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1876581966/58216712765",
-          "valor": 399.89,
-          "data": "2026-12-11",
+          "valor": 368.32,
+          "data": "2026-12-12",
           "embalagem": 1000,
           "historico": [
             {
@@ -2395,6 +2403,10 @@
             {
               "data": "2026-12-11",
               "valor": 399.89
+            },
+            {
+              "data": "2026-12-12",
+              "valor": 368.32
             }
           ]
         }
@@ -3626,7 +3638,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/254016555/5382027742",
           "valor": 297.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 375,
           "historico": [
             {
@@ -3759,6 +3771,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 297.99
+            },
+            {
+              "data": "2026-12-12",
               "valor": 297.99
             }
           ]
@@ -4579,7 +4595,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/233050717/20896854131",
           "valor": 179.92,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -4712,6 +4728,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 179.92
+            },
+            {
+              "data": "2026-12-12",
               "valor": 179.92
             }
           ]
@@ -5179,7 +5199,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1648150131/58205814016",
           "valor": 288.59,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -5312,6 +5332,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 288.59
+            },
+            {
+              "data": "2026-12-12",
               "valor": 288.59
             }
           ]
@@ -6244,7 +6268,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1530996761/58264398949",
           "valor": 282.9,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -6377,6 +6401,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 282.9
+            },
+            {
+              "data": "2026-12-12",
               "valor": 282.9
             }
           ]
@@ -7182,7 +7210,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/867367204/22393959573",
           "valor": 224.32,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -7315,6 +7343,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 224.32
+            },
+            {
+              "data": "2026-12-12",
               "valor": 224.32
             }
           ]
@@ -7941,7 +7973,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/904040298/22892964388",
           "valor": 299.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -8074,6 +8106,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 299.99
+            },
+            {
+              "data": "2026-12-12",
               "valor": 299.99
             }
           ]
@@ -8542,7 +8578,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/301579862/12794402142",
           "valor": 395.78,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 912,
           "historico": [
             {
@@ -8675,6 +8711,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 395.78
+            },
+            {
+              "data": "2026-12-12",
               "valor": 395.78
             }
           ]
@@ -9446,7 +9486,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/662618933/23293547850",
           "valor": 199.9,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -9579,6 +9619,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 199.9
+            },
+            {
+              "data": "2026-12-12",
               "valor": 199.9
             }
           ]
@@ -10371,7 +10415,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/904040298/22193878107",
           "valor": 299.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 907,
           "historico": [
             {
@@ -10504,6 +10548,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 299.99
+            },
+            {
+              "data": "2026-12-12",
               "valor": 299.99
             }
           ]
@@ -11613,7 +11661,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/374144694/19497111984",
           "valor": 389.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -11746,6 +11794,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 389.99
+            },
+            {
+              "data": "2026-12-12",
               "valor": 389.99
             }
           ]
@@ -12281,7 +12333,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1217925525/49262706411",
           "valor": 359.26,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -12414,6 +12466,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 359.26
+            },
+            {
+              "data": "2026-12-12",
               "valor": 359.26
             }
           ]
@@ -12892,7 +12948,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/444333071/20810556296",
           "valor": 139.0,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -13025,6 +13081,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 139.0
+            },
+            {
+              "data": "2026-12-12",
               "valor": 139.0
             }
           ]
@@ -14189,7 +14249,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/510427498/58260926661",
           "valor": 699.0,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -14322,6 +14382,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 699.0
+            },
+            {
+              "data": "2026-12-12",
               "valor": 699.0
             }
           ]
@@ -14757,7 +14821,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/422783358/23594250107",
           "valor": 350.85,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -14890,6 +14954,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 350.85
+            },
+            {
+              "data": "2026-12-12",
               "valor": 350.85
             }
           ]
@@ -15580,8 +15648,8 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/422783358/23698746811",
-          "valor": 328.99,
-          "data": "2026-12-11",
+          "valor": 318.99,
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -15715,6 +15783,10 @@
             {
               "data": "2026-12-11",
               "valor": 328.99
+            },
+            {
+              "data": "2026-12-12",
+              "valor": 318.99
             }
           ]
         },
@@ -16516,7 +16588,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/341594708/22397773295",
           "valor": 419.33,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -16649,6 +16721,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 419.33
+            },
+            {
+              "data": "2026-12-12",
               "valor": 419.33
             }
           ]
@@ -17056,7 +17132,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/904040298/22694253400",
           "valor": 199.99,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -17190,8 +17266,13 @@
             {
               "data": "2026-12-11",
               "valor": 199.99
+            },
+            {
+              "data": "2026-12-12",
+              "valor": 199.99
             }
-          ]
+          ],
+          "aPartir": true
         },
         {
           "loja": "Drogasil",
@@ -19009,8 +19090,8 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/338537405/8658711360",
-          "valor": 245.0,
-          "data": "2026-12-11",
+          "valor": 209.99,
+          "data": "2026-12-12",
           "embalagem": 900,
           "historico": [
             {
@@ -19144,8 +19225,13 @@
             {
               "data": "2026-12-11",
               "valor": 245.0
+            },
+            {
+              "data": "2026-12-12",
+              "valor": 209.99
             }
-          ]
+          ],
+          "aPartir": true
         }
       ]
     },
@@ -20571,7 +20657,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1876581966/58266708950",
           "valor": 168.31,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 1000,
           "historico": [
             {
@@ -20704,6 +20790,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 168.31
+            },
+            {
+              "data": "2026-12-12",
               "valor": 168.31
             }
           ],
@@ -21052,7 +21142,7 @@
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/1876581966/58216707824",
           "valor": 156.73,
-          "data": "2026-12-11",
+          "data": "2026-12-12",
           "embalagem": 1000,
           "historico": [
             {
@@ -21185,6 +21275,10 @@
             },
             {
               "data": "2026-12-11",
+              "valor": 156.73
+            },
+            {
+              "data": "2026-12-12",
               "valor": 156.73
             }
           ]
