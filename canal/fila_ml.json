@@ -177,23 +177,6 @@
   }
  },
  {
-  "id": "3321763",
-  "quando": "2026-12-12T18:28:04.481961",
-  "titulo": "Kit 3 Camiseta Camisa Estilo Casual Paris 100% Algodão",
-  "texto": "*Kit 3 Camiseta Camisa Estilo Casual Paris 100% Algodão*\n\nDe ~R$109~\nPor *R$68* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n💸 Com o cupom: *R$58*\n\n👉 *Pegar promoção:* https://meli.la/1zdMhSo",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_923947-MLB113460649544_072026-P.webp",
-  "link": "https://meli.la/1zdMhSo",
-  "produto": "MLB7192875506",
-  "publico": "masculino",
-  "preco": 67.97,
-  "cupom": {
-   "codigo": "MODAMELI15",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3321768",
   "quando": "2026-12-12T18:28:15.531010",
   "titulo": "Pijama Feminino Americano Botoes Para Amamentacao Baby Doll",
@@ -209,5 +192,63 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3321807",
+  "quando": "2026-12-12T19:02:51.485058",
+  "titulo": "Tênis Flyer Runner Mesh Feminino Puma",
+  "texto": "*Tênis Flyer Runner Mesh Feminino Puma*\n\nDe ~R$299~\nPor *R$168* 🔥\n\n🎟️ Cupom: *BTMELI*\n💸 Com o cupom: *R$137*\n\n👉 *Pegar promoção:* https://meli.la/1pfYPiA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939850-MLB85938483009_062025-P.webp",
+  "link": "https://meli.la/1pfYPiA",
+  "produto": "MLB4091855423",
+  "publico": "feminino",
+  "preco": 167.99,
+  "cupom": {
+   "codigo": "BTMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3321845",
+  "quando": "2026-12-12T19:03:00.632978",
+  "titulo": "Relógio Masculino Saint Germain Murray Full Black De Couro Sintético Preto",
+  "texto": "*Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto*\n\nDe ~R$246~\nPor *R$100* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n💸 Com o cupom: *R$86*\n\n👉 *Pegar promoção:* https://meli.la/2b6hh8A\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992537-MLA119509432640_112026-P.webp",
+  "link": "https://meli.la/2b6hh8A",
+  "produto": "MLB22898174",
+  "publico": "masculino",
+  "preco": 100.5,
+  "cupom": {
+   "codigo": "DATADUPLAMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3321828",
+  "quando": "2026-12-12T19:03:05.553015",
+  "titulo": "Relogio Prata Masculino Technos Riviera Original Fundo Azul.",
+  "texto": "*Relógio Technos Prateado Masculino Riviera 2350ai/1a Azul*\n\nPor *R$375* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
+  "link": "https://meli.la/1xposBn",
+  "produto": "MLB23827803",
+  "publico": "masculino",
+  "preco": 375.0,
+  "cupom": null
+ },
+ {
+  "id": "3321815",
+  "quando": "2026-12-12T19:03:13.118842",
+  "titulo": "Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional",
+  "texto": "*Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional Cor-1 G*\n\nDe ~R$78~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1py2PAJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996753-MLB89971829846_082025-P.webp",
+  "link": "https://meli.la/1py2PAJ",
+  "produto": "MLB4484499505",
+  "publico": "masculino",
+  "preco": 49.9,
+  "cupom": null
  }
 ]
