@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T13:00:31.419034",
+  "quando": "2026-12-12T13:30:26.614332",
   "titulo": "ultima rodada da nuvem"
- },
- "3205931": {
-  "quando": "2026-11-12T13:30:30.775731",
-  "titulo": "Guarda Chuva Automático Abre E Fecha Reforçado Contra Vento Proteção Solar Blackout",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/50aZv8wlXT",
-  "publico": null,
-  "produto": "shopee:22193261112",
-  "preco": 32.99,
-  "shopee": [
-   1326651709,
-   22193261112
-  ],
-  "cupom": null
- },
- "3206321": {
-  "quando": "2026-11-12T13:31:37.878109",
-  "titulo": "Perfume Club De Nuit Sillage 105ml Edp - Masculino",
-  "link": "https://meli.la/1j4AmKr",
-  "publico": "masculino",
-  "produto": "MLB19040301",
-  "preco": 176.0,
-  "cupom": {
-   "codigo": "MAISCUPONS25",
-   "id": "71842",
-   "publicado": "2026-11-10T19:16:15-03:00",
-   "ate": "2026-12-09T23:59:59-0300"
-  },
-  "encerrada": "2026-11-13T12:34:12.723146"
  },
  "cupom:TECHSEMPRE": {
   "quando": "2026-11-12T14:00:37.202987",
@@ -24661,15 +24632,7 @@
    627750190,
    23892996530
   ],
-  "cupom": null,
-  "msg": "Pso8GA4o.jnQylc-whUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso8GA4o.jnQylc-whUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrlH6oKcaDkllc-1zIBq53iqHP95g-Bvg"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Gabinete Gamer Aquário Mancer CV700L, Mid Tower, Lateral De Vidro, Preto, MCR-CV700L-BK*\n\nDe ~R$653~\nPor *R$353* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvSMPH4DM",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwp-m0xbq3ndlnay0f",
-  "conferido": "2026-12-11T12:01:49.479454"
+  "cupom": null
  },
  "3308361": {
   "quando": "2026-12-09T13:30:36.597098",
@@ -24694,14 +24657,6 @@
    "publicado": "2026-12-07T09:06:11-03:00",
    "ate": "2026-12-11T23:59:59-0300"
   },
-  "msg": "PsravXHtISxGOr4-wqcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsravXHtISxGOr4-wqcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqVGFbDKjtGZ2Y-13wBq53iqHP95g-Bvk"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Body Splash Árabe Feminino Perfume Inspiração Oriental*\n\nDe ~R$129~\nPor *R$54* 🔥 no pix\n\n🎟️ Cupom: *PELEILUMINADA* (10% OFF, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1eAhYA1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741455-MLB118083011278_102026-P.webp",
-  "conferido": "2026-12-09T19:32:52.285436",
   "encerrada": "2026-12-09T19:33:01.779038"
  },
  "3308468": {
@@ -28666,7 +28621,9 @@
    "120363411869793766@newsletter": "PsrN0_E_cFCnU6k-10MBq53iqHP95g-B5A"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Console Nintendo Switch 2 Novo, Nacional com NF*\n\nDe ~R$9949~\nPor *R$3980* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUdwLJ2on",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261q-mmaj4ug6cttw27"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261q-mmaj4ug6cttw27",
+  "conferido": "2026-12-12T13:33:59.779770",
+  "encerrada": "2026-12-12T13:35:09.568227"
  },
  "3318926": {
   "quando": "2026-12-12T10:30:32.931219",
@@ -28702,7 +28659,8 @@
    "120363411869793766@newsletter": "PsrdcHpgdnCbqPQ-16kBq53iqHP95g-B48"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Cozinha Infantil Brinquedo com Luz Sai Água de Verdade Fogão 33 Acessórios*\n\nDe ~R$114~\nA partir de *R$52* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fc6kPKwac",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggppgykaeiv0b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggppgykaeiv0b",
+  "conferido": "2026-12-12T13:33:59.314159"
  },
  "3318863": {
   "quando": "2026-12-12T10:31:45.879218",
@@ -29373,5 +29331,177 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Escrivaninha De Estudos Home Office 1 Gaveta Bonatto Oficial*\n\nA partir de *R$73* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYNVqFFXe",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3r-lwehycsarfezd9"
+ },
+ "3320226": {
+  "quando": "2026-12-12T13:30:31.989078",
+  "titulo": "Fone de Ouvido Bluetooth Anker Soundcore C50i Abertos e Esportivo",
+  "loja": "shopee"
+ },
+ "3320195": {
+  "quando": "2026-12-12T13:31:01.212967",
+  "titulo": "Monitor Gamer Mancer Horizon Z4 Pro 27 Pol VA FHD 1ms 200Hz HDMIDP MCR-HZ4PRO2",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g5yBRl7TL",
+  "publico": null,
+  "produto": "shopee:22599451975",
+  "preco": 795.9,
+  "shopee": [
+   627750190,
+   22599451975
+  ],
+  "cupom": null,
+  "msg": "PsrvFAYUOe6UI0o-wtMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrvFAYUOe6UI0o-wtMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr1ceyXjuda7Z0-1_UBq53iqHP95g-B6A"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Monitor Gamer Mancer Horizon Z4 Pro, 27 Pol, VA, FHD, 1ms, 200Hz, HDMI/DP, MCR-HZ4PRO27-BL2*\n\nDe ~R$1501~\nPor *R$796* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5yBRl7TL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqowrx7y8web26"
+ },
+ "3320209": {
+  "quando": "2026-12-12T13:32:10.985259",
+  "titulo": "Controle Sem Fio Xbox - Shock Blue",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUwIK5NU84",
+  "publico": null,
+  "produto": "shopee:44186571272",
+  "preco": 409.0,
+  "shopee": [
+   1343318906,
+   44186571272
+  ],
+  "cupom": null,
+  "msg": "Psrqjrgk3JSU_ZU-wjsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrqjrgk3JSU_ZU-wjsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspIrWH1qqk3G1w-15oBq53iqHP95g-B6E"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Controle Sem Fio Xbox - Shock Blue*\n\nDe ~R$649~\nPor *R$409* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwIK5NU84",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mv6e69en95ohb6"
+ },
+ "3320199": {
+  "quando": "2026-12-12T13:30:40.155092",
+  "titulo": "Controle Sem Fio Xbox Shock Blue",
+  "loja": "shopee"
+ },
+ "3320198": {
+  "quando": "2026-12-12T13:30:41.623247",
+  "titulo": "Monitor Gamer AOC AGON G50 24 Polegadas 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+  "loja": "shopee"
+ },
+ "3320216": {
+  "quando": "2026-12-12T13:30:43.085546",
+  "titulo": "Placa Mãe Maxsun Challenger B850M-K Chipset B850 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3320190": {
+  "quando": "2026-12-12T13:30:44.382715",
+  "titulo": "Air Fryer Oven Kitchen Art 16L 4 em 1 com Rotisserie",
+  "loja": "shopee"
+ },
+ "3320161": {
+  "quando": "2026-12-12T13:30:46.123759",
+  "titulo": "Controle Sem Fio Microsoft Xbox Wireless Series X|s Cor Carbon Black Preto",
+  "loja": "shopee"
+ },
+ "3320173": {
+  "quando": "2026-12-12T13:30:47.731113",
+  "titulo": "Fonte ATX MSI MAG A850GL PCIE5 850W 80 Plus Gold 306-7ZP8A39-CE0",
+  "loja": "shopee"
+ },
+ "3320139": {
+  "quando": "2026-12-12T13:30:49.095144",
+  "titulo": "Micro-ondas Philco 25L Função Tira Odor 1100W Pm27",
+  "loja": "shopee"
+ },
+ "3320202": {
+  "quando": "2026-12-12T13:30:50.823411",
+  "titulo": "Mouse Gamer Sem Fio Logitech G703 Lightspeed HERO 25K RGB",
+  "loja": "shopee"
+ },
+ "3320196": {
+  "quando": "2026-12-12T13:30:52.304757",
+  "titulo": "Monitor Gamer TCL 24G54 24\" Full HD Branco Bivolt",
+  "loja": "shopee"
+ },
+ "3320205": {
+  "quando": "2026-12-12T13:30:53.728461",
+  "titulo": "Fonte MACH1 Steady, 750W, 80 Plus Bronze, PFC Ativo, Preto",
+  "loja": "shopee"
+ },
+ "3320146": {
+  "quando": "2026-12-12T13:30:55.130796",
+  "titulo": "Fonte Mach1 Steady 750W 80 Plus Bronze PFC Ativo Preto",
+  "loja": "shopee"
+ },
+ "3320221": {
+  "quando": "2026-12-12T13:30:56.784684",
+  "titulo": "Water Cooler Gigabyte Gaming 360, ARGB, 360mm, AMD e Intel, Preto",
+  "loja": "shopee"
+ },
+ "3320220": {
+  "quando": "2026-12-12T13:30:58.366817",
+  "titulo": "Water Cooler Gigabyte Gaming 360 ARGB 360mm AMD e Intel Preto - GP-GIGABYTE GME 360",
+  "loja": "shopee"
+ },
+ "3320227": {
+  "quando": "2026-12-12T13:30:59.680304",
+  "titulo": "Ar Condicionado Split LG Dual Inverter AI Compact 9000 BTUh Frio",
+  "loja": "shopee"
+ },
+ "3320256": {
+  "quando": "2026-12-12T13:33:26.654897",
+  "titulo": "Kit Starlink Mini X Internet via Satélite com Antena Mini e Roteador Wi-Fi 6",
+  "loja": "shopee"
+ },
+ "3320241": {
+  "quando": "2026-12-12T13:33:44.897256",
+  "titulo": "Water Cooler Thermalright Core Matrix Vision 360 ARGB 360mm Branco TR-CMV-360-WH-AR",
+  "loja": "shopee"
+ },
+ "3320259": {
+  "quando": "2026-12-12T13:33:46.757277",
+  "titulo": "Controles Nintendo Switch 2 Joy-Con 2 Azul Claro e Vermelho Claro",
+  "loja": "shopee"
+ },
+ "3320260": {
+  "quando": "2026-12-12T13:33:47.883183",
+  "titulo": "Controles Nintendo Switch 2 Joy-Con 2 Azul Claro e Vermelho Claro",
+  "loja": "shopee"
+ },
+ "3320232": {
+  "quando": "2026-12-12T13:33:49.726334",
+  "titulo": "Fonte Xpg Kyber 750W 80 Plus Gold Pfc Ativo Cabo Fixo Preta Kyber750g-Bkcbr",
+  "loja": "shopee"
+ },
+ "3320239": {
+  "quando": "2026-12-12T13:33:50.987984",
+  "titulo": "Controle Xbox Series X|S sem fio",
+  "loja": "shopee"
+ },
+ "3320248": {
+  "quando": "2026-12-12T13:33:52.288326",
+  "titulo": "Forno Elétrico Philco 50L Dupla Resistência",
+  "loja": "shopee"
+ },
+ "3320242": {
+  "quando": "2026-12-12T13:33:54.894931",
+  "titulo": "Fonte ATX MSI MAG A850GL PCIE5, 850W, 80 Plus Gold",
+  "loja": "shopee"
+ },
+ "3320237": {
+  "quando": "2026-12-12T13:33:39.970937",
+  "titulo": "Fonte XPG CORESHIFT II VE, 850W, 80 Plus Gold, Preto",
+  "loja": "shopee"
+ },
+ "3320236": {
+  "quando": "2026-12-12T13:33:56.790394",
+  "titulo": "Ar Condicionado Split LG Dual Inverter AI Compact 9000 BTUh Frio S3-Q09AAQAC 220 Volts",
+  "loja": "shopee"
+ },
+ "3320243": {
+  "quando": "2026-12-12T13:33:42.820402",
+  "titulo": "Monitor Gamer Gigabyte 27 QHD 180Hz 1ms IPS VRR FreeSync HDR Ready Preto",
+  "loja": "shopee"
  }
 }
