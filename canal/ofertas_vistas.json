@@ -1,62 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T15:30:35.173168",
+  "quando": "2026-12-12T16:00:35.123403",
   "titulo": "ultima rodada da nuvem"
- },
- "3206098": {
-  "quando": "2026-11-12T15:53:07.641559",
-  "titulo": "Mala de Bordo Trip Gocase",
-  "loja": "shopee"
- },
- "3206989": {
-  "quando": "2026-11-12T15:53:09.288988",
-  "titulo": "Kit 10 Peças Roupinhas de Bebê Body Longo Liso ou Estampado e Mijão (P ao G)",
-  "loja": "shopee"
- },
- "3206539": {
-  "quando": "2026-11-12T15:53:11.929506",
-  "titulo": "Fralda Pampers Confort Sec XG 116 unidades",
-  "loja": "shopee"
- },
- "3206019": {
-  "quando": "2026-11-12T15:53:13.223426",
-  "titulo": "SSD Western Digital WD Green SN350 1TB NVMe M.2 2280",
-  "loja": "shopee"
- },
- "3206120": {
-  "quando": "2026-11-12T15:53:14.151118",
-  "titulo": "Toalha Umedecida Babysec Galinha Pintadinha (576 Lenços)",
-  "loja": "shopee"
- },
- "3205920": {
-  "quando": "2026-11-12T15:53:15.353175",
-  "titulo": "Tenis caminhada dia a dia masculino e feminino do 34 ao 45",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2BGOhjqjn4",
-  "publico": null,
-  "produto": "shopee:58215563889",
-  "preco": 75.53,
-  "shopee": [
-   1905614721,
-   58215563889
-  ],
-  "cupom": null
- },
- "3205467": {
-  "quando": "2026-11-12T15:54:22.982474",
-  "titulo": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127220v",
-  "link": "https://meli.la/1dGL5p8",
-  "publico": null,
-  "produto": "MLB3533684445",
-  "preco": 165.51,
-  "cupom": {
-   "codigo": "OFERTASTECH",
-   "id": "71954",
-   "publicado": "2026-11-12T09:17:05-03:00",
-   "ate": "2026-11-12T23:59:59-0300",
-   "encerrado": "2026-11-13T08:04:50.319486"
-  },
-  "encerrada": "2026-11-13T20:52:55.882877"
  },
  "3206640": {
   "quando": "2026-11-12T16:30:35.885218",
@@ -24683,15 +24628,7 @@
    302035776,
    58271860311
   ],
-  "cupom": null,
-  "msg": "Psr7BnFA9hNRkAk-wnABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr7BnFA9hNRkAk-wnABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqY7I7Yu6zV26I-1.ABq53iqHP95g-BwI"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Conjunto 3 Quadros Decorativos Menina Orando Ovelhinha Rosa Quarto Infantil Frases de Fé*\n\nDe ~R$79~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3gVlm82f",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-muwnmb0bqk8w83",
-  "conferido": "2026-12-11T12:33:50.642282"
+  "cupom": null
  },
  "3304221": {
   "quando": "2026-12-09T16:01:48.043811",
@@ -24705,15 +24642,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "Psr1G8jTuDSO1TA-wlgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr1G8jTuDSO1TA-wlgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoA70B3urVyp2I-11wBq53iqHP95g-BwM"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Chinelos Antiderrapantes Polo Wear Original Sortido 41/42*\n\nPor *R$45* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2JMKG4U\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853175-MLB111000002485_042026-P.webp",
-  "conferido": "2026-12-11T15:32:57.639929"
+  }
  },
  "3308989": {
   "quando": "2026-12-09T16:30:39.549221",
@@ -26257,7 +26186,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Toalhas de Rosto 35x75cm Cores Sortidas Para Banheiro Lavabo Treino Salão Macia Absorvente*\n\nDe ~R$50~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIdrF7LYn",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824id-meitez7u5lvnb0",
-  "conferido": "2026-12-12T12:36:37.043227"
+  "conferido": "2026-12-12T16:03:08.163400"
  },
  "3312554": {
   "quando": "2026-12-10T18:02:04.521391",
@@ -26296,7 +26225,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmV7vWvfn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvxcok4q3zeq2e",
-  "conferido": "2026-12-12T12:36:37.568035"
+  "conferido": "2026-12-12T16:03:08.442230"
  },
  "3312656": {
   "quando": "2026-12-10T18:31:42.228556",
@@ -26538,7 +26467,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça MOM Jeans 100% Algodão Cintura Alta Sem Lycra*\n\nDe ~R$99~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgZbGG9Jl",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi6fs4vvu2o15b",
-  "conferido": "2026-12-12T12:36:36.342124"
+  "conferido": "2026-12-12T16:03:07.665190"
  },
  "3312883": {
   "quando": "2026-12-11T08:31:48.667036",
@@ -26586,7 +26515,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh*\n\nDe ~R$65~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fc53Pf7z6",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
-  "conferido": "2026-12-12T12:36:37.807648"
+  "conferido": "2026-12-12T16:03:08.693073"
  },
  "3312341": {
   "quando": "2026-12-11T09:02:51.042109",
@@ -26899,7 +26828,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Mini Geladeira de Brinquedo + 2 Cápsulas Minis | Colecionável Infantil*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYLqXoDRG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mu55dtrccsn46e",
-  "conferido": "2026-12-12T12:36:36.769267"
+  "conferido": "2026-12-12T16:03:07.895634"
  },
  "3311491": {
   "quando": "2026-12-11T12:00:42.386856",
@@ -26957,7 +26886,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Fone de Ouvido Bluetooth M10 TWS 5.3 Sem Fio com Display LED Microfone Áudio Estéreo para Música e Chamadas*\n\nDe ~R$48~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SsH9iLa",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5",
-  "conferido": "2026-12-12T12:36:38.047761"
+  "conferido": "2026-12-12T16:03:08.946688"
  },
  "3311486": {
   "quando": "2026-12-11T12:32:43.939239",
@@ -27127,7 +27056,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Vôlei Logo Polo Wear Lateral*\n\nDe ~R$89~\nPor *R$60* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/12NeukN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp",
-  "conferido": "2026-12-12T09:35:43.276448"
+  "conferido": "2026-12-12T16:03:15.393929"
  },
  "3315208": {
   "quando": "2026-12-11T14:00:36.251564",
@@ -27191,7 +27120,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
-  "conferido": "2026-12-12T09:35:49.015402"
+  "conferido": "2026-12-12T16:03:20.203264"
  },
  "cupom:MELHORESPRECOS": {
   "quando": "2026-12-11T14:30:30.664917",
@@ -27696,7 +27625,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Capa para Galaxy S23 S24 S25 FE S26 FE Plus Ultra Magnética MagSafe Translúcida Antichoque Aro Metálico*\n\nDe ~R$49~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Afp7cpdsi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mln09gn82txk8b",
-  "conferido": "2026-12-12T12:36:38.308303"
+  "conferido": "2026-12-12T16:03:09.211621"
  },
  "3310673": {
   "quando": "2026-12-11T19:01:53.965713",
@@ -27750,7 +27679,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto*\n\nDe ~R$1699~\nPor *R$796* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n💸 Com o cupom: *R$716*\n\n👉 *Pegar promoção:* https://meli.la/2QPQup9",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-P.webp",
-  "conferido": "2026-12-12T09:35:37.417822"
+  "conferido": "2026-12-12T16:03:10.536930"
  },
  "3310677": {
   "quando": "2026-12-11T19:31:58.110509",
@@ -27777,7 +27706,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial*\n\nPor *R$1249* 🔥\n\n🎟️ Cupom: *MELIXD*\n\n👉 *Pegar promoção:* https://meli.la/2Ny1pL4",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp",
-  "conferido": "2026-12-12T09:35:40.332988"
+  "conferido": "2026-12-12T16:03:12.967086"
  },
  "3316661": {
   "quando": "2026-12-11T20:00:40.082472",
@@ -27826,7 +27755,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico*\n\nDe ~R$175~\nPor *R$85* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2PGCzs1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_652591-MLA121820152845_112026-P.webp",
-  "conferido": "2026-12-12T09:35:46.162866"
+  "conferido": "2026-12-12T16:03:17.812930"
  },
  "cupom:DUCRAY20": {
   "quando": "2026-12-12T08:00:40.717651",
@@ -28118,7 +28047,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Scooters, Motocicletas Elétricas e Triciclos Elétricos para Mobilidade Urbana*\n\nDe ~R$7331~\nA partir de *R$3299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qH5tOR2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvna8hkj7aio81",
-  "conferido": "2026-12-12T12:36:35.933434"
+  "conferido": "2026-12-12T16:03:07.417234"
  },
  "cupom:DARROW20": {
   "quando": "2026-12-12T09:30:29.250428",
@@ -28159,7 +28088,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Camisetas Premium Masculinas Polo Wear Sortido*\n\nDe ~R$238~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwI3avrlq",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mj7707heqi2p47",
-  "conferido": "2026-12-12T12:36:38.571074"
+  "conferido": "2026-12-12T16:03:09.435397"
  },
  "3318494": {
   "quando": "2026-12-12T09:33:11.108859",
@@ -28181,7 +28110,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 10 Cuecas Boxer Algodão Adulto Kit Cueca Masculina Algodão Original Cueca Box Usee Brasil*\n\nDe ~R$141~\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115CkDH9rn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mraadod0kyklc6",
-  "conferido": "2026-12-12T12:36:38.829171"
+  "conferido": "2026-12-12T16:03:09.683096"
  },
  "3318474": {
   "quando": "2026-12-12T09:31:41.523019",
@@ -28278,7 +28207,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite*\n\nDe ~R$284~\nPor *R$191* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUdsO7beE",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c",
-  "conferido": "2026-12-12T12:36:39.158525"
+  "conferido": "2026-12-12T16:03:09.897691"
  },
  "3318614": {
   "quando": "2026-12-12T10:00:39.030575",
@@ -28830,7 +28759,8 @@
    "120363411869793766@newsletter": "PsrbFL0tWv94UvM-104Bq53iqHP95g-B5s"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfqHtaIMJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr201woae6thda"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr201woae6thda",
+  "conferido": "2026-12-12T16:03:06.927421"
  },
  "3319687": {
   "quando": "2026-12-12T12:31:36.156206",
@@ -28953,7 +28883,8 @@
    "120363411869793766@newsletter": "PspAwLH3wFAkUY0-12YBq53iqHP95g-B5w"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml*\n\nDe ~R$61~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjZh44ybc",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+  "conferido": "2026-12-12T16:03:07.178175"
  },
  "3319798": {
   "quando": "2026-12-12T12:34:12.908525",
@@ -28999,7 +28930,8 @@
    "120363411869793766@newsletter": "PsoRWNbJvJ7J4_s-1zIBq53iqHP95g-B50"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 6 Pares De Meias Lupo Sport Cano Médio Esportiva Adulto Em Algodão*\n\nDe ~R$102~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPOLfS3pI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mv5zhrhmsl4zf8"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mv5zhrhmsl4zf8",
+  "conferido": "2026-12-12T16:03:10.103178"
  },
  "3319962": {
   "quando": "2026-12-12T13:01:50.025026",
@@ -29035,7 +28967,8 @@
    "120363411869793766@newsletter": "Pso9QK.lE2n44yQ-1.MBq53iqHP95g-B54"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Cadeira de Escritório Dr. Office Ergo, Mesh, 3D, Altura Ajustável, Branco e Cinza, DR-CH-EGR3DWGF*\n\nDe ~R$1666~\nPor *R$750* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJRtQen07",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-munzh6eerk00e1"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-munzh6eerk00e1",
+  "conferido": "2026-12-12T16:03:10.316665"
  },
  "3319865": {
   "quando": "2026-12-12T13:02:03.146082",
@@ -29691,6 +29624,78 @@
  "3320892": {
   "quando": "2026-12-12T15:34:17.501173",
   "titulo": "Memória RAM Para Notebook DDR4 8GB 3200Mhz Kingston Sodimm Preto",
+  "loja": "shopee"
+ },
+ "3320931": {
+  "quando": "2026-12-12T16:00:45.729790",
+  "titulo": "Fonte Cougar Atlas 650W 80 Plus Bronze ATX 3.1 PFC Ativo Preto - 31AA065001P01",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fjZvFBAII",
+  "publico": null,
+  "produto": "shopee:44228846684",
+  "preco": 260.99,
+  "shopee": [
+   778397589,
+   44228846684
+  ],
+  "cupom": null,
+  "msg": "PspqPWednKOL0rw-whUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspqPWednKOL0rw-whUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoCuN8oRdo.Wqo-14wBq53iqHP95g-B64"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Fonte Cougar Atlas, 650W, 80 Plus Bronze, ATX 3.1, PFC Ativo, Preto - 31AA065001P01*\n\nDe ~R$474~\nPor *R$261* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjZvFBAII",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zn-ml25sb01c741fb"
+ },
+ "3320956": {
+  "quando": "2026-12-12T16:01:57.396890",
+  "titulo": "Gabinete Gamer Acegeek Omniview, Mid-Tower, Lateral de Vidro, Preto",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6q307dClzw",
+  "publico": null,
+  "produto": "shopee:22799251842",
+  "preco": 347.36,
+  "shopee": [
+   627750190,
+   22799251842
+  ],
+  "cupom": null,
+  "msg": "PsrRLEjWJRCwZ0Y-wlwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrRLEjWJRCwZ0Y-wlwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqWsnDSdWG3h1Y-180Bq53iqHP95g-B68"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Gabinete Gamer Acegeek Omniview, Mid-Tower, Lateral de Vidro, Preto, AG-OMNIVIEW-BK*\n\nDe ~R$655~\nPor *R$347* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q307dClzw",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zup-mik98rq7czyfeb"
+ },
+ "3320938": {
+  "quando": "2026-12-12T16:00:39.860110",
+  "titulo": "Gabinete Gamer Acegeek Omniview Mid-Tower Lateral de Vidro Preto AG-OMNIVIEW-BK",
+  "loja": "shopee"
+ },
+ "3320990": {
+  "quando": "2026-12-12T16:00:40.973965",
+  "titulo": "Fonte ASRock Pro 750W 80 Plus Bronze ATX 3.1 PCIe 5.1 PFC Ativo Preto PRO-750B",
+  "loja": "shopee"
+ },
+ "3320944": {
+  "quando": "2026-12-12T16:00:41.886955",
+  "titulo": "Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar Braço Retrá",
+  "loja": "shopee"
+ },
+ "3320923": {
+  "quando": "2026-12-12T16:00:42.906232",
+  "titulo": "Aspirador de Pó Vertical Philco Ciclone 2 em 1 1400W PAS1550C",
+  "loja": "shopee"
+ },
+ "3320994": {
+  "quando": "2026-12-12T16:00:43.906700",
+  "titulo": "Gabinete Gamer Ninja Akyra X2, Mid Tower, Vidro Temperado, M-ATX, Com 2 Fans, Sem Fonte, Preto",
+  "loja": "shopee"
+ },
+ "3320945": {
+  "quando": "2026-12-12T16:00:44.825856",
+  "titulo": "Fonte Husky Sledger 650W 80 Plus Bronze Cybenetics Bronze PFC ativo Bivolt - HFN650",
   "loja": "shopee"
  }
 }
