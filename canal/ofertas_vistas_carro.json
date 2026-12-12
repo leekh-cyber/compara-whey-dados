@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T12:05:21.418099",
+  "quando": "2026-12-12T12:36:41.095695",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -207,5 +207,45 @@
   "quando": "2026-12-12T10:33:30.855745",
   "titulo": "Limpador Pneus e Borrachas Vonixx 1,5L",
   "loja": "shopee"
+ },
+ "3319657": {
+  "quando": "2026-12-12T12:36:46.431770",
+  "titulo": "Shampoo Automotivo Concentrado V-floc 3l Vonixx",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4Vf57FinQZ",
+  "publico": null,
+  "produto": "shopee:22194660858",
+  "preco": 79.99,
+  "shopee": [
+   1537166216,
+   22194660858
+  ],
+  "cupom": null,
+  "msg": "Psogd_WVYeLPFRg-wt8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psogd_WVYeLPFRg-wt8Bq53n_rQM5A"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Shampoo Automotivo  Concentrado V-floc 3l Vonixx*\n\nDe ~R$135~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4Vf57FinQZ",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821gf-mgr3s1m3p9n01d"
+ },
+ "3319687": {
+  "quando": "2026-12-12T12:37:49.790981",
+  "titulo": "V-mol Desincrustante De Lama E Graxa Lava Autos 5l Vonixx",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9fNBGowi05",
+  "publico": null,
+  "produto": "shopee:49807301843",
+  "preco": 104.75,
+  "shopee": [
+   1537166216,
+   49807301843
+  ],
+  "cupom": null,
+  "msg": "PsoazpodnvW0pEU-wjoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoazpodnvW0pEU-wjoBq53n_rQM5A"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*V-mol Desincrustante De Lama E Graxa Lava Autos 5l Vonixx*\n\nDe ~R$180~\nPor *R$105* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNBGowi05",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zt-mlwb1556pz4421"
  }
 }
