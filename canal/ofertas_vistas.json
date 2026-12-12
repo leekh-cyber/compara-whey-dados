@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T16:30:27.745737",
+  "quando": "2026-12-12T17:00:30.257420",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MAISCUPONS25": {
-  "quando": "2026-11-12T17:00:32.829265",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Casa, Beleza e mais",
-  "id": "71842",
-  "publicado": "2026-11-10T19:16:15-03:00",
-  "ate": "2026-12-09T23:59:59-0300"
- },
- "3207204": {
-  "quando": "2026-11-12T17:01:38.090390",
-  "titulo": "Kit Morango com Shampoo + Condicionador e Creme de Pentear Kids",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3LSMAa0jr7",
-  "publico": null,
-  "produto": "shopee:23094801639",
-  "preco": 58.8,
-  "shopee": [
-   616222685,
-   23094801639
-  ],
-  "cupom": null
- },
- "3204980": {
-  "quando": "2026-11-12T17:02:45.627496",
-  "titulo": "Espelho Orgânico 70cm Decoração Lapidado Design Moderno Luxo E05 70x30",
-  "link": "https://meli.la/2PMvty9",
-  "publico": null,
-  "produto": "MLB4231512439",
-  "preco": 56.42,
-  "cupom": {
-   "codigo": "MAISCUPONS25",
-   "id": "71842",
-   "publicado": "2026-11-10T19:16:15-03:00",
-   "ate": "2026-12-09T23:59:59-0300"
-  }
  },
  "3207363": {
   "quando": "2026-11-12T17:30:34.334644",
@@ -24668,14 +24633,6 @@
    49411263713
   ],
   "cupom": null,
-  "msg": "PsqQprIYHhw0ZnY-wuoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqQprIYHhw0ZnY-wuoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqdmfISJPBPed8-1x8Bq53iqHP95g-BwY"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Placa Mãe Gigabyte B550M Aorus Elite, DDR4, AMD AM4, mATX, Chipset B550, 9MB55MAEL-00-G13*\n\nDe ~R$1041~\nPor *R$750* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3gZtalhz",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823pw-mor3rtrrv668e3",
-  "conferido": "2026-12-10T11:03:16.811039",
   "encerrada": "2026-12-10T11:04:28.864933"
  },
  "3299082": {
@@ -24695,15 +24652,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsqGfAn.Pz2mIrA-wtYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqGfAn.Pz2mIrA-wtYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspceiqCezKXxuU-19ABq53iqHP95g-Bwc"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Fila Masculino Speedrocker Skyfoam Corrida Preto/vermelho 37 Br*\n\nDe ~R$849~\nPor *R$600* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n💸 Com o cupom: *R$600*\n\n👉 *Pegar promoção:* https://meli.la/2pdVG5T\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_812362-MLB116315233384_092026-P.webp",
-  "conferido": "2026-12-11T16:33:06.507248"
+  }
  },
  "3309137": {
   "quando": "2026-12-09T17:30:35.780752",
@@ -26159,7 +26108,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
-  "conferido": "2026-12-12T10:33:25.490496"
+  "conferido": "2026-12-12T17:05:21.994581"
  },
  "3312666": {
   "quando": "2026-12-10T18:30:31.342894",
@@ -26248,7 +26197,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz*\n\nDe ~R$180~\nPor *R$85* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$63*\n\n👉 *Pegar promoção:* https://meli.la/13sBWLX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp",
-  "conferido": "2026-12-12T11:04:24.387938"
+  "conferido": "2026-12-12T17:05:32.585411"
  },
  "3312819": {
   "quando": "2026-12-10T19:30:38.533311",
@@ -26546,7 +26495,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp",
-  "conferido": "2026-12-12T11:04:14.430867"
+  "conferido": "2026-12-12T17:05:24.549106"
  },
  "3314253": {
   "quando": "2026-12-11T10:00:37.821856",
@@ -27248,7 +27197,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia 1 De Cada Cor G*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1pmu8wg",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp",
-  "conferido": "2026-12-12T10:33:20.202601"
+  "conferido": "2026-12-12T17:05:18.353420"
  },
  "3310454": {
   "quando": "2026-12-11T16:00:42.874145",
@@ -27275,7 +27224,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Polo Masculina Lacoste  - Original*\n\nDe ~R$487~\nPor *R$225* 🔥\n\n🎟️ Cupom: *ZFMELI*\n\n👉 *Pegar promoção:* https://meli.la/1LNFqTV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_765079-MLB87929969346_072025-P.webp",
-  "conferido": "2026-12-12T11:04:17.070695"
+  "conferido": "2026-12-12T17:05:27.526775"
  },
  "3310270": {
   "quando": "2026-12-11T16:01:55.509537",
@@ -27292,7 +27241,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Bíblia Sagrada Masculina - Yeshua | ARC - João Ferreira de Almeida - Harpa - Editora Rei Das Bíblias*\n\nDe ~R$39~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uXYF9z",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_941451-MLA118557617757_102026-P.webp",
-  "conferido": "2026-12-12T11:04:19.503155"
+  "conferido": "2026-12-12T17:05:29.997885"
  },
  "3315934": {
   "quando": "2026-12-11T16:30:41.519746",
@@ -29275,7 +29224,8 @@
    "120363411869793766@newsletter": "Psr.qh6bE.Tfku0-11gBq53iqHP95g-B6M"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Coala Coleção de Lançamentos - Limpadores Perfumados Coala 500ml*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q2zzNqXhJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a",
+  "conferido": "2026-12-12T17:05:17.634779"
  },
  "3320355": {
   "quando": "2026-12-12T14:02:59.107699",
@@ -29306,7 +29256,8 @@
    "120363411869793766@newsletter": "PsrNGMNq6OyQ_Y4-12gBq53iqHP95g-B6Q"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Moto Elétrica infantil Extreme Halei 24V Laranja 250W Suporta Até 65 kg*\n\nDe ~R$3219~\nPor *R$1674* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xkEaFEz7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mqerzuc7h98j9e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mqerzuc7h98j9e",
+  "conferido": "2026-12-12T17:05:17.906899"
  },
  "3320406": {
   "quando": "2026-12-12T14:04:27.716839",
@@ -29327,7 +29278,8 @@
    "120363411869793766@newsletter": "PsrHupQW57xEluE-1_kBq53iqHP95g-B6U"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Smart Tv Lg 43'' 4k Ultra Hd Nano Ai Magic Webos 26 43UN85CBPSA - Bivolt*\n\nDe ~R$2784~\nPor *R$1866* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VBDycssuf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-ms5o8036ha856f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-ms5o8036ha856f",
+  "conferido": "2026-12-12T17:05:18.129512"
  },
  "3320400": {
   "quando": "2026-12-12T14:04:21.839781",
@@ -29794,5 +29746,152 @@
   "quando": "2026-12-12T16:33:16.096148",
   "titulo": "Fone De Ouvido Sem Fio HAVIT H630BT Headphone Gamer Bluetooth 5.3 Multiponto On-ear 55h",
   "loja": "shopee"
+ },
+ "cupom:ECONOMIZE": {
+  "quando": "2026-12-12T17:00:32.398083",
+  "titulo": "30% OFF em Esportes, Saúde e mais com cupom Mercado Livre",
+  "id": "73538",
+  "publicado": "2026-12-12T16:56:02-03:00",
+  "ate": "2026-12-24T23:59:59-0300",
+  "msg": "PsolMZ1Yn7E2KWI-wogBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsolMZ1Yn7E2KWI-wogBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqDjbirUvhpGCI-14cBq53iqHP95g-B7M"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\nem Esportes, Saúde e mais com cupom Mercado Livre\n\nCódigo: *ECONOMIZE*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3321250": {
+  "quando": "2026-12-12T17:01:53.440121",
+  "titulo": "Aspirador para Carro Portátil 12v, 420ml Sólido, Pequeno Wap Car 12v2",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LECOzTwDc",
+  "publico": null,
+  "produto": "shopee:48568273832",
+  "preco": 63.05,
+  "shopee": [
+   1009975506,
+   48568273832
+  ],
+  "cupom": null,
+  "msg": "PsoYr0SMkX1aMvc-wjcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoYr0SMkX1aMvc-wjcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspGpjTaKOKrBus-1zsBq53iqHP95g-B7Q"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Aspirador para Carro Portátil 12v, 420ml Sólido, Pequeno Wap Car 12v2*\n\nDe ~R$140~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LECOzTwDc",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mte44ixnk1ky43"
+ },
+ "3321310": {
+  "quando": "2026-12-12T17:03:00.441138",
+  "titulo": "Carrinho de Bebe Passeio EasyGo Ate 15kg KaBaby",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1Cg3GYbuf",
+  "publico": null,
+  "produto": "shopee:22898541224",
+  "preco": 339.89,
+  "shopee": [
+   1009324389,
+   22898541224
+  ],
+  "cupom": null,
+  "msg": "Psp9y04lxfOxZZ0-wjcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp9y04lxfOxZZ0-wjcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspV.9ASqMTMifQ-19sBq53iqHP95g-B7U"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby*\n\nDe ~R$809~\nA partir de *R$340* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Cg3GYbuf",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e"
+ },
+ "3321235": {
+  "quando": "2026-12-12T17:01:40.705403",
+  "titulo": "Lavadora Pressão WAP Atacama 1400W 1500PSI",
+  "loja": "shopee"
+ },
+ "3321278": {
+  "quando": "2026-12-12T17:01:42.002401",
+  "titulo": "Gin Tanqueray London Dry 750ml",
+  "loja": "shopee"
+ },
+ "3321254": {
+  "quando": "2026-12-12T17:01:42.929146",
+  "titulo": "Sanduicheira Elétrica Cadence Achegue Verde",
+  "loja": "shopee"
+ },
+ "3321274": {
+  "quando": "2026-12-12T17:01:43.830652",
+  "titulo": "Placa de Video Asus GeForce RTX 5060 Prime OC Edition 8GB GDDR7 128-bit PRIME-RTX 5",
+  "loja": "shopee"
+ },
+ "3321318": {
+  "quando": "2026-12-12T17:01:44.606905",
+  "titulo": "Impressora Multifuncional Epson Ecotank L3250",
+  "loja": "shopee"
+ },
+ "3321302": {
+  "quando": "2026-12-12T17:01:45.346841",
+  "titulo": "Gabinete Gamer Aquário Pichau Atom, Mini-Tower, Lateral de Vidro, Com 1 Fan, Preto",
+  "loja": "shopee"
+ },
+ "3321328": {
+  "quando": "2026-12-12T17:01:46.128519",
+  "titulo": "Aparelho de Jantar e Chá 20 Peças Cerâmica Brasilia Redondo",
+  "loja": "shopee"
+ },
+ "3321322": {
+  "quando": "2026-12-12T17:01:47.537501",
+  "titulo": "Cama Box Conjugado Casal 138cm Supreme Gazin",
+  "loja": "shopee"
+ },
+ "3321291": {
+  "quando": "2026-12-12T17:01:48.322687",
+  "titulo": "Monitor Gamer Dahua 27 Curvo 240hz 1ms Full Hd Painel Va",
+  "loja": "shopee"
+ },
+ "3321264": {
+  "quando": "2026-12-12T17:01:49.067567",
+  "titulo": "Smart TV 50\" Philco QLED 4K UHD Roku P50CRA",
+  "loja": "shopee"
+ },
+ "3321314": {
+  "quando": "2026-12-12T17:01:50.127029",
+  "titulo": "Fonte XPG CoreShift II VE 850W 80 Plus Gold Preto",
+  "loja": "shopee"
+ },
+ "3321290": {
+  "quando": "2026-12-12T17:01:50.888067",
+  "titulo": "Fonte Husky Sledger 650W, 80 Plus Bronze, Cybenetics Bronze, Pfc ativo, Bivolt",
+  "loja": "shopee"
+ },
+ "3321323": {
+  "quando": "2026-12-12T17:01:51.641756",
+  "titulo": "Fonte XPG CORESHIFT II VE, 850W, 80 Plus Gold, Preto",
+  "loja": "shopee"
+ },
+ "3321305": {
+  "quando": "2026-12-12T17:01:52.488067",
+  "titulo": "Fonte Xpg Coreshift Ii Ve 850W 80 Plus Gold Preto Coreshiftiive850gd-Bkcbr",
+  "loja": "shopee"
+ },
+ "3321179": {
+  "quando": "2026-12-12T17:04:09.865151",
+  "titulo": "Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm",
+  "link": "https://meli.la/2cGN1gf",
+  "publico": "masculino",
+  "produto": "MLB44452582",
+  "preco": 121.0,
+  "cupom": {
+   "codigo": "MELHORESOFERTAS",
+   "id": "73537",
+   "publicado": "2026-12-12T16:00:09-03:00",
+   "ate": "2026-12-12T23:59:59-0300"
+  },
+  "msg": "PsrC3WDumCdQawg-wqcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrC3WDumCdQawg-wqcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrm6aRoEIndLvw-15oBq53iqHP95g-B7Y"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n\n👉 *Pegar promoção:* https://meli.la/2cGN1gf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_798470-MLA99536351062_122025-P.webp"
  }
 }
