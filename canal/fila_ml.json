@@ -131,23 +131,6 @@
   }
  },
  {
-  "id": "3321587",
-  "quando": "2026-12-12T17:53:12.869072",
-  "titulo": "Bolsa Baguete Calvin Klein Adultos Amarelo Lisa Níquel Marrom",
-  "texto": "*Bolsa Baguete Calvin Klein Adultos Cf6of86bl547 Amarelo Lisa Níquel Marrom*\n\nDe ~R$990~\nPor *R$450* 🔥\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n💸 Com o cupom: *R$396*\n\n👉 *Pegar promoção:* https://meli.la/1sGJKc9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_786784-MLA116274835274_092026-P.webp",
-  "link": "https://meli.la/1sGJKc9",
-  "produto": "MLB79454272",
-  "publico": "feminino",
-  "preco": 449.9,
-  "cupom": {
-   "codigo": "MELHORESOFERTAS",
-   "id": "73537",
-   "publicado": "2026-12-12T16:00:09-03:00",
-   "ate": "2026-12-12T23:59:59-0300"
-  }
- },
- {
   "id": "3321552",
   "quando": "2026-12-12T17:53:26.401268",
   "titulo": "Relógio Saint Germain Bronx Rosé Gold 40mm Cor da correia Marrom",
@@ -161,6 +144,69 @@
    "codigo": "MODA1212",
    "id": "73529",
    "publicado": "2026-12-12T10:40:20-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3321771",
+  "quando": "2026-12-12T18:27:50.677402",
+  "titulo": "Calça Jogger Tactel Masculina Slim Academia Treino Esporte",
+  "texto": "*Calça Jogger Tactel Masculina Slim Academia Treino Esporte*\n\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2FC5gEA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_677190-MLB117751376771_092026-P.webp",
+  "link": "https://meli.la/2FC5gEA",
+  "produto": "MLB4689565015",
+  "publico": "masculino",
+  "preco": 33.89,
+  "cupom": null
+ },
+ {
+  "id": "3321729",
+  "quando": "2026-12-12T18:27:58.309033",
+  "titulo": "Tenis Lacoste T-base Lancamento",
+  "texto": "*Tênis Lacoste T-base Lancamento*\n\nDe ~R$489~\nPor *R$235* 🔥\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n💸 Com o cupom: *R$207*\n\n👉 *Pegar promoção:* https://meli.la/1ESdE3P\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_618359-MLB120871248993_112026-P.webp",
+  "link": "https://meli.la/1ESdE3P",
+  "produto": "MLB2147554247",
+  "publico": "masculino",
+  "preco": 235.19,
+  "cupom": {
+   "codigo": "MELHORESOFERTAS",
+   "id": "73537",
+   "publicado": "2026-12-12T16:00:09-03:00",
+   "ate": "2026-12-12T23:59:59-0300"
+  }
+ },
+ {
+  "id": "3321763",
+  "quando": "2026-12-12T18:28:04.481961",
+  "titulo": "Kit 3 Camiseta Camisa Estilo Casual Paris 100% Algodão",
+  "texto": "*Kit 3 Camiseta Camisa Estilo Casual Paris 100% Algodão*\n\nDe ~R$109~\nPor *R$68* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n💸 Com o cupom: *R$58*\n\n👉 *Pegar promoção:* https://meli.la/1zdMhSo",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_923947-MLB113460649544_072026-P.webp",
+  "link": "https://meli.la/1zdMhSo",
+  "produto": "MLB7192875506",
+  "publico": "masculino",
+  "preco": 67.97,
+  "cupom": {
+   "codigo": "MODAMELI15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3321768",
+  "quando": "2026-12-12T18:28:15.531010",
+  "titulo": "Pijama Feminino Americano Botoes Para Amamentacao Baby Doll",
+  "texto": "*Pijama Feminino Americano Botões Para Amamentação Baby Doll*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n🎟️ Cupom: *PROMOFLASH18*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/2t9NZZu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_780356-MLB109559506798_042026-P.webp",
+  "link": "https://meli.la/2t9NZZu",
+  "produto": "MLB5325410758",
+  "publico": "feminino",
+  "preco": 37.99,
+  "cupom": {
+   "codigo": "PROMOFLASH18",
+   "id": null,
+   "publicado": null,
    "ate": null
   }
  }
