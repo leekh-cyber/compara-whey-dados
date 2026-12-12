@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T09:00:31.406972",
+  "quando": "2026-12-12T09:30:25.495402",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:TODOSITE1111": {
-  "quando": "2026-11-12T09:30:28.844884",
-  "titulo": "Faça compras com cupom de desconto Mercado Livre e economize 25%",
-  "id": "71867",
-  "publicado": "2026-11-11T00:43:47-03:00",
-  "ate": null
- },
- "3205137": {
-  "quando": "2026-11-12T09:31:34.666144",
-  "titulo": "Multivitamínico A-Z Homem Vitasay 30 Comprimidos",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9zzFbvJNDm",
-  "publico": "masculino",
-  "produto": "shopee:22198035118",
-  "preco": 16.44,
-  "shopee": [
-   1392693402,
-   22198035118
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-13T09:34:16.575532"
- },
- "3205090": {
-  "quando": "2026-11-12T09:32:44.078872",
-  "titulo": "Camiseta Dry-Fit Caveira Dark Lab",
-  "link": "https://meli.la/1BCxVXz",
-  "publico": "masculino",
-  "produto": "MLB3800842215",
-  "preco": 29.9,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  }
  },
  "3205145": {
   "quando": "2026-11-12T10:00:47.616816",
@@ -24682,15 +24646,7 @@
    553989679,
    54807278996
   ],
-  "cupom": null,
-  "msg": "Psoufcr7rEYJTaA-wm4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psoufcr7rEYJTaA-wm4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp9rZhFia2qKuM-1ywBq53iqHP95g-Bug"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Controle Gamer Wireless RGB Compatível Nintendo Switch, PC e Android – Bluetooth Recarregável*\n\nDe ~R$221~\nA partir de *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyQK66jGd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mt3sux00lon9ce",
-  "conferido": "2026-12-11T08:04:20.411199"
+  "cupom": null
  },
  "3305428": {
   "quando": "2026-12-09T09:31:43.647903",
@@ -24704,15 +24660,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PspK4RA9RYRaYr0-wpABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspK4RA9RYRaYr0-wpABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoVWK2alvbXuSw-13IBq53iqHP95g-Buk"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Árabe Feminino Fakhar Rose Eau De Parfum 100 ML*\n\nDe ~R$454~\nPor *R$214* 🔥\n\n🎟️ Cupom: *MELIUM*\n\n👉 *Pegar promoção:* https://meli.la/1g7sgXQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_854490-MLA77461267045_072024-P.webp",
-  "conferido": "2026-12-11T09:06:27.616842"
+  }
  },
  "3307410": {
   "quando": "2026-12-09T10:00:36.365612",
@@ -27683,7 +27631,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Essencial Intenso Deo Parfum Masculino 100 Ml*\n\nDe ~R$289~\nPor *R$170* 🔥 no pix\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$111*\n\n👉 *Pegar promoção:* https://meli.la/1sEksMK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_744705-MLB80989498678_122024-P.webp",
-  "conferido": "2026-12-11T19:03:02.501470"
+  "conferido": "2026-12-12T09:35:34.363061"
  },
  "3315135": {
   "quando": "2026-12-11T13:30:35.206761",
@@ -27777,7 +27725,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Short Vôlei Logo Polo Wear Lateral*\n\nDe ~R$89~\nPor *R$60* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/12NeukN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882494-MLB116710407484_092026-P.webp",
-  "conferido": "2026-12-11T19:33:10.150124"
+  "conferido": "2026-12-12T09:35:43.276448"
  },
  "3315208": {
   "quando": "2026-12-11T14:00:36.251564",
@@ -27841,7 +27789,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
-  "conferido": "2026-12-11T20:03:04.844700"
+  "conferido": "2026-12-12T09:35:49.015402"
  },
  "cupom:MELHORESPRECOS": {
   "quando": "2026-12-11T14:30:30.664917",
@@ -28398,7 +28346,8 @@
    "120363411869793766@newsletter": "PsrzBvRjRHi_AG0-140Bq53iqHP95g-B3o"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Cooktop De Indução Mueller Mcn4bk 4 Bocas 7200w Painel Touch Preto*\n\nDe ~R$1699~\nPor *R$796* 🔥 no pix\n\n🎟️ Cupom: *OFFHOJE*\n💸 Com o cupom: *R$716*\n\n👉 *Pegar promoção:* https://meli.la/2QPQup9",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616650-MLA96972166532_112025-P.webp",
+  "conferido": "2026-12-12T09:35:37.417822"
  },
  "3310677": {
   "quando": "2026-12-11T19:31:58.110509",
@@ -28424,7 +28373,8 @@
    "120363411869793766@newsletter": "PsqrZ.BuWz979Wo-12UBq53iqHP95g-B3s"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Esteira Elétrica Northmarch RS7 com Bluetooth, Dobrável e Amortecimento, para Treino Residencial*\n\nPor *R$1249* 🔥\n\n🎟️ Cupom: *MELIXD*\n\n👉 *Pegar promoção:* https://meli.la/2Ny1pL4",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960482-MLA115083970555_072026-P.webp",
+  "conferido": "2026-12-12T09:35:40.332988"
  },
  "3316661": {
   "quando": "2026-12-11T20:00:40.082472",
@@ -28472,7 +28422,8 @@
    "120363411869793766@newsletter": "Pspk9wX1BoSepTQ-10UBq53iqHP95g-B30"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Travesseiros50x70- Toque De Pluma- Médio- Antialérgico*\n\nDe ~R$175~\nPor *R$85* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2PGCzs1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652591-MLA121820152845_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652591-MLA121820152845_112026-P.webp",
+  "conferido": "2026-12-12T09:35:46.162866"
  },
  "cupom:DUCRAY20": {
   "quando": "2026-12-12T08:00:40.717651",
@@ -28755,5 +28706,162 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Scooters, Motocicletas Elétricas e Triciclos Elétricos para Mobilidade Urbana*\n\nDe ~R$7331~\nA partir de *R$3299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qH5tOR2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvna8hkj7aio81"
+ },
+ "cupom:DARROW20": {
+  "quando": "2026-12-12T09:30:29.250428",
+  "titulo": "Use o cupom #nomedaloja e ganhe 20% OFF em Beleza",
+  "id": "73513",
+  "publicado": "2026-12-12T00:00:04-03:00",
+  "ate": null,
+  "msg": "PspHl.tSDEOLm5U-whQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspHl.tSDEOLm5U-whQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso5LQrqUvaIUd0-148Bq53iqHP95g-B4k"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF, até R$145*\nem Beleza\n\nCódigo: *DARROW20*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3318431": {
+  "quando": "2026-12-12T09:31:36.817704",
+  "titulo": "Camiseta Masculino Light T-shirt Insider",
+  "loja": "shopee"
+ },
+ "3318491": {
+  "quando": "2026-12-12T09:32:03.321003",
+  "titulo": "Kit 4 Camisetas Premium Masculinas Polo Wear Sortido",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUwI3avrlq",
+  "publico": "masculino",
+  "produto": "shopee:58252873943",
+  "preco": 109.9,
+  "shopee": [
+   1670999424,
+   58252873943
+  ],
+  "cupom": null,
+  "msg": "Psoy6XvP_98dvWI-wicBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoy6XvP_98dvWI-wicBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrzlLFW7HcvsGk-13EBq53iqHP95g-B4o"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Camisetas Premium Masculinas Polo Wear Sortido*\n\nDe ~R$238~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwI3avrlq",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mj7707heqi2p47"
+ },
+ "3318494": {
+  "quando": "2026-12-12T09:33:11.108859",
+  "titulo": "Kit Com 10 Cuecas Boxer Algodao Adulto Cueca Box Usee Brasil",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/115CkDH9rn",
+  "publico": "masculino",
+  "produto": "shopee:22592943254",
+  "preco": 71.99,
+  "shopee": [
+   349198275,
+   22592943254
+  ],
+  "cupom": null,
+  "msg": "Psr4CQegxnZliKQ-wksBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr4CQegxnZliKQ-wksBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso196E3IggEmbQ-15wBq53iqHP95g-B4s"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 10 Cuecas Boxer Algodão Adulto Kit Cueca Masculina Algodão Original Cueca Box Usee Brasil*\n\nDe ~R$141~\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115CkDH9rn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mraadod0kyklc6"
+ },
+ "3318474": {
+  "quando": "2026-12-12T09:31:41.523019",
+  "titulo": "Kit 10 Cuecas Boxer Algodão Adulto Kit Cueca Masculina Algodão Original",
+  "loja": "shopee"
+ },
+ "3318481": {
+  "quando": "2026-12-12T09:31:44.050866",
+  "titulo": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210",
+  "loja": "shopee"
+ },
+ "3318498": {
+  "quando": "2026-12-12T09:31:45.319841",
+  "titulo": "Cacheador Britânia 25mm Revestimento Cerâmico BECE01",
+  "loja": "shopee"
+ },
+ "3318517": {
+  "quando": "2026-12-12T09:31:46.972306",
+  "titulo": "Pasta de Amendoim com Whey Protein 600g Dr Peanut",
+  "loja": "shopee"
+ },
+ "3318515": {
+  "quando": "2026-12-12T09:31:48.983562",
+  "titulo": "Kit Ventoinha Pichau Ventus NX, ARGB, 3x120mm, Branco, PCH-VTNX3-WH01",
+  "loja": "shopee"
+ },
+ "3318445": {
+  "quando": "2026-12-12T09:31:51.573490",
+  "titulo": "Pipoqueira Britânia Poplite BPI01",
+  "loja": "shopee"
+ },
+ "3318479": {
+  "quando": "2026-12-12T09:31:52.612969",
+  "titulo": "Kit 02 unidades Panettone Frutas Cristalizadas 400g Bauducco",
+  "loja": "shopee"
+ },
+ "3318482": {
+  "quando": "2026-12-12T09:31:53.827207",
+  "titulo": "Kit Revlon Uniq Leave-In All in One Duo Pack 150ml",
+  "loja": "shopee"
+ },
+ "3318404": {
+  "quando": "2026-12-12T09:31:54.932799",
+  "titulo": "Fralda Pampers Confort Sec G 128 unidades",
+  "loja": "shopee"
+ },
+ "3318506": {
+  "quando": "2026-12-12T09:31:55.948997",
+  "titulo": "Nintendo Switch OLED Bundle Mario Bros Wonder + NSO 3 Meses",
+  "loja": "shopee"
+ },
+ "3318487": {
+  "quando": "2026-12-12T09:31:56.969748",
+  "titulo": "Panettone Lindt Gotas de Chocolate 400g",
+  "loja": "shopee"
+ },
+ "3318497": {
+  "quando": "2026-12-12T09:31:58.021904",
+  "titulo": "Limpador Facial Antioleosidade 300ml Creamy",
+  "loja": "shopee"
+ },
+ "3318423": {
+  "quando": "2026-12-12T09:31:59.648629",
+  "titulo": "Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
+  "loja": "shopee"
+ },
+ "3318514": {
+  "quando": "2026-12-12T09:32:01.073448",
+  "titulo": "Fonte Mach1 Steady 750W 80 Plus Bronze Pfc Ativo Preto",
+  "loja": "shopee"
+ },
+ "3318509": {
+  "quando": "2026-12-12T09:32:02.168930",
+  "titulo": "Water Cooler MSI MAG Coreliquid A12 ARGB 360MM Intel AMD",
+  "loja": "shopee"
+ },
+ "3318527": {
+  "quando": "2026-12-12T09:34:26.047104",
+  "titulo": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8fUdsO7beE",
+  "publico": null,
+  "produto": "shopee:28989018404",
+  "preco": 190.85,
+  "shopee": [
+   1085831546,
+   28989018404
+  ],
+  "cupom": null,
+  "msg": "Psp5RD71zZev.PU-wucBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp5RD71zZev.PU-wucBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspXvQtw9dPDA5M-19kBq53iqHP95g-B4w"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite*\n\nDe ~R$284~\nPor *R$191* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUdsO7beE",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c"
  }
 }
