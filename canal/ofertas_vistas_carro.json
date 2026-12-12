@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T08:06:59.553400",
+  "quando": "2026-12-12T08:36:56.491643",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -175,5 +175,30 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Delet Vonixx Limpador Para Pneus E Borrachas 1,5L*\n\nDe ~R$84~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyV0kza5G",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgr3ir7mes5k25"
+ },
+ "3317602": {
+  "quando": "2026-12-12T08:37:02.188336",
+  "titulo": "Kit 4 Pneus Goodyear Kelly 17570R13 Aro 13",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7KzGDzoSxt",
+  "publico": null,
+  "produto": "shopee:23398381891",
+  "preco": 1062.49,
+  "shopee": [
+   936658468,
+   23398381891
+  ],
+  "cupom": null,
+  "msg": "PsoFK6vn64kIt8M-wogBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoFK6vn64kIt8M-wogBq53n_rQM5A"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Pneus 175/70R13 Goodyear Kelly Edge Touring 2 82T Aro 13*\n\nDe ~R$1475~\nPor *R$1062* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7KzGDzoSxt",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8bztyq39zblfa"
+ },
+ "3317592": {
+  "quando": "2026-12-12T08:37:01.288023",
+  "titulo": "Kit 4 Pneus 17570R13 Goodyear Kelly Edge Touring 2 82T Aro 13",
+  "loja": "shopee"
  }
 }
