@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T20:06:33.289457",
+  "quando": "2026-12-12T20:35:44.369006",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -97,7 +97,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Compressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável Para Pneus De Bicicleta Moto Carro Bolas Infláveis*\n\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tiywFt\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_673819-MLA112851730885_062026-P.webp",
-  "conferido": "2026-12-12T14:33:10.035896"
+  "conferido": "2026-12-12T20:36:49.886511"
  },
  "3313697": {
   "quando": "2026-12-11T08:05:49.245217",
@@ -293,5 +293,25 @@
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Jogo 4 Pneus 205/55 R16 Neupar EcoSync V7 91H Aro 16 Novos*\n\nDe ~R$1335~\nPor *R$1109* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Cg1PbPXr",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mvn8brih7itc66",
   "conferido": "2026-12-12T20:07:41.757880"
+ },
+ "3322153": {
+  "quando": "2026-12-12T20:35:46.591993",
+  "titulo": "Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4B2FFXDY54",
+  "publico": null,
+  "produto": "shopee:55260497129",
+  "preco": 88.32,
+  "shopee": [
+   316945044,
+   55260497129
+  ],
+  "cupom": null,
+  "msg": "PspkUptlNj3YA.Q-wuEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspkUptlNj3YA.Q-wuEBq53n_rQM5A"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador*\n\nDe ~R$129~\nPor *R$88* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2FFXDY54",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mwblzncd45xc0a"
  }
 }
