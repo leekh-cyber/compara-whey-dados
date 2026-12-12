@@ -1,66 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T17:00:30.257420",
+  "quando": "2026-12-12T17:30:32.178407",
   "titulo": "ultima rodada da nuvem"
- },
- "3207363": {
-  "quando": "2026-11-12T17:30:34.334644",
-  "titulo": "Tênis feminino casual Via Marte",
-  "loja": "shopee"
- },
- "3207357": {
-  "quando": "2026-11-12T17:30:47.624615",
-  "titulo": "SHORTS SAIA VAELA FEMININO ESPORTE PADEL TENIS FITNESS ACADEMIA COM DESCRIÇAO E BELEZA FLEXIBILIDADE",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7pulYqmJb1",
-  "publico": "feminino",
-  "produto": "shopee:58269884787",
-  "preco": 169.99,
-  "shopee": [
-   1409759902,
-   58269884787
-  ],
-  "cupom": null
- },
- "3207369": {
-  "quando": "2026-11-12T17:30:39.312623",
-  "titulo": "Tênis Via Marte Feminino Casual Esportivo Retrô Confortável 226011 Original",
-  "loja": "shopee"
- },
- "3207361": {
-  "quando": "2026-11-12T17:30:40.752508",
-  "titulo": "Tênis Via Marte Feminino Casual Flatform Plataforma Confortável 306-002 Original",
-  "loja": "shopee"
- },
- "3207370": {
-  "quando": "2026-11-12T17:30:41.763740",
-  "titulo": "TENIS EVERLAST FEMININO MONSTER TREINO ACADEMIA BOTA CONFORT",
-  "loja": "shopee"
- },
- "3207362": {
-  "quando": "2026-11-12T17:30:44.244582",
-  "titulo": "TENIS VIA MARTE 261-001-01 Sola Eva Running Caminhada Esportivo Respiravel Conforto E Estilo",
-  "loja": "shopee"
- },
- "3207368": {
-  "quando": "2026-11-12T17:30:45.245050",
-  "titulo": "TENIS TOPPER CHUTEIRA MAESTRO PRO VI SOCYTE COURO ORIGINAL",
-  "loja": "shopee"
- },
- "3205048": {
-  "quando": "2026-11-12T17:31:56.893876",
-  "titulo": "Principia Kit Protetor Cor 3.0 + Limpeza + Hidrata",
-  "link": "https://meli.la/1fLTfjz",
-  "publico": null,
-  "produto": "MLB65857044",
-  "preco": 68.0,
-  "cupom": {
-   "codigo": "MAISCUPONS25",
-   "id": "71842",
-   "publicado": "2026-11-10T19:16:15-03:00",
-   "ate": "2026-12-09T23:59:59-0300"
-  },
-  "encerrada": "2026-11-13T08:04:29.554161"
  },
  "3207496": {
   "quando": "2026-11-12T18:00:35.261750",
@@ -24666,15 +24607,7 @@
    1057993226,
    58205628483
   ],
-  "cupom": null,
-  "msg": "PsoSgV4G.anRhUo-wpgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoSgV4G.anRhUo-wpgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqaOqVz4YVII5w-150Bq53iqHP95g-Bwg"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Camisetas Infantil Juvenil Masculina 100% Algodão Volta Às Aulas*\n\nDe ~R$69~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qWmfhFK6q",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262i-ml115mrrjsw4fa",
-  "conferido": "2026-12-11T15:03:09.914155"
+  "cupom": null
  },
  "3303563": {
   "quando": "2026-12-09T17:31:46.131102",
@@ -24688,15 +24621,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsoZiD623a_QUSk-wocBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoZiD623a_QUSk-wocBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrikJIwNHDuNDc-134Bq53iqHP95g-Bwk"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça Masculina Slim Fit Esportiva Fitness Com Elastano*\n\nDe ~R$78~\nPor *R$48* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/1F86h7Q",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_913525-MLB86162858338_062025-P.webp",
-  "conferido": "2026-12-11T17:04:14.092323"
+  }
  },
  "3309189": {
   "quando": "2026-12-09T18:00:43.860893",
@@ -26286,7 +26211,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*2 Conjunto Fitness Feminino Top E Short De Academia*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VdeVw4\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.webp",
-  "conferido": "2026-12-12T11:33:14.775274"
+  "conferido": "2026-12-12T17:36:41.328252"
  },
  "cupom:MELIGARANTE35": {
   "quando": "2026-12-11T08:00:42.378018",
@@ -27701,7 +27626,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tenis 9060 Masculino Casual e Esportivo Leve Confortável Macio Solado Emborrachado Resistente Bonito*\n\nDe ~R$191~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHvCz1JGZ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muummtlpyfica0",
-  "conferido": "2026-12-12T14:05:37.908480"
+  "conferido": "2026-12-12T17:34:17.554550"
  },
  "3317988": {
   "quando": "2026-12-12T08:02:57.380338",
@@ -27728,7 +27653,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Delet Vonixx Limpador Para Pneus E Borrachas 1,5L*\n\nDe ~R$84~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyV0kza5G",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgr3ir7mes5k25",
-  "conferido": "2026-12-12T14:05:38.239892"
+  "conferido": "2026-12-12T17:34:18.060131"
  },
  "3318073": {
   "quando": "2026-12-12T08:04:10.874625",
@@ -27750,7 +27675,8 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Potes Organizadores Porta Cebola Alho Limão Tomate*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgbAKn6Uh",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lx-mqy59yz51hj92f",
-  "conferido": "2026-12-12T14:05:38.483358"
+  "conferido": "2026-12-12T17:34:18.314561",
+  "encerrada": "2026-12-12T17:35:29.156638"
  },
  "3318147": {
   "quando": "2026-12-12T08:30:31.102512",
@@ -28397,7 +28323,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Suporte Articulado Para Monitor Zinnia Nimbo 110 Soft Blue Edition, 17 Pol a 32 Pol, Branco, ZNO-SBLUE110-WL01-V2*\n\nDe ~R$279~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2Ec7owGL",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcvpb7uyqdc43",
-  "conferido": "2026-12-12T14:05:37.331568"
+  "conferido": "2026-12-12T17:34:17.006730"
  },
  "3319016": {
   "quando": "2026-12-12T11:03:02.410130",
@@ -28419,7 +28345,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits, GN-GC-RNNV2060S8GD6*\n\nDe ~R$3461~\nPor *R$1800* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9hQMmKI8",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mw7lsazh7fnx14",
-  "conferido": "2026-12-12T14:05:37.700235"
+  "conferido": "2026-12-12T17:34:17.308349"
  },
  "3319130": {
   "quando": "2026-12-12T11:01:41.685532",
@@ -28481,7 +28407,8 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Smart TV Toshiba QLED HD 32 Polegadas com Processador HG, Inteligência Toshiba AI e Áudio Potente 32V45SS Bivolt*\n\nDe ~R$1998~\nPor *R$1099* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLeqPiXzb",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82595-mutd3cf2klje01",
-  "conferido": "2026-12-12T14:32:59.564104"
+  "conferido": "2026-12-12T17:35:29.755489",
+  "encerrada": "2026-12-12T17:36:40.916806"
  },
  "3319283": {
   "quando": "2026-12-12T11:31:55.244881",
@@ -28508,7 +28435,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Placa Mãe Maxsun eSport B650M WiFi Ice, Chipset B650, AMD AM5, mATX, DDR5, Branco*\n\nDe ~R$1575~\nPor *R$835* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bLdimrEW",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823rr-mozs656dwjk1a6",
-  "conferido": "2026-12-12T14:32:59.989450"
+  "conferido": "2026-12-12T17:36:40.916838"
  },
  "3319291": {
   "quando": "2026-12-12T11:30:35.892511",
@@ -29320,7 +29247,8 @@
    "120363411869793766@newsletter": "Pso5uOOO.zO7GzQ-1.4Bq53iqHP95g-B6c"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml*\n\nDe ~R$134~\nPor *R$85* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60Tt1uUL5N",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mti5ca6mdn28b4",
+  "conferido": "2026-12-12T17:35:29.516733"
  },
  "3320532": {
   "quando": "2026-12-12T14:30:34.607889",
@@ -29341,7 +29269,8 @@
    "120363411869793766@newsletter": "Psr_7W7.FQBHn2k-1wUBq53iqHP95g-B6Y"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Lançador de Dardos com 27 Dardos de Espuma Brinquedo Infantil*\n\nDe ~R$40~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmY3EOLVn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mu4pl1lsey2qf4"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mu4pl1lsey2qf4",
+  "conferido": "2026-12-12T17:35:29.156668"
  },
  "3320450": {
   "quando": "2026-12-12T14:31:45.851329",
@@ -29893,5 +29822,133 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n\n👉 *Pegar promoção:* https://meli.la/2cGN1gf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_798470-MLA99536351062_122025-P.webp"
+ },
+ "3321499": {
+  "quando": "2026-12-12T17:30:33.869787",
+  "titulo": "Monitor Gamer ARZOPA 27 QHD 180hz IPS 1ms M1RC",
+  "loja": "shopee"
+ },
+ "3321438": {
+  "quando": "2026-12-12T17:30:35.734366",
+  "titulo": "Cadeira de Escritório Ergonômica Com Apoio Lombar e Apoio de Cabeça Cinza com estofado",
+  "loja": "shopee"
+ },
+ "3321482": {
+  "quando": "2026-12-12T17:30:37.005459",
+  "titulo": "Roku Streaming Stick HD",
+  "loja": "shopee"
+ },
+ "3321460": {
+  "quando": "2026-12-12T17:30:37.941257",
+  "titulo": "Roku Streaming Stick HD",
+  "loja": "shopee"
+ },
+ "3321412": {
+  "quando": "2026-12-12T17:30:49.730302",
+  "titulo": "Caminhao Dinossauro Pista de Carrinho Maleta Lancador",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/80ExbsVlWd",
+  "publico": null,
+  "produto": "shopee:22298689074",
+  "preco": 81.47,
+  "shopee": [
+   438068303,
+   22298689074
+  ],
+  "cupom": null,
+  "msg": "PsrDd9tPLGE6ZA4-wvIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrDd9tPLGE6ZA4-wvIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoSS7GDopZPo4A-16oBq53iqHP95g-B7c"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Caminhão Dinossauro Cegonha Brinquedo Menino Pista de Carrinho Maleta Lançador*\n\nDe ~R$181~\nA partir de *R$81* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80ExbsVlWd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mt5g0a40kt1he6"
+ },
+ "3321368": {
+  "quando": "2026-12-12T17:32:00.520491",
+  "titulo": "Eudora Kit Presente Imensi Alive",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgbnKR69v",
+  "publico": null,
+  "produto": "shopee:58259118420",
+  "preco": 99.99,
+  "shopee": [
+   1679511787,
+   58259118420
+  ],
+  "cupom": null,
+  "msg": "Psqwjnf7uC1ik7o-wkQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqwjnf7uC1ik7o-wkQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrfeWXJaymjPcQ-15cBq53iqHP95g-B7g"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Eudora Kit Presente Imensi Alive (2 itens)*\n\nDe ~R$158~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgbnKR69v",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv5-mn66wgr7ocg590"
+ },
+ "3321332": {
+  "quando": "2026-12-12T17:30:40.811265",
+  "titulo": "Lava Louças Portátil Praxis Semi-Automática 127V",
+  "loja": "shopee"
+ },
+ "3321434": {
+  "quando": "2026-12-12T17:30:41.690895",
+  "titulo": "Sanduicheira Elétrica Cadence Achegue Azul",
+  "loja": "shopee"
+ },
+ "3321392": {
+  "quando": "2026-12-12T17:30:42.904704",
+  "titulo": "Sandália Papete Infantil Zaxynina",
+  "loja": "shopee"
+ },
+ "3321433": {
+  "quando": "2026-12-12T17:30:43.801542",
+  "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 600 Folhas",
+  "loja": "shopee"
+ },
+ "3321435": {
+  "quando": "2026-12-12T17:30:44.784708",
+  "titulo": "Toalha de Banho com Capuz de Pelúctia e Orelhas 138x68cm",
+  "loja": "shopee"
+ },
+ "3321413": {
+  "quando": "2026-12-12T17:30:45.676918",
+  "titulo": "Panela de Pressão Polida 4,5 litros Panelux",
+  "loja": "shopee"
+ },
+ "3321420": {
+  "quando": "2026-12-12T17:30:46.557295",
+  "titulo": "Relogio Apple Watch Apple Series 12 GPS caixa 42mm Pulseira esportiva Lacrado Pronta Entrega",
+  "loja": "shopee"
+ },
+ "3321448": {
+  "quando": "2026-12-12T17:30:47.451674",
+  "titulo": "Lava Roupas Hipoalergênico Baby Soft Max Cuidado 3L",
+  "loja": "shopee"
+ },
+ "3321450": {
+  "quando": "2026-12-12T17:30:48.808681",
+  "titulo": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 200kg",
+  "loja": "shopee"
+ },
+ "3321325": {
+  "quando": "2026-12-12T17:33:10.196616",
+  "titulo": "Kit 2 Camisetas Oversized Feminina Streetwear Casual Gym",
+  "link": "https://meli.la/1Ln7SKJ",
+  "publico": "feminino",
+  "produto": "MLB5009155641",
+  "preco": 58.79,
+  "cupom": {
+   "codigo": "MAISOFERTAS35",
+   "id": "73445",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  },
+  "msg": "PsrMrd44_0QSC00-wuABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrMrd44_0QSC00-wuABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr9bPrhdPZVzMQ-1ygBq53iqHP95g-B7k"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 2 Camisetas Oversized Feminina Streetwear Casual Gym Preta Halter/ Marrom Haltergym M*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1Ln7SKJ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684963-MLB115741554745_082026-P.webp"
  }
 }
