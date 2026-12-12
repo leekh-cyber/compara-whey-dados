@@ -1,66 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T09:30:25.495402",
+  "quando": "2026-12-12T10:00:32.953680",
   "titulo": "ultima rodada da nuvem"
- },
- "3205145": {
-  "quando": "2026-11-12T10:00:47.616816",
-  "titulo": "Smartphone Motorola Moto G Max 5G 256GB 8GB RAM Câmera Principal 200MP + 8MP Câmera Fron",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4LKstW3ijM",
-  "publico": null,
-  "produto": "shopee:58267735621",
-  "preco": 1689.0,
-  "shopee": [
-   1602856616,
-   58267735621
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-13T08:04:07.295855"
- },
- "3205139": {
-  "quando": "2026-11-12T10:00:40.920077",
-  "titulo": "Console Nintendo Switch Oled Nintendo Bundle Super Mario Bros Wonder - 3 Meses Nintendo",
-  "loja": "shopee"
- },
- "3205147": {
-  "quando": "2026-11-12T10:00:42.050734",
-  "titulo": "Smart TV AIWA 50 Android 4K Borda Ultrafina HDR10 Dolby Áudio AWS-TV-50-BL-02-A",
-  "loja": "shopee"
- },
- "3205198": {
-  "quando": "2026-11-12T10:00:42.919146",
-  "titulo": "Grand Theft Auto VI - Playstation 5",
-  "loja": "shopee"
- },
- "3205286": {
-  "quando": "2026-11-12T10:00:44.142266",
-  "titulo": "Notebook ASUS TUF Gaming F16 RL105 Intel Core 5 210H NVIDIA RTX 3050 8GB 512GB SSD,",
-  "loja": "shopee"
- },
- "3205141": {
-  "quando": "2026-11-12T10:00:45.578358",
-  "titulo": "Placa Mae Msi B760m-P Pro Ddr5 Lga 1700 Matx M.2",
-  "loja": "shopee"
- },
- "3205146": {
-  "quando": "2026-11-12T10:00:46.739574",
-  "titulo": "Apple iPhone 16e 6 1\" 48MP iOS 5G",
-  "loja": "shopee"
- },
- "3205217": {
-  "quando": "2026-11-12T10:01:53.856291",
-  "titulo": "Tênis Masculino Rbd Game Low Puma Team Gold Liso 41",
-  "link": "https://meli.la/2kpAaaL",
-  "publico": "masculino",
-  "produto": "MLB27178808",
-  "preco": 293.85,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  }
  },
  "3205312": {
   "quando": "2026-11-12T10:30:29.329684",
@@ -24679,15 +24620,7 @@
    331720585,
    10776872009
   ],
-  "cupom": null,
-  "msg": "Pspx9CkfWcp0hzw-wvMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspx9CkfWcp0hzw-wvMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp6MfB7ZJhIcT8-14oBq53iqHP95g-Buo"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Antena Digital Interna Externa Full Hdtv 4K Cabo Grande*\n\nDe ~R$41~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzwhy0qy0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mvepapsw89372e",
-  "conferido": "2026-12-11T08:32:54.878264"
+  "cupom": null
  },
  "3305273": {
   "quando": "2026-12-09T10:01:50.032213",
@@ -24701,15 +24634,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsrnbfY6x9.RLKk-wgYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrnbfY6x9.RLKk-wgYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspKynzICdW.LbQ-13QBq53iqHP95g-Bus"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Camisa De Botão Texturizada Masculina Premium Old Money Marrom G*\n\nDe ~R$159~\nPor *R$108* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/2BY8Pa7",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805746-MLB118067224955_092026-P.webp",
-  "conferido": "2026-12-10T21:02:02.970209"
+  }
  },
  "3307649": {
   "quando": "2026-12-09T10:30:35.713990",
@@ -26731,7 +26656,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Sedutor Árabe Sabah 100ml Original Feminino*\n\nDe ~R$199~\nPor *R$133* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2HVqvg8\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616706-MLB95602323080_102025-P.webp",
-  "conferido": "2026-12-11T21:00:42.050700"
+  "conferido": "2026-12-12T10:04:52.460348"
  },
  "3312302": {
   "quando": "2026-12-10T17:00:34.052374",
@@ -26775,7 +26700,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Vestido Longo Casual Festa Alça Grossa Fenda Moda Elegante*\n\nDe ~R$78~\nPor *R$37* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/21XPoBJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843124-MLB93304054552_092025-P.webp",
-  "conferido": "2026-12-11T21:00:47.827873"
+  "conferido": "2026-12-12T10:04:58.608985"
  },
  "3312298": {
   "quando": "2026-12-10T17:30:33.769312",
@@ -27114,7 +27039,8 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Relógio Lacoste Lc33 Masculino Em Borracha Preta 2011517*\n\nDe ~R$1090~\nPor *R$556* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Vdn3Fg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_998863-MLB119991717574_112026-P.webp",
-  "conferido": "2026-12-11T21:00:39.284490"
+  "conferido": "2026-12-12T10:03:38.373967",
+  "encerrada": "2026-12-12T10:04:50.460212"
  },
  "3313220": {
   "quando": "2026-12-11T08:30:39.061695",
@@ -27153,7 +27079,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Reserva Go Horizon Social Elegante Escritório Trabalho Cinza 39 Br*\n\nDe ~R$299~\nPor *R$188* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2SGTr8j\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_883346-MLB113997692696_072026-P.webp",
-  "conferido": "2026-12-11T21:00:45.026384"
+  "conferido": "2026-12-12T10:04:55.502362"
  },
  "aviso:12.12:2026-12-11": {
   "quando": "2026-12-11T09:00:33.017132",
@@ -27847,7 +27773,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis De Corrida Duramo Rc2 adidas Preto 36 Br*\n\nDe ~R$379~\nPor *R$192* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/14UYc8Y\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_915723-MLB120155715340_112026-P.webp",
-  "conferido": "2026-12-11T21:00:36.316936"
+  "conferido": "2026-12-12T10:03:35.301295"
  },
  "3315472": {
   "quando": "2026-12-11T15:00:49.037907",
@@ -27891,7 +27817,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis adidas Duramo Rc2 Caminhada Treino Academia*\n\nPor *R$220* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2P4ko6K\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.webp",
-  "conferido": "2026-12-11T21:30:34.518289"
+  "conferido": "2026-12-12T10:05:01.651514"
  },
  "3315329": {
   "quando": "2026-12-11T15:30:39.660214",
@@ -28863,5 +28789,117 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite*\n\nDe ~R$284~\nPor *R$191* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUdsO7beE",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c"
+ },
+ "3318614": {
+  "quando": "2026-12-12T10:00:39.030575",
+  "titulo": "Tablet Huawei MatePad SE 11 128GB",
+  "loja": "shopee"
+ },
+ "3318572": {
+  "quando": "2026-12-12T10:00:45.153520",
+  "titulo": "HUAWEI WiFi AX2S Roteador",
+  "loja": "shopee"
+ },
+ "3318628": {
+  "quando": "2026-12-12T10:00:48.159157",
+  "titulo": "Aurora Secret Shine Desodorante Colônia 50ml",
+  "loja": "shopee"
+ },
+ "3318640": {
+  "quando": "2026-12-12T10:01:12.091822",
+  "titulo": "Monitor Gamer Curvo Samsung Odyssey G5 32 Qhd 165Hz 1ms FreeSync Hdr10",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g5xx2SzGC",
+  "publico": null,
+  "produto": "shopee:23394371294",
+  "preco": 999.0,
+  "shopee": [
+   285615675,
+   23394371294
+  ],
+  "cupom": null,
+  "msg": "PsqQKTdOf7PoO3I-wkQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqQKTdOf7PoO3I-wkQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr2XAIgBrPA4gg-1ygBq53iqHP95g-B40"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Monitor Gamer Samsung Odyssey G5 32 Curvo 165hz 1ms 1000r*\n\nDe ~R$2323~\nPor *R$999* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5xx2SzGC",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i5-meahrzc440lgef"
+ },
+ "3318631": {
+  "quando": "2026-12-12T10:02:21.179863",
+  "titulo": "Loção Hidratante Nivea Milk Pele Seca a Extrasseca 200ml - 3 Unidades",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/LpVyzZG1E",
+  "publico": null,
+  "produto": "shopee:22299034318",
+  "preco": 35.9,
+  "shopee": [
+   502619181,
+   22299034318
+  ],
+  "cupom": null,
+  "msg": "PsqqSzYMmcD7JSY-wtsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqqSzYMmcD7JSY-wtsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsowORQ.93p3snI-12sBq53iqHP95g-B44"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*NIVEA Loção Hidratante Milk Pele Seca a Extrasseca 200ml - 3 Unidades*\n\nDe ~R$64~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpVyzZG1E",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfo4gsiumadh34"
+ },
+ "3318599": {
+  "quando": "2026-12-12T10:00:53.133477",
+  "titulo": "Wella Oil Reflections Luminous Reveal Shampoo 1 Litro",
+  "loja": "shopee"
+ },
+ "3318567": {
+  "quando": "2026-12-12T10:00:55.008220",
+  "titulo": "Panettone Lindt Trufado ao Leite 410g",
+  "loja": "shopee"
+ },
+ "3318379": {
+  "quando": "2026-12-12T10:00:57.220818",
+  "titulo": "Fone de Ouvido Sem Fio Haylou HQ5 ANC TWS 4 Microfones Drivers 10mm",
+  "loja": "shopee"
+ },
+ "3318566": {
+  "quando": "2026-12-12T10:00:59.857679",
+  "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
+  "loja": "shopee"
+ },
+ "3318576": {
+  "quando": "2026-12-12T10:01:01.004261",
+  "titulo": "Smart TV Hisense 55 QLED 4K HDR10+",
+  "loja": "shopee"
+ },
+ "3318742": {
+  "quando": "2026-12-12T10:01:03.613387",
+  "titulo": "Air Fryer Britania 4.2L Dura Mais 1500W",
+  "loja": "shopee"
+ },
+ "3318733": {
+  "quando": "2026-12-12T10:01:05.459087",
+  "titulo": "Smartphone Motorola Moto G17 4G 12GB Câmera 50MP Sony Lytia 600 Tela FHD+ 60Hz Bateria 5200 mAh",
+  "loja": "shopee"
+ },
+ "3318708": {
+  "quando": "2026-12-12T10:01:06.621947",
+  "titulo": "iCLAMPER Energia 5 Tomadas LCF Preto Filtro de Linha e Protetor Elétrico DPS Bivolt",
+  "loja": "shopee"
+ },
+ "3318687": {
+  "quando": "2026-12-12T10:01:07.689832",
+  "titulo": "iCLAMPER Energia 5 Tomadas Lcf Preto",
+  "loja": "shopee"
+ },
+ "3318681": {
+  "quando": "2026-12-12T10:01:09.431146",
+  "titulo": "Placa de video NVIDIA GeForce MSI RTX 5060 8GB VENTUS 2X OC Blackwell",
+  "loja": "shopee"
+ },
+ "3317855": {
+  "quando": "2026-12-12T10:01:10.498308",
+  "titulo": "Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades",
+  "loja": "shopee"
  }
 }
