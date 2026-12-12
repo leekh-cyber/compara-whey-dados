@@ -1,5 +1,78 @@
 {
-  "atualizado": "2026-12-10T23:39-03:00",
+  "atualizado": "2026-12-11T23:30-03:00",
   "fonte": "Promobit",
-  "cupons": []
+  "cupons": [
+    {
+      "codigo": "MELIGARANTE35",
+      "pct": 35,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-11T00:00-03:00"
+    },
+    {
+      "codigo": "MAISOFERTAS35",
+      "pct": 35,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-11T00:00-03:00"
+    },
+    {
+      "codigo": "SELECAODEOFERTAS",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-11T00:00-03:00"
+    },
+    {
+      "codigo": "CHEGUEIML30",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-11T00:00-03:00"
+    },
+    {
+      "codigo": "APROVEITAHJ",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 199.0,
+      "teto": 100.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2026-12-11T23:59:59-03:00",
+      "publicado": "2026-12-11T08:00-03:00"
+    },
+    {
+      "codigo": "PERFUMES10OFF",
+      "pct": 10,
+      "fixo": null,
+      "minimo": 120.0,
+      "teto": 50.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-11T00:00-03:00"
+    }
+  ]
 }
