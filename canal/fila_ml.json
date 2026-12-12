@@ -320,17 +320,68 @@
   }
  },
  {
-  "id": "3322033",
-  "quando": "2026-12-12T20:13:27.252827",
-  "titulo": "Tênis Mormaii Urban Essence Unissex - Diversas Cores",
-  "texto": "*Tênis Mormaii Urban Essence Unissex - Diversas Cores Preto 36 Br*\n\nDe ~R$169~\nPor *R$137* 🔥\n\n🎟️ Cupom: *DATADUPLAMELI*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1ZevDJD\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817078-MLB122198966857_112026-P.webp",
-  "link": "https://meli.la/1ZevDJD",
-  "produto": "MLB8041091828",
+  "id": "3322187",
+  "quando": "2026-12-12T20:47:50.681672",
+  "titulo": "Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43",
+  "texto": "*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$59* 🔥\n\n🎟️ Cupom: *MODODIVA*\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp",
+  "link": "https://meli.la/2XdxsjF",
+  "produto": "MLB7894693938",
   "publico": "masculino",
-  "preco": 136.99,
+  "preco": 58.99,
   "cupom": {
-   "codigo": "DATADUPLAMELI",
+   "codigo": "MODODIVA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322186",
+  "quando": "2026-12-12T20:47:59.483664",
+  "titulo": "Calça Jeans Masculina Reta Hering",
+  "texto": "*Calça Jeans Masculina Reta Hering Azul-marinho 042*\n\nPor *R$148* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$113*\n\n👉 *Pegar promoção:* https://meli.la/1oxafCk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882548-MLB120882956365_112026-P.webp",
+  "link": "https://meli.la/1oxafCk",
+  "produto": "MLB5516666235",
+  "publico": "masculino",
+  "preco": 147.99,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322208",
+  "quando": "2026-12-12T20:48:03.617754",
+  "titulo": "Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top!",
+  "texto": "*Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top*\n\nPor *R$127* 🔥\n\n🎟️ Cupom: *TQMELI1* (20% OFF acima de R$119)\n\n👉 *Pegar promoção:* https://meli.la/2NAexnY",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_722690-MLB106685927366_022026-P.webp",
+  "link": "https://meli.la/2NAexnY",
+  "produto": "MLB4477212229",
+  "publico": "masculino",
+  "preco": 126.99,
+  "cupom": {
+   "codigo": "TQMELI1",
+   "id": "73536",
+   "publicado": "2026-12-12T15:07:19-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3322179",
+  "quando": "2026-12-12T20:48:12.998824",
+  "titulo": "Tênis Masculino Casual Aramis Daily Slip Confortável Moderno",
+  "texto": "*Tênis Masculino Casual Aramis Daily Slip Confortável Moderno Preto-off White 40 Br*\n\nPor *R$135* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/1W6dqce\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717173-MLB113734307510_072026-P.webp",
+  "link": "https://meli.la/1W6dqce",
+  "produto": "MLB7238722220",
+  "publico": "masculino",
+  "preco": 134.99,
+  "cupom": {
+   "codigo": "CORREAGORA",
    "id": null,
    "publicado": null,
    "ate": null
