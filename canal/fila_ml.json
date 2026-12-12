@@ -46,15 +46,66 @@
   }
  },
  {
-  "id": "3321179",
-  "quando": "2026-12-12T16:38:51.457570",
-  "titulo": "Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm",
-  "texto": "*Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n\n👉 *Pegar promoção:* https://meli.la/2cGN1gf\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_798470-MLA99536351062_122025-P.webp",
-  "link": "https://meli.la/2cGN1gf",
-  "produto": "MLB44452582",
+  "id": "3321325",
+  "quando": "2026-12-12T17:18:17.261815",
+  "titulo": "Kit 2 Camisetas Oversized Feminina Streetwear Casual Gym",
+  "texto": "*Kit 2 Camisetas Oversized Feminina Streetwear Casual Gym Preta Halter/ Marrom Haltergym M*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1Ln7SKJ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684963-MLB115741554745_082026-P.webp",
+  "link": "https://meli.la/1Ln7SKJ",
+  "produto": "MLB5009155641",
+  "publico": "feminino",
+  "preco": 58.79,
+  "cupom": {
+   "codigo": "MAISOFERTAS35",
+   "id": "73445",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3321391",
+  "quando": "2026-12-12T17:18:52.269628",
+  "titulo": "Essencia Masculino Polo Club Parfum Perfume",
+  "texto": "*Essência Masculino Polo Club Parfum Perfume Do Mato*\n\nDe ~R$169~\nPor *R$96* 🔥\n\n🎟️ Cupom: *MELIGARANTE35* (35% OFF, até R$500)\n💸 Com o cupom: *R$62*\n\n👉 *Pegar promoção:* https://meli.la/1UxHMHW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789227-MLB114541275502_082026-P.webp",
+  "link": "https://meli.la/1UxHMHW",
+  "produto": "MLB5034009811",
   "publico": "masculino",
-  "preco": 121.0,
+  "preco": 96.07,
+  "cupom": {
+   "codigo": "MELIGARANTE35",
+   "id": "73446",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3321327",
+  "quando": "2026-12-12T17:19:07.956575",
+  "titulo": "Kit 3 Camisetas Gola V Polo Wear",
+  "texto": "*Kit 3 Camisetas Gola V Polo Wear*\n\nDe ~R$179~\nPor *R$87* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n💸 Com o cupom: *R$73*\n\n👉 *Pegar promoção:* https://meli.la/1QNrxaB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894088-MLB115737792666_092026-P.webp",
+  "link": "https://meli.la/1QNrxaB",
+  "produto": "MLB7589458214",
+  "publico": "masculino",
+  "preco": 86.99,
+  "cupom": {
+   "codigo": "MODAMELI15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3321370",
+  "quando": "2026-12-12T17:19:41.000126",
+  "titulo": "Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata.",
+  "texto": "*Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata Com Data e Lume*\n\nDe ~R$599~\nPor *R$280* 🔥\n\n🎟️ Cupom: *MELHORESOFERTAS* (12% OFF acima de R$129, até R$80)\n💸 Com o cupom: *R$246*\n\n👉 *Pegar promoção:* https://meli.la/2UYhT3D\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_859849-MLA99988756745_112025-P.webp",
+  "link": "https://meli.la/2UYhT3D",
+  "produto": "MLB50480510",
+  "publico": "masculino",
+  "preco": 279.99,
   "cupom": {
    "codigo": "MELHORESOFERTAS",
    "id": "73537",
