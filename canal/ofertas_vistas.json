@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-12T10:30:24.894957",
+  "quando": "2026-12-12T11:00:29.072996",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:QUEROPROMO25": {
-  "quando": "2026-11-12T11:00:32.904133",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Esportes, Saúde e mais",
-  "id": "71964",
-  "publicado": "2026-11-12T10:16:28-03:00",
-  "ate": "2026-12-12T23:59:59-0300"
- },
- "3205539": {
-  "quando": "2026-11-12T11:01:38.397796",
-  "titulo": "Luminária Maço de 10kUSD dólar inspirado no GTA VI Roda apoiado com LED USB presente GTA RP Setup Gamer",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6q2DwHzdtX",
-  "publico": null,
-  "produto": "shopee:58214190303",
-  "preco": 79.45,
-  "shopee": [
-   1183062168,
-   58214190303
-  ],
-  "cupom": null
- },
- "3205481": {
-  "quando": "2026-11-12T11:02:45.821927",
-  "titulo": "Sandália Babuche Antiderrapante",
-  "link": "https://meli.la/2smEzR9",
-  "publico": "masculino",
-  "produto": "MLB5314583074",
-  "preco": 39.99,
-  "cupom": {
-   "codigo": "LEVEAGORA30",
-   "id": "71845",
-   "publicado": "2026-11-10T19:26:05-03:00",
-   "ate": "2026-12-10T23:59:59-0300"
-  }
  },
  "3205745": {
   "quando": "2026-11-12T11:30:31.110671",
@@ -24654,15 +24619,7 @@
    1812393645,
    58273169568
   ],
-  "cupom": null,
-  "msg": "Psrjxx3lXYnyOMQ-wt8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrjxx3lXYnyOMQ-wt8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso2NznQgnb3ASk-10kBq53iqHP95g-Bu4"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Cadeira Balanço Elétrica Multifuncional Bebê Com Mosquiteiro*\n\nDe ~R$569~\nPor *R$296* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDM2bmxIj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mvlf8e2s34zn56",
-  "conferido": "2026-12-11T08:32:55.666476"
+  "cupom": null
  },
  "3305235": {
   "quando": "2026-12-09T11:01:48.432201",
@@ -24676,15 +24633,7 @@
    "id": "73317",
    "publicado": "2026-12-07T09:06:08-03:00",
    "ate": "2026-12-11T23:59:59-0300"
-  },
-  "msg": "PsrR1_c_rPIgsy8-wjABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrR1_c_rPIgsy8-wjABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspjyZWfG7aNPAM-13MBq53iqHP95g-Bu8"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Everlast Climber Crossfit Lpo Pro 3 Masculino*\n\nDe ~R$399~\nPor *R$196* 🔥\n\n🎟️ Cupom: *LOOKDODIA* (R$0 OFF)\n\n👉 *Pegar promoção:* https://meli.la/11xddTk\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_851424-MLB122937719599_122026-P.webp",
-  "conferido": "2026-12-11T10:33:01.619120"
+  }
  },
  "3307072": {
   "quando": "2026-12-09T11:30:34.144197",
@@ -26255,7 +26204,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Casual Feminino Advantage Base 2.0 adidas Liso*\n\nDe ~R$299~\nPor *R$163* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/25CsEK1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709250-MLA95690184342_102025-P.webp",
-  "conferido": "2026-12-11T22:30:34.002928"
+  "conferido": "2026-12-12T11:04:21.919316"
  },
  "3311508": {
   "quando": "2026-12-10T13:00:41.696147",
@@ -26294,7 +26243,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Fixador de Maquiagem Power Finish 120ml by Franciny Ehlke*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uBB7mJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713959-MLU74730478784_032024-P.webp",
-  "conferido": "2026-12-11T22:30:39.416997"
+  "conferido": "2026-12-12T11:04:26.758217"
  },
  "3311601": {
   "quando": "2026-12-10T13:30:32.721908",
@@ -26843,7 +26792,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Jaquetas Corta Vento Rock Saints Liso Com Capuz*\n\nDe ~R$180~\nPor *R$85* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$63*\n\n👉 *Pegar promoção:* https://meli.la/13sBWLX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.webp",
-  "conferido": "2026-12-11T22:30:36.804857"
+  "conferido": "2026-12-12T11:04:24.387938"
  },
  "3312819": {
   "quando": "2026-12-10T19:30:38.533311",
@@ -27141,7 +27090,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp",
-  "conferido": "2026-12-11T22:00:45.947221"
+  "conferido": "2026-12-12T11:04:14.430867"
  },
  "3314253": {
   "quando": "2026-12-11T10:00:37.821856",
@@ -27870,7 +27819,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Polo Masculina Lacoste  - Original*\n\nDe ~R$487~\nPor *R$225* 🔥\n\n🎟️ Cupom: *ZFMELI*\n\n👉 *Pegar promoção:* https://meli.la/1LNFqTV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_765079-MLB87929969346_072025-P.webp",
-  "conferido": "2026-12-11T22:30:28.533017"
+  "conferido": "2026-12-12T11:04:17.070695"
  },
  "3310270": {
   "quando": "2026-12-11T16:01:55.509537",
@@ -27887,7 +27836,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Bíblia Sagrada Masculina - Yeshua | ARC - João Ferreira de Almeida - Harpa - Editora Rei Das Bíblias*\n\nDe ~R$39~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uXYF9z",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_941451-MLA118557617757_102026-P.webp",
-  "conferido": "2026-12-11T22:30:31.359680"
+  "conferido": "2026-12-12T11:04:19.503155"
  },
  "3315934": {
   "quando": "2026-12-11T16:30:41.519746",
@@ -28345,7 +28294,8 @@
    "120363411869793766@newsletter": "Psqw_if7Lu7ghWE-1_4Bq53iqHP95g-B38"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tenis 9060 Masculino Casual e Esportivo Leve Confortável Macio Solado Emborrachado Resistente Bonito*\n\nDe ~R$191~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHvCz1JGZ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muummtlpyfica0"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muummtlpyfica0",
+  "conferido": "2026-12-12T11:04:13.579142"
  },
  "3317988": {
   "quando": "2026-12-12T08:02:57.380338",
@@ -28371,7 +28321,8 @@
    "120363411869793766@newsletter": "Psq0hOVJyV3lch8-14ABq53iqHP95g-B4A"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Delet Vonixx Limpador Para Pneus E Borrachas 1,5L*\n\nDe ~R$84~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyV0kza5G",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgr3ir7mes5k25"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f5-mgr3ir7mes5k25",
+  "conferido": "2026-12-12T11:04:13.911929"
  },
  "3318073": {
   "quando": "2026-12-12T08:04:10.874625",
@@ -28392,7 +28343,8 @@
    "120363411869793766@newsletter": "PsonKxD6OZQrHKM-1zUBq53iqHP95g-B4E"
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Potes Organizadores Porta Cebola Alho Limão Tomate*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgbAKn6Uh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lx-mqy59yz51hj92f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lx-mqy59yz51hj92f",
+  "conferido": "2026-12-12T11:04:14.182101"
  },
  "3318147": {
   "quando": "2026-12-12T08:30:31.102512",
@@ -28988,6 +28940,102 @@
  "3318912": {
   "quando": "2026-12-12T10:31:59.675876",
   "titulo": "Xiaomi Poco X8 5g 512GB 256GB Nfc Versão Global Original Envio Imediato",
+  "loja": "shopee"
+ },
+ "cupom:DESCONTO": {
+  "quando": "2026-12-12T11:00:30.848095",
+  "titulo": "Cupom Mercado Livre: 25% OFF em produtos selecionados",
+  "id": "73525",
+  "publicado": "2026-12-12T10:06:01-03:00",
+  "ate": "2027-05-31T23:59:59-0300",
+  "msg": "Pso96xdlPcHKGzA-wk8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso96xdlPcHKGzA-wk8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqkjm_z68KJ50o-13IBq53iqHP95g-B5E"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *DESCONTO*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "3319032": {
+  "quando": "2026-12-12T11:01:53.691587",
+  "titulo": "Suporte Articulado Para Monitor Zinnia Nimbo 110 Soft Blue Edition, 17 Pol a 32 Pol, Branco",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4B2Ec7owGL",
+  "publico": null,
+  "produto": "shopee:23394415246",
+  "preco": 111.69,
+  "shopee": [
+   627750190,
+   23394415246
+  ],
+  "cupom": null,
+  "msg": "Psq6rEIhM3TEMOs-wjABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq6rEIhM3TEMOs-wjABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq5X9Ep1zjV1nE-1_MBq53iqHP95g-B5I"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Suporte Articulado Para Monitor Zinnia Nimbo 110 Soft Blue Edition, 17 Pol a 32 Pol, Branco, ZNO-SBLUE110-WL01-V2*\n\nDe ~R$279~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2Ec7owGL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcvpb7uyqdc43"
+ },
+ "3319016": {
+  "quando": "2026-12-12T11:03:02.410130",
+  "titulo": "Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3B9hQMmKI8",
+  "publico": null,
+  "produto": "shopee:58274488223",
+  "preco": 1799.99,
+  "shopee": [
+   1552226494,
+   58274488223
+  ],
+  "cupom": null,
+  "msg": "Psq1lzSQCAWoXZ4-wkUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq1lzSQCAWoXZ4-wkUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp3HIVk2mPTpog-13ABq53iqHP95g-B5M"
+  },
+  "texto": "🛍️ *OFERTAS 12.12*\n\n*Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits, GN-GC-RNNV2060S8GD6*\n\nDe ~R$3461~\nPor *R$1800* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9hQMmKI8",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mw7lsazh7fnx14"
+ },
+ "3319130": {
+  "quando": "2026-12-12T11:01:41.685532",
+  "titulo": "Notebook Gamer Lenovo LOQ i5 RTX 3050 512GB Linux",
+  "loja": "shopee"
+ },
+ "3319056": {
+  "quando": "2026-12-12T11:01:42.868249",
+  "titulo": "Espumante Rosé Doce Moscatel Casa Perini 750ml",
+  "loja": "shopee"
+ },
+ "3319110": {
+  "quando": "2026-12-12T11:01:44.303217",
+  "titulo": "Caixa de Som Bluetooth JBL Boombox 4, com Auracast, IP68 Azul",
+  "loja": "shopee"
+ },
+ "3319033": {
+  "quando": "2026-12-12T11:01:46.241153",
+  "titulo": "Lava Louças Praxis Portátil LLPP 2.0 Semi-Automática 127V Pr",
+  "loja": "shopee"
+ },
+ "3318413": {
+  "quando": "2026-12-12T11:01:48.063350",
+  "titulo": "Pore Refiner - Pads Suavizador de Poros - Creamy Skincare",
+  "loja": "shopee"
+ },
+ "3319054": {
+  "quando": "2026-12-12T11:01:49.975849",
+  "titulo": "Gabinete Gamer Mancer CV700B, Mini-Tower, Lateral de Vidro, Com 2 Fans, Preto",
+  "loja": "shopee"
+ },
+ "3319137": {
+  "quando": "2026-12-12T11:01:51.758812",
+  "titulo": "Volante Logitech G29 Driving Force para PS5, PS4, PS3 e PC",
+  "loja": "shopee"
+ },
+ "3319055": {
+  "quando": "2026-12-12T11:01:52.602918",
+  "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
   "loja": "shopee"
  }
 }
