@@ -1,157 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-11T21:30:27.237710",
+  "quando": "2026-12-11T22:00:31.479265",
   "titulo": "ultima rodada da nuvem"
- },
- "3203972": {
-  "quando": "2026-11-11T21:31:52.935016",
-  "titulo": "Kit 5 Camisetas Dry Masculina Esporte Treino Alpha",
-  "loja": "shopee"
- },
- "3203996": {
-  "quando": "2026-11-11T21:31:36.513347",
-  "titulo": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto",
-  "loja": "shopee"
- },
- "3204015": {
-  "quando": "2026-11-11T21:31:53.737457",
-  "titulo": "Kit 4 Super Panos De Chão Grandes Em Microfibra Panão 80x50",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8Kr0pR55uZ",
-  "publico": null,
-  "produto": "shopee:23615780781",
-  "preco": 33.99,
-  "shopee": [
-   408653169,
-   23615780781
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T09:03:13.767270"
- },
- "3204038": {
-  "quando": "2026-11-11T21:33:00.263232",
-  "titulo": "Chaleira Elétrica Jarra Café Chá Inox 110v",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1qdX5ZEl2s",
-  "publico": null,
-  "produto": "shopee:22593915398",
-  "preco": 38.99,
-  "shopee": [
-   408653169,
-   22593915398
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-12T09:03:21.488447"
- },
- "3204007": {
-  "quando": "2026-11-11T21:31:40.924547",
-  "titulo": "Descascador Eletrico De Alho Legumes E Frutas Portatil Automatico Para Cozinha idali life",
-  "loja": "shopee"
- },
- "3203927": {
-  "quando": "2026-11-11T21:31:41.967737",
-  "titulo": "Kit com 4 Energético Red Bull Sugar Free 250ml",
-  "loja": "shopee"
- },
- "3203956": {
-  "quando": "2026-11-11T21:31:43.009720",
-  "titulo": "Gabinete Gamer Mancer CV450, Mini-Tower, Lateral de Vidro, Preto, MCR-CV450-BK",
-  "loja": "shopee"
- },
- "3203934": {
-  "quando": "2026-11-11T21:31:43.735463",
-  "titulo": "Secador de Cabelo Philco Motor BLDC Fast Dry 1600W PSDE17A",
-  "loja": "shopee"
- },
- "3203949": {
-  "quando": "2026-11-11T21:31:44.593921",
-  "titulo": "Gabinete Gamer Pichau Pouter 4B, Mid-Tower, Lateral de Vidro, Com 3 Fans, Preto, PG-PO4B-BK-3F",
-  "loja": "shopee"
- },
- "3204019": {
-  "quando": "2026-11-11T21:31:45.324677",
-  "titulo": "Suporte Articulado Para Monitor Nbjohson GS-MRZ05, 13 Pol a 32 Pol, Branco, NB-GS-MRZ05-WH",
-  "loja": "shopee"
- },
- "3203936": {
-  "quando": "2026-11-11T21:31:46.187691",
-  "titulo": "Notebook VAIO FE16 AMD Ryzen 7-5825U Linux 16GB RAM 256GB M.2 NVMe 16\" IPS Antirreflexo - fe 16",
-  "loja": "shopee"
- },
- "3203918": {
-  "quando": "2026-11-11T21:31:47.043022",
-  "titulo": "Notebook VAIO FE16 AMD Ryzen 7-5825U Linux 16GB RAM 256GB M.2 NVMe 16\" IPS Antirreflexo",
-  "loja": "shopee"
- },
- "3203895": {
-  "quando": "2026-11-11T21:31:47.958025",
-  "titulo": "Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W BELLA01",
-  "loja": "shopee"
- },
- "3203711": {
-  "quando": "2026-11-11T21:31:48.830719",
-  "titulo": "Fralda Pampers Pants Ajuste Total XG 66 Unidades",
-  "loja": "shopee"
- },
- "3203974": {
-  "quando": "2026-11-11T21:31:49.662696",
-  "titulo": "Panettone Lindt Trufado ao Leite 410g",
-  "loja": "shopee"
- },
- "3203939": {
-  "quando": "2026-11-11T21:31:50.480186",
-  "titulo": "Caixa De Som Amplificada Mondial Connect Lights Plus Cm-700",
-  "loja": "shopee"
- },
- "3204017": {
-  "quando": "2026-11-11T21:31:51.325681",
-  "titulo": "Kit 3 Lava Roupas Liquido Baby Soft Max Performance Azul - 3L",
-  "loja": "shopee"
- },
- "3203914": {
-  "quando": "2026-11-11T21:31:52.097251",
-  "titulo": "Kit 2 Lava Roupas liquido Coala Laundry Chá Branco 3L",
-  "loja": "shopee"
- },
- "3203503": {
-  "quando": "2026-11-11T21:34:06.327744",
-  "titulo": "Aparador De Pelos Super Groom 10 Mondial Pretoazul Bivolt Bg-03",
-  "link": "https://meli.la/18exrTt",
-  "publico": null,
-  "produto": "MLB44784310",
-  "preco": 85.5,
-  "cupom": {
-   "codigo": "BELEZASEMPRE",
-   "id": "71889",
-   "publicado": "2026-11-11T12:16:05-03:00",
-   "ate": "2026-11-11T23:59:59-0300",
-   "encerrado": "2026-11-12T08:05:50.270217"
-  }
- },
- "3204100": {
-  "quando": "2026-11-11T21:59:40.218355",
-  "titulo": "Tênis Infantil Led Aranha (Tam.23 ao 34)",
-  "loja": "shopee"
- },
- "3204068": {
-  "quando": "2026-11-11T21:59:47.525936",
-  "titulo": "Fonte Cougar Atlas, 650W, 80 Plus Bronze, ATX 3.1, PFC Ativo, Preto - 31AA065001P01",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/gRZjGLTeP",
-  "publico": null,
-  "produto": "shopee:44228846684",
-  "preco": 268.76,
-  "shopee": [
-   778397589,
-   44228846684
-  ],
-  "cupom": {
-   "codigo": "T41RN0V11",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-12T09:34:14.961303"
  },
  "3204043": {
   "quando": "2026-11-11T22:00:54.127914",
@@ -166,16 +16,6 @@
    44614204159
   ],
   "cupom": null
- },
- "3204056": {
-  "quando": "2026-11-11T21:59:45.456364",
-  "titulo": "Controle Sem Fio Horipad Zelda para Nintendo Switch 1 e 2",
-  "loja": "shopee"
- },
- "3204134": {
-  "quando": "2026-11-11T21:59:46.499834",
-  "titulo": "Monitor Gamer Haiz 25'' 144hz 0.5ms 1920x1080 HDR10 Resolução FHD HDMIDP Painel IPS VESA Alta Taxa de Atualização",
-  "loja": "shopee"
  },
  "3203946": {
   "quando": "2026-11-11T22:02:01.490303",
@@ -25015,14 +24855,7 @@
   "titulo": "Garanta 15% OFF em itens L'Oréal com cupom Mercado Livre",
   "id": "73392",
   "publicado": "2026-12-08T14:34:39-03:00",
-  "ate": "2026-12-31T23:59:59-0300",
-  "msg": "PsrPrap6o0NBLwA-wkcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrPrap6o0NBLwA-wkcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqdApmKz8WOiSQ-1zUBq53iqHP95g-BuA"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*15% OFF acima de R$100*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2026-12-31T23:59:59-0300"
  },
  "3307064": {
   "quando": "2026-12-09T08:00:37.748492",
@@ -26284,7 +26117,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Chinelo Elegante Feminino De Brilho Casual Leve Confortavel Envio Imediato*\n\nDe ~R$59~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AuiPjWNti",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mmulqjtiohdu2d",
-  "conferido": "2026-12-11T18:03:18.299893"
+  "conferido": "2026-12-11T22:00:33.498395"
  },
  "3309475": {
   "quando": "2026-12-10T08:01:47.962537",
@@ -26343,7 +26176,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tabua Queijos e Frios + Kit Espátulas 04 Peças*\n\nDe ~R$79~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXYqPNXoS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb3x9qwfo6mnd3",
-  "conferido": "2026-12-11T18:33:02.500074"
+  "conferido": "2026-12-11T22:00:36.628473"
  },
  "3310332": {
   "quando": "2026-12-10T08:31:49.041045",
@@ -26770,7 +26603,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 6 peças Conjunto de roupa de Bebê Canelado Manga Longa Body e Calça 100% Algodão Unissex Enxoval*\n\nDe ~R$105~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2BS1Gqht",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hy-mpgmqdlp3j0vcc",
-  "conferido": "2026-12-11T18:33:01.267258"
+  "conferido": "2026-12-11T22:00:34.941035"
  },
  "3310486": {
   "quando": "2026-12-10T11:27:27.006130",
@@ -26792,7 +26625,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*4 Camisetas Masculina Dry Fit Premium Camisa Academia Kit*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/18Ya1ec",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663616-MLB79052309007_092024-P.webp",
-  "conferido": "2026-12-11T15:32:54.729209"
+  "conferido": "2026-12-11T22:00:40.442848"
  },
  "3311315": {
   "quando": "2026-12-10T12:00:38.334581",
@@ -26814,7 +26647,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Cinta Modeladora Espartilho De Emagrecimento-ENVIO IMEDIATO --8888*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnFs3SyLv",
   "imagem": "https://cf.shopee.com.br/file/696dbf8561cdb0c9b1615e949ff98f15",
-  "conferido": "2026-12-11T18:33:02.144194"
+  "conferido": "2026-12-11T22:00:35.643750"
  },
  "3311233": {
   "quando": "2026-12-10T12:01:49.595396",
@@ -27127,7 +26960,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*VESTIDO LAÇO UM OMBRO SÓ MIDI FEMININO SOLTINHO FESTA MULA MANCA NULA MANGA CONVIDADA CASAMENTO CIVIL*\n\nDe ~R$167~\nA partir de *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQ6T24CXr",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16z723arjt5e",
-  "conferido": "2026-12-11T18:33:01.855976"
+  "conferido": "2026-12-11T22:00:35.404789"
  },
  "3311834": {
   "quando": "2026-12-10T15:01:52.908943",
@@ -27403,7 +27236,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Toalhas de Rosto 35x75cm Cores Sortidas Para Banheiro Lavabo Treino Salão Macia Absorvente*\n\nDe ~R$50~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIdrF7LYn",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824id-meitez7u5lvnb0",
-  "conferido": "2026-12-11T18:33:01.580768"
+  "conferido": "2026-12-11T22:00:35.144317"
  },
  "3312554": {
   "quando": "2026-12-10T18:02:04.521391",
@@ -27420,7 +27253,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
-  "conferido": "2026-12-11T15:33:00.192034"
+  "conferido": "2026-12-11T22:00:43.147534"
  },
  "3312666": {
   "quando": "2026-12-10T18:30:31.342894",
@@ -27442,7 +27275,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmV7vWvfn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvxcok4q3zeq2e",
-  "conferido": "2026-12-11T18:33:02.832152"
+  "conferido": "2026-12-11T22:00:36.829183"
  },
  "3312656": {
   "quando": "2026-12-10T18:31:42.228556",
@@ -27683,7 +27516,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Calça MOM Jeans 100% Algodão Cintura Alta Sem Lycra*\n\nDe ~R$99~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgZbGG9Jl",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi6fs4vvu2o15b",
-  "conferido": "2026-12-11T18:33:00.542041"
+  "conferido": "2026-12-11T22:00:34.497890"
  },
  "3312883": {
   "quando": "2026-12-11T08:31:48.667036",
@@ -27731,7 +27564,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh*\n\nDe ~R$65~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fc53Pf7z6",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
-  "conferido": "2026-12-11T18:33:03.048760"
+  "conferido": "2026-12-11T22:00:37.035073"
  },
  "3312341": {
   "quando": "2026-12-11T09:02:51.042109",
@@ -27806,7 +27639,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Casaco Masculino New Balance Essentials Basic Verde Medusa Gg Liso*\n\nDe ~R$369~\nPor *R$158* 🔥 no pix\n\n🎟️ Cupom: *FASHION*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/2oRmwr2\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742340-MLB122793068113_112026-P.webp",
-  "conferido": "2026-12-11T15:35:30.292395"
+  "conferido": "2026-12-11T22:00:45.947221"
  },
  "3314253": {
   "quando": "2026-12-11T10:00:37.821856",
@@ -28044,7 +27877,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Mini Geladeira de Brinquedo + 2 Cápsulas Minis | Colecionável Infantil*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYLqXoDRG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mu55dtrccsn46e",
-  "conferido": "2026-12-11T18:33:00.792027"
+  "conferido": "2026-12-11T22:00:34.696246"
  },
  "3311491": {
   "quando": "2026-12-11T12:00:42.386856",
@@ -28102,7 +27935,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Fone de Ouvido Bluetooth M10 TWS 5.3 Sem Fio com Display LED Microfone Áudio Estéreo para Música e Chamadas*\n\nDe ~R$48~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SsH9iLa",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5",
-  "conferido": "2026-12-11T18:34:13.035650"
+  "conferido": "2026-12-11T22:00:37.235406"
  },
  "3311486": {
   "quando": "2026-12-11T12:32:43.939239",
@@ -28416,7 +28249,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Escova de Dentes Elétrica Infantil Recarregável Bivolt USB + 4 Refis 500mAh 22cm Ultra Macia P.HQ*\n\nDe ~R$45~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W8uuu59Ed",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260a-mk2h4yeddpmtb5",
-  "conferido": "2026-12-11T18:33:00.114004"
+  "conferido": "2026-12-11T22:00:34.191161"
  },
  "3311229": {
   "quando": "2026-12-11T15:02:00.981491",
@@ -28507,7 +28340,8 @@
    "120363411869793766@newsletter": "PspRcRbxUPnKCCE-16YBq53iqHP95g-B2w"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia 1 De Cada Cor G*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1pmu8wg",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp",
+  "conferido": "2026-12-11T22:00:37.462511"
  },
  "3310454": {
   "quando": "2026-12-11T16:00:42.874145",
@@ -28766,7 +28600,8 @@
    "120363411869793766@newsletter": "Pso2uHrJP1H3Ehg-188Bq53iqHP95g-B3Y"
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Smart TV Toshiba QLED 4K 65 Polegadas Painel Antirreflexo, Processador de AI ZR, Som Aprimorado por AI 65M450SS*\n\nDe ~R$5960~\nPor *R$3099* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xiw4TsKK",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-muulywth36dg1d"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-muulywth36dg1d",
+  "conferido": "2026-12-11T22:00:33.968414"
  },
  "3315986": {
   "quando": "2026-12-11T18:30:34.778278",
