@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T14:00:30.150316",
+  "quando": "2026-12-13T14:30:28.380226",
   "titulo": "ultima rodada da nuvem"
- },
- "3210358": {
-  "quando": "2026-11-13T14:30:32.828270",
-  "titulo": "Cafeteira Philco 15 Cafezinhos 600ml 550W",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6VPPMugTgn",
-  "publico": null,
-  "produto": "shopee:22792891006",
-  "preco": 91.0,
-  "shopee": [
-   811034337,
-   22792891006
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-14T08:33:05.868305"
- },
- "3210340": {
-  "quando": "2026-11-13T14:31:38.973263",
-  "titulo": "Top Selene Alta Sustentação Sem Costura Fitness Academia",
-  "link": "https://meli.la/12LM67R",
-  "publico": "feminino",
-  "produto": "MLB4132087625",
-  "preco": 28.99,
-  "cupom": {
-   "codigo": "QUEROPROMOS25",
-   "id": "71980",
-   "publicado": "2026-11-13T10:16:22-03:00",
-   "ate": "2026-12-13T23:59:59-0300"
-  }
  },
  "3210480": {
   "quando": "2026-11-13T15:00:35.053694",
@@ -24637,15 +24608,7 @@
    1919057122,
    22599686946
   ],
-  "cupom": null,
-  "msg": "PsqENdG_DTAp4Po-wgYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqENdG_DTAp4Po-wgYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspmtn0MwJLWScg-14oBq53iqHP95g-By8"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Enxoval Bebê 3 Peças Manta Pipoquinha Naninha Porta-Chupeta Travesseiro Anatômico*\n\nDe ~R$120~\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJOnhG1RI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mt3yacjpkw0717",
-  "conferido": "2026-12-12T12:05:18.584146"
+  "cupom": null
  },
  "3311850": {
   "quando": "2026-12-10T14:31:43.549787",
@@ -24660,14 +24623,6 @@
    "publicado": "2026-12-08T14:29:24-03:00",
    "ate": "2026-12-20T23:59:59-0300"
   },
-  "msg": "PsrwElPTO.AKHKc-wocBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrwElPTO.AKHKc-wocBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp1UhfRKnIGxJk-1wcBq53iqHP95g-BzA"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein Preto Liso Gg Lisa*\n\nDe ~R$289~\nPor *R$187* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2opeAyx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_784849-MLB87269859183_072025-P.webp",
-  "conferido": "2026-12-11T10:02:59.967350",
   "encerrada": "2026-12-11T10:04:09.145083"
  },
  "3309964": {
@@ -26004,7 +25959,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis adidas Duramo Rc2 Caminhada Treino Academia*\n\nPor *R$220* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2P4ko6K\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.webp",
-  "conferido": "2026-12-13T08:06:21.981361"
+  "conferido": "2026-12-13T14:33:02.061845"
  },
  "3315329": {
   "quando": "2026-12-11T15:30:39.660214",
@@ -26074,7 +26029,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Short Praia Masculino Bermuda Tactel Verão Academia 1 De Cada Cor G*\n\nDe ~R$131~\nPor *R$68* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/1pmu8wg",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_978892-MLB83729493149_042025-P.webp",
-  "conferido": "2026-12-13T08:06:29.365978"
+  "conferido": "2026-12-13T14:33:08.086464"
  },
  "3310454": {
   "quando": "2026-12-11T16:00:42.874145",
@@ -26407,7 +26362,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Capa para Galaxy S23 S24 S25 FE S26 FE Plus Ultra Magnética MagSafe Translúcida Antichoque Aro Metálico*\n\nDe ~R$49~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Afp7cpdsi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mln09gn82txk8b",
-  "conferido": "2026-12-13T11:32:48.233128"
+  "conferido": "2026-12-13T14:33:01.458910"
  },
  "3310673": {
   "quando": "2026-12-11T19:01:53.965713",
@@ -26832,7 +26787,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Scooters, Motocicletas Elétricas e Triciclos Elétricos para Mobilidade Urbana*\n\nDe ~R$7331~\nA partir de *R$3299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qH5tOR2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvna8hkj7aio81",
-  "conferido": "2026-12-13T11:32:47.399747"
+  "conferido": "2026-12-13T14:33:01.049388"
  },
  "cupom:DARROW20": {
   "quando": "2026-12-12T09:30:29.250428",
@@ -26873,7 +26828,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Camisetas Premium Masculinas Polo Wear Sortido*\n\nDe ~R$238~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwI3avrlq",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mj7707heqi2p47",
-  "conferido": "2026-12-13T11:32:48.457781"
+  "conferido": "2026-12-13T14:33:01.725359"
  },
  "3318494": {
   "quando": "2026-12-12T09:33:11.108859",
@@ -28805,7 +28760,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Relógio Masculino Saint Germain Murray Analógico de Couro Preto 40mm*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n🎟️ ~Cupom: MELHORESOFERTAS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2cGN1gf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_798470-MLA99536351062_122025-P.webp",
-  "conferido": "2026-12-13T08:06:26.911579"
+  "conferido": "2026-12-13T14:33:05.176898"
  },
  "3321499": {
   "quando": "2026-12-12T17:30:33.869787",
@@ -29960,7 +29915,8 @@
    "120363411869793766@newsletter": "Psr4mmnYoZxh7CM-154Bq53iqHP95g-B90"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Camisetas Mais Procuradas Alpha*\n\nDe ~R$299~\nPor *R$134* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/2LH6JuQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.webp",
+  "conferido": "2026-12-13T14:33:11.089013"
  },
  "3322796": {
   "quando": "2026-12-13T09:00:34.911198",
@@ -30558,5 +30514,67 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Sport Edt 100ml Azzaro*\n\nDe ~R$267~\nPor *R$225* 🔥\n\n🎟️ Cupom: *JRMELI*\n💸 Com o cupom: *R$191*\n\n👉 *Pegar promoção:* https://meli.la/1aok5rg",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926268-MLA106200609623_012026-P.webp"
+ },
+ "3323483": {
+  "quando": "2026-12-13T14:30:34.215604",
+  "titulo": "Caixa De Som Acústica Philco Bivolt Pcx 7100",
+  "loja": "shopee"
+ },
+ "3323477": {
+  "quando": "2026-12-13T14:30:43.609107",
+  "titulo": "Caixa de Som Philco Extreme Bluetooth V5.1 600W PCX5200",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3B9jFWGmYB",
+  "publico": null,
+  "produto": "shopee:22594468458",
+  "preco": 499.9,
+  "shopee": [
+   811034337,
+   22594468458
+  ],
+  "cupom": null,
+  "msg": "PspnLwlxkRte_HQ-wtUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspnLwlxkRte_HQ-wtUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso.0CJslo7eNcc-1zEBq53iqHP95g-B_Q"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Philco Extreme Bluetooth V5.1 600W PCX5200*\n\nDe ~R$746~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9jFWGmYB",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mudiw8tzp79k50"
+ },
+ "3323489": {
+  "quando": "2026-12-13T14:30:38.554871",
+  "titulo": "Caixa de Som Torre PULSEBOX 3 1300W Bluetooth Pulse - SP519 Bivolt",
+  "loja": "shopee"
+ },
+ "3323519": {
+  "quando": "2026-12-13T14:30:40.375231",
+  "titulo": "Smart TV Philips 75 4K UHD Google TV Dolby Vision",
+  "loja": "shopee"
+ },
+ "3323476": {
+  "quando": "2026-12-13T14:30:42.012867",
+  "titulo": "Smart TV Philips LED 4K UHD 75 Google TV Dolby Vision",
+  "loja": "shopee"
+ },
+ "3323281": {
+  "quando": "2026-12-13T14:31:55.004869",
+  "titulo": "Kit 10 Cuecas Boxer Polo Wear",
+  "link": "https://meli.la/2eP7DpG",
+  "publico": "masculino",
+  "produto": "MLB4161657131",
+  "preco": 88.9,
+  "cupom": {
+   "codigo": "VESTIDOSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psqxb72dY6v.fx0-whcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqxb72dY6v.fx0-whcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspZYq7zKS.aoi4-164Bq53iqHP95g-B_U"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Cuecas Masculinas Boxer Microfibra Polo Wear Sortido*\n\nDe ~R$199~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$75*\n\n👉 *Pegar promoção:* https://meli.la/2eP7DpG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703205-MLB89664660440_082025-P.webp"
  }
 }
