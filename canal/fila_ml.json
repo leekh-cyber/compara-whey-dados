@@ -633,15 +633,20 @@
   "cupom": null
  },
  {
-  "id": "3322999",
-  "quando": "2026-12-13T09:45:06.440295",
-  "titulo": "Relogio Masculino Original Prata A Prova D'agua 6010",
-  "texto": "*Opk Relógio Masculino Original Prata À Prova D'água 6010*\n\nPor *R$73* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/11bYqYP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907844-MLB82669186517_022025-P.webp",
-  "link": "https://meli.la/11bYqYP",
-  "produto": "MLB5225236028",
-  "publico": "masculino",
-  "preco": 73.14,
-  "cupom": null
+  "id": "3323083",
+  "quando": "2026-12-13T10:20:04.925090",
+  "titulo": "Perfume Armani Power Of You Emporio 90ml Feminino",
+  "texto": "*Perfume Feminino Giorgio Armani Emporio Power Of You Eau De Parfum 90 Ml*\n\nDe ~R$989~\nPor *R$579* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$521*\n\n👉 *Pegar promoção:* https://meli.la/1vMoCua\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841226-MLA109726985683_032026-P.webp",
+  "link": "https://meli.la/1vMoCua",
+  "produto": "MLB67373298",
+  "publico": "feminino",
+  "preco": 579.48,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
