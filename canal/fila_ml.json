@@ -468,40 +468,6 @@
   }
  },
  {
-  "id": "3322504",
-  "quando": "2026-12-12T22:32:50.465443",
-  "titulo": "Kit Camisetas Aramis Pretabrancaazul Marinho - Original",
-  "texto": "*Kit Camisetas Aramis Preta/branca/azul Marinho - Original*\n\nDe ~R$675~\nPor *R$320* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$288*\n\n👉 *Pegar promoção:* https://meli.la/2vNudiQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_899500-MLB100376210522_122025-P.webp",
-  "link": "https://meli.la/2vNudiQ",
-  "produto": "MLB6028337764",
-  "publico": "masculino",
-  "preco": 319.99,
-  "cupom": {
-   "codigo": "CORREAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3322452",
-  "quando": "2026-12-12T22:32:59.331080",
-  "titulo": "Relógio Orient Masculino Mbss1004a Prata Analógico Aço Inoxidável",
-  "texto": "*Relógio Orient Masculino MBSS1004A Prata Analógico Aço Inoxidável*\n\nDe ~R$397~\nPor *R$269* 🔥 no pix\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$213*\n\n👉 *Pegar promoção:* https://meli.la/1mErKKr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717779-MLA113357821479_062026-P.webp",
-  "link": "https://meli.la/1mErKKr",
-  "produto": "MLB23096088",
-  "publico": "masculino",
-  "preco": 269.1,
-  "cupom": {
-   "codigo": "CORREAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3322496",
   "quando": "2026-12-12T22:33:03.518056",
   "titulo": "Calça Alfaiataria Vicenza Masculina Confort Em Promoção",
@@ -644,6 +610,40 @@
   "preco": 111.0,
   "cupom": {
    "codigo": "W9MELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3323211",
+  "quando": "2026-12-13T12:05:04.317235",
+  "titulo": "Kit com 2 Top Academia Puma",
+  "texto": "*Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão*\n\nDe ~R$163~\nPor *R$78* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$66*\n\n👉 *Pegar promoção:* https://meli.la/1d2Yjmr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.webp",
+  "link": "https://meli.la/1d2Yjmr",
+  "produto": "MLB5223814662",
+  "publico": "feminino",
+  "preco": 77.99,
+  "cupom": {
+   "codigo": "VESTIDOSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3323227",
+  "quando": "2026-12-13T12:05:11.018746",
+  "titulo": "Kit 2 Calça Pantalona Feminina Alfaiataria Elegante C Cinto",
+  "texto": "*Kit 2 Calça Pantalona Feminina Alfaiataria Elegante C/ Cinto*\n\nDe ~R$127~\nPor *R$72* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$61*\n\n👉 *Pegar promoção:* https://meli.la/23Emeq9",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900415-MLB113922004885_062026-P.webp",
+  "link": "https://meli.la/23Emeq9",
+  "produto": "MLB5580606974",
+  "publico": "feminino",
+  "preco": 72.19,
+  "cupom": {
+   "codigo": "VESTIDOSMELI",
    "id": null,
    "publicado": null,
    "ate": null
