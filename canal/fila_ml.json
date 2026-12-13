@@ -587,23 +587,6 @@
   }
  },
  {
-  "id": "3322547",
-  "quando": "2026-12-12T23:08:11.325592",
-  "titulo": "Kit 6 Camisetas Mais Procuradas Alpha",
-  "texto": "*Kit 6 Camisetas Mais Procuradas Alpha*\n\nDe ~R$299~\nPor *R$134* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/2LH6JuQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.webp",
-  "link": "https://meli.la/2LH6JuQ",
-  "produto": "MLB4081012173",
-  "publico": "masculino",
-  "preco": 133.9,
-  "cupom": {
-   "codigo": "CORREAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3322604",
   "quando": "2026-12-12T23:42:50.242773",
   "titulo": "Vestido Feminino Recanto De Flor Farm Recanto De Flor Seda Florido P",
@@ -638,15 +621,27 @@
   }
  },
  {
-  "id": "3322809",
-  "quando": "2026-12-13T08:35:04.311420",
-  "titulo": "Kit 3 Camisetas Algodão Polo Wear",
-  "texto": "*Kit 3 Camisetas Masculinas Algodão Polo Wear*\n\nDe ~R$179~\nPor *R$85* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LYSEok\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644316-MLB119496208244_112026-P.webp",
-  "link": "https://meli.la/2LYSEok",
-  "produto": "MLB7418193102",
+  "id": "3322839",
+  "quando": "2026-12-13T09:10:05.405489",
+  "titulo": "Kit Tripack Meias Fila Cano Alto Fbox Masculina Preta 3 Meia",
+  "texto": "*Kit Tripack Meias Fila Cano Alto Fbox Masculina Preta 3 Meia Pretas Logo 34-38*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CyQtBv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931154-MLB110128901442_042026-P.webp",
+  "link": "https://meli.la/1CyQtBv",
+  "produto": "MLB4918445347",
   "publico": "masculino",
-  "preco": 84.9,
+  "preco": 39.9,
+  "cupom": null
+ },
+ {
+  "id": "3322842",
+  "quando": "2026-12-13T09:10:15.623536",
+  "titulo": "Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa",
+  "texto": "*Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa*\n\nDe ~R$143~\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/317H5CW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-P.webp",
+  "link": "https://meli.la/317H5CW",
+  "produto": "MLB61642613",
+  "publico": null,
+  "preco": 76.34,
   "cupom": null
  }
 ]
