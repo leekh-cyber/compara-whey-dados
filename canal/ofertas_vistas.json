@@ -1,45 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T14:30:28.380226",
+  "quando": "2026-12-13T15:00:32.289196",
   "titulo": "ultima rodada da nuvem"
- },
- "3210480": {
-  "quando": "2026-11-13T15:00:35.053694",
-  "titulo": "Kit 3 Tênis Infantil (Tam. 20 ao 30)",
-  "loja": "shopee"
- },
- "3210387": {
-  "quando": "2026-11-13T15:00:39.797822",
-  "titulo": "Ventilador de Mesa Prime Air Maxx Force 6 Pás 60W",
-  "loja": "shopee"
- },
- "3210401": {
-  "quando": "2026-11-13T15:00:41.274622",
-  "titulo": "Kit 6 Peças de Roupas Infantil (6 meses a 10 anos)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8AXdO2sp6U",
-  "publico": null,
-  "produto": "shopee:23397999673",
-  "preco": 47.99,
-  "shopee": [
-   989001237,
-   23397999673
-  ],
-  "cupom": null
- },
- "3208785": {
-  "quando": "2026-11-13T15:01:49.105880",
-  "titulo": "Tênis Nike Air Zoom Upturn (3 cores)",
-  "link": "https://meli.la/1g3gNTF",
-  "publico": "masculino",
-  "produto": "MLB5377613184",
-  "preco": 399.99,
-  "cupom": {
-   "codigo": "MELIGARANTE25",
-   "id": "71961",
-   "publicado": "2026-11-12T10:16:27-03:00",
-   "ate": "2026-12-12T23:59:59-0300"
-  }
  },
  "cupom:QUEROPROMOS25": {
   "quando": "2026-11-13T15:30:07.028423",
@@ -24637,15 +24599,7 @@
    820526675,
    23893576633
   ],
-  "cupom": null,
-  "msg": "PsrNtWoCtt3qneg-wi4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrNtWoCtt3qneg-wi4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.CvqwVqys0HM-14sBq53iqHP95g-BzE"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*VESTIDO LAÇO UM OMBRO SÓ MIDI FEMININO SOLTINHO FESTA MULA MANCA NULA MANGA CONVIDADA CASAMENTO CIVIL*\n\nDe ~R$167~\nA partir de *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQ6T24CXr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb16z723arjt5e",
-  "conferido": "2026-12-12T12:36:37.315384"
+  "cupom": null
  },
  "3311834": {
   "quando": "2026-12-10T15:01:52.908943",
@@ -24655,14 +24609,6 @@
   "produto": "MLB64322156",
   "preco": 124.11,
   "cupom": null,
-  "msg": "PsoR3WwCLdCGggk-wr8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoR3WwCLdCGggk-wr8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrEYh.Q11ETe4Y-1woBq53iqHP95g-BzI"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Philips OneBlade Aparador e Barbeador Elétrico com Pente Ajustável 5 em 1 | Raspa, Apara e Contorna | Uso Seco e Molhado | 100% À Prova d'Água | Sem Fio | Bivolt | QP1425/10*\n\nDe ~R$212~\nPor *R$124* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1hPVaQE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_750670-MLA118429558724_102026-P.webp",
-  "conferido": "2026-12-11T10:04:13.630934",
   "encerrada": "2026-12-11T10:05:23.289759"
  },
  "3310234": {
@@ -26056,7 +26002,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Polo Masculina Lacoste  - Original*\n\nDe ~R$487~\nPor *R$225* 🔥\n\n🎟️ Cupom: *ZFMELI*\n\n👉 *Pegar promoção:* https://meli.la/1LNFqTV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_765079-MLB87929969346_072025-P.webp",
-  "conferido": "2026-12-13T08:35:22.737639"
+  "conferido": "2026-12-13T15:03:56.168181"
  },
  "3310270": {
   "quando": "2026-12-11T16:01:55.509537",
@@ -26073,7 +26019,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Bíblia Sagrada Masculina - Yeshua | ARC - João Ferreira de Almeida - Harpa - Editora Rei Das Bíblias*\n\nDe ~R$39~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uXYF9z",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_941451-MLA118557617757_102026-P.webp",
-  "conferido": "2026-12-13T08:35:25.762339"
+  "conferido": "2026-12-13T15:03:59.091815"
  },
  "3315934": {
   "quando": "2026-12-11T16:30:41.519746",
@@ -27679,7 +27625,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 6 Pares De Meias Lupo Sport Cano Médio Esportiva Adulto Em Algodão*\n\nDe ~R$102~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPOLfS3pI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mv5zhrhmsl4zf8",
-  "conferido": "2026-12-13T11:33:58.104867"
+  "conferido": "2026-12-13T15:03:54.294273"
  },
  "3319962": {
   "quando": "2026-12-12T13:01:50.025026",
@@ -27716,7 +27662,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Cadeira de Escritório Dr. Office Ergo, Mesh, 3D, Altura Ajustável, Branco e Cinza, DR-CH-EGR3DWGF*\n\nDe ~R$1666~\nPor *R$750* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJRtQen07",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-munzh6eerk00e1",
-  "conferido": "2026-12-13T11:33:58.487609"
+  "conferido": "2026-12-13T15:03:54.799670"
  },
  "3319865": {
   "quando": "2026-12-12T13:02:03.146082",
@@ -28554,7 +28500,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Camiseta Flamengo EQT Adidas 2026*\n\nDe ~R$352~\nPor *R$250* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpWPfj1ph",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msfr97z0urrbf4",
-  "conferido": "2026-12-13T11:33:58.672891"
+  "conferido": "2026-12-13T15:03:55.061242"
  },
  "3321157": {
   "quando": "2026-12-12T16:32:02.181104",
@@ -28576,7 +28522,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Whey Core 70% de Proteína Concentrada -   900g - Soldiers Nutrition*\n\nDe ~R$99~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnJMTPL55",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqrtpomr4hdv7c",
-  "conferido": "2026-12-13T11:33:58.882632"
+  "conferido": "2026-12-13T15:03:55.449852"
  },
  "3321180": {
   "quando": "2026-12-12T16:33:17.620009",
@@ -28891,7 +28837,8 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 2 Camisetas Oversized Feminina Streetwear Casual Gym Preta Halter/ Marrom Haltergym M*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1Ln7SKJ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_684963-MLB115741554745_082026-P.webp",
-  "conferido": "2026-12-13T08:35:28.583009"
+  "conferido": "2026-12-13T15:04:01.969114",
+  "encerrada": "2026-12-13T15:05:12.051665"
  },
  "3321558": {
   "quando": "2026-12-12T18:00:36.193613",
@@ -28963,7 +28910,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Bolsa Baguete Calvin Klein Adultos Cf6of86bl547 Amarelo Lisa Níquel Marrom*\n\nDe ~R$990~\nPor *R$450* 🔥\n\n🎟️ ~Cupom: MELHORESOFERTAS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/1sGJKc9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_786784-MLA116274835274_092026-P.webp",
-  "conferido": "2026-12-13T08:35:31.381846"
+  "conferido": "2026-12-13T15:05:14.051778"
  },
  "cupom:SEMPREOFF": {
   "quando": "2026-12-12T18:30:29.942354",
@@ -29088,7 +29035,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 3 Camiseta Camisa Estilo Casual Paris 100% Algodão*\n\nDe ~R$109~\nPor *R$68* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n💸 Com o cupom: *R$58*\n\n👉 *Pegar promoção:* https://meli.la/1zdMhSo",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_923947-MLB113460649544_072026-P.webp",
-  "conferido": "2026-12-13T08:35:34.622461"
+  "conferido": "2026-12-13T15:05:17.533306"
  },
  "3321840": {
   "quando": "2026-12-12T19:00:35.572131",
@@ -29277,7 +29224,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Bicicleta Elétrica Scooter Aro 20 1000w 48v Lítio 7 Marchas NFC*\n\nDe ~R$7971~\nPor *R$5899* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ip0yVTyX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mvnh4of7vlz446",
-  "conferido": "2026-12-13T12:02:57.073648"
+  "conferido": "2026-12-13T15:03:55.925002"
  },
  "3321939": {
   "quando": "2026-12-12T20:01:45.215864",
@@ -29894,7 +29841,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Talher 25 Peças Organizador Talher Cozinha Aço Inoxidável Premium Presenta Chá Casa Nova*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115EGo6OL5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-munt637kmuip51",
-  "conferido": "2026-12-13T11:35:08.501614"
+  "conferido": "2026-12-13T15:03:55.748541"
  },
  "3322547": {
   "quando": "2026-12-13T08:31:47.855942",
@@ -29954,7 +29901,8 @@
    "120363411869793766@newsletter": "PsoQFCuKSbsCnlc-1wwBq53iqHP95g-B98"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Masculinas Algodão Polo Wear*\n\nDe ~R$179~\nPor *R$85* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LYSEok\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644316-MLB119496208244_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644316-MLB119496208244_112026-P.webp",
+  "conferido": "2026-12-13T15:05:20.219418"
  },
  "3322897": {
   "quando": "2026-12-13T09:30:38.431705",
@@ -30576,5 +30524,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Cuecas Masculinas Boxer Microfibra Polo Wear Sortido*\n\nDe ~R$199~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$75*\n\n👉 *Pegar promoção:* https://meli.la/2eP7DpG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703205-MLB89664660440_082025-P.webp"
+ },
+ "3323535": {
+  "quando": "2026-12-13T15:00:36.867937",
+  "titulo": "Guardanapos Premium Natal Decorado Papai Noel Boneco de Neve Árvore Festa Mesa",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1W1VIVbPQ0",
+  "publico": null,
+  "produto": "shopee:58220631543",
+  "preco": 22.9,
+  "shopee": [
+   456073469,
+   58220631543
+  ],
+  "cupom": null,
+  "msg": "PsrTMjvZJGT1bBE-1xoBq53iqHP95g-B_Y",
+  "msgs": {
+   "120363411869793766@newsletter": "PsrTMjvZJGT1bBE-1xoBq53iqHP95g-B_Y"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guardanapos Premium Natal Decorado Papai Noel Boneco de Neve Árvore Festa Mesa Posta Natalina*\n\nDe ~R$27~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1VIVbPQ0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mucfwvftfrwh98"
+ },
+ "3323277": {
+  "quando": "2026-12-13T15:02:46.941165",
+  "titulo": "Kit Com 10 Cuecas Boxer Microfibra Sem Costura Santara",
+  "link": "https://meli.la/2pLEq6b",
+  "publico": "masculino",
+  "produto": "MLB6706430950",
+  "preco": 59.99,
+  "cupom": {
+   "codigo": "VESTIDOSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqcismhOB2P79U-wsMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqcismhOB2P79U-wsMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspA8ubIhNtTeFI-1xUBq53iqHP95g-B_c"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 10 Cuecas Boxer Microfibra Sem Costura Santara Sortidas Liso G*\n\nPor *R$60* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$51*\n\n👉 *Pegar promoção:* https://meli.la/2pLEq6b\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_639016-MLB110233995384_052026-P.webp"
  }
 }
