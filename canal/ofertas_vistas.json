@@ -1,44 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T15:00:32.289196",
+  "quando": "2026-12-13T15:30:25.663342",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:QUEROPROMOS25": {
-  "quando": "2026-11-13T15:30:07.028423",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Casa, Moda e mais",
-  "id": "71980",
-  "publicado": "2026-11-13T10:16:22-03:00",
-  "ate": "2026-12-13T23:59:59-0300"
- },
- "3208744": {
-  "quando": "2026-11-13T15:31:12.974392",
-  "titulo": "Short Dri-fit Nike Flex K Graphic 7 Masculino",
-  "link": "https://meli.la/193Kv5j",
-  "publico": "masculino",
-  "produto": "MLB4964967659",
-  "preco": 99.99,
-  "cupom": {
-   "codigo": "MELIGARANTE25",
-   "id": "71961",
-   "publicado": "2026-11-12T10:16:27-03:00",
-   "ate": "2026-12-12T23:59:59-0300"
-  },
-  "encerrada": "2026-11-13T22:00:42.773315"
- },
- "3209816": {
-  "quando": "2026-11-13T15:32:17.701775",
-  "titulo": "Desobstruidora De Alta Pressão Wap Ousada Plus 2200 Ultra 1500w Com 1750psi",
-  "link": "https://meli.la/2n1jgMG",
-  "publico": null,
-  "produto": "MLB18197268",
-  "preco": 368.1,
-  "cupom": {
-   "codigo": "PARTIUREFORMA",
-   "id": "71976",
-   "publicado": "2026-11-13T09:16:51-03:00",
-   "ate": "2026-11-13T23:59:59-0300",
-   "encerrado": "2026-11-14T08:03:33.620817"
-  }
  },
  "3210726": {
   "quando": "2026-11-13T16:00:40.439378",
@@ -24629,14 +24592,6 @@
    56053554136
   ],
   "cupom": null,
-  "msg": "PsqLMKOIDY410SE-wkABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqLMKOIDY410SE-wkABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqJJRmeGZke57Q-11sBq53iqHP95g-BzM"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*QCY MeloBuds N20 Fones De Ouvido Sem Fio Híbridos Com Cancelamento De Ruído*\n\nDe ~R$270~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Ccl8lhFX",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mie4hehf7u9vdf",
-  "conferido": "2026-12-11T09:03:58.810309",
   "encerrada": "2026-12-11T09:05:07.746396"
  },
  "3311959": {
@@ -24647,14 +24602,6 @@
   "produto": "MLB6416778118",
   "preco": 148.88,
   "cupom": null,
-  "msg": "PsqESRpTNzph8Tc-whcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqESRpTNzph8Tc-whcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.2FdCGf_Ugnc-1wcBq53iqHP95g-BzQ"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Perfume Árabe Durrat Al Aroos Feminino 85ml Edp Original*\n\nDe ~R$219~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2DFwQmd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715459-MLB100776588921_122025-P.webp",
-  "conferido": "2026-12-12T08:35:32.521173",
   "encerrada": "2026-12-12T08:36:44.010346"
  },
  "3312125": {
@@ -26069,7 +26016,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Mochila para Notebook Impermeável e Reforçada com Entrada USB – 25 a 40L, Masculina e Feminina*\n\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VSLC1D",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_864453-MLB121128833040_122026-P.webp",
-  "conferido": "2026-12-13T09:05:25.687930"
+  "conferido": "2026-12-13T15:35:26.588196"
  },
  "3315947": {
   "quando": "2026-12-11T17:00:36.738268",
@@ -26479,7 +26426,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tenis 9060 Masculino Casual e Esportivo Leve Confortável Macio Solado Emborrachado Resistente Bonito*\n\nDe ~R$191~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHvCz1JGZ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muummtlpyfica0",
-  "conferido": "2026-12-13T12:32:50.708205"
+  "conferido": "2026-12-13T15:35:16.110246"
  },
  "3317988": {
   "quando": "2026-12-12T08:02:57.380338",
@@ -27183,7 +27130,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Suporte Articulado Para Monitor Zinnia Nimbo 110 Soft Blue Edition, 17 Pol a 32 Pol, Branco, ZNO-SBLUE110-WL01-V2*\n\nDe ~R$279~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2Ec7owGL",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcvpb7uyqdc43",
-  "conferido": "2026-12-13T12:05:20.902322"
+  "conferido": "2026-12-13T15:35:15.188317"
  },
  "3319016": {
   "quando": "2026-12-12T11:03:02.410130",
@@ -27205,7 +27152,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin, 8GB, GDDR6, Ray Tracing, 256 Bits, GN-GC-RNNV2060S8GD6*\n\nDe ~R$3461~\nPor *R$1800* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9hQMmKI8",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mw7lsazh7fnx14",
-  "conferido": "2026-12-13T12:32:50.052241"
+  "conferido": "2026-12-13T15:35:15.869579"
  },
  "3319130": {
   "quando": "2026-12-12T11:01:41.685532",
@@ -27797,7 +27744,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Monitor Gamer Mancer Horizon Z4 Pro, 27 Pol, VA, FHD, 1ms, 200Hz, HDMI/DP, MCR-HZ4PRO27-BL2*\n\nDe ~R$1501~\nPor *R$796* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5yBRl7TL",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqowrx7y8web26",
-  "conferido": "2026-12-13T12:04:07.591034"
+  "conferido": "2026-12-13T15:32:50.999112"
  },
  "3320209": {
   "quando": "2026-12-12T13:32:10.985259",
@@ -27819,7 +27766,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Controle Sem Fio Xbox - Shock Blue*\n\nDe ~R$649~\nPor *R$409* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwIK5NU84",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mv6e69en95ohb6",
-  "conferido": "2026-12-13T12:04:07.930873"
+  "conferido": "2026-12-13T15:32:51.363334"
  },
  "3320199": {
   "quando": "2026-12-12T13:30:40.155092",
@@ -28015,7 +27962,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Coala Coleção de Lançamentos - Limpadores Perfumados Coala 500ml*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q2zzNqXhJ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a",
-  "conferido": "2026-12-13T12:05:19.466748"
+  "conferido": "2026-12-13T15:32:52.583851"
  },
  "3320355": {
   "quando": "2026-12-12T14:02:59.107699",
@@ -28047,7 +27994,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Moto Elétrica infantil Extreme Halei 24V Laranja 250W Suporta Até 65 kg*\n\nDe ~R$3219~\nPor *R$1674* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xkEaFEz7",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mqerzuc7h98j9e",
-  "conferido": "2026-12-13T12:05:19.739834"
+  "conferido": "2026-12-13T15:32:52.829477"
  },
  "3320406": {
   "quando": "2026-12-12T14:04:27.716839",
@@ -28591,7 +28538,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Aspirador para Carro Portátil 12v, 420ml Sólido, Pequeno Wap Car 12v2*\n\nDe ~R$140~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LECOzTwDc",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825af-mte44ixnk1ky43",
-  "conferido": "2026-12-13T12:05:18.023599"
+  "conferido": "2026-12-13T15:32:51.596690"
  },
  "3321310": {
   "quando": "2026-12-12T17:03:00.441138",
@@ -28613,7 +28560,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby*\n\nDe ~R$809~\nA partir de *R$340* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Cg3GYbuf",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyu-mcku783el48n7e",
-  "conferido": "2026-12-13T12:05:18.438977"
+  "conferido": "2026-12-13T15:32:51.821304"
  },
  "3321235": {
   "quando": "2026-12-12T17:01:40.705403",
@@ -28748,7 +28695,8 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Caminhão Dinossauro Cegonha Brinquedo Menino Pista de Carrinho Maleta Lançador*\n\nDe ~R$181~\nA partir de *R$81* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80ExbsVlWd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mt5g0a40kt1he6",
-  "conferido": "2026-12-13T12:05:20.041165"
+  "conferido": "2026-12-13T15:32:53.094782",
+  "encerrada": "2026-12-13T15:34:04.663941"
  },
  "3321368": {
   "quando": "2026-12-12T17:32:00.520491",
@@ -28770,7 +28718,8 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Eudora Kit Presente Imensi Alive (2 itens)*\n\nDe ~R$158~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgbnKR69v",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv5-mn66wgr7ocg590",
-  "conferido": "2026-12-13T12:05:20.460230"
+  "conferido": "2026-12-13T15:34:04.663969",
+  "encerrada": "2026-12-13T15:35:14.708850"
  },
  "3321332": {
   "quando": "2026-12-12T17:30:40.811265",
@@ -29101,7 +29050,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Pijama Feminino Americano Botões Para Amamentação Baby Doll*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n🎟️ Cupom: *PROMOFLASH18*\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/2t9NZZu",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_780356-MLB109559506798_042026-P.webp",
-  "conferido": "2026-12-13T09:05:13.467318"
+  "conferido": "2026-12-13T15:35:16.353974"
  },
  "3321851": {
   "quando": "2026-12-12T19:30:31.280849",
@@ -29188,7 +29137,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional Cor-1 G*\n\nDe ~R$78~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1py2PAJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_996753-MLB89971829846_082025-P.webp",
-  "conferido": "2026-12-13T09:05:15.980841"
+  "conferido": "2026-12-13T15:35:18.980713"
  },
  "cupom:BELEZA15": {
   "quando": "2026-12-12T20:00:36.462544",
@@ -29269,7 +29218,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tênis Flyer Runner Mesh Feminino Puma*\n\nDe ~R$299~\nPor *R$168* 🔥\n\n🎟️ Cupom: *BTMELI*\n💸 Com o cupom: *R$137*\n\n👉 *Pegar promoção:* https://meli.la/1pfYPiA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939850-MLB85938483009_062025-P.webp",
-  "conferido": "2026-12-13T09:05:18.385787"
+  "conferido": "2026-12-13T15:35:21.590068"
  },
  "3322109": {
   "quando": "2026-12-12T20:30:37.287503",
@@ -29296,7 +29245,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tênis Oakley Stern Original Adulto Masculino*\n\nDe ~R$699~\nA partir de *R$391* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnJcsapTi",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-msvpjbwr9yx2fc",
-  "conferido": "2026-12-13T12:05:18.826612"
+  "conferido": "2026-12-13T15:32:52.025903"
  },
  "3322148": {
   "quando": "2026-12-12T20:32:06.935713",
@@ -29318,7 +29267,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 2 Camisa Masculina Jeans Slim Premium Social*\n\nDe ~R$298~\nPor *R$185* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQA1ZX7xy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mo7359n7qs5ga0",
-  "conferido": "2026-12-13T12:05:19.139926"
+  "conferido": "2026-12-13T15:32:52.266419"
  },
  "3322134": {
   "quando": "2026-12-12T20:30:40.384948",
@@ -29420,7 +29369,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tênis Mormaii Urban Essence Unissex - Diversas Cores Preto 36 Br*\n\nDe ~R$169~\nPor *R$137* 🔥\n\n🎟️ Cupom: *DATADUPLAMELI*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1ZevDJD\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817078-MLB122198966857_112026-P.webp",
-  "conferido": "2026-12-13T09:05:23.166923"
+  "conferido": "2026-12-13T15:35:24.051897"
  },
  "3322185": {
   "quando": "2026-12-12T21:00:44.191596",
@@ -29885,7 +29834,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mega Kit Colorir Capa Dura + 80 Canetinhas de Brinde*\n\nDe ~R$59~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3mQUF3YT",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mv4s4kqqcbnu9f",
-  "conferido": "2026-12-13T12:05:20.653189"
+  "conferido": "2026-12-13T15:35:14.708877"
  },
  "3322809": {
   "quando": "2026-12-13T09:01:45.361311",
@@ -29940,7 +29889,8 @@
    "120363411869793766@newsletter": "PsqkH0NkzipoOW8-17QBq53iqHP95g-B.E"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Tripack Meias Fila Cano Alto Fbox Masculina Preta 3 Meia Pretas Logo 34-38*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CyQtBv\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931154-MLB110128901442_042026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931154-MLB110128901442_042026-P.webp",
+  "conferido": "2026-12-13T15:35:29.095801"
  },
  "3322852": {
   "quando": "2026-12-13T10:00:33.345478",
@@ -30234,7 +30184,8 @@
    "120363411869793766@newsletter": "PsrLfNCrs7R_oPU-1wkBq53iqHP95g-B.w"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carrinho Passeio Infantil de Empurrar Totokinha Carro de Brinquedo*\n\nDe ~R$130~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907W3z2zoJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6476gbk19ki0b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6476gbk19ki0b",
+  "conferido": "2026-12-13T15:35:15.585179"
  },
  "3323227": {
   "quando": "2026-12-13T12:31:43.910380",
@@ -30565,5 +30516,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 10 Cuecas Boxer Microfibra Sem Costura Santara Sortidas Liso G*\n\nPor *R$60* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$51*\n\n👉 *Pegar promoção:* https://meli.la/2pLEq6b\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_639016-MLB110233995384_052026-P.webp"
+ },
+ "3323604": {
+  "quando": "2026-12-13T15:30:30.673499",
+  "titulo": "Macacão Feminino Curto Zíper Manga Curta",
+  "loja": "shopee"
+ },
+ "3323582": {
+  "quando": "2026-12-13T15:30:32.461312",
+  "titulo": "Cesto De Roupa Suja Bambu Dobrável Redondo 57L",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4LLghlsrMm",
+  "publico": null,
+  "produto": "shopee:21997417005",
+  "preco": 53.15,
+  "shopee": [
+   762383390,
+   21997417005
+  ],
+  "cupom": null,
+  "msg": "Psq6YjzZZYRzbYc-wmUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq6YjzZZYRzbYc-wmUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoM8Lou5u3cqSQ-14IBq53iqHP95g-B_g"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cesto De Roupa Suja Bambu Dobrável Redondo 57L Grande Organizador Forrado Tampa Alças Banheiro Lavanderia Multiuso*\n\nDe ~R$90~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLghlsrMm",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-msbkpyyx2yh189"
+ },
+ "3322187": {
+  "quando": "2026-12-13T15:31:43.497694",
+  "titulo": "Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43",
+  "link": "https://meli.la/2XdxsjF",
+  "publico": "masculino",
+  "produto": "MLB7894693938",
+  "preco": 58.99,
+  "cupom": {
+   "codigo": "MODODIVA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspcA2aEFmgpGvg-wpABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspcA2aEFmgpGvg-wpABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoGwQv20NtAiOA-12gBq53iqHP95g-B_k"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$59* 🔥\n\n🎟️ Cupom: *MODODIVA*\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp"
  }
 }
