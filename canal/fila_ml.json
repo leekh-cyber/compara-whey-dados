@@ -371,13 +371,25 @@
   }
  },
  {
-  "id": "3322179",
-  "quando": "2026-12-12T20:48:12.998824",
-  "titulo": "Tênis Masculino Casual Aramis Daily Slip Confortável Moderno",
-  "texto": "*Tênis Masculino Casual Aramis Daily Slip Confortável Moderno Preto-off White 40 Br*\n\nPor *R$135* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/1W6dqce\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717173-MLB113734307510_072026-P.webp",
-  "link": "https://meli.la/1W6dqce",
-  "produto": "MLB7238722220",
+  "id": "3322311",
+  "quando": "2026-12-12T21:22:50.289221",
+  "titulo": "Kit 6 Camisetas Masculina Academia Dry Fit Malha Fria Treino 1 De Cada Cor Camuflado",
+  "texto": "*Kit 6 Camisetas Masculina Academia Dry Fit Malha Fria Treino 1 De Cada Cor Camuflado G*\n\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21wKM4B",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642411-MLB118973852905_102026-P.webp",
+  "link": "https://meli.la/21wKM4B",
+  "produto": "MLB7594203574",
+  "publico": "masculino",
+  "preco": 107.4,
+  "cupom": null
+ },
+ {
+  "id": "3322243",
+  "quando": "2026-12-12T21:22:58.116275",
+  "titulo": "Tenis Masculino Casual Aramis Daily Slip Confortavel Moderno Azul-escuro 38 Br",
+  "texto": "*Tênis Masculino Casual Aramis Daily Slip Confortável Moderno Azul-escuro 38 Br*\n\nPor *R$135* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/1WUsX2P\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956761-MLB115026431821_072026-P.webp",
+  "link": "https://meli.la/1WUsX2P",
+  "produto": "MLB7238753596",
   "publico": "masculino",
   "preco": 134.99,
   "cupom": {
@@ -386,5 +398,34 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3322336",
+  "quando": "2026-12-12T21:23:10.456070",
+  "titulo": "Sapato Social Masculino Mocassim Adulto Tratorado Moderno",
+  "texto": "*Sapato Social Masculino Mocassim Adulto Tratorado Moderno*\n\nDe ~R$299~\nPor *R$172* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$140*\n\n👉 *Pegar promoção:* https://meli.la/14YxPe9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_986372-MLB91198208629_082025-P.webp",
+  "link": "https://meli.la/14YxPe9",
+  "produto": "MLB4180050303",
+  "publico": "masculino",
+  "preco": 171.94,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322338",
+  "quando": "2026-12-12T21:23:20.228854",
+  "titulo": "Jaqueta Casaco Corta Vento Rock Saints Liso",
+  "texto": "*Jaqueta Casaco Corta Vento Rock Saints Liso*\n\nDe ~R$99~\nPor *R$52* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2T9M1QG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.webp",
+  "link": "https://meli.la/2T9M1QG",
+  "produto": "MLB3141412477",
+  "publico": "masculino",
+  "preco": 52.0,
+  "cupom": null
  }
 ]
