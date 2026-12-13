@@ -1,7 +1,19 @@
 {
-  "atualizado": "2026-12-11T23:30-03:00",
+  "atualizado": "2026-12-12T22:11-03:00",
   "fonte": "Promobit",
   "cupons": [
+    {
+      "codigo": "ECONOMIZE",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Esportes, Saúde e mais com cupom Mercado Livre",
+      "suplementos": true,
+      "automatico": false,
+      "ate": "2026-12-24T23:59:59-03:00",
+      "publicado": "2026-12-12T16:56-03:00"
+    },
     {
       "codigo": "MELIGARANTE35",
       "pct": 35,
@@ -42,37 +54,25 @@
       "codigo": "CHEGUEIML30",
       "pct": 30,
       "fixo": null,
-      "minimo": 0.0,
+      "minimo": 1.0,
       "teto": 500.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
-      "ate": null,
+      "ate": "2026-12-31T23:59:59-03:00",
       "publicado": "2026-12-11T00:00-03:00"
     },
     {
-      "codigo": "APROVEITAHJ",
-      "pct": 10,
+      "codigo": "DESCONTO",
+      "pct": 25,
       "fixo": null,
-      "minimo": 199.0,
-      "teto": 100.0,
+      "minimo": 1.0,
+      "teto": 500.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
-      "ate": "2026-12-11T23:59:59-03:00",
-      "publicado": "2026-12-11T08:00-03:00"
-    },
-    {
-      "codigo": "PERFUMES10OFF",
-      "pct": 10,
-      "fixo": null,
-      "minimo": 120.0,
-      "teto": 50.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-11T00:00-03:00"
+      "ate": "2027-05-31T23:59:59-03:00",
+      "publicado": "2026-12-12T10:06-03:00"
     }
   ]
 }
