@@ -1,31 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T17:30:25.696124",
+  "quando": "2026-12-13T18:00:32.358324",
   "titulo": "ultima rodada da nuvem"
- },
- "3211249": {
-  "quando": "2026-11-13T18:00:33.935011",
-  "titulo": "Mocassim Feminino Infantil (17 ao 22, 4 cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gCh2I83WF",
-  "publico": "feminino",
-  "produto": "shopee:23498451124",
-  "preco": 39.9,
-  "shopee": [
-   1453862878,
-   23498451124
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-13T21:31:39.678932"
- },
- "3211197": {
-  "quando": "2026-11-13T18:01:40.829952",
-  "titulo": "Deo Parfum Natura Essencial Oud Masculino 100ml",
-  "link": "https://meli.la/1HZW1py",
-  "publico": "masculino",
-  "produto": "MLB19119471",
-  "preco": 169.9,
-  "cupom": null
  },
  "cupom:PROMOHOJETEM": {
   "quando": "2026-11-13T18:30:34.068321",
@@ -24599,15 +24575,7 @@
    1629595611,
    22294416118
   ],
-  "cupom": null,
-  "msg": "PsreZ30.ffVsnwE-wsEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsreZ30.ffVsnwE-wsEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqe.f9nRwlQBp8-11oBq53iqHP95g-Bz0"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 4 Toalhas de Rosto 35x75cm Cores Sortidas Para Banheiro Lavabo Treino Salão Macia Absorvente*\n\nDe ~R$50~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIdrF7LYn",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824id-meitez7u5lvnb0",
-  "conferido": "2026-12-12T16:03:08.163400"
+  "cupom": null
  },
  "3312554": {
   "quando": "2026-12-10T18:02:04.521391",
@@ -24616,15 +24584,7 @@
   "publico": "masculino",
   "produto": "MLB3584439087",
   "preco": 42.51,
-  "cupom": null,
-  "msg": "PspDPsN79NCgrtg-wjwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspDPsN79NCgrtg-wjwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq6t0McLtGc.T8-1z0Bq53iqHP95g-Bz4"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Camiseta Polo Manga Longa Com Zíper Lançamento*\n\nDe ~R$75~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Ehvgs",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_820124-MLB86562848213_062025-P.webp",
-  "conferido": "2026-12-12T17:05:21.994581"
+  "cupom": null
  },
  "3312666": {
   "quando": "2026-12-10T18:30:31.342894",
@@ -26047,7 +26007,7 @@
   },
   "texto": "🔥 *ESQUENTA 12.12*\n\n*Capa para Galaxy S23 S24 S25 FE S26 FE Plus Ultra Magnética MagSafe Translúcida Antichoque Aro Metálico*\n\nDe ~R$49~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Afp7cpdsi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mln09gn82txk8b",
-  "conferido": "2026-12-13T14:33:01.458910"
+  "conferido": "2026-12-13T18:02:53.684831"
  },
  "3310673": {
   "quando": "2026-12-11T19:01:53.965713",
@@ -26472,7 +26432,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Scooters, Motocicletas Elétricas e Triciclos Elétricos para Mobilidade Urbana*\n\nDe ~R$7331~\nA partir de *R$3299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qH5tOR2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mvna8hkj7aio81",
-  "conferido": "2026-12-13T14:33:01.049388"
+  "conferido": "2026-12-13T18:02:53.183008"
  },
  "cupom:DARROW20": {
   "quando": "2026-12-12T09:30:29.250428",
@@ -26513,7 +26473,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Camisetas Premium Masculinas Polo Wear Sortido*\n\nDe ~R$238~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwI3avrlq",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mj7707heqi2p47",
-  "conferido": "2026-12-13T14:33:01.725359"
+  "conferido": "2026-12-13T18:02:53.945926"
  },
  "3318494": {
   "quando": "2026-12-12T09:33:11.108859",
@@ -29940,7 +29900,9 @@
    "120363411869793766@newsletter": "PsqpBvuUr_.FDQE-1yQBq53iqHP95g-B.o"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Opk Relógio Masculino Original Aço Inoxidável Quartzo 8135*\n\nDe ~R$225~\nPor *R$102* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2ZoMBb3",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949688-MLB97262014051_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949688-MLB97262014051_112025-P.webp",
+  "conferido": "2026-12-13T18:02:54.350509",
+  "encerrada": "2026-12-13T18:04:04.655199"
  },
  "3322400": {
   "quando": "2026-12-13T12:01:47.718902",
@@ -29961,7 +29923,8 @@
    "120363411869793766@newsletter": "PsqtMFCxMdfWb6k-12wBq53iqHP95g-B.s"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Camisetas Masculina Academia Dry Fit Malha Fria Treino 1 De Cada Cor Camuflado G*\n\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21wKM4B",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642411-MLB118973852905_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642411-MLB118973852905_102026-P.webp",
+  "conferido": "2026-12-13T18:04:06.655345"
  },
  "3323282": {
   "quando": "2026-12-13T12:30:29.096120",
@@ -30297,7 +30260,8 @@
    "120363411869793766@newsletter": "PsrTMjvZJGT1bBE-1xoBq53iqHP95g-B_Y"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guardanapos Premium Natal Decorado Papai Noel Boneco de Neve Árvore Festa Mesa Posta Natalina*\n\nDe ~R$27~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1VIVbPQ0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mucfwvftfrwh98"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mucfwvftfrwh98",
+  "conferido": "2026-12-13T18:02:54.149150"
  },
  "3323277": {
   "quando": "2026-12-13T15:02:46.941165",
@@ -30545,5 +30509,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata Com Data e Lume*\n\nDe ~R$599~\nPor *R$266* 🔥\n\n🎟️ ~Cupom: MELHORESOFERTAS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2UYhT3D\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_859849-MLA99988756745_112025-P.webp"
+ },
+ "3321327": {
+  "quando": "2026-12-13T18:00:37.086664",
+  "titulo": "Kit 3 Camisetas Gola V Polo Wear",
+  "link": "https://meli.la/1QNrxaB",
+  "publico": "masculino",
+  "produto": "MLB7589458214",
+  "preco": 89.0,
+  "cupom": {
+   "codigo": "MODAMELI15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrE8_OK1qN1ZOg-wskBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrE8_OK1qN1ZOg-wskBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqvxve5ZJaU2Ms-1.0Bq53iqHP95g-CAI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Gola V Polo Wear*\n\nDe ~R$179~\nPor *R$89* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n\n👉 *Pegar promoção:* https://meli.la/1QNrxaB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894088-MLB115737792666_092026-P.webp"
+ },
+ "3321391": {
+  "quando": "2026-12-13T18:01:47.021367",
+  "titulo": "Essencia Masculino Polo Club Parfum Perfume",
+  "link": "https://meli.la/1UxHMHW",
+  "publico": "masculino",
+  "produto": "MLB5034009811",
+  "preco": 96.07,
+  "cupom": {
+   "codigo": "MELIGARANTE35",
+   "id": "73446",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  },
+  "msg": "PsobZx8VUILM1pw-wmoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsobZx8VUILM1pw-wmoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoxexyxOLkvVEI-18EBq53iqHP95g-CAM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Essência Masculino Polo Club Parfum Perfume Do Mato*\n\nDe ~R$169~\nPor *R$96* 🔥\n\n🎟️ Cupom: *MELIGARANTE35* (35% OFF, até R$500)\n💸 Com o cupom: *R$62*\n\n👉 *Pegar promoção:* https://meli.la/1UxHMHW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789227-MLB114541275502_082026-P.webp"
  }
 }
