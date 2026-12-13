@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T13:30:29.268709",
+  "quando": "2026-12-13T14:00:30.150316",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTAPRATEC": {
-  "quando": "2026-11-13T14:00:32.472947",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 2.699 (até R$ 300) em Eletrônicos",
-  "id": "71997",
-  "publicado": "2026-11-13T13:16:11-03:00",
-  "ate": "2026-11-13T23:59:59-0300",
-  "encerrada": "2026-11-14T08:03:09.277878"
- },
- "3210238": {
-  "quando": "2026-11-13T14:01:37.417454",
-  "titulo": "Bota Infantil Tratorada (Tam. 21 ao 28, 3 cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMR6kMub9",
-  "publico": null,
-  "produto": "shopee:58263443418",
-  "preco": 22.89,
-  "shopee": [
-   378486926,
-   58263443418
-  ],
-  "cupom": null
- },
- "3210128": {
-  "quando": "2026-11-13T14:02:45.299003",
-  "titulo": "Tênis Aramis Daily Knit Confortável Macio Azul Marinho Azul",
-  "link": "https://meli.la/2Q54dP6",
-  "publico": "masculino",
-  "produto": "MLB6863343574",
-  "preco": 219.99,
-  "cupom": {
-   "codigo": "QUEROPROMOS25",
-   "id": "71980",
-   "publicado": "2026-11-13T10:16:22-03:00",
-   "ate": "2026-12-13T23:59:59-0300"
-  }
  },
  "3210358": {
   "quando": "2026-11-13T14:30:32.828270",
@@ -24650,15 +24614,7 @@
    813109218,
    22993575049
   ],
-  "cupom": null,
-  "msg": "PsoQJssYCXBzbH0-woQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoQJssYCXBzbH0-woQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp3Xq4rLUr4anc-1zwBq53iqHP95g-By0"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Patins Lona De Freio Titan 125 Titan 150 Titan 160 Traseiro Firebreq*\n\nDe ~R$40~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LT4bBr0dI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m64s0jsdnhc526",
-  "conferido": "2026-12-12T12:05:17.791192"
+  "cupom": null
  },
  "3311719": {
   "quando": "2026-12-10T14:02:01.085236",
@@ -24667,15 +24623,7 @@
   "publico": "feminino",
   "produto": "MLB4271994243",
   "preco": 119.9,
-  "cupom": null,
-  "msg": "PspOx2RkYFS.7kw-wj8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspOx2RkYFS.7kw-wj8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrsbY9kJQTzw_E-1xIBq53iqHP95g-By4"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
-  "conferido": "2026-12-12T08:05:23.335729"
+  "cupom": null
  },
  "3311579": {
   "quando": "2026-12-10T14:30:30.497738",
@@ -29947,7 +29895,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Love Kit Franciny Ehlke Love Chilli + Lip Love + Love Liner*\n\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9ionYYJA",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e5-mgzg8754w4r16c",
-  "conferido": "2026-12-13T11:02:59.215672"
+  "conferido": "2026-12-13T14:03:03.224656"
  },
  "3322431": {
   "quando": "2026-12-13T08:02:46.110272",
@@ -29968,7 +29916,8 @@
    "120363411869793766@newsletter": "PsrSaHqakkVNLEA-13UBq53iqHP95g-B9s"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Calça Sarja Masculina Calca Masculino Com Lycra Elastano*\n\nDe ~R$199~\nPor *R$160* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/17fdzfB",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931667-MLB110999893485_042026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931667-MLB110999893485_042026-P.webp",
+  "conferido": "2026-12-13T14:03:03.504975"
  },
  "3322826": {
   "quando": "2026-12-13T08:30:37.827825",
@@ -30229,7 +30178,8 @@
    "120363411869793766@newsletter": "PsqNcSkXSMDajTY-10ABq53iqHP95g-B.Y"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fr3zguLgx",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
+  "conferido": "2026-12-13T14:03:02.841052"
  },
  "3323132": {
   "quando": "2026-12-13T11:00:37.315877",
@@ -30526,5 +30476,87 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão*\n\nDe ~R$163~\nPor *R$78* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$66*\n\n👉 *Pegar promoção:* https://meli.la/1d2Yjmr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.webp"
+ },
+ "3323460": {
+  "quando": "2026-12-13T14:00:34.779155",
+  "titulo": "Placa Mãe ASUS AMD AM4 B550M-Plus Tuf Gaming 4x DDR4 M-ATX",
+  "loja": "shopee"
+ },
+ "3323430": {
+  "quando": "2026-12-13T14:00:45.484722",
+  "titulo": "Controle Sem Fio Xbox Shock Blue",
+  "loja": "shopee"
+ },
+ "3323411": {
+  "quando": "2026-12-13T14:00:46.665115",
+  "titulo": "Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9AQwMUNiQS",
+  "publico": null,
+  "produto": "shopee:46161884063",
+  "preco": 560.9,
+  "shopee": [
+   1343318906,
+   46161884063
+  ],
+  "cupom": null,
+  "msg": "Pso3x66__cqLr0g-wsUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso3x66__cqLr0g-wsUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoI63aBzjXVyAM-17oBq53iqHP95g-B_I"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor Gamer Phillips 24\" Evnia IPS 144hz 0.5ms Wide Full HD*\n\nDe ~R$1058~\nPor *R$561* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQwMUNiQS",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mp8alg9t3vnqb9"
+ },
+ "3323418": {
+  "quando": "2026-12-13T14:00:38.655466",
+  "titulo": "Water Cooler Cooler Master Elite Liquid 360 ARGB 360mm Branco",
+  "loja": "shopee"
+ },
+ "3323458": {
+  "quando": "2026-12-13T14:00:39.557319",
+  "titulo": "Monitor LG UltraWide 29 IPS Full HD 100Hz HDR10",
+  "loja": "shopee"
+ },
+ "3323419": {
+  "quando": "2026-12-13T14:00:41.300939",
+  "titulo": "Fonte Xpg Atx 3.1 750W Kyber Pfc Ativo 80 Plus Gold Com Cabo",
+  "loja": "shopee"
+ },
+ "3323461": {
+  "quando": "2026-12-13T14:00:42.475281",
+  "titulo": "Placa Mãe ASRock B650M-HM.2+, Chipset B650, AMD AM5, mATX, DDR5",
+  "loja": "shopee"
+ },
+ "3323426": {
+  "quando": "2026-12-13T14:00:43.375293",
+  "titulo": "Monitor Gamer Mini Led TCL 24G54 24 Full HD 100Hz",
+  "loja": "shopee"
+ },
+ "3323434": {
+  "quando": "2026-12-13T14:00:44.664880",
+  "titulo": "Monitor LG Gamer 24 100Hz 5ms Full HD - 24MS500-B",
+  "loja": "shopee"
+ },
+ "3323317": {
+  "quando": "2026-12-13T14:01:56.277237",
+  "titulo": "Perfume Masculino Sport Edt 100ml Azzaro",
+  "link": "https://meli.la/1aok5rg",
+  "publico": "masculino",
+  "produto": "MLB25646210",
+  "preco": 225.0,
+  "cupom": {
+   "codigo": "JRMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrMbW1yjd5LTzc-wvIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrMbW1yjd5LTzc-wvIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq9mPULrNz6998-19UBq53iqHP95g-B_M"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Sport Edt 100ml Azzaro*\n\nDe ~R$267~\nPor *R$225* 🔥\n\n🎟️ Cupom: *JRMELI*\n💸 Com o cupom: *R$191*\n\n👉 *Pegar promoção:* https://meli.la/1aok5rg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926268-MLA106200609623_012026-P.webp"
  }
 }
