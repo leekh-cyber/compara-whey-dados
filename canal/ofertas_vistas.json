@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T17:00:30.750864",
+  "quando": "2026-12-13T17:30:25.696124",
   "titulo": "ultima rodada da nuvem"
- },
- "3211180": {
-  "quando": "2026-11-13T17:30:31.295560",
-  "titulo": "Revitalizador Plástico Alta Durabilidade Vênus Car",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gCh0EFlPE",
-  "publico": null,
-  "produto": "shopee:58260446079",
-  "preco": 19.96,
-  "shopee": [
-   1714472212,
-   58260446079
-  ],
-  "cupom": null
- },
- "3211092": {
-  "quando": "2026-11-13T17:31:39.578371",
-  "titulo": "Kit Com 3 Camisetas Masculinas Básicas Slim Hering",
-  "link": "https://meli.la/1c71hHf",
-  "publico": "masculino",
-  "produto": "MLB4258897109",
-  "preco": 95.99,
-  "cupom": {
-   "codigo": "QUEROPROMOS25",
-   "id": "71980",
-   "publicado": "2026-11-13T10:16:22-03:00",
-   "ate": "2026-12-13T23:59:59-0300"
-  }
  },
  "3211249": {
   "quando": "2026-11-13T18:00:33.935011",
@@ -24584,15 +24556,7 @@
    1685454844,
    58201810694
   ],
-  "cupom": null,
-  "msg": "PsqcRlip3nqWizg-wooBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqcRlip3nqWizg-wooBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso7nYD2jrU6IBY-1yEBq53iqHP95g-Bzs"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tenis Masculino Esportivo Caminhada Crosfit*\n\nDe ~R$59~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CctNYrpj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi4mq0yu9n9fd5",
-  "conferido": "2026-12-12T15:36:44.677842"
+  "cupom": null
  },
  "3310368": {
   "quando": "2026-12-10T17:31:49.454836",
@@ -24606,15 +24570,7 @@
    "id": "73227",
    "publicado": "2026-12-04T12:56:11-03:00",
    "ate": "2026-12-20T23:59:59-0300"
-  },
-  "msg": "PsrQHiaziTVh224-wvgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrQHiaziTVh224-wvgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso9PX2DOmndXCs-1.8Bq53iqHP95g-Bzw"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Conjunto Feminino Malha De Tricot Blusa E Pantalona Cs Store*\n\nDe ~R$139~\nPor *R$63* 🔥\n\n🎟️ Cupom: *CHEGUEIML25* (25% OFF, até R$500)\n💸 Com o cupom: *R$48*\n\n👉 *Pegar promoção:* https://meli.la/32YJ31C",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_642464-MLB107259300646_032026-P.webp",
-  "conferido": "2026-12-12T16:34:42.654369"
+  }
  },
  "3312477": {
   "quando": "2026-12-10T18:00:46.731252",
@@ -29582,7 +29538,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Love Kit Franciny Ehlke Love Chilli + Lip Love + Love Liner*\n\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9ionYYJA",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821e5-mgzg8754w4r16c",
-  "conferido": "2026-12-13T14:03:03.224656"
+  "conferido": "2026-12-13T17:32:47.736213"
  },
  "3322431": {
   "quando": "2026-12-13T08:02:46.110272",
@@ -29872,7 +29828,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Intel Core Ultra 5 225F, 3.3 Ghz (4.9Ghz Turbo), Série 2, 10-Cores 10-Threads, LGA 1851*\n\nDe ~R$2395~\nPor *R$1150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fr3zguLgx",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw6-mc0sqftxils361",
-  "conferido": "2026-12-13T14:03:02.841052"
+  "conferido": "2026-12-13T17:32:47.260388"
  },
  "3323132": {
   "quando": "2026-12-13T11:00:37.315877",
@@ -29935,7 +29891,8 @@
    "120363411869793766@newsletter": "PsrOLgHC4P4Clts-1x4Bq53iqHP95g-B.g"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Orient Masculino MBSS1004A Prata Analógico Aço Inoxidável*\n\nDe ~R$397~\nPor *R$280* 🔥 no pix\n\n🎟️ Cupom: *CORREAGORA*\n\n👉 *Pegar promoção:* https://meli.la/1mErKKr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717779-MLA113357821479_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717779-MLA113357821479_062026-P.webp",
+  "conferido": "2026-12-13T17:32:48.208066"
  },
  "3322504": {
   "quando": "2026-12-13T11:31:41.977557",
@@ -29956,7 +29913,8 @@
    "120363411869793766@newsletter": "PsrKgikYt6_OgHw-1xIBq53iqHP95g-B.k"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camisetas Aramis Preta/branca/azul Marinho - Original*\n\nDe ~R$675~\nPor *R$320* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$288*\n\n👉 *Pegar promoção:* https://meli.la/2vNudiQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_899500-MLB100376210522_122025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_899500-MLB100376210522_122025-P.webp",
+  "conferido": "2026-12-13T17:32:51.285021"
  },
  "3322765": {
   "quando": "2026-12-13T12:00:34.585852",
@@ -30282,7 +30240,8 @@
    "120363411869793766@newsletter": "Pso.0CJslo7eNcc-1zEBq53iqHP95g-B_Q"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Philco Extreme Bluetooth V5.1 600W PCX5200*\n\nDe ~R$746~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9jFWGmYB",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mudiw8tzp79k50"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mudiw8tzp79k50",
+  "conferido": "2026-12-13T17:32:48.003388"
  },
  "3323489": {
   "quando": "2026-12-13T14:30:38.554871",
@@ -30543,5 +30502,48 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto*\n\nDe ~R$246~\nPor *R$104* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n\n👉 *Pegar promoção:* https://meli.la/2b6hh8A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992537-MLA119509432640_112026-P.webp"
+ },
+ "3321577": {
+  "quando": "2026-12-13T17:30:31.265155",
+  "titulo": "Kit 9 Pares Meias Kappa Algodão Cano Médio Conforto Original",
+  "link": "https://meli.la/2KGfp31",
+  "publico": "masculino",
+  "produto": "MLB5253376705",
+  "preco": 61.0,
+  "cupom": {
+   "codigo": "MODAMELI15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqYp7w9ee9SDhQ-wp4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqYp7w9ee9SDhQ-wp4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqGp73I4LwrDKM-11UBq53iqHP95g-CAA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Algodão Cano Médio Conforto Original Sortidas 38-43*\n\nDe ~R$99~\nPor *R$61* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n\n👉 *Pegar promoção:* https://meli.la/2KGfp31\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636067-MLB120555526272_112026-P.webp"
+ },
+ "3321370": {
+  "quando": "2026-12-13T17:31:40.915074",
+  "titulo": "Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata.",
+  "link": "https://meli.la/2UYhT3D",
+  "publico": "masculino",
+  "produto": "MLB50480510",
+  "preco": 265.98,
+  "cupom": {
+   "codigo": "MELHORESOFERTAS",
+   "id": "73537",
+   "publicado": "2026-12-12T16:00:09-03:00",
+   "ate": "2026-12-12T23:59:59-0300",
+   "encerrado": "2026-12-13T17:33:02.568096"
+  },
+  "msg": "PspWMqt3dQaO5HE-wv8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspWMqt3dQaO5HE-wv8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspGV.VikCLsils-1_MBq53iqHP95g-CAE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata Com Data e Lume*\n\nDe ~R$599~\nPor *R$266* 🔥\n\n🎟️ ~Cupom: MELHORESOFERTAS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2UYhT3D\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_859849-MLA99988756745_112025-P.webp"
  }
 }
