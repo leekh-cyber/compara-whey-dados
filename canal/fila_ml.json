@@ -417,15 +417,71 @@
   }
  },
  {
-  "id": "3322338",
-  "quando": "2026-12-12T21:23:20.228854",
-  "titulo": "Jaqueta Casaco Corta Vento Rock Saints Liso",
-  "texto": "*Jaqueta Casaco Corta Vento Rock Saints Liso*\n\nDe ~R$99~\nPor *R$52* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2T9M1QG",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.webp",
-  "link": "https://meli.la/2T9M1QG",
-  "produto": "MLB3141412477",
+  "id": "3322419",
+  "quando": "2026-12-12T21:57:50.195136",
+  "titulo": "Bolsa Godaily Tote Loop Transversal Feminina Dia A Dia Preto",
+  "texto": "*Bolsa Godaily Tote Loop Transversal Feminina Dia A Dia Preto*\n\nDe ~R$199~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$108*\n\n👉 *Pegar promoção:* https://meli.la/1HPibKN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662036-MLB120596700864_112026-P.webp",
+  "link": "https://meli.la/1HPibKN",
+  "produto": "MLB6244322910",
+  "publico": "feminino",
+  "preco": 119.9,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322374",
+  "quando": "2026-12-12T21:57:58.678935",
+  "titulo": "Perfume Feminino Eudora Diva Absoluta Colonia 100ml",
+  "texto": "*Perfume Feminino Eudora Diva Absoluta Colonia 100ml*\n\nPor *R$100* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1fm7Mbu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972121-MLU75124353182_032024-P.webp",
+  "link": "https://meli.la/1fm7Mbu",
+  "produto": "MLB34685307",
+  "publico": "feminino",
+  "preco": 99.9,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322400",
+  "quando": "2026-12-12T21:58:03.378566",
+  "titulo": "Relógio Tomi Masculino Social Com 2 Pulseiras De Couro Pu, T106-3 Analógico E Data",
+  "texto": "*Relógio TOMI Masculino Social com 2 Pulseiras de Couro PU, T106-3 Analógico e Data*\n\nDe ~R$239~\nPor *R$109* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$94*\n\n👉 *Pegar promoção:* https://meli.la/2bsjEJn",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_848038-MLA117727257663_092026-P.webp",
+  "link": "https://meli.la/2bsjEJn",
+  "produto": "MLB67816886",
   "publico": "masculino",
-  "preco": 52.0,
-  "cupom": null
+  "preco": 108.99,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322394",
+  "quando": "2026-12-12T21:58:11.363470",
+  "titulo": "Relógio Masculino Original Aço Inoxidável Quartzo Opk 8135",
+  "texto": "*Opk Relógio Masculino Original Aço Inoxidável Quartzo 8135*\n\nDe ~R$225~\nPor *R$108* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/2ZoMBb3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949688-MLB97262014051_112025-P.webp",
+  "link": "https://meli.la/2ZoMBb3",
+  "produto": "MLB3977570781",
+  "publico": "masculino",
+  "preco": 108.34,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": "73388",
+   "publicado": "2026-12-08T14:29:24-03:00",
+   "ate": "2026-12-20T23:59:59-0300"
+  }
  }
 ]
