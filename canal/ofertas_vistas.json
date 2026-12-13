@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-13T19:30:26.061731",
+  "quando": "2026-12-13T20:00:33.926258",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PRASAUDEPROMO": {
-  "quando": "2026-11-13T20:00:33.651026",
-  "titulo": "Cupom Mercado Livre: 18% OFF acima de R$ 79 (até R$ 40) em Selecionados",
-  "id": "71978",
-  "publicado": "2026-11-13T09:16:52-03:00",
-  "ate": "2026-11-13T23:59:59-0300",
-  "encerrada": "2026-11-14T08:03:20.334948"
- },
- "3211714": {
-  "quando": "2026-11-13T20:01:38.842546",
-  "titulo": "Tênis Ramy Cyber Feminino",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMRVTFMJr",
-  "publico": "feminino",
-  "produto": "shopee:22298871754",
-  "preco": 58.45,
-  "shopee": [
-   1588682691,
-   22298871754
-  ],
-  "cupom": null
- },
- "3211669": {
-  "quando": "2026-11-13T20:02:46.905498",
-  "titulo": "Sapato Masculino Social Confortavel Elegante Oxford Premium",
-  "link": "https://meli.la/2GFz14a",
-  "publico": "masculino",
-  "produto": "MLB5587447662",
-  "preco": 89.99,
-  "cupom": {
-   "codigo": "QUEROPROMOS25",
-   "id": "71980",
-   "publicado": "2026-11-13T10:16:22-03:00",
-   "ate": "2026-12-13T23:59:59-0300"
-  }
  },
  "cupom:PARTIUREFORMA": {
   "quando": "2026-11-13T21:30:28.358994",
@@ -24585,15 +24549,7 @@
    1451374478,
    45005226257
   ],
-  "cupom": null,
-  "msg": "PsruyuUWp9S0SJM-wsYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsruyuUWp9S0SJM-wsYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso8J.m6n_34VuU-1zEBq53iqHP95g-B0U"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 2 Mantas Bebê Cobertor Macia Quentinha Enxoval Maternidade Menor Preço*\n\nDe ~R$59~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qEdCY7Rk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mwbk9ouu8ohs7e",
-  "conferido": "2026-12-12T19:05:21.858593"
+  "cupom": null
  },
  "3312824": {
   "quando": "2026-12-10T20:01:51.697151",
@@ -24602,15 +24558,7 @@
   "publico": "feminino",
   "produto": "MLB3890654464",
   "preco": 59.99,
-  "cupom": null,
-  "msg": "PsopUjcSeYrkuHs-wicBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsopUjcSeYrkuHs-wicBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspKPL7rpbb.aZc-1zMBq53iqHP95g-B0Y"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*2 Conjunto Fitness Feminino Top E Short De Academia*\n\nDe ~R$78~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VdeVw4\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.webp",
-  "conferido": "2026-12-12T17:36:41.328252"
+  "cupom": null
  },
  "cupom:MELIGARANTE35": {
   "quando": "2026-12-11T08:00:42.378018",
@@ -26146,7 +26094,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Caixa com 10 Lenços/Toalhas Umedecidas Baby Star Roxa c/ 100 Unidades Cada – Sem Tampa FlipTop*\n\nDe ~R$76~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ioFVndBx",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-msk75w6rb5l32c",
-  "conferido": "2026-12-13T17:02:52.544677"
+  "conferido": "2026-12-13T20:03:02.239443"
  },
  "3317717": {
   "quando": "2026-12-12T08:33:08.525767",
@@ -26225,7 +26173,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Conjunto Infantil Proteção UV 50+ Com Camisa Manga Longa e Shorts Roupa de Praia E Piscina Estampado*\n\nDe ~R$59~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvWqboDH4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-msc07d986io519",
-  "conferido": "2026-12-13T17:02:52.749938"
+  "conferido": "2026-12-13T20:03:02.489614"
  },
  "3318186": {
   "quando": "2026-12-12T09:02:55.464969",
@@ -26926,7 +26874,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 5 Macacão Bebê P M G Algodão Zíper Vira Pé Inverno Menino Menina Macacões*\n\nDe ~R$119~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJRpBfMiH",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miu396t5ge0z5e",
-  "conferido": "2026-12-13T16:32:56.922007"
+  "conferido": "2026-12-13T20:02:59.299044"
  },
  "3319416": {
   "quando": "2026-12-12T12:02:50.136580",
@@ -26958,7 +26906,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*KIT Papel Higiênico Neve Supreme Folha Tripla Leve 32 Pague 28 - 2 pacotes*\n\nDe ~R$149~\nPor *R$106* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3l2COIip",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mu2jgi1kq8740f",
-  "conferido": "2026-12-13T17:02:52.113547"
+  "conferido": "2026-12-13T20:03:01.731081"
  },
  "3319526": {
   "quando": "2026-12-12T12:04:05.895016",
@@ -27799,7 +27747,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Calça Legging Gestante Preta Cós Alto Confortável Maternidade PP ao Plus Size*\n\nDe ~R$59~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjZtFPv2m",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mveyk1164yyrae",
-  "conferido": "2026-12-13T16:32:57.165412"
+  "conferido": "2026-12-13T20:02:59.552379"
  },
  "3320722": {
   "quando": "2026-12-12T15:32:49.767432",
@@ -28495,7 +28443,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Gabinete Gamer Pichau Osiris, Mini-Tower, Lateral de Vidro, Preto, PG-OSI-BK*\n\nDe ~R$576~\nPor *R$277* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpWY3jos5",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-mse9z2nshzwh24",
-  "conferido": "2026-12-13T16:32:56.289555"
+  "conferido": "2026-12-13T20:02:58.568067"
  },
  "3321657": {
   "quando": "2026-12-12T18:31:38.685677",
@@ -28552,7 +28500,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Enfeite Gato Natal para canto de porta / batente janela decoração de parede*\n\nDe ~R$35~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xkX2bVSk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh2u19s75fcwaf",
-  "conferido": "2026-12-13T16:32:56.027391"
+  "conferido": "2026-12-13T20:02:58.289071"
  },
  "3321782": {
   "quando": "2026-12-12T18:32:56.735482",
@@ -28606,7 +28554,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Carrinho Controle Remoto Recarregável Solta Fumaça Com Luz Drift envio rapido*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115DNBDDJn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mmj292paeio69d",
-  "conferido": "2026-12-13T17:02:51.353100"
+  "conferido": "2026-12-13T20:03:00.580624"
  },
  "3321833": {
   "quando": "2026-12-12T19:01:49.373897",
@@ -28628,7 +28576,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Quadriciclo Elétrico Infantil Com Acelerador Som e Luz Aventura Segurança Presente Natal Menino*\n\nDe ~R$604~\nPor *R$399* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHvwJAHV2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw958496ploj50",
-  "conferido": "2026-12-13T17:02:51.781527"
+  "conferido": "2026-12-13T20:03:01.497387"
  },
  "3321768": {
   "quando": "2026-12-12T19:03:01.358277",
@@ -29214,7 +29162,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Faixa Decorativa Feliz Natal 2.5 Metros Alfabeto E Rena Dois Decorações De Natal*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1UASj44t",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdgnlsyylmse5",
-  "conferido": "2026-12-13T16:32:56.500768"
+  "conferido": "2026-12-13T20:02:58.830516"
  },
  "3322299": {
   "quando": "2026-12-12T22:01:49.950634",
@@ -29251,7 +29199,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml*\n\nDe ~R$78~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSNB1JPmi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820m7-mnki5t4s9i4j33",
-  "conferido": "2026-12-13T16:32:56.697200"
+  "conferido": "2026-12-13T20:02:59.059339"
  },
  "3322374": {
   "quando": "2026-12-12T22:03:04.137002",
@@ -29295,7 +29243,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Caixa De Som Torre Pulse SP518 2000w Bluetooth/Led - Bivolt*\n\nDe ~R$1796~\nPor *R$1060* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDRafKCIh",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mnx6v3u4prlw0e",
-  "conferido": "2026-12-13T17:02:52.346453"
+  "conferido": "2026-12-13T20:03:01.947263"
  },
  "3322352": {
   "quando": "2026-12-12T22:30:34.602573",
@@ -29512,7 +29460,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa Térmica de Mão a Prova D'água Para Levar Sucos, Lanches e Marmitas Alta Qualidade--ABC*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNCguYC8p",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261l-mmhjp8g541z6c2",
-  "conferido": "2026-12-13T16:32:57.406764"
+  "conferido": "2026-12-13T20:02:59.798022"
  },
  "3322999": {
   "quando": "2026-12-13T10:01:45.273971",
@@ -29907,7 +29855,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Controles Nintendo Switch 2 Joy-Con 2 Azul Claro e Vermelho Claro*\n\nDe ~R$1035~\nPor *R$518* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q31Y8IJAw",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mnytfprgabcy14",
-  "conferido": "2026-12-13T16:32:57.615430"
+  "conferido": "2026-12-13T20:03:00.085149"
  },
  "3323389": {
   "quando": "2026-12-13T13:30:35.451203",
@@ -30028,7 +29976,8 @@
    "120363411869793766@newsletter": "Psq9mPULrNz6998-19UBq53iqHP95g-B_M"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Sport Edt 100ml Azzaro*\n\nDe ~R$267~\nPor *R$225* 🔥\n\n🎟️ Cupom: *JRMELI*\n💸 Com o cupom: *R$191*\n\n👉 *Pegar promoção:* https://meli.la/1aok5rg",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926268-MLA106200609623_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926268-MLA106200609623_012026-P.webp",
+  "conferido": "2026-12-13T20:03:02.809585"
  },
  "3323483": {
   "quando": "2026-12-13T14:30:34.215604",
@@ -30298,7 +30247,8 @@
    "120363411869793766@newsletter": "PspTiDkiCh4UfBk-11oBq53iqHP95g-B_4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal 150 / 120 cm de 200 a 520 Galhos Pinheiro Verde Canadense Cheio*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115EppVMar",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvlz26yfurybdb"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvlz26yfurybdb",
+  "conferido": "2026-12-13T20:03:00.351406"
  },
  "3321845": {
   "quando": "2026-12-13T17:01:45.704946",
@@ -30521,5 +30471,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Natura Ilia Dual Deo Parfum 50ml Para Feminino*\n\nPor *R$115* 🔥\n\n🎟️ Cupom: *W9MELI*\n\n👉 *Pegar promoção:* https://meli.la/1XuxrqK",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_965580-MLA110903559869_042026-P.webp"
+ },
+ "3324039": {
+  "quando": "2026-12-13T20:00:40.411100",
+  "titulo": "Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2LacceF9xA",
+  "publico": null,
+  "produto": "shopee:23892248706",
+  "preco": 59.9,
+  "shopee": [
+   984366979,
+   23892248706
+  ],
+  "cupom": null,
+  "msg": "PspcihATarmQF9s-wlIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspcihATarmQF9s-wlIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp.tMpZuBmHoHk-1.sBq53iqHP95g-CAo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LacceF9xA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdo33se7hts3e"
+ },
+ "3322585": {
+  "quando": "2026-12-13T20:01:52.589582",
+  "titulo": "Tênis Aramis Deep Ii Branco",
+  "link": "https://meli.la/1j9VMem",
+  "publico": "masculino",
+  "produto": "MLB5983803476",
+  "preco": 189.9,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqU.VH8Q9Sc_5E-wokBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqU.VH8Q9Sc_5E-wokBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspT6XIxKEGTU2Y-1_oBq53iqHP95g-CAs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Aramis Deep Ii Branco*\n\nDe ~R$219~\nPor *R$190* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$150*\n\n👉 *Pegar promoção:* https://meli.la/1j9VMem\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_671795-MLB99756959670_122025-P.webp"
  }
 }
