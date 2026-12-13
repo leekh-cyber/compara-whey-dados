@@ -621,23 +621,6 @@
   }
  },
  {
-  "id": "3323275",
-  "quando": "2026-12-13T12:40:17.129686",
-  "titulo": "Kit 2 Camisetas New Fluid Dry Alpha",
-  "texto": "*Kit 2 Camisetas New Fluid Masculina Dry Alpha*\n\nDe ~R$99~\nPor *R$62* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$47*\n\n👉 *Pegar promoção:* https://meli.la/2revUKX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_685971-MLB101655969279_122025-P.webp",
-  "link": "https://meli.la/2revUKX",
-  "produto": "MLB5242646700",
-  "publico": "masculino",
-  "preco": 62.07,
-  "cupom": {
-   "codigo": "VESTIDOSMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3323256",
   "quando": "2026-12-13T12:40:24.909331",
   "titulo": "Gel de Limpeza Facial Darrow Actine Oil Control Pele Mista Oleosa 400g",
@@ -651,6 +634,23 @@
    "codigo": "DARROW20",
    "id": "73513",
    "publicado": "2026-12-12T00:00:04-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3323317",
+  "quando": "2026-12-13T13:15:12.026177",
+  "titulo": "Perfume Masculino Sport Edt 100ml Azzaro",
+  "texto": "*Perfume Masculino Sport Edt 100ml Azzaro*\n\nDe ~R$267~\nPor *R$225* 🔥\n\n🎟️ Cupom: *JRMELI*\n💸 Com o cupom: *R$191*\n\n👉 *Pegar promoção:* https://meli.la/1aok5rg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926268-MLA106200609623_012026-P.webp",
+  "link": "https://meli.la/1aok5rg",
+  "produto": "MLB25646210",
+  "publico": "masculino",
+  "preco": 225.0,
+  "cupom": {
+   "codigo": "JRMELI",
+   "id": null,
+   "publicado": null,
    "ate": null
   }
  }
