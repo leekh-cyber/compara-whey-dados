@@ -602,5 +602,56 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3322604",
+  "quando": "2026-12-12T23:42:50.242773",
+  "titulo": "Vestido Feminino Recanto De Flor Farm Recanto De Flor Seda Florido P",
+  "texto": "*Vestido Feminino Recanto De Flor Farm Recanto De Flor_bg Seda Florido P*\n\nDe ~R$449~\nPor *R$313* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$282*\n\n👉 *Pegar promoção:* https://meli.la/1ve8RCx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_808975-MLB118630453477_102026-P.webp",
+  "link": "https://meli.la/1ve8RCx",
+  "produto": "MLB7063245794",
+  "publico": "feminino",
+  "preco": 312.99,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322585",
+  "quando": "2026-12-12T23:43:00.230904",
+  "titulo": "Tênis Aramis Deep Ii Branco",
+  "texto": "*Tênis Aramis Deep Ii Branco*\n\nDe ~R$219~\nPor *R$190* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$150*\n\n👉 *Pegar promoção:* https://meli.la/1j9VMem\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_671795-MLB99756959670_122025-P.webp",
+  "link": "https://meli.la/1j9VMem",
+  "produto": "MLB5983803476",
+  "publico": "masculino",
+  "preco": 189.9,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3322431",
+  "quando": "2026-12-12T23:43:05.101818",
+  "titulo": "Kit Calça Sarja Masculina Calca Masculino Com Lycra Elastano.",
+  "texto": "*Kit Calça Sarja Masculina Calca Masculino Com Lycra Elastano*\n\nDe ~R$199~\nPor *R$160* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/17fdzfB",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931667-MLB110999893485_042026-P.webp",
+  "link": "https://meli.la/17fdzfB",
+  "produto": "MLB4643345399",
+  "publico": "masculino",
+  "preco": 159.9,
+  "cupom": {
+   "codigo": "CORREAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
