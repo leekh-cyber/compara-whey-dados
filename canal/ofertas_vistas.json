@@ -1,44 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T12:00:41.951961",
+  "quando": "2026-12-14T12:30:28.129304",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PROMOAGORAML": {
-  "quando": "2026-11-14T12:30:27.570318",
-  "titulo": "Cupom Mercado Livre: 18% OFF acima de R$ 99 (até R$ 60) em Automotivo",
-  "id": "72022",
-  "publicado": "2026-11-14T09:16:41-03:00",
-  "ate": "2026-11-14T23:59:59-0300",
-  "encerrada": "2026-11-15T08:03:31.235851"
- },
- "3213274": {
-  "quando": "2026-11-14T12:31:40.929791",
-  "titulo": "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U706678G",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8AXeohgdfb",
-  "publico": null,
-  "produto": "shopee:48217403916",
-  "preco": 1899.9,
-  "shopee": [
-   1343318906,
-   48217403916
-  ],
-  "cupom": {
-   "codigo": "11DO11TECH",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3213278": {
-  "quando": "2026-11-14T12:31:37.488866",
-  "titulo": "Monitor Gamer 34\" Curvo 1ms 165Hz UltraWide (QHD) - 3440x1440 AMD FreeSync HDMI DP,",
-  "loja": "shopee"
- },
- "3213276": {
-  "quando": "2026-11-14T12:31:38.654131",
-  "titulo": "Processador AMD Ryzen 5 7600X 4.7GHz (5.3GHz Max Turbo) Cache 38 MB 6 Núcleos 12 Th",
-  "loja": "shopee"
  },
  "3213364": {
   "quando": "2026-11-14T13:00:33.138102",
@@ -24583,14 +24546,7 @@
   "titulo": "Mercado Livre: cupom de R$ 100 OFF no site todo acima de R$ 799",
   "id": "73483",
   "publicado": "2026-12-11T10:00:07-03:00",
-  "ate": null,
-  "msg": "Psq36J4XzB4DnfY-wqIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq36J4XzB4DnfY-wqIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoIwgs7uMnI8MY-120Bq53iqHP95g-B10"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*R$100 OFF acima de R$799*\n\nCódigo: *MELIMAIS*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3314639": {
   "quando": "2026-12-11T12:31:35.319928",
@@ -24604,15 +24560,7 @@
    1606190083,
    21499903313
   ],
-  "cupom": null,
-  "msg": "PspV5LqxjNCaeKw-whQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspV5LqxjNCaeKw-whQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoFOHxrUhuym7o-11QBq53iqHP95g-B14"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Fone de Ouvido Bluetooth M10 TWS 5.3 Sem Fio com Display LED Microfone Áudio Estéreo para Música e Chamadas*\n\nDe ~R$48~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907SsH9iLa",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-ms5wemw9wa2ub5",
-  "conferido": "2026-12-13T11:32:47.988436"
+  "cupom": null
  },
  "3311486": {
   "quando": "2026-12-11T12:32:43.939239",
@@ -24626,15 +24574,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoRHvJ26aY_FcA-wpwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoRHvJ26aY_FcA-wpwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psoo0FTZCpUz_dw-14gBq53iqHP95g-B18"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Masculino Response Runner 2 adidas Azul Liso 40 Br*\n\nDe ~R$399~\nPor *R$229* 🔥\n\n🎟️ Cupom: *2OMELI*\n💸 Com o cupom: *R$183*\n\n👉 *Pegar promoção:* https://meli.la/2GMaS3B\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-P.webp",
-  "conferido": "2026-12-13T10:05:19.195995"
+  }
  },
  "3315054": {
   "quando": "2026-12-11T13:00:37.188837",
@@ -26669,7 +26609,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 6 Pares De Meias Lupo Sport Cano Médio Esportiva Adulto Em Algodão*\n\nDe ~R$102~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPOLfS3pI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mv5zhrhmsl4zf8",
-  "conferido": "2026-12-14T09:03:04.908725"
+  "conferido": "2026-12-14T12:32:55.621886"
  },
  "3319962": {
   "quando": "2026-12-12T13:01:50.025026",
@@ -26706,7 +26646,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Cadeira de Escritório Dr. Office Ergo, Mesh, 3D, Altura Ajustável, Branco e Cinza, DR-CH-EGR3DWGF*\n\nDe ~R$1666~\nPor *R$750* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJRtQen07",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-munzh6eerk00e1",
-  "conferido": "2026-12-14T09:03:05.262064"
+  "conferido": "2026-12-14T12:32:55.806889"
  },
  "3319865": {
   "quando": "2026-12-12T13:02:03.146082",
@@ -26841,7 +26781,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Monitor Gamer Mancer Horizon Z4 Pro, 27 Pol, VA, FHD, 1ms, 200Hz, HDMI/DP, MCR-HZ4PRO27-BL2*\n\nDe ~R$1501~\nPor *R$796* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g5yBRl7TL",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqowrx7y8web26",
-  "conferido": "2026-12-14T09:03:07.099743"
+  "conferido": "2026-12-14T12:32:57.306326"
  },
  "3320209": {
   "quando": "2026-12-12T13:32:10.985259",
@@ -26863,7 +26803,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Controle Sem Fio Xbox - Shock Blue*\n\nDe ~R$649~\nPor *R$409* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwIK5NU84",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mv6e69en95ohb6",
-  "conferido": "2026-12-14T09:03:07.323404"
+  "conferido": "2026-12-14T12:32:57.537962"
  },
  "3320199": {
   "quando": "2026-12-12T13:30:40.155092",
@@ -27544,7 +27484,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Camiseta Flamengo EQT Adidas 2026*\n\nDe ~R$352~\nPor *R$250* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpWPfj1ph",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msfr97z0urrbf4",
-  "conferido": "2026-12-14T09:03:05.576300"
+  "conferido": "2026-12-14T12:32:56.186425"
  },
  "3321157": {
   "quando": "2026-12-12T16:32:02.181104",
@@ -27566,7 +27506,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Whey Core 70% de Proteína Concentrada -   900g - Soldiers Nutrition*\n\nDe ~R$99~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnJMTPL55",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mqrtpomr4hdv7c",
-  "conferido": "2026-12-14T09:03:05.907780"
+  "conferido": "2026-12-14T12:32:56.404948"
  },
  "3321180": {
   "quando": "2026-12-12T16:33:17.620009",
@@ -28271,7 +28211,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Bicicleta Elétrica Scooter Aro 20 1000w 48v Lítio 7 Marchas NFC*\n\nDe ~R$7971~\nPor *R$5899* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ip0yVTyX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mvnh4of7vlz446",
-  "conferido": "2026-12-14T09:03:06.468917"
+  "conferido": "2026-12-14T12:32:56.854746"
  },
  "3321939": {
   "quando": "2026-12-12T20:01:45.215864",
@@ -28890,7 +28830,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Talher 25 Peças Organizador Talher Cozinha Aço Inoxidável Premium Presenta Chá Casa Nova*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115EGo6OL5",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-munt637kmuip51",
-  "conferido": "2026-12-14T09:03:06.216350"
+  "conferido": "2026-12-14T12:32:56.614242"
  },
  "3322547": {
   "quando": "2026-12-13T08:31:47.855942",
@@ -29559,7 +29499,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Philco Extreme Bluetooth V5.1 600W PCX5200*\n\nDe ~R$746~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9jFWGmYB",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mudiw8tzp79k50",
-  "conferido": "2026-12-14T09:03:03.096541"
+  "conferido": "2026-12-14T12:32:54.704654"
  },
  "3323489": {
   "quando": "2026-12-13T14:30:38.554871",
@@ -29618,7 +29558,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guardanapos Premium Natal Decorado Papai Noel Boneco de Neve Árvore Festa Mesa Posta Natalina*\n\nDe ~R$27~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1VIVbPQ0",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mucfwvftfrwh98",
-  "conferido": "2026-12-14T09:03:04.240380"
+  "conferido": "2026-12-14T12:32:55.176312"
  },
  "3323277": {
   "quando": "2026-12-13T15:02:46.941165",
@@ -29668,7 +29608,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cesto De Roupa Suja Bambu Dobrável Redondo 57L Grande Organizador Forrado Tampa Alças Banheiro Lavanderia Multiuso*\n\nDe ~R$90~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLghlsrMm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-msbkpyyx2yh189",
-  "conferido": "2026-12-14T09:03:06.765184"
+  "conferido": "2026-12-14T12:32:57.090030"
  },
  "3322187": {
   "quando": "2026-12-13T15:31:43.497694",
@@ -29943,7 +29883,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Veicular 4 em 1 Retrátil 120W*\n\nA partir de *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHxV3BeHN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuh-mkojrzxcu1ohd8",
-  "conferido": "2026-12-14T09:03:04.611793"
+  "conferido": "2026-12-14T12:32:55.370090"
  },
  "3321210": {
   "quando": "2026-12-13T18:31:41.343868",
@@ -30243,7 +30183,8 @@
    "120363411869793766@newsletter": "Psq3KYUwhHqjBAo-19MBq53iqHP95g-CBI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som K12 Bluetooth Portátil com 1 ou 2 Microfones Mini Alto-Falante Karaokê*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOg87mJMR",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu0-mikpskoj21og40"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu0-mikpskoj21og40",
+  "conferido": "2026-12-14T12:32:57.732618"
  },
  "3322531": {
   "quando": "2026-12-14T09:31:46.468684",
@@ -30530,5 +30471,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Cacharel Anaïs Anaïs L'Original Eau de Toilette de 30 mL*\n\nDe ~R$259~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33gbR5t\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_631643-MLA110623713615_042026-P.webp"
+ },
+ "3325639": {
+  "quando": "2026-12-14T12:30:34.379796",
+  "titulo": "Caixa de Som AIWA Boombox Plus 200W Bluetooth",
+  "loja": "shopee"
+ },
+ "3325611": {
+  "quando": "2026-12-14T12:30:37.009826",
+  "titulo": "100 Tiras de Cera Depilatória Facial Morango 50 Pares Unidades Sobrancelhas Buço Prontas para Uso Depilflax",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AAJV31gzWK",
+  "publico": null,
+  "produto": "shopee:18498287388",
+  "preco": 24.9,
+  "shopee": [
+   992983813,
+   18498287388
+  ],
+  "cupom": null,
+  "msg": "PsqRGo.s3bzc.tw-wpUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqRGo.s3bzc.tw-wpUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqSsm9VkOsi.mQ-134Bq53iqHP95g-CB4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*100 Tiras de Cera Depilatória Facial Morango 50 Pares Unidades Sobrancelhas Buço — Prontas para Uso Depilflax*\n\nDe ~R$32~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJV31gzWK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mrrj092q86brfe"
+ },
+ "3325528": {
+  "quando": "2026-12-14T12:31:48.975266",
+  "titulo": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional",
+  "link": "https://meli.la/2BAuNk4",
+  "publico": null,
+  "produto": "MLB46202402",
+  "preco": 197.1,
+  "cupom": {
+   "codigo": "VALEHOJEMELI",
+   "id": "73550",
+   "publicado": "2026-12-14T09:06:03-03:00",
+   "ate": "2026-12-14T23:59:59-0300"
+  },
+  "msg": "PsrFrZVdl9IkY7Y-wlcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrFrZVdl9IkY7Y-wlcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqdUyR4vp9IG_A-13EBq53iqHP95g-CB8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto*\n\nDe ~R$219~\nPor *R$197* 🔥 no pix\n\n🎟️ Cupom: *VALEHOJEMELI* (8% OFF, até R$100)\n💸 Com o cupom: *R$181*\n\n👉 *Pegar promoção:* https://meli.la/2BAuNk4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-P.webp"
  }
 }
