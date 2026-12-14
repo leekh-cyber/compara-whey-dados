@@ -351,18 +351,6 @@
   "cupom": null
  },
  {
-  "id": "3324872",
-  "quando": "2026-12-14T09:47:49.356129",
-  "titulo": "Kit 4 Camisas Camiseta Básica Lisa 100% Algodão Premium 30.1",
-  "texto": "*Kit 4 Camisas Camiseta Básica Lisa 100% Algodão Premium 30.1*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1kc6M2f",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_710441-MLB107341303873_022026-P.webp",
-  "link": "https://meli.la/1kc6M2f",
-  "produto": "MLB3880430531",
-  "publico": "masculino",
-  "preco": 78.99,
-  "cupom": null
- },
- {
   "id": "3324892",
   "quando": "2026-12-14T09:47:54.237590",
   "titulo": "Carregador Portátil Power Bank 10000mah Prateado",
@@ -390,5 +378,68 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3324965",
+  "quando": "2026-12-14T10:21:09.168884",
+  "titulo": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino",
+  "texto": "*Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino*\n\nDe ~R$1088~\nPor *R$606* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$566*\n\n👉 *Pegar promoção:* https://meli.la/2GaBZUB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769081-MLA84848524423_052025-P.webp",
+  "link": "https://meli.la/2GaBZUB",
+  "produto": "MLB36971508",
+  "publico": "feminino",
+  "preco": 605.99,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": "73551",
+   "publicado": "2026-12-14T10:12:21-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3324933",
+  "quando": "2026-12-14T10:21:27.681080",
+  "titulo": "Perfume Burberry Goddess EDP 50ml Feminino",
+  "texto": "*Burberry Goddess Perfume Feminino Edp 50ml*\n\nDe ~R$808~\nPor *R$508* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$468*\n\n👉 *Pegar promoção:* https://meli.la/15LVAk9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964704-MLA84841212117_052025-P.webp",
+  "link": "https://meli.la/15LVAk9",
+  "produto": "MLB27461896",
+  "publico": "feminino",
+  "preco": 508.11,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": "73551",
+   "publicado": "2026-12-14T10:12:21-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3325025",
+  "quando": "2026-12-14T10:21:37.164617",
+  "titulo": "Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171!",
+  "texto": "*Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171 Preto*\n\nPor *R$990* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$950*\n\n👉 *Pegar promoção:* https://meli.la/1E6wZfR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_985301-MLB117323025178_102026-P.webp",
+  "link": "https://meli.la/1E6wZfR",
+  "produto": "MLB7764833248",
+  "publico": "masculino",
+  "preco": 990.0,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": "73551",
+   "publicado": "2026-12-14T10:12:21-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3324996",
+  "quando": "2026-12-14T10:21:48.671634",
+  "titulo": "Kit Gel De Limpeza Darrow Actine 400g 40g",
+  "texto": "*Kit Gel De Limpeza Darrow Actine 400g 40g*\n\nDe ~R$96~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hLUkjb\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_605602-MLB117380330334_102026-P.webp",
+  "link": "https://meli.la/1hLUkjb",
+  "produto": "MLB7613818424",
+  "publico": null,
+  "preco": 66.39,
+  "cupom": null
  }
 ]
