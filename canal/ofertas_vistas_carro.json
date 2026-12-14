@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T08:03:19.105276",
+  "quando": "2026-12-14T08:35:28.835966",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -90,14 +90,7 @@
    359168917,
    8656229937
   ],
-  "cupom": null,
-  "msg": "Psqi01EeJXuuM44-wpkBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqi01EeJXuuM44-wpkBq53n_rQM5A"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Modulo Amplificador 3 Canais Mono Stereo 390 Wrms Taramps Tl1500*\n\nDe ~R$297~\nPor *R$208* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkIydYbsC",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mci55cisxjwh4d",
-  "conferido": "2026-12-12T21:05:35.425905"
+  "cupom": null
  },
  "3311820": {
   "quando": "2026-12-11T08:34:26.595644",
@@ -377,5 +370,25 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V Baterias Linha Premium Para Carros e Jardins*\n\nA partir de *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2Vu3caLa27",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtxysxdl90jma6"
+ },
+ "3324530": {
+  "quando": "2026-12-14T08:35:32.762588",
+  "titulo": "Módulo Automotivo Stetsom EX3000 3000W RMS Som Automotivo Digital 1 2 ou 4 Ohms",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BHDGBBMt7",
+  "publico": null,
+  "produto": "shopee:58254910071",
+  "preco": 497.99,
+  "shopee": [
+   901722804,
+   58254910071
+  ],
+  "cupom": null,
+  "msg": "PsqZRppl4Q6sbGs-wkEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqZRppl4Q6sbGs-wkEBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Módulo Automotivo Stetsom EX3000 3000W RMS Som Automotivo Digital 1, 2 ou 4 Ohms*\n\nDe ~R$701~\nPor *R$498* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHDGBBMt7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkibdjq95zi8ec"
  }
 }
