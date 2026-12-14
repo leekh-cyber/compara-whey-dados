@@ -279,40 +279,6 @@
   }
  },
  {
-  "id": "3322525",
-  "quando": "2026-12-12T23:07:50.826350",
-  "titulo": "Sabonete Limpeza Facial Vitamina C Antioleosidade Limpa Profundamente, Remove Oleosidade E Maquiagem Efeito Matte Reduz Marcas Uniform & M",
-  "texto": "*Sabonete Limpeza Facial Vitamina C Antioleosidade Limpa Profundamente, Remove Oleosidade e Maquiagem Efeito Matte Reduz Marcas Uniform & Matte Garnier 120g*\n\nDe ~R$50~\nPor *R$26* 🔥\n\n🎟️ Cupom: *DARROW20* (20% OFF, até R$145)\n\n👉 *Pegar promoção:* https://meli.la/1YJ4Rqw\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689755-MLA104797251724_012026-P.webp",
-  "link": "https://meli.la/1YJ4Rqw",
-  "produto": "MLB19897410",
-  "publico": "feminino",
-  "preco": 25.9,
-  "cupom": {
-   "codigo": "DARROW20",
-   "id": "73513",
-   "publicado": "2026-12-12T00:00:04-03:00",
-   "ate": null
-  }
- },
- {
-  "id": "3322543",
-  "quando": "2026-12-12T23:07:58.542441",
-  "titulo": "Macacão Feminino com Bolso Elegante e Confortável Verão",
-  "texto": "*Macacão Feminino  Com Bolso  Elegante E Confortável  Verão*\n\nDe ~R$99~\nPor *R$83* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$75*\n\n👉 *Pegar promoção:* https://meli.la/1g6eqez",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_834461-MLB112469576363_052026-P.webp",
-  "link": "https://meli.la/1g6eqez",
-  "produto": "MLB4279428455",
-  "publico": "feminino",
-  "preco": 82.91,
-  "cupom": {
-   "codigo": "CORREAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3322531",
   "quando": "2026-12-12T23:08:04.519787",
   "titulo": "Tênis Masculino Olympikus Voa 2 Esportivo",
@@ -356,6 +322,54 @@
   "produto": "MLB62387232",
   "publico": null,
   "preco": 65.99,
+  "cupom": null
+ },
+ {
+  "id": "3324286",
+  "quando": "2026-12-14T09:12:39.425227",
+  "titulo": "Tales Of Vesperia Xbox One Mídia Física",
+  "texto": "*Tales Of Vesperia Xbox One / Mídia Física*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1JB6Woy",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp",
+  "link": "https://meli.la/1JB6Woy",
+  "produto": "MLB29120602",
+  "publico": null,
+  "preco": 99.99,
+  "cupom": null
+ },
+ {
+  "id": "3323807",
+  "quando": "2026-12-14T09:12:46.322125",
+  "titulo": "Copo Térmico Stanley Everyday 473 mL Dried Pine",
+  "texto": "*Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine*\n\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1UqF343\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993033-MLA114542713388_082026-P.webp",
+  "link": "https://meli.la/1UqF343",
+  "produto": "MLB66722525",
+  "publico": null,
+  "preco": 96.89,
+  "cupom": null
+ },
+ {
+  "id": "3324281",
+  "quando": "2026-12-14T09:12:52.259023",
+  "titulo": "Jogo Unicorn Overlord Xbox Series X Midia Fisica",
+  "texto": "*Jogo Unicorn Overlord Xbox Series X Midia Fisica*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Li7Szi",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900932-MLA99520001420_112025-P.webp",
+  "link": "https://meli.la/2Li7Szi",
+  "produto": "MLB36210051",
+  "publico": null,
+  "preco": 99.99,
+  "cupom": null
+ },
+ {
+  "id": "3323964",
+  "quando": "2026-12-14T09:12:59.534237",
+  "titulo": "Capa Protetor Colchão Elástico Queen Impermeável",
+  "texto": "*Capa Protetor De Colchão Elástico Queen Impermeável Matelado*\n\nDe ~R$78~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1UmVHsY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_634814-MLB123138346429_122026-P.webp",
+  "link": "https://meli.la/1UmVHsY",
+  "produto": "MLB4039471005",
+  "publico": null,
+  "preco": 34.9,
   "cupom": null
  }
 ]
