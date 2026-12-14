@@ -1,56 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T10:58:16.292776",
+  "quando": "2026-12-14T11:30:33.651816",
   "titulo": "ultima rodada da nuvem"
- },
- "3213022": {
-  "quando": "2026-11-14T11:01:35.250793",
-  "titulo": "Tênis QIAODAN LEILI 2.0 masculino",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9V32IxygfE",
-  "publico": "masculino",
-  "produto": "shopee:53064516146",
-  "preco": 295.99,
-  "shopee": [
-   1535859203,
-   53064516146
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-15T08:03:07.385769"
- },
- "3213015": {
-  "quando": "2026-11-14T11:02:57.419145",
-  "titulo": "Console Nintendo Switch Lite Turquesa",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8pnLVpq0Df",
-  "publico": null,
-  "produto": "shopee:58265581125",
-  "preco": 1339.0,
-  "shopee": [
-   829012010,
-   58265581125
-  ],
-  "cupom": {
-   "codigo": "11DO11TECH",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-14T14:32:57.776919"
- },
- "3213085": {
-  "quando": "2026-11-14T11:30:31.500441",
-  "titulo": "Océane Blush Liquido 20ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/AKc9KUCElg",
-  "publico": null,
-  "produto": "shopee:56050260667",
-  "preco": 39.9,
-  "shopee": [
-   617663896,
-   56050260667
-  ],
-  "cupom": null
  },
  "cupom:PROMOAGORAML": {
   "quando": "2026-11-14T12:30:27.570318",
@@ -24535,15 +24486,7 @@
    1521502810,
    22694875885
   ],
-  "cupom": null,
-  "msg": "Psob4I4BS3n.D1Q-wsYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psob4I4BS3n.D1Q-wsYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoNOtC1e4QaZqY-13wBq53iqHP95g-B1c"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Copo Térmico Infantil 500ml em Aço Inoxidável de Grau Médico com Tampa - Mantém Bebidas Quentes e Frias*\n\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9zzzxwJpPS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvwqt3q06w3n6f",
-  "conferido": "2026-12-13T09:32:56.891481"
+  "cupom": null
  },
  "3311542": {
   "quando": "2026-12-11T11:02:52.286586",
@@ -24562,15 +24505,7 @@
    "id": "73388",
    "publicado": "2026-12-08T14:29:24-03:00",
    "ate": "2026-12-20T23:59:59-0300"
-  },
-  "msg": "PsoB8CBgC.Z.0Ok-wt0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoB8CBgC.Z.0Ok-wt0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoTbHwq.JLHm2c-138Bq53iqHP95g-B1g"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Kit 6 Pares Meias Lupo Algodão Cano Médio Alto Original Todas Pretas G - 41-44*\n\nPor *R$50* 🔥 no pix\n\n🎟️ Cupom: *EXCLUSIVONOMELI* (18% OFF, até R$500)\n\n👉 *Pegar promoção:* https://meli.la/2Vkg8rC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805567-MLB50611838276_072022-P.webp",
-  "conferido": "2026-12-13T09:34:18.992115"
+  }
  },
  "3314266": {
   "quando": "2026-12-11T11:30:33.358121",
@@ -24584,15 +24519,7 @@
    1229083955,
    58257144801
   ],
-  "cupom": null,
-  "msg": "PsrE6ugUlsv85JM-wlIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrE6ugUlsv85JM-wlIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrlAri3Rxc3Jts-11ABq53iqHP95g-B1k"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Sandália Papete Infantil Florzinha Delicada Baby com Ajuste Antiderrapante Confortável Menina*\n\nDe ~R$60~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSKsls4SD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ld-muf93x8jo2686a",
-  "conferido": "2026-12-13T10:04:03.294306"
+  "cupom": null
  },
  "3311468": {
   "quando": "2026-12-11T11:31:43.346308",
@@ -24606,15 +24533,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PspaDpsi859XGAY-wg0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspaDpsi859XGAY-wg0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqQRNuySUWz4bs-1zABq53iqHP95g-B1o"
-  },
-  "texto": "🔥 *ESQUENTA 12.12*\n\n*Tênis Kappa Park 2.0*\n\nPor *R$85* 🔥\n\n🎟️ Cupom: *2OMELI*\n\n👉 *Pegar promoção:* https://meli.la/2oec9yr",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_869607-MLA118808103080_102026-P.webp",
-  "conferido": "2026-12-13T09:34:24.858295"
+  }
  },
  "3314750": {
   "quando": "2026-12-11T11:59:29.050655",
@@ -27276,7 +27195,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Lançador de Dardos com 27 Dardos de Espuma Brinquedo Infantil*\n\nDe ~R$40~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmY3EOLVn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mu4pl1lsey2qf4",
-  "conferido": "2026-12-14T08:02:58.276536"
+  "conferido": "2026-12-14T11:32:55.897258"
  },
  "3320450": {
   "quando": "2026-12-12T14:31:45.851329",
@@ -28004,7 +27923,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Camiseta Natal Da Família Personalizado Sobrenome Natalina Festas Fim de Ano Fofa Adulto Infantil*\n\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A0021bCJJA",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mu24hjb9qj2a25",
-  "conferido": "2026-12-14T08:02:58.683799"
+  "conferido": "2026-12-14T11:32:56.152784"
  },
  "3321593": {
   "quando": "2026-12-12T18:01:45.085942",
@@ -28031,7 +27950,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Tenis Infantil Menino Casual mais vendido Volta as Aulas Promoçao*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AumGnX5f0",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mta161yffsao99",
-  "conferido": "2026-12-14T08:02:58.959212"
+  "conferido": "2026-12-14T11:32:56.349679"
  },
  "3321587": {
   "quando": "2026-12-12T18:02:57.389627",
@@ -28090,7 +28009,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Gabinete Gamer Pichau Osiris, Mini-Tower, Lateral de Vidro, Preto, PG-OSI-BK*\n\nDe ~R$576~\nPor *R$277* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpWY3jos5",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-mse9z2nshzwh24",
-  "conferido": "2026-12-14T08:03:00.338145"
+  "conferido": "2026-12-14T11:32:57.968471"
  },
  "3321657": {
   "quando": "2026-12-12T18:31:38.685677",
@@ -28147,7 +28066,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Enfeite Gato Natal para canto de porta / batente janela decoração de parede*\n\nDe ~R$35~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xkX2bVSk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh2u19s75fcwaf",
-  "conferido": "2026-12-14T08:03:00.141966"
+  "conferido": "2026-12-14T11:32:57.785882"
  },
  "3321782": {
   "quando": "2026-12-12T18:32:56.735482",
@@ -28587,7 +28506,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*KIT 2 Camisa Gola Polo Alta Qualidade 100% Algodão Camiseta Básica Masculina  Diversas Cores*\n\nDe ~R$99~\nA partir de *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q30S9MAu9",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zty-mkjyqctdl34035",
-  "conferido": "2026-12-14T08:02:57.565959"
+  "conferido": "2026-12-14T11:32:55.342947"
  },
  "3322189": {
   "quando": "2026-12-12T21:01:53.439021",
@@ -28669,7 +28588,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Case de Notebook 13 14 15,6 17 Polegadas Capa Maleta Neoprene Slim Resistente Respingos Tablet 7 10*\n\nDe ~R$33~\nA partir de *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyVsGAkCM",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv4zu3trgj5sf6",
-  "conferido": "2026-12-14T08:02:57.981953"
+  "conferido": "2026-12-14T11:32:55.542187"
  },
  "3322179": {
   "quando": "2026-12-12T21:03:15.836149",
@@ -28766,7 +28685,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Envio Imediato-JACKCELL*\n\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgc1vDVDe",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvr-mdlg8g5rnojg8a",
-  "conferido": "2026-12-14T08:02:59.146748"
+  "conferido": "2026-12-14T11:32:56.607231"
  },
  "3322338": {
   "quando": "2026-12-12T21:34:02.928411",
@@ -28811,7 +28730,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Faixa Decorativa Feliz Natal 2.5 Metros Alfabeto E Rena Dois Decorações De Natal*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1UASj44t",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgdgnlsyylmse5",
-  "conferido": "2026-12-14T08:03:01.113878"
+  "conferido": "2026-12-14T11:32:58.203272"
  },
  "3322299": {
   "quando": "2026-12-12T22:01:49.950634",
@@ -28848,7 +28767,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml*\n\nDe ~R$78~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSNB1JPmi",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820m7-mnki5t4s9i4j33",
-  "conferido": "2026-12-14T08:03:01.291822"
+  "conferido": "2026-12-14T11:32:58.462359"
  },
  "3322374": {
   "quando": "2026-12-12T22:03:04.137002",
@@ -29071,7 +28990,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Pulverizadores de Azeite Galheteiro 2 em 1 470ml e Borrifador Spray 220ml Oleo Vinagre*\n\nDe ~R$34~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8po5fK9TSv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mv7rmd94n2f4e3",
-  "conferido": "2026-12-14T08:02:59.353975"
+  "conferido": "2026-12-14T11:32:56.851151"
  },
  "3322839": {
   "quando": "2026-12-13T09:31:48.468212",
@@ -29462,7 +29381,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Manta Cobertor Microfibra Casal Queen Super Quentinha Toque Macio Cereja Habitat*\n\nDe ~R$91~\nA partir de *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qloN3LZeq",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mqxmwfekketj5a",
-  "conferido": "2026-12-14T08:02:59.544488"
+  "conferido": "2026-12-14T11:32:57.128987"
  },
  "3323275": {
   "quando": "2026-12-13T13:01:54.578328",
@@ -29853,7 +29772,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Máscara LED Facial 7 em 1 – Fototerapia Estética, Rejuvenescimento e Antiacne*\n\nDe ~R$159~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bNZ7S6dV",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdeo1l79mxfdc6",
-  "conferido": "2026-12-14T08:02:59.747551"
+  "conferido": "2026-12-14T11:32:57.321063"
  },
  "3323717": {
   "quando": "2026-12-13T16:30:32.775214",
@@ -30163,7 +30082,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LacceF9xA",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdo33se7hts3e",
-  "conferido": "2026-12-14T08:02:59.951988"
+  "conferido": "2026-12-14T11:32:57.574115"
  },
  "3322585": {
   "quando": "2026-12-13T20:01:52.589582",
@@ -30206,7 +30125,8 @@
    "120363411869793766@newsletter": "Pspre8v2uoySfjM-1.MBq53iqHP95g-CAw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Maquina De Barbear e Aparador Pelos Elétrico 3 Em 1 Kemei 6558*\n\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjca3S1gC",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbh1jysdwd0i68"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbh1jysdwd0i68",
+  "conferido": "2026-12-14T11:32:54.928019"
  },
  "3322604": {
   "quando": "2026-12-14T08:01:51.131119",
@@ -30540,5 +30460,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171 Preto*\n\nPor *R$990* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$950*\n\n👉 *Pegar promoção:* https://meli.la/1E6wZfR\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985301-MLB117323025178_102026-P.webp"
+ },
+ "3325333": {
+  "quando": "2026-12-14T11:30:38.990165",
+  "titulo": "Inalador Nebulizador Portátil Ultrassônico",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKcvBDMaEL",
+  "publico": null,
+  "produto": "shopee:20898274012",
+  "preco": 23.99,
+  "shopee": [
+   1495837089,
+   20898274012
+  ],
+  "cupom": null,
+  "msg": "PsqsqWToexKhvIQ-wj8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqsqWToexKhvIQ-wj8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoIzhm9uEiaxKE-16UBq53iqHP95g-CBo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inalador Nebulizador Portátil Ultrassônico Atomizador De Baixo Nó Para Crianças E Adultos*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcvBDMaEL",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxj-mc9i6l642l7k02"
+ },
+ "3324965": {
+  "quando": "2026-12-14T11:31:48.728190",
+  "titulo": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino",
+  "link": "https://meli.la/2GaBZUB",
+  "publico": "feminino",
+  "produto": "MLB36971508",
+  "preco": 605.99,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": "73551",
+   "publicado": "2026-12-14T10:12:21-03:00",
+   "ate": null
+  },
+  "msg": "PspLbIK58odlxI0-wsIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspLbIK58odlxI0-wsIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoNIhJMANlfYC4-1yMBq53iqHP95g-CBs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino*\n\nDe ~R$1088~\nPor *R$606* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$566*\n\n👉 *Pegar promoção:* https://meli.la/2GaBZUB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769081-MLA84848524423_052025-P.webp"
  }
 }
