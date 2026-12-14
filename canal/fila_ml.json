@@ -262,40 +262,6 @@
   }
  },
  {
-  "id": "3322453",
-  "quando": "2026-12-12T22:33:12.838508",
-  "titulo": "Tenis Mormaii Masculino Urban One Casual Conforto Original.",
-  "texto": "*Tenis Mormaii Masculino Urban One Casual Conforto Original*\n\nDe ~R$189~\nPor *R$140* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$115*\n\n👉 *Pegar promoção:* https://meli.la/2gjAZQM",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914778-MLB100279473276_122025-P.webp",
-  "link": "https://meli.la/2gjAZQM",
-  "produto": "MLB5335848180",
-  "publico": "masculino",
-  "preco": 139.9,
-  "cupom": {
-   "codigo": "CORREAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3322531",
-  "quando": "2026-12-12T23:08:04.519787",
-  "titulo": "Tênis Masculino Olympikus Voa 2 Esportivo",
-  "texto": "*Tênis Masculino Olympikus Voa 2 Esportivo Lunmho Liso 38 Br*\n\nDe ~R$329~\nPor *R$133* 🔥\n\n🎟️ Cupom: *TQMELI1* (20% OFF acima de R$119)\n\n👉 *Pegar promoção:* https://meli.la/1XDxjwB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_758819-MLB82785016095_022025-P.webp",
-  "link": "https://meli.la/1XDxjwB",
-  "produto": "MLB4519183065",
-  "publico": "masculino",
-  "preco": 132.99,
-  "cupom": {
-   "codigo": "TQMELI1",
-   "id": "73536",
-   "publicado": "2026-12-12T15:07:19-03:00",
-   "ate": null
-  }
- },
- {
   "id": "3323256",
   "quando": "2026-12-13T12:40:24.909331",
   "titulo": "Gel de Limpeza Facial Darrow Actine Oil Control Pele Mista Oleosa 400g",
@@ -371,5 +337,58 @@
   "publico": null,
   "preco": 34.9,
   "cupom": null
+ },
+ {
+  "id": "3324898",
+  "quando": "2026-12-14T09:47:39.152576",
+  "titulo": "Deo Colônia Kaiak Sonar Natura Feminino 100 ml",
+  "texto": "*Kaiak Sonar Deo Colônia Natura Feminino 100 ml*\n\nDe ~R$189~\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LQuMhx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_945038-MLA87441059249_072025-P.webp",
+  "link": "https://meli.la/2LQuMhx",
+  "produto": "MLB39016424",
+  "publico": "feminino",
+  "preco": 96.84,
+  "cupom": null
+ },
+ {
+  "id": "3324872",
+  "quando": "2026-12-14T09:47:49.356129",
+  "titulo": "Kit 4 Camisas Camiseta Básica Lisa 100% Algodão Premium 30.1",
+  "texto": "*Kit 4 Camisas Camiseta Básica Lisa 100% Algodão Premium 30.1*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1kc6M2f",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_710441-MLB107341303873_022026-P.webp",
+  "link": "https://meli.la/1kc6M2f",
+  "produto": "MLB3880430531",
+  "publico": "masculino",
+  "preco": 78.99,
+  "cupom": null
+ },
+ {
+  "id": "3324892",
+  "quando": "2026-12-14T09:47:54.237590",
+  "titulo": "Carregador Portátil Power Bank 10000mah Prateado",
+  "texto": "*Mini Carregador Portátil Power Bank 10000mah 22,5w Turbo Prateado*\n\nDe ~R$259~\nPor *R$132* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DU4pN9",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703655-MLB120131529501_102026-P.webp",
+  "link": "https://meli.la/1DU4pN9",
+  "produto": "MLB7689727020",
+  "publico": null,
+  "preco": 131.87,
+  "cupom": null
+ },
+ {
+  "id": "3324874",
+  "quando": "2026-12-14T09:48:10.057374",
+  "titulo": "Monitor Gamer AOC Série B30 21.5 Polegadas Full Hd Gaming 120Hz 1ms 22b30hm23",
+  "texto": "*Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto*\n\nDe ~R$849~\nPor *R$406* 🔥\n\n🎟️ Cupom: *MELIRO*\n💸 Com o cupom: *R$366*\n\n👉 *Pegar promoção:* https://meli.la/2L3fHfu\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
+  "link": "https://meli.la/2L3fHfu",
+  "produto": "MLB50200257",
+  "publico": null,
+  "preco": 406.0,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
