@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T17:03:15.971526",
+  "quando": "2026-12-14T17:32:51.322304",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -453,7 +453,8 @@
    "120363434791668964@g.us": "PsooNMIjPvToEgs-wroBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Chuva(olho Preto)*\n\nDe ~R$49~\nPor *R$36* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1v1nA5T",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866498-MLB114584034111_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866498-MLB114584034111_072026-P.webp",
+  "conferido": "2026-12-14T17:33:57.669217"
  },
  "3325496": {
   "quando": "2026-12-14T12:03:24.489665",
@@ -490,5 +491,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lavagem Shampoo Cera Tok Final Intense Sintra Fast Vonixx*\n\nDe ~R$204~\nPor *R$169* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Xj8rjC\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_659633-MLA117032776949_092026-P.webp"
+ },
+ "3325519": {
+  "quando": "2026-12-14T17:32:55.335797",
+  "titulo": "Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta",
+  "link": "https://meli.la/1viFgvv",
+  "publico": null,
+  "produto": "MLB57490795",
+  "preco": 61.99,
+  "cupom": null,
+  "msg": "PsreV_lDeQJ3yOs-wqgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsreV_lDeQJ3yOs-wqgBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta Com Calibrador De Ar Preto*\n\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1viFgvv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.webp"
  }
 }
