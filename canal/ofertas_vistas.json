@@ -1,14 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T10:30:29.264455",
+  "quando": "2026-12-14T10:58:16.292776",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:ECONOMIZEI25": {
-  "quando": "2026-11-14T11:00:29.909975",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "72024",
-  "publicado": "2026-11-14T10:16:04-03:00",
-  "ate": "2026-12-14T23:59:59-0300"
  },
  "3213022": {
   "quando": "2026-11-14T11:01:35.250793",
@@ -24528,14 +24521,7 @@
   "titulo": "Mercado Livre: cupom de 30% OFF em produtos selecionados",
   "id": "73447",
   "publicado": "2026-12-11T00:00:05-03:00",
-  "ate": null,
-  "msg": "PspvTtZ8HwMHHfQ-wh4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspvTtZ8HwMHHfQ-wh4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoCrhDM9fdqrKs-10QBq53iqHP95g-B1Y"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *SELECAODEOFERTAS*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3314450": {
   "quando": "2026-12-11T11:01:41.056097",
@@ -30512,5 +30498,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Burberry Goddess Perfume Feminino Edp 50ml*\n\nDe ~R$808~\nPor *R$508* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$468*\n\n👉 *Pegar promoção:* https://meli.la/15LVAk9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_964704-MLA84841212117_052025-P.webp"
+ },
+ "3325158": {
+  "quando": "2026-12-14T10:58:22.913742",
+  "titulo": "Ventilador Coluna Prime Air Silencioso 160W",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1Ciq0XFu1",
+  "publico": null,
+  "produto": "shopee:58209780774",
+  "preco": 126.9,
+  "shopee": [
+   811879342,
+   58209780774
+  ],
+  "cupom": null,
+  "msg": "PsrlJ4_cT0J0p1Q-wj4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrlJ4_cT0J0p1Q-wj4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqbmVyhVM6_Plc-15wBq53iqHP95g-CBg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Coluna Prime Air Silencioso 160W AVCE02*\n\nDe ~R$309~\nPor *R$127* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Ciq0XFu1",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudirnz0hekn8e"
+ },
+ "3325025": {
+  "quando": "2026-12-14T10:59:31.750391",
+  "titulo": "Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171!",
+  "link": "https://meli.la/1E6wZfR",
+  "publico": "masculino",
+  "produto": "MLB7764833248",
+  "preco": 990.0,
+  "cupom": {
+   "codigo": "MELIRO",
+   "id": "73551",
+   "publicado": "2026-12-14T10:12:21-03:00",
+   "ate": null
+  },
+  "msg": "PsrdH.HDrqjU6RE-wqIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrdH.HDrqjU6RE-wqIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspf01lweveynF4-1.cBq53iqHP95g-CBk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171 Preto*\n\nPor *R$990* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$950*\n\n👉 *Pegar promoção:* https://meli.la/1E6wZfR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_985301-MLB117323025178_102026-P.webp"
  }
 }
