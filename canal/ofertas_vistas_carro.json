@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-14T18:03:00.426178",
+  "quando": "2026-12-14T18:34:08.227255",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -307,7 +307,7 @@
   },
   "texto": "🛍️ *OFERTAS 12.12*\n\n*Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Envio Imediato-JACKCELL*\n\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgc1vDVDe",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvr-mdlg8g5rnojg8a",
-  "conferido": "2026-12-14T15:03:15.649259"
+  "conferido": "2026-12-14T18:35:15.159355"
  },
  "3322395": {
   "quando": "2026-12-13T08:06:50.790370",
@@ -349,7 +349,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Veicular 4 em 1 Retrátil 120W*\n\nA partir de *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHxV3BeHN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuh-mkojrzxcu1ohd8",
-  "conferido": "2026-12-14T15:03:14.961758"
+  "conferido": "2026-12-14T18:35:14.832172"
  },
  "3324503": {
   "quando": "2026-12-14T08:03:23.674824",
@@ -370,7 +370,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V Baterias Linha Premium Para Carros e Jardins*\n\nA partir de *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2Vu3caLa27",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtxysxdl90jma6",
-  "conferido": "2026-12-14T15:03:14.593639"
+  "conferido": "2026-12-14T18:35:14.529984"
  },
  "3324530": {
   "quando": "2026-12-14T08:35:32.762588",
@@ -391,7 +391,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Módulo Automotivo Stetsom EX3000 3000W RMS Som Automotivo Digital 1, 2 ou 4 Ohms*\n\nDe ~R$701~\nPor *R$498* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHDGBBMt7",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkibdjq95zi8ec",
-  "conferido": "2026-12-14T15:33:32.152787"
+  "conferido": "2026-12-14T18:35:15.808617"
  },
  "3323869": {
   "quando": "2026-12-14T09:33:16.852626",
@@ -475,7 +475,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*CFSTORE 2 Peças Tampa De Controle Do Interruptor Farol Volante Carro Acessórios De Acabamento Limpador Para VW Polo Golf*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6mRw7Hup",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratf-matcqd2wpqa92f",
-  "conferido": "2026-12-14T15:33:31.763047"
+  "conferido": "2026-12-14T18:35:15.479641"
  },
  "3326413": {
   "quando": "2026-12-14T17:03:16.621323",
@@ -506,5 +506,25 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta Com Calibrador De Ar Preto*\n\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1viFgvv\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.webp"
+ },
+ "3326920": {
+  "quando": "2026-12-14T18:34:11.370901",
+  "titulo": "Processador de Audio 4 Canais Taramps Pro 2.4s",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5qAWI1sXP4",
+  "publico": null,
+  "produto": "shopee:19848960746",
+  "preco": 166.21,
+  "shopee": [
+   411060907,
+   19848960746
+  ],
+  "cupom": null,
+  "msg": "PsoDsI5dxwJ_g5A-wpoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoDsI5dxwJ_g5A-wpoBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador de Audio Taramps Pro 2.4s Equalizador Crossover Limiter 4 canais Pro2.4*\n\nDe ~R$346~\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAWI1sXP4",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mwlif7o0agw1f2"
  }
 }
