@@ -1,15 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-15T12:00:34.639607",
+  "quando": "2026-12-15T12:30:27.313302",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PROMOVEIC": {
-  "quando": "2026-11-15T12:30:28.534139",
-  "titulo": "Cupom Mercado Livre: 18% OFF acima de R$ 99 (até R$ 60) em Automotivo",
-  "id": "72047",
-  "publicado": "2026-11-15T09:17:22-03:00",
-  "ate": "2026-11-15T23:59:59-0300",
-  "encerrada": "2026-11-16T08:03:48.934115"
  },
  "3215624": {
   "quando": "2026-11-15T13:30:33.611481",
@@ -25281,15 +25273,7 @@
    943292360,
    58270081437
   ],
-  "cupom": null,
-  "msg": "PsrqfEYd2VL4haE-wnkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrqfEYd2VL4haE-wnkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrslf64S1sLteQ-194Bq53iqHP95g-B5g"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*KIT Papel Higiênico Neve Supreme Folha Tripla Leve 32 Pague 28 - 2 pacotes*\n\nDe ~R$149~\nPor *R$106* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3l2COIip",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mu2jgi1kq8740f",
-  "conferido": "2026-12-14T12:03:13.801390"
+  "cupom": null
  },
  "3319526": {
   "quando": "2026-12-12T12:04:05.895016",
@@ -25301,14 +25285,7 @@
   "titulo": "Cupom de desconto Mercado Livre: 20% OFF em Mar Aberto",
   "id": "73533",
   "publicado": "2026-12-12T12:00:12-03:00",
-  "ate": null,
-  "msg": "PsrBKLni8PNBR_g-wv8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrBKLni8PNBR_g-wv8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqnE.84gKaUvX4-1xUBq53iqHP95g-B5k"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF acima de R$129, até R$60*\nem Mar Aberto\n\nCódigo: *GARANTENOML*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3319720": {
   "quando": "2026-12-12T12:33:01.072147",
@@ -25323,14 +25300,6 @@
    48852424107
   ],
   "cupom": null,
-  "msg": "PsowbXEK6Ea4zfs-wnEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsowbXEK6Ea4zfs-wnEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrbFL0tWv94UvM-104Bq53iqHP95g-B5s"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfqHtaIMJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr201woae6thda",
-  "conferido": "2026-12-13T10:04:04.519963",
   "encerrada": "2026-12-13T10:05:13.591339"
  },
  "3319687": {
@@ -25360,15 +25329,7 @@
    347988064,
    9212570285
   ],
-  "cupom": null,
-  "msg": "PspJ44OM2nZJMxs-wnwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspJ44OM2nZJMxs-wnwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspZAUZNiX1eOT0-1_kBq53iqHP95g-B5o"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Creatina Suplemento Monohidratada em Pó 100% Pura Importada - Soldiers Nutrition*\n\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeJw0AdLZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpwm1rqctatfc5",
-  "conferido": "2026-12-14T12:03:14.510832"
+  "cupom": null
  },
  "3319694": {
   "quando": "2026-12-12T12:32:48.484429",
@@ -28396,7 +28357,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Philco Extreme Bluetooth V5.1 600W PCX5200*\n\nDe ~R$746~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9jFWGmYB",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mudiw8tzp79k50",
-  "conferido": "2026-12-15T09:03:17.823858"
+  "conferido": "2026-12-15T12:33:21.585196"
  },
  "3323489": {
   "quando": "2026-12-13T14:30:38.554871",
@@ -28455,7 +28416,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guardanapos Premium Natal Decorado Papai Noel Boneco de Neve Árvore Festa Mesa Posta Natalina*\n\nDe ~R$27~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1VIVbPQ0",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mucfwvftfrwh98",
-  "conferido": "2026-12-15T09:03:18.114884"
+  "conferido": "2026-12-15T12:33:21.848043"
  },
  "3323277": {
   "quando": "2026-12-13T15:02:46.941165",
@@ -28648,7 +28609,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal 150 / 120 cm de 200 a 520 Galhos Pinheiro Verde Canadense Cheio*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115EppVMar",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvlz26yfurybdb",
-  "conferido": "2026-12-15T09:03:16.603821"
+  "conferido": "2026-12-15T12:33:20.412349"
  },
  "3321845": {
   "quando": "2026-12-13T17:01:45.704946",
@@ -29039,7 +29000,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit  2 Jarras De Vidro Suíça 1 Litro Jarra Para Suco Água Vidro Resistente*\n\nDe ~R$44~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgePzic1V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8uomwla6pky1a",
-  "conferido": "2026-12-15T09:03:17.211566"
+  "conferido": "2026-12-15T12:33:20.983451"
  },
  "3322543": {
   "quando": "2026-12-14T09:01:53.113406",
@@ -29414,7 +29375,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*100 Tiras de Cera Depilatória Facial Morango 50 Pares Unidades Sobrancelhas Buço — Prontas para Uso Depilflax*\n\nDe ~R$32~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJV31gzWK",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mrrj092q86brfe",
-  "conferido": "2026-12-15T09:03:17.467426"
+  "conferido": "2026-12-15T12:33:21.292828"
  },
  "3325528": {
   "quando": "2026-12-14T12:31:48.975266",
@@ -29734,7 +29695,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 ou 3 Calcinhas Luxo Renda Box Shortinho Cueca Feminina Forro Algodão Conforto Seja Única*\n\nDe ~R$54~\nA partir de *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeNM8LA8l",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0vqr0t66wsh8b",
-  "conferido": "2026-12-15T09:03:18.371915"
+  "conferido": "2026-12-15T12:33:22.111312"
  },
  "3325340": {
   "quando": "2026-12-14T16:01:59.472434",
@@ -30609,5 +30570,62 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash Feminino Lavine Exclusif 200ml - Primacial Floral Frutado*\n\nDe ~R$69~\nPor *R$44* 🔥 no pix\n\n🎟️ Cupom: *DESCONTOMELI30*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/15bsXd1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_990484-MLA120371365953_102026-P.webp"
+ },
+ "3328694": {
+  "quando": "2026-12-15T12:30:53.538398",
+  "titulo": "Kit Chapéu Buket + Óculos Homem Aranha Infantil",
+  "loja": "shopee"
+ },
+ "3328859": {
+  "quando": "2026-12-15T12:30:54.445305",
+  "titulo": "Kit 3 ou 5 Calcinha Fio Duplo Dental Levanta Bumbum Confortável NÃO MARCA Fio Dental Forrada",
+  "loja": "shopee"
+ },
+ "3328887": {
+  "quando": "2026-12-15T12:30:57.569675",
+  "titulo": "Tênis Infantil Homem Aranha",
+  "loja": "shopee"
+ },
+ "3328850": {
+  "quando": "2026-12-15T12:30:58.553690",
+  "titulo": "Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças",
+  "loja": "shopee"
+ },
+ "3328767": {
+  "quando": "2026-12-15T12:31:01.487876",
+  "titulo": "Shampoo Mamãe e Bebê 200ml Natura",
+  "loja": "shopee"
+ },
+ "3328800": {
+  "quando": "2026-12-15T12:31:02.979504",
+  "titulo": "Kit com 9 Pares Meias Puma Algodão Sapatilha Invisível",
+  "link": "https://meli.la/2A1q6n6",
+  "publico": "masculino",
+  "produto": "MLB3240424598",
+  "preco": 69.8,
+  "cupom": null,
+  "msg": "PsodILrXCxgV98U-wqcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsodILrXCxgV98U-wqcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsopJSY_yPgWzfk-13gBq53iqHP95g-CEc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2A1q6n6\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_872253-MLB96642336275_102025-P.webp"
+ },
+ "3328838": {
+  "quando": "2026-12-15T12:32:13.285614",
+  "titulo": "Kit Ferramentas 46 Peças Jogo de Soquetes Chave Catraca Reversível 14 Maleta Completa Bits",
+  "link": "https://meli.la/2qRpjFM",
+  "publico": null,
+  "produto": "MLB82830389",
+  "preco": 24.9,
+  "cupom": null,
+  "msg": "PsqJgpFJ2FVr_ek-wqoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqJgpFJ2FVr_ek-wqoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrwCQUlTM4e2bE-1y4Bq53iqHP95g-CEg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ferramentas 46 Peças Jogo de Soquetes Chave Catraca Reversível 1/4 Maleta Completa Bits Allen Torx Phillips Fenda Chaves Mecânica Automotiva Moto Carro Bicicleta Manutenção e Reparo*\n\nDe ~R$38~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qRpjFM\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_658797-MLA121914345401_112026-P.webp"
  }
 }
