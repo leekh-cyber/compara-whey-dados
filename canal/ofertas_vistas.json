@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-15T09:00:31.971743",
+  "quando": "2026-12-15T09:30:29.564626",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTASNOML": {
-  "quando": "2026-11-15T09:30:28.445274",
-  "titulo": "Cupom Mercado Livre: 18% OFF acima de R$ 79 (até R$ 60) em Casa e Decoração",
-  "id": "72048",
-  "publicado": "2026-11-15T09:17:22-03:00",
-  "ate": "2026-11-15T23:59:59-0300",
-  "encerrada": "2026-11-16T08:03:43.344664"
- },
- "3215010": {
-  "quando": "2026-11-15T09:31:35.221792",
-  "titulo": "Sandalia GiGiL Flatform Rasteira Com Tiras Trançadas",
-  "loja": "shopee"
- },
- "3215030": {
-  "quando": "2026-11-15T09:31:36.518770",
-  "titulo": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/W8F58hFle",
-  "publico": null,
-  "produto": "shopee:58217601055",
-  "preco": 95.99,
-  "shopee": [
-   728389176,
-   58217601055
-  ],
-  "cupom": null
- },
- "3215043": {
-  "quando": "2026-11-15T09:32:46.121982",
-  "titulo": "Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8Kr6Pc6fct",
-  "publico": null,
-  "produto": "shopee:23698384152",
-  "preco": 599.99,
-  "shopee": [
-   1512108548,
-   23698384152
-  ],
-  "cupom": null
  },
  "3215128": {
   "quando": "2026-11-15T10:00:36.491704",
@@ -24917,14 +24876,7 @@
   "titulo": "Use o cupom #nomedaloja e ganhe 20% OFF em Beleza",
   "id": "73513",
   "publicado": "2026-12-12T00:00:04-03:00",
-  "ate": null,
-  "msg": "PspHl.tSDEOLm5U-whQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspHl.tSDEOLm5U-whQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso5LQrqUvaIUd0-148Bq53iqHP95g-B4k"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF, até R$145*\nem Beleza\n\nCódigo: *DARROW20*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3318431": {
   "quando": "2026-12-12T09:31:36.817704",
@@ -24943,15 +24895,7 @@
    1670999424,
    58252873943
   ],
-  "cupom": null,
-  "msg": "Psoy6XvP_98dvWI-wicBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psoy6XvP_98dvWI-wicBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrzlLFW7HcvsGk-13EBq53iqHP95g-B4o"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit 4 Camisetas Premium Masculinas Polo Wear Sortido*\n\nDe ~R$238~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwI3avrlq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mj7707heqi2p47",
-  "conferido": "2026-12-14T09:03:03.884566"
+  "cupom": null
  },
  "3318494": {
   "quando": "2026-12-12T09:33:11.108859",
@@ -24966,14 +24910,6 @@
    22592943254
   ],
   "cupom": null,
-  "msg": "Psr4CQegxnZliKQ-wksBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr4CQegxnZliKQ-wksBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso196E3IggEmbQ-15wBq53iqHP95g-B4s"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Com 10 Cuecas Boxer Algodão Adulto Kit Cueca Masculina Algodão Original Cueca Box Usee Brasil*\n\nDe ~R$141~\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115CkDH9rn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mraadod0kyklc6",
-  "conferido": "2026-12-13T08:05:05.841738",
   "encerrada": "2026-12-13T08:06:15.747663"
  },
  "3318474": {
@@ -28250,7 +28186,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Giorgio Armani Emporio Power Of You Eau De Parfum 90 Ml*\n\nDe ~R$989~\nPor *R$579* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$521*\n\n👉 *Pegar promoção:* https://meli.la/1vMoCua\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841226-MLA109726985683_032026-P.webp",
-  "conferido": "2026-12-14T21:00:55.326240"
+  "conferido": "2026-12-15T09:32:05.004824"
  },
  "3323146": {
   "quando": "2026-12-13T11:00:42.463441",
@@ -28920,7 +28856,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Technos Prateado Masculino Riviera 2350ai/1a Azul*\n\nPor *R$375* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1xposBn",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_614687-MLA99866343949_112025-P.webp",
-  "conferido": "2026-12-14T21:00:49.295162"
+  "conferido": "2026-12-15T09:32:02.053568"
  },
  "3323789": {
   "quando": "2026-12-13T17:00:34.927618",
@@ -28969,7 +28905,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto*\n\nDe ~R$246~\nPor *R$104* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n\n👉 *Pegar promoção:* https://meli.la/2b6hh8A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992537-MLA119509432640_112026-P.webp",
-  "conferido": "2026-12-14T21:00:58.364992"
+  "conferido": "2026-12-15T09:32:07.997234",
+  "encerrada": "2026-12-15T09:33:19.185790"
  },
  "3321577": {
   "quando": "2026-12-13T17:30:31.265155",
@@ -29873,7 +29810,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Samsung Galaxy A17 Sm-a175f 256gb 8gb Ram Dual Sim Desbloqueado Galaxy Buds Core*\n\nDe ~R$1765~\nPor *R$1398* 🔥\n\n🎟️ Cupom: *CORREAQUI*\n💸 Com o cupom: *R$1298*\n\n👉 *Pegar promoção:* https://meli.la/2GGoSvE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.webp",
-  "conferido": "2026-12-14T20:02:53.569652"
+  "conferido": "2026-12-15T09:31:56.211108"
  },
  "3325994": {
   "quando": "2026-12-14T14:30:45.321737",
@@ -29917,7 +29854,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys*\n\nDe ~R$199~\nPor *R$135* 🔥\n\n🎟️ Cupom: *PLANETA12*\n\n👉 *Pegar promoção:* https://meli.la/1hwy5fb\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp",
-  "conferido": "2026-12-14T21:00:46.354162"
+  "conferido": "2026-12-15T09:31:59.119243"
  },
  "3326152": {
   "quando": "2026-12-14T15:00:36.370958",
@@ -30481,7 +30418,8 @@
    "120363411869793766@newsletter": "PsqqBc7SKhGhmZ4-11gBq53iqHP95g-CD0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Vibe Roots 3 Cinza Preto*\n\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GdFLKj",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_879736-MLB73780573609_012024-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_879736-MLB73780573609_012024-P.webp",
+  "conferido": "2026-12-15T09:31:53.301941"
  },
  "3327829": {
   "quando": "2026-12-15T08:00:38.064178",
@@ -30758,5 +30696,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tales Of Vesperia Xbox One / Mídia Física*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1JB6Woy",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp"
+ },
+ "3328146": {
+  "quando": "2026-12-15T09:30:34.556594",
+  "titulo": "BOLD WAFER AVELÃ",
+  "loja": "shopee"
+ },
+ "3328135": {
+  "quando": "2026-12-15T09:30:37.229327",
+  "titulo": "Monitor LG UltraWide 29\" IPS Full HD 100Hz HDR10",
+  "loja": "shopee"
+ },
+ "3328113": {
+  "quando": "2026-12-15T09:30:39.148956",
+  "titulo": "YoPRO Chocolate 15g de proteínas 250ml - 12 unidades",
+  "loja": "shopee"
+ },
+ "3322494": {
+  "quando": "2026-12-15T09:30:42.155349",
+  "titulo": "Lixeira Inteligente 18L Sensor Infravermelho Recarregável USB-C",
+  "link": "https://meli.la/2ZaD7yD",
+  "publico": null,
+  "produto": "MLB62387232",
+  "preco": 65.68,
+  "cupom": null,
+  "msg": "PsrdgItTmD7GLWE-wt4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrdgItTmD7GLWE-wt4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqyY7QvG.LeUhQ-13UBq53iqHP95g-CEQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente 18L Sensor Infravermelho Recarregável USB-C Anti Odor Cozinha Banheiro*\n\nDe ~R$78~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZaD7yD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_783569-MLA116636591925_082026-P.webp"
+ },
+ "3323256": {
+  "quando": "2026-12-15T09:31:53.301121",
+  "titulo": "Gel de Limpeza Facial Darrow Actine Oil Control Pele Mista Oleosa 400g",
+  "fora": "R$56.99 -> R$64.47"
  }
 }
