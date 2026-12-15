@@ -111,18 +111,6 @@
   "cupom": null
  },
  {
-  "id": "3329232",
-  "quando": "2026-12-15T13:58:07.235765",
-  "titulo": "Kit 3 Camiseta Texas Country Básica Masculina Farm Rancho",
-  "texto": "*Kit 3 Camiseta Texas Country Básica Masculina Farm Rancho Preto/cafe/caqui Gg*\n\nPor *R$61* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2AtVXZw",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600813-MLB117667802131_092026-P.webp",
-  "link": "https://meli.la/2AtVXZw",
-  "produto": "MLB5234611627",
-  "publico": "masculino",
-  "preco": 60.79,
-  "cupom": null
- },
- {
   "id": "3329241",
   "quando": "2026-12-15T13:58:18.610935",
   "titulo": "Kit 2 Refletores Led 600w Quantacore Branco Frio Ip67 Alumínio",
@@ -147,15 +135,56 @@
   "cupom": null
  },
  {
-  "id": "3329248",
-  "quando": "2026-12-15T13:58:36.114743",
-  "titulo": "Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr",
-  "texto": "*Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EQR1kz\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960707-MLB114023544123_072026-P.webp",
-  "link": "https://meli.la/1EQR1kz",
-  "produto": "MLB3797223687",
-  "publico": null,
-  "preco": 39.99,
+  "id": "3329357",
+  "quando": "2026-12-15T14:33:23.767247",
+  "titulo": "Relógio Orient Masculino Ref: Mbss1494 D1sx Social Prateado",
+  "texto": "*Relógio Orient Masculino Ref: Mbss1494 D1sx Social Prateado*\n\nDe ~R$747~\nPor *R$558* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24cogkK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745158-MLA84233678370_052025-P.webp",
+  "link": "https://meli.la/24cogkK",
+  "produto": "MLB49244026",
+  "publico": "masculino",
+  "preco": 558.0,
   "cupom": null
+ },
+ {
+  "id": "3329362",
+  "quando": "2026-12-15T14:33:38.474930",
+  "titulo": "Kit 2 Travesseiros 70x50cm Antialérgico",
+  "texto": "*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp",
+  "link": "https://meli.la/2gcCrEE",
+  "produto": "MLB43954645",
+  "publico": null,
+  "preco": 35.99,
+  "cupom": null
+ },
+ {
+  "id": "3329355",
+  "quando": "2026-12-15T14:33:43.028975",
+  "titulo": "Gel Hidratante Antissinais Colágeno Efeito Lifting Collagel Vichy 50g",
+  "texto": "*Gel Hidratante Antissinais Colágeno Efeito Lifting Collagel Vichy 50g*\n\nDe ~R$175~\nPor *R$108* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2PSr9sX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_969424-MLA116180830167_082026-P.webp",
+  "link": "https://meli.la/2PSr9sX",
+  "produto": "MLB63094270",
+  "publico": null,
+  "preco": 107.86,
+  "cupom": null
+ },
+ {
+  "id": "3329378",
+  "quando": "2026-12-15T14:33:50.936312",
+  "titulo": "Jogo Tabuleiro Dixit Classic 8+ Familiar",
+  "texto": "*Asmodee Jogo De Tabuleiro Dixit Classic 8+ Diversão Familiar*\n\nDe ~R$199~\nPor *R$147* 🔥 no pix\n\n🎟️ Cupom: *PARABABYS* (12% OFF acima de R$129, até R$50)\n💸 Com o cupom: *R$129*\n\n👉 *Pegar promoção:* https://meli.la/2uLK5zG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_809675-MLA85087983411_052025-P.webp",
+  "link": "https://meli.la/2uLK5zG",
+  "produto": "MLB50321038",
+  "publico": null,
+  "preco": 146.69,
+  "cupom": {
+   "codigo": "PARABABYS",
+   "id": "73547",
+   "publicado": "2026-12-13T09:00:13-03:00",
+   "ate": null
+  }
  }
 ]
