@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13T21:56-03:00",
+  "atualizado": "2026-12-15T03:40-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
@@ -15,30 +15,6 @@
       "publicado": "2026-12-13T09:00-03:00"
     },
     {
-      "codigo": "DUCRAY20",
-      "pct": 20,
-      "fixo": null,
-      "minimo": 1.0,
-      "teto": 145.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-12T00:00-03:00"
-    },
-    {
-      "codigo": "20AVENE",
-      "pct": 20,
-      "fixo": null,
-      "minimo": 1.0,
-      "teto": 145.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-12T00:00-03:00"
-    },
-    {
       "codigo": "BELEZAREAL",
       "pct": 10,
       "fixo": null,
@@ -51,28 +27,16 @@
       "publicado": "2026-12-13T09:00-03:00"
     },
     {
-      "codigo": "CONSTRUPROMO",
-      "pct": 10,
+      "codigo": "CONFEREAPROMO",
+      "pct": 8,
       "fixo": null,
       "minimo": 199.0,
-      "teto": 20.0,
+      "teto": 100.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
       "ate": null,
-      "publicado": "2026-12-13T00:00-03:00"
-    },
-    {
-      "codigo": "OFFAQUIHOJE",
-      "pct": 10,
-      "fixo": null,
-      "minimo": 199.0,
-      "teto": 200.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-12T10:00-03:00"
+      "publicado": "2026-12-13T09:00-03:00"
     }
   ]
 }
