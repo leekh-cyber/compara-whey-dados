@@ -1,15 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-15T13:30:27.481324",
+  "quando": "2026-12-15T14:00:33.440359",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:CUPOMPRATEC": {
-  "quando": "2026-11-15T14:00:30.335899",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 2.299 (até R$ 300) em Eletrônicos",
-  "id": "72050",
-  "publicado": "2026-11-15T13:19:09-03:00",
-  "ate": "2026-11-15T23:59:59-0300",
-  "encerrada": "2026-11-16T08:03:54.533680"
  },
  "3215773": {
   "quando": "2026-11-15T14:30:28.687972",
@@ -25728,14 +25720,7 @@
   "titulo": "Cupom Mercado Livre: 20% OFF em Beleza acima de R$ 1",
   "id": "73511",
   "publicado": "2026-12-12T00:00:03-03:00",
-  "ate": null,
-  "msg": "PsqhdDvgFbi7OmY-ws4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqhdDvgFbi7OmY-ws4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspn.dW0cLQ6yD8-1xQBq53iqHP95g-B6I"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF, até R$145*\n\nCódigo: *20AVENE*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3320324": {
   "quando": "2026-12-12T14:01:39.972842",
@@ -25784,15 +25769,7 @@
    1177903362,
    58269531963
   ],
-  "cupom": null,
-  "msg": "PspZYTANHstcMXg-wlwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZYTANHstcMXg-wlwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr.qh6bE.Tfku0-11gBq53iqHP95g-B6M"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Kit Coala Coleção de Lançamentos - Limpadores Perfumados Coala 500ml*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q2zzNqXhJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mts5kylhkpoh2a",
-  "conferido": "2026-12-14T13:03:03.160376"
+  "cupom": null
  },
  "3320355": {
   "quando": "2026-12-12T14:02:59.107699",
@@ -25816,15 +25793,7 @@
    218013732,
    58163631564
   ],
-  "cupom": null,
-  "msg": "PsrJGvflyjK65e4-wsoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrJGvflyjK65e4-wsoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrNGMNq6OyQ_Y4-12gBq53iqHP95g-B6Q"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Moto Elétrica infantil Extreme Halei 24V Laranja 250W Suporta Até 65 kg*\n\nDe ~R$3219~\nPor *R$1674* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xkEaFEz7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mqerzuc7h98j9e",
-  "conferido": "2026-12-14T13:03:03.436021"
+  "cupom": null
  },
  "3320406": {
   "quando": "2026-12-12T14:04:27.716839",
@@ -30204,7 +30173,8 @@
    "120363411869793766@newsletter": "Psqw5dhGzryCfT8-108Bq53iqHP95g-CD4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto*\n\nDe ~R$849~\nPor *R$406* 🔥\n\n🎟️ Cupom: *MELIRO*\n💸 Com o cupom: *R$366*\n\n👉 *Pegar promoção:* https://meli.la/2L3fHfu\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
+  "conferido": "2026-12-15T14:03:03.693165"
  },
  "3324892": {
   "quando": "2026-12-15T08:02:31.784263",
@@ -30220,7 +30190,8 @@
    "120363411869793766@newsletter": "PspgpZriIcAMIOg-17UBq53iqHP95g-CD8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Carregador Portátil Power Bank 10000mah 22,5w Turbo Prateado*\n\nDe ~R$259~\nPor *R$132* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DU4pN9",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703655-MLB120131529501_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703655-MLB120131529501_102026-P.webp",
+  "conferido": "2026-12-15T14:03:06.263193"
  },
  "3327930": {
   "quando": "2026-12-15T08:30:45.285680",
@@ -30644,5 +30615,62 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 2 Camisetas Masculina Crew-neck Calvin Klein Preto Branco Liso M Lisa*\n\nDe ~R$289~\nPor *R$172* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2ufhhSK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_679059-MLB86800651708_072025-P.webp"
+ },
+ "3329176": {
+  "quando": "2026-12-15T14:00:37.165184",
+  "titulo": "Kit 02 Mantas Infantil Microfibra Antialergico",
+  "loja": "shopee"
+ },
+ "3329228": {
+  "quando": "2026-12-15T14:00:39.014154",
+  "titulo": "Caixa de Som Bluetooth JBL Boombox 4 com Auracast IP68 Azul - 28913918",
+  "loja": "shopee"
+ },
+ "3329225": {
+  "quando": "2026-12-15T14:00:40.294643",
+  "titulo": "Bolsa Lado Feminina Palha Bege Alça Couro",
+  "loja": "shopee"
+ },
+ "3329242": {
+  "quando": "2026-12-15T14:00:41.722302",
+  "titulo": "Monitor Gamer Curvo AOC AGON QUAD 32 180Hz 0,5ms HDR10 CQ32G4E",
+  "loja": "shopee"
+ },
+ "3329223": {
+  "quando": "2026-12-15T14:00:43.585601",
+  "titulo": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
+  "loja": "shopee"
+ },
+ "3329232": {
+  "quando": "2026-12-15T14:00:45.382561",
+  "titulo": "Kit 3 Camiseta Texas Country Básica Masculina Farm Rancho",
+  "link": "https://meli.la/2AtVXZw",
+  "publico": "masculino",
+  "produto": "MLB5234611627",
+  "preco": 60.79,
+  "cupom": null,
+  "msg": "PsoUjfNpustsjD8-wlIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoUjfNpustsjD8-wlIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsryoBaRw4VHmVg-18UBq53iqHP95g-CE0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camiseta Texas Country Básica Masculina Farm Rancho Preto/cafe/caqui Gg*\n\nPor *R$61* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2AtVXZw",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600813-MLB117667802131_092026-P.webp"
+ },
+ "3329248": {
+  "quando": "2026-12-15T14:01:56.168159",
+  "titulo": "Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr",
+  "link": "https://meli.la/1EQR1kz",
+  "publico": null,
+  "produto": "MLB3797223687",
+  "preco": 39.99,
+  "cupom": null,
+  "msg": "PsoYlmxppyxoWwM-wigBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoYlmxppyxoWwM-wigBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrgFW7tTcIzPCs-120Bq53iqHP95g-CE4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EQR1kz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960707-MLB114023544123_072026-P.webp"
  }
 }
