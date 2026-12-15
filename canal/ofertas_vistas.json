@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-15T15:00:32.630265",
+  "quando": "2026-12-15T15:30:27.812041",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:ESTRUTURAFORTE": {
-  "quando": "2026-11-15T15:30:31.006553",
-  "titulo": "Cupom Mercado Livre: 15% OFF acima de R$ 79 (até R$ 70) em Ferramentas e Construção",
-  "id": "72046",
-  "publicado": "2026-11-15T09:17:21-03:00",
-  "ate": "2026-11-15T23:59:59-0300",
-  "encerrada": "2026-11-16T08:04:00.115446"
- },
- "3215941": {
-  "quando": "2026-11-15T15:31:36.759940",
-  "titulo": "Cortina de LED Fada Cordão de Luz Janela Estrelas Guirlanda de Natal Alimentada por USB",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3qOhRzIbvY",
-  "publico": null,
-  "produto": "shopee:58215540854",
-  "preco": 26.9,
-  "shopee": [
-   1596059671,
-   58215540854
-  ],
-  "cupom": null
- },
- "3215900": {
-  "quando": "2026-11-15T15:32:47.128150",
-  "titulo": "Bicicleta Elétrica HONEYWHALE MT4 com Motor 2000W e Autonomia de 50 km",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/30paSXJcsX",
-  "publico": null,
-  "produto": "shopee:58216741679",
-  "preco": 7999.0,
-  "shopee": [
-   1461936230,
-   58216741679
-  ],
-  "cupom": null
  },
  "3215934": {
   "quando": "2026-11-15T16:00:33.917353",
@@ -25886,14 +25850,7 @@
   "titulo": "Cupom de desconto Mercado Livre: 20% OFF em Moda e Beleza",
   "id": "73536",
   "publicado": "2026-12-12T15:07:19-03:00",
-  "ate": null,
-  "msg": "PsrrSG4JnM.QxOc-wkMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrrSG4JnM.QxOc-wkMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqw9UBMWtMozAs-1.IBq53iqHP95g-B6o"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*20% OFF acima de R$119*\nem Moda e Beleza\n\nCódigo: *TQMELI1*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "3320755": {
   "quando": "2026-12-12T15:31:42.014224",
@@ -25907,15 +25864,7 @@
    346860378,
    20298582881
   ],
-  "cupom": null,
-  "msg": "Psrp.2HvHaRHdVE-wmwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrp.2HvHaRHdVE-wmwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrlMuupti64nOk-1xoBq53iqHP95g-B6s"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Calça Legging Gestante Preta Cós Alto Confortável Maternidade PP ao Plus Size*\n\nDe ~R$59~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjZtFPv2m",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mveyk1164yyrae",
-  "conferido": "2026-12-14T12:03:12.347469"
+  "cupom": null
  },
  "3320722": {
   "quando": "2026-12-12T15:32:49.767432",
@@ -25945,14 +25894,6 @@
    53163487684
   ],
   "cupom": null,
-  "msg": "PsquTHz88ruR50A-wsUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsquTHz88ruR50A-wsUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoEaksZ2e2UkZg-14ABq53iqHP95g-B6w"
-  },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Smart Tv Philco 43\" Full Hd Roku Tv P43cra*\n\nDe ~R$2681~\nPor *R$1314* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AfqUFQ3I7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
-  "conferido": "2026-12-12T18:35:16.843529",
   "encerrada": "2026-12-12T18:36:26.494724"
  },
  "3320875": {
@@ -29172,7 +29113,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Cacharel Anaïs Anaïs L'Original Eau de Toilette de 30 mL*\n\nDe ~R$259~\nPor *R$149* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33gbR5t\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_631643-MLA110623713615_042026-P.webp",
-  "conferido": "2026-12-15T09:03:18.623840"
+  "conferido": "2026-12-15T15:33:06.347669"
  },
  "3325639": {
   "quando": "2026-12-14T12:30:34.379796",
@@ -29276,7 +29217,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Sacos Para Máquina De Lavar Roupa Rede Protetora Para Lavar Roupas Delicadas Lingerie Meias Tênis E Roupas Íntimas Saco Protetor Lavanderia Com Zíper Resistente - NANY PINK*\n\nDe ~R$49~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yfgN1T\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704725-MLA117878811736_102026-P.webp",
-  "conferido": "2026-12-15T09:04:35.812177"
+  "conferido": "2026-12-15T15:33:11.294111"
  },
  "3325759": {
   "quando": "2026-12-14T13:30:33.138830",
@@ -29315,7 +29256,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Banderas The Icon Eau de Toilette 200 ml*\n\nDe ~R$359~\nPor *R$184* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1hVcJNg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_921790-MLA101582098967_122025-P.webp",
-  "conferido": "2026-12-15T09:04:41.010269"
+  "conferido": "2026-12-15T15:33:16.220293"
  },
  "3325848": {
   "quando": "2026-12-14T14:00:36.322484",
@@ -29786,7 +29727,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top*\n\nPor *R$127* 🔥\n\n🎟️ Cupom: *TQMELI1* (20% OFF acima de R$119)\n\n👉 *Pegar promoção:* https://meli.la/2NAexnY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_722690-MLB106685927366_022026-P.webp",
-  "conferido": "2026-12-15T09:03:21.259425"
+  "conferido": "2026-12-15T15:33:08.818614"
  },
  "3327069": {
   "quando": "2026-12-14T19:00:35.681574",
@@ -29930,7 +29871,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Colônia Kaiak O2 Natura Masculino 100 Ml.*\n\nDe ~R$189~\nPor *R$107* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n\n👉 *Pegar promoção:* https://meli.la/2Mh9bwz\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_814219-MLU73214192105_122023-P.webp",
-  "conferido": "2026-12-15T09:04:38.391547"
+  "conferido": "2026-12-15T15:33:13.751285"
  },
  "3327182": {
   "quando": "2026-12-14T20:00:38.485671",
@@ -30250,7 +30191,8 @@
    "120363411869793766@newsletter": "Psq957m.a3P.r80-18EBq53iqHP95g-CEM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tales Of Vesperia Xbox One / Mídia Física*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1JB6Woy",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp",
+  "conferido": "2026-12-15T15:33:03.768906"
  },
  "3328146": {
   "quando": "2026-12-15T09:30:34.556594",
@@ -30666,5 +30608,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp"
+ },
+ "3329508": {
+  "quando": "2026-12-15T15:30:42.344183",
+  "titulo": "Perfume Rabanne Phantom Masculino Eau de Toilette 150 mL Recarregável",
+  "link": "https://meli.la/23LiVLa",
+  "publico": "masculino",
+  "produto": "MLB18590566",
+  "preco": 669.33,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrRJTKAVj60gt8-wvQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrRJTKAVj60gt8-wvQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqYvztHWFeOtSM-14sBq53iqHP95g-CFM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Phantom Masculino Eau de Toilette 150 mL Recarregável*\n\nDe ~R$999~\nPor *R$669* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$634*\n\n👉 *Pegar promoção:* https://meli.la/23LiVLa\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935666-MLA93897088621_102025-P.webp"
+ },
+ "3329485": {
+  "quando": "2026-12-15T15:31:56.282123",
+  "titulo": "Rabanne Phantom Elixir Perfume Masculino 100ml",
+  "link": "https://meli.la/1amtHgW",
+  "publico": "masculino",
+  "produto": "MLB46518803",
+  "preco": 529.5,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoEQq5sUuEMkOs-wlQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoEQq5sUuEMkOs-wlQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqW_cBKoETwCGA-1_MBq53iqHP95g-CFQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rabanne Phantom Elixir - Perfume Masculino 100ml*\n\nPor *R$530* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$482*\n\n👉 *Pegar promoção:* https://meli.la/1amtHgW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_878837-MLA82771455843_022025-P.webp"
  }
 }
