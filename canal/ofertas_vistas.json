@@ -1,45 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T19:30:26.297057",
+  "quando": "2026-12-16T20:00:31.560957",
   "titulo": "ultima rodada da nuvem"
- },
- "3220489": {
-  "quando": "2026-11-16T19:31:50.282037",
-  "titulo": "Omeleteira Elétrica Agratto Dupla Antiaderente",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/70Ll5C7GFZ",
-  "publico": null,
-  "produto": "shopee:58257789013",
-  "preco": 105.9,
-  "shopee": [
-   729366575,
-   58257789013
-  ],
-  "cupom": null
- },
- "3220492": {
-  "quando": "2026-11-16T19:31:48.077515",
-  "titulo": "Kit 2 Cestos Porta Talheres Brastemp 8 Serviços",
-  "loja": "shopee"
- },
- "3220609": {
-  "quando": "2026-11-16T20:00:34.356498",
-  "titulo": "Crazy Bag Capa Notebook Lenovo 14-16.1 polegadas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8Kr8hcetj1",
-  "publico": null,
-  "produto": "shopee:9487692080",
-  "preco": 56.5,
-  "shopee": [
-   233364691,
-   9487692080
-  ],
-  "cupom": {
-   "codigo": "ALLBKGKJH",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3220641": {
   "quando": "2026-11-16T20:01:48.399885",
@@ -26603,15 +26565,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoHJg0k4IfVO7o-wooBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoHJg0k4IfVO7o-wooBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psoi9s4FTLmp6Kg-13YBq53iqHP95g-CAk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Natura Ilia Dual Deo Parfum 50ml Para Feminino*\n\nPor *R$115* 🔥\n\n🎟️ Cupom: *W9MELI*\n\n👉 *Pegar promoção:* https://meli.la/1XuxrqK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_965580-MLA110903559869_042026-P.webp",
-  "conferido": "2026-12-15T17:32:53.154861"
+  }
  },
  "3324039": {
   "quando": "2026-12-13T20:00:40.411100",
@@ -26625,15 +26579,7 @@
    984366979,
    23892248706
   ],
-  "cupom": null,
-  "msg": "PspcihATarmQF9s-wlIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspcihATarmQF9s-wlIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.tMpZuBmHoHk-1.sBq53iqHP95g-CAo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal Real 150cm com 380 Galhos Pé de Ferro Sodalita*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LacceF9xA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdo33se7hts3e",
-  "conferido": "2026-12-15T18:32:52.439645"
+  "cupom": null
  },
  "3322585": {
   "quando": "2026-12-13T20:01:52.589582",
@@ -29386,7 +29332,8 @@
    "120363411869793766@newsletter": "PsoW9g_wBcP6uq8-17oBq53iqHP95g-CGs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Parfum Natura Essencial Desejos Masculino 100ml*\n\nPor *R$151* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/2FsJNwn",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_927625-MLA102451423011_122025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_927625-MLA102451423011_122025-P.webp",
+  "conferido": "2026-12-16T20:00:40.265998"
  },
  "3332541": {
   "quando": "2026-12-16T14:00:55.853314",
@@ -29826,6 +29773,16 @@
  "3333498": {
   "quando": "2026-12-16T19:00:45.312271",
   "titulo": "Aspirador de Pó WAP Automotivo Portátil 420ml 12v",
+  "loja": "shopee"
+ },
+ "3333589": {
+  "quando": "2026-12-16T20:00:36.493458",
+  "titulo": "20 peças de brinquedos educativos infantis em formato de labirinto",
+  "loja": "shopee"
+ },
+ "3324352": {
+  "quando": "2026-12-16T20:00:38.414236",
+  "titulo": "Ração Úmida Friskies 85g - Caixa com 15 unidades",
   "loja": "shopee"
  }
 }
