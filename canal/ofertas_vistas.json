@@ -1,90 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T08:30:28.686104",
+  "quando": "2026-12-16T09:00:39.745689",
   "titulo": "ultima rodada da nuvem"
- },
- "3217075": {
-  "quando": "2026-11-16T08:31:48.279871",
-  "titulo": "Grand Theft Auto VI - PlayStation 5",
-  "loja": "shopee"
- },
- "3217155": {
-  "quando": "2026-11-16T08:31:50.734588",
-  "titulo": "Bicicleta Elétrica Wehawk 800W 48V 32Kmh",
-  "loja": "shopee"
- },
- "3217130": {
-  "quando": "2026-11-16T08:31:51.954781",
-  "titulo": "Smartphone Motorola Moto G17 256GB 4G 12GB RAM Boost* Tela 6.7 FHD+ Câm 50MP - Roxo",
-  "loja": "shopee"
- },
- "3217198": {
-  "quando": "2026-11-16T08:31:53.021146",
-  "titulo": "Aspirador De Pó Portatil Para Carro Casa Sem Fio",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5LDWMoMRIE",
-  "publico": null,
-  "produto": "shopee:20197669610",
-  "preco": 59.8,
-  "shopee": [
-   919254450,
-   20197669610
-  ],
-  "cupom": null
- },
- "3217292": {
-  "quando": "2026-11-16T09:00:38.181149",
-  "titulo": "Conjunto Feminino Cropped e Shorts 2 Peças Cintura Alta Alça Corrente Laço Verão | Oferta",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6AmdOJidvw",
-  "publico": "feminino",
-  "produto": "shopee:58219880584",
-  "preco": 52.0,
-  "shopee": [
-   1864191846,
-   58219880584
-  ],
-  "cupom": null
- },
- "3217349": {
-  "quando": "2026-11-16T09:01:48.284536",
-  "titulo": "Carrinho De Bebê EasyGo Com Cesto 3 Rodas Passeio Até 15kgs - KaBaby (4 Cores)",
-  "loja": "shopee"
- },
- "3217355": {
-  "quando": "2026-11-16T09:01:50.129834",
-  "titulo": "Cadeira de Escritório Zinnia Montreal SL, Cinza, Tecido Respirável Mesh, ZNO-MNTSL-BL03",
-  "loja": "shopee"
- },
- "3217297": {
-  "quando": "2026-11-16T09:01:51.094139",
-  "titulo": "Smart Tv 50\" QLED 4K Hisense Q6QV",
-  "loja": "shopee"
- },
- "3217300": {
-  "quando": "2026-11-16T09:01:52.007481",
-  "titulo": "Smart Tv 50\" LG 4K NANO NU850",
-  "loja": "shopee"
- },
- "3217293": {
-  "quando": "2026-11-16T09:01:52.895574",
-  "titulo": "Smart Tv 65\" Philips Ambilight 4K PUG8100",
-  "loja": "shopee"
- },
- "3217142": {
-  "quando": "2026-11-16T09:01:54.434945",
-  "titulo": "Kit Panettone Bauducco",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMVYptlYQ",
-  "publico": null,
-  "produto": "shopee:22299139188",
-  "preco": 49.98,
-  "shopee": [
-   946161700,
-   22299139188
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-16T12:31:54.241485"
  },
  "cupom:OFERTAPRAVEIC": {
   "quando": "2026-11-16T10:00:32.831586",
@@ -26722,14 +26639,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PsphoQgC85pHjrw-wroBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsphoQgC85pHjrw-wroBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr4mmnYoZxh7CM-154Bq53iqHP95g-B90"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Camisetas Mais Procuradas Alpha*\n\nDe ~R$299~\nPor *R$134* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/2LH6JuQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.webp",
-  "conferido": "2026-12-14T10:03:08.648741",
   "encerrada": "2026-12-14T10:04:19.394180"
  },
  "3322796": {
@@ -26745,14 +26654,6 @@
    58272258278
   ],
   "cupom": null,
-  "msg": "PsqvSmBhiWEZp4w-wuEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqvSmBhiWEZp4w-wuEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspQCaUNAsrxurU-14cBq53iqHP95g-B94"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mega Kit Colorir Capa Dura + 80 Canetinhas de Brinde*\n\nDe ~R$59~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V3mQUF3YT",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mv4s4kqqcbnu9f",
-  "conferido": "2026-12-14T13:03:03.703644",
   "encerrada": "2026-12-14T13:04:16.273822"
  },
  "3322809": {
@@ -26763,14 +26664,6 @@
   "produto": "MLB7418193102",
   "preco": 84.9,
   "cupom": null,
-  "msg": "Psrk_Qu90ahxBJg-wkEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrk_Qu90ahxBJg-wkEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoQFCuKSbsCnlc-1wwBq53iqHP95g-B98"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Masculinas Algodão Polo Wear*\n\nDe ~R$179~\nPor *R$85* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LYSEok\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644316-MLB119496208244_112026-P.webp",
-  "conferido": "2026-12-14T16:33:17.249414",
   "encerrada": "2026-12-14T16:34:28.529626"
  },
  "3322897": {
@@ -28099,7 +27992,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tenis Mormaii Masculino Urban One Casual Conforto Original*\n\nDe ~R$189~\nPor *R$140* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$115*\n\n👉 *Pegar promoção:* https://meli.la/2gjAZQM",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914778-MLB100279473276_122025-P.webp",
-  "conferido": "2026-12-15T17:03:23.181931"
+  "conferido": "2026-12-16T09:00:42.637527"
  },
  "3324858": {
   "quando": "2026-12-14T10:00:46.807639",
@@ -29580,7 +29473,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bomber Party 600 Bluetooth 5.3 600W Led Usb Bateria Portátil Amplificada*\n\nDe ~R$800~\nPor *R$385* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15QsYf6\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_664337-MLA100068393997_122025-P.webp",
-  "conferido": "2026-12-15T18:03:04.882418"
+  "conferido": "2026-12-16T09:02:09.681738"
  },
  "3328705": {
   "quando": "2026-12-15T12:02:09.270808",
@@ -30125,7 +30018,8 @@
    "120363411869793766@newsletter": "Psoq70bwaITxVc4-11MBq53iqHP95g-CFs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Analógico Masculino Orient Mbss1313 Fundo Azul Aço Inoxidável Prateado*\n\nDe ~R$542~\nPor *R$342* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2jWhhfo\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_917242-MLA118771930085_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_917242-MLA118771930085_102026-P.webp",
+  "conferido": "2026-12-16T09:00:45.515610"
  },
  "3329884": {
   "quando": "2026-12-15T17:31:45.528703",
@@ -30141,7 +30035,8 @@
    "120363411869793766@newsletter": "Pspw6DXdKq0Uhgs-1_cBq53iqHP95g-CFw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Olevs Relógio Masculino A Prova D'água Couro 6898*\n\nDe ~R$254~\nPor *R$125* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2L8wZhd",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989799-MLB105059091527_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989799-MLB105059091527_012026-P.webp",
+  "conferido": "2026-12-16T09:00:48.492521"
  },
  "3330103": {
   "quando": "2026-12-15T18:00:39.457410",
@@ -30172,7 +30067,8 @@
    "120363411869793766@newsletter": "Psr.m.7Umwsh_ys-17oBq53iqHP95g-CF0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Alfajor Dr. Peanut Cookies & Cream Kit Com 12 Unidades De 35g*\n\nDe ~R$140~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Cag4FD\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_940099-MLA106731868450_022026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_940099-MLA106731868450_022026-P.webp",
+  "conferido": "2026-12-16T09:00:51.389437"
  },
  "3329117": {
   "quando": "2026-12-15T18:01:54.324180",
@@ -30188,7 +30084,9 @@
    "120363411869793766@newsletter": "PsqCAuI4Udsqx5s-118Bq53iqHP95g-CF4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio De Pulso Orient Com Corria De Couro Cor Preto*\n\nDe ~R$431~\nPor *R$270* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/251zFyd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_827017-MLA121142993287_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_827017-MLA121142993287_112026-P.webp",
+  "conferido": "2026-12-16T09:00:54.296863",
+  "encerrada": "2026-12-16T09:02:07.681599"
  },
  "3330192": {
   "quando": "2026-12-15T18:30:30.339323",
@@ -30450,6 +30348,16 @@
  "3331121": {
   "quando": "2026-12-16T08:30:36.695537",
   "titulo": "HD SSD 2TB Western Digital Green SATA3 2.5 WDS200T2G0A Alta Velocidade",
+  "loja": "shopee"
+ },
+ "3331189": {
+  "quando": "2026-12-16T09:00:41.597142",
+  "titulo": "Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar Braço Retr",
+  "loja": "shopee"
+ },
+ "3331165": {
+  "quando": "2026-12-16T09:00:42.070320",
+  "titulo": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
   "loja": "shopee"
  }
 }
