@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T15:30:28.191294",
+  "quando": "2026-12-16T16:00:32.321674",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MELHORESPROMOS25": {
-  "quando": "2026-11-16T16:00:33.622731",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Casa, Esportes e mais",
-  "id": "72060",
-  "publicado": "2026-11-16T10:16:40-03:00",
-  "ate": "2026-12-16T23:59:59-0300"
- },
- "3219534": {
-  "quando": "2026-11-16T16:01:40.001948",
-  "titulo": "Tênis Olympikus Neblina Feminino",
-  "loja": "shopee"
- },
- "3219501": {
-  "quando": "2026-11-16T16:01:42.020471",
-  "titulo": "Quadriciclo Jeep Elétrico Carro Eletrico ZippyToys Utv Z-Adventure Laranja 12V Controle Remoto 2 Lugares Luzes LED e So",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/LoquVovWT",
-  "publico": null,
-  "produto": "shopee:42835493270",
-  "preco": 1199.9,
-  "shopee": [
-   504754787,
-   42835493270
-  ],
-  "cupom": null
- },
- "3219457": {
-  "quando": "2026-11-16T16:02:50.942160",
-  "titulo": "Camiseta Regular Essence Reserva Masculina Marinho T-shirt Lisa M Liso",
-  "link": "https://meli.la/2Lydu7y",
-  "publico": "masculino",
-  "produto": "MLB6619490082",
-  "preco": 57.99,
-  "cupom": null
  },
  "3219720": {
   "quando": "2026-11-16T16:30:35.284475",
@@ -26724,15 +26689,7 @@
    979730489,
    58254342174
   ],
-  "cupom": null,
-  "msg": "PsrRrSXMgkgDPSk-wgEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrRrSXMgkgDPSk-wgEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr_tvR7z8NPijo-1woBq53iqHP95g-B_o"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Teto LED  60W 80W 120W Lâmpada E27 Controle Remoto Bivolt Luminária ECO Bivolt*\n\nDe ~R$103~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40iqLECosE",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb2fclforggfc",
-  "conferido": "2026-12-15T14:33:12.377539"
+  "cupom": null
  },
  "3322057": {
   "quando": "2026-12-13T16:01:53.348281",
@@ -26746,15 +26703,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psqt_I4NDCbw_X0-wtEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqt_I4NDCbw_X0-wtEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psoq8SIO5kTD9Wg-18ABq53iqHP95g-B_s"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Bermudas Masculina De Sarja Brim 36 Ao 46*\n\nDe ~R$359~\nPor *R$241* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$217*\n\n👉 *Pegar promoção:* https://meli.la/1Yuuteg",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_871648-MLB88067477643_072025-P.webp",
-  "conferido": "2026-12-15T15:04:10.830008"
+  }
  },
  "3323721": {
   "quando": "2026-12-13T16:30:35.470543",
@@ -28176,14 +28125,15 @@
    "codigo": "TQMELI1",
    "id": "73536",
    "publicado": "2026-12-12T15:07:19-03:00",
-   "ate": null
+   "ate": null,
+   "encerrado": "2026-12-16T16:03:23.664802"
   },
   "msg": "PspaGgFZCUw7YQo-wpwBq53jF1LjNQ",
   "msgs": {
    "120363413729895221@g.us": "PspaGgFZCUw7YQo-wpwBq53jF1LjNQ",
    "120363411869793766@newsletter": "Pso75M2eSWN1yyA-1x4Bq53iqHP95g-CDc"
   },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top*\n\nPor *R$127* 🔥\n\n🎟️ Cupom: *TQMELI1* (20% OFF acima de R$119)\n\n👉 *Pegar promoção:* https://meli.la/2NAexnY",
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top*\n\nPor *R$127* 🔥\n\n🎟️ ~Cupom: TQMELI1~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2NAexnY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_722690-MLB106685927366_022026-P.webp",
   "conferido": "2026-12-16T12:00:53.020384"
  },
@@ -28889,7 +28839,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe - Maison Alhambra Reyna Pour Femme Edp 100ml*\n\nDe ~R$249~\nPor *R$165* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dX1Uwg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_972769-MLB111752758765_052026-P.webp",
-  "conferido": "2026-12-16T10:00:40.914103"
+  "conferido": "2026-12-16T16:03:02.181012"
  },
  "3328964": {
   "quando": "2026-12-15T13:02:02.454443",
@@ -28906,7 +28856,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio de Pulso Poedagar 613 com Corria de Aço Inoxidável Cor Prateado Fondo Preto e Caixinha Original Poedagar*\n\nPor *R$109* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1K3AbXY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820803-MLA121029405131_112026-P.webp",
-  "conferido": "2026-12-16T10:00:43.486604"
+  "conferido": "2026-12-16T16:03:05.116955"
  },
  "3329075": {
   "quando": "2026-12-15T13:30:30.617952",
@@ -29474,7 +29424,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relogio Casio Middle East & Africa Mtp-b315d-1avdf Prateado Preto*\n\nDe ~R$1318~\nPor *R$843* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WmeEfH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777765-MLA115322702843_072026-P.webp",
-  "conferido": "2026-12-16T10:00:38.358202"
+  "conferido": "2026-12-16T16:02:59.125136"
  },
  "3330251": {
   "quando": "2026-12-15T19:30:30.636107",
@@ -29501,7 +29451,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Versace Eros Flame Eau de Parfum Masculino 200ml*\n\nDe ~R$988~\nPor *R$486* 🔥 no pix\n\n🎟️ Cupom: *MELI8R*\n💸 Com o cupom: *R$472*\n\n👉 *Pegar promoção:* https://meli.la/1CSia7B\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_738103-MLA83560850518_042025-P.webp",
-  "conferido": "2026-12-16T10:00:46.018798"
+  "conferido": "2026-12-16T16:03:07.899949"
  },
  "3329378": {
   "quando": "2026-12-15T19:31:44.417054",
@@ -29523,7 +29473,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Asmodee Jogo De Tabuleiro Dixit Classic 8+ Diversão Familiar*\n\nDe ~R$199~\nPor *R$147* 🔥 no pix\n\n🎟️ Cupom: *PARABABYS* (12% OFF acima de R$129, até R$50)\n💸 Com o cupom: *R$129*\n\n👉 *Pegar promoção:* https://meli.la/2uLK5zG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_809675-MLA85087983411_052025-P.webp",
-  "conferido": "2026-12-16T10:00:48.564799"
+  "conferido": "2026-12-16T16:03:10.837973"
  },
  "3329355": {
   "quando": "2026-12-15T20:00:39.693452",
@@ -30005,5 +29955,57 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Peças Moda Feminina Legging + Bermuda Blackout*\n\nDe ~R$98~\nPor *R$79* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1FrZpuW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924992-MLB87323060558_072025-P.webp"
+ },
+ "3332944": {
+  "quando": "2026-12-16T16:00:37.082970",
+  "titulo": "Fone Aiwa AWS-EB-05P TWS Bluetooth 5.4 IPX4",
+  "loja": "shopee"
+ },
+ "3332884": {
+  "quando": "2026-12-16T16:00:37.818150",
+  "titulo": "Caixa Som Bluetooth JBL Partybox 130 200W",
+  "loja": "shopee"
+ },
+ "3332872": {
+  "quando": "2026-12-16T16:00:39.750719",
+  "titulo": "Gaveta Externa para HD SATA 2,5 e 3,5 SSD 2,5 Knup KP-HD843 com Fonte 12V USB 3.0",
+  "loja": "shopee"
+ },
+ "3332796": {
+  "quando": "2026-12-16T16:00:41.928891",
+  "titulo": "Kit com 9 Pares de Meias Sapatilha Kappa",
+  "link": "https://meli.la/27bwa39",
+  "publico": "masculino",
+  "produto": "MLB4969918141",
+  "preco": 56.99,
+  "cupom": null,
+  "msg": "Psot7ymJ9sRTOMc-wk0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psot7ymJ9sRTOMc-wk0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrL5GKjPEz3mMk-14QBq53iqHP95g-CHQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp"
+ },
+ "3332441": {
+  "quando": "2026-12-16T16:01:52.611029",
+  "titulo": "Relogio Masculino Original Aco Inoxidavel Quartzo 8135",
+  "link": "https://meli.la/2ZoMBb3",
+  "publico": "masculino",
+  "produto": "MLB3977570781",
+  "preco": 108.0,
+  "cupom": {
+   "codigo": "EXCLUSIVONOMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psr6aT5hebC9huY-wr8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr6aT5hebC9huY-wr8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrt4lHormON08Y-19ABq53iqHP95g-CHU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Opk Relógio Masculino Original Aço Inoxidável Quartzo 8135*\n\nDe ~R$225~\nPor *R$108* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI*\n💸 Com o cupom: *R$88*\n\n👉 *Pegar promoção:* https://meli.la/2ZoMBb3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949688-MLB97262014051_112025-P.webp"
  }
 }
