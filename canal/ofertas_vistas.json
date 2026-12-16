@@ -1,55 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T18:00:32.460894",
+  "quando": "2026-12-16T18:30:54.567771",
   "titulo": "ultima rodada da nuvem"
- },
- "3220266": {
-  "quando": "2026-11-16T18:30:30.885524",
-  "titulo": "Tênis Infantil Masculino Led (Tam. 23 ao 34)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4LKzq5CRCm",
-  "publico": "masculino",
-  "produto": "shopee:23292945743",
-  "preco": 67.9,
-  "shopee": [
-   499950777,
-   23292945743
-  ],
-  "cupom": null
- },
- "3220331": {
-  "quando": "2026-11-16T18:31:40.586990",
-  "titulo": "Monitor Gamer Philips 23.8 Full HD IPS 200Hz Preto 127220V",
-  "loja": "shopee"
- },
- "3220312": {
-  "quando": "2026-11-16T18:31:42.783813",
-  "titulo": "Principia Kit Essencial GL-03 + CH + VC + PS-01 FPS 60 ou PS-05 FPS 70",
-  "loja": "shopee"
- },
- "3220105": {
-  "quando": "2026-11-16T18:31:44.113608",
-  "titulo": "Caixa de Som Boombox AIWA - Bluetooth 3 vias IP66 AWS-BBS-01-B",
-  "loja": "shopee"
- },
- "3220204": {
-  "quando": "2026-11-16T18:31:45.002397",
-  "titulo": "Controle Playstation 5 Sem Fio Dualsense Branco - PS5",
-  "loja": "shopee"
- },
- "3220158": {
-  "quando": "2026-11-16T18:31:45.965947",
-  "titulo": "Jogo 6 Taças de Vidro Resistente Premium Luxo para Vinho e Água 465ml - Design Moderno Drink Coquetel",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3LSSeKWEj2",
-  "publico": null,
-  "produto": "shopee:58213607752",
-  "preco": 57.0,
-  "shopee": [
-   849672475,
-   58213607752
-  ],
-  "cupom": null
  },
  "cupom:PESOPESADO": {
   "quando": "2026-11-16T19:00:32.345190",
@@ -26618,15 +26570,7 @@
    1600988094,
    23694486645
   ],
-  "cupom": null,
-  "msg": "PsrHclTx8.QIsDY-wpYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrHclTx8.QIsDY-wpYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspprZ_e4EgEFR4-11YBq53iqHP95g-CAQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Veicular 4 em 1 Retrátil 120W*\n\nA partir de *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHxV3BeHN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuh-mkojrzxcu1ohd8",
-  "conferido": "2026-12-15T18:03:02.254755"
+  "cupom": null
  },
  "3321210": {
   "quando": "2026-12-13T18:31:41.343868",
@@ -26640,15 +26584,7 @@
    "id": "73529",
    "publicado": "2026-12-12T10:40:20-03:00",
    "ate": null
-  },
-  "msg": "Psrg0oaixgSYcFc-wjoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrg0oaixgSYcFc-wjoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqpsggHG.5HOtA-11UBq53iqHP95g-CAU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Preto Saint Germain Houston Full Black 40mm Fundo Preto*\n\nDe ~R$266~\nPor *R$125* 🔥 no pix\n\n🎟️ Cupom: *MODA1212* (15% OFF acima de R$59)\n💸 Com o cupom: *R$106*\n\n👉 *Pegar promoção:* https://meli.la/1iNkjf9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956846-MLA99963696157_112025-P.webp",
-  "conferido": "2026-12-15T17:03:13.112952"
+  }
  },
  "3321116": {
   "quando": "2026-12-13T19:00:43.906614",
@@ -28347,7 +28283,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente 18L Sensor Infravermelho Recarregável USB-C Anti Odor Cozinha Banheiro*\n\nDe ~R$78~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZaD7yD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_783569-MLA116636591925_082026-P.webp",
-  "conferido": "2026-12-16T12:33:04.149714"
+  "conferido": "2026-12-16T18:33:45.240947"
  },
  "3323256": {
   "quando": "2026-12-15T09:31:53.301121",
@@ -28839,7 +28775,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Asad Bourbon 100ml marca Isabelle La Belle*\n\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1R5rdgk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_682372-MLA103217659554_012026-P.webp",
-  "conferido": "2026-12-16T12:32:58.941446"
+  "conferido": "2026-12-16T18:33:39.273521"
  },
  "3329518": {
   "quando": "2026-12-15T16:01:53.012330",
@@ -28856,7 +28792,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista De Carrinhos Policial Brinquedo Infantil Corrida Azul*\n\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22J3XDU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_625524-MLA117438820942_102026-P.webp",
-  "conferido": "2026-12-16T12:33:01.702339"
+  "conferido": "2026-12-16T18:33:42.388155"
  },
  "3329718": {
   "quando": "2026-12-15T16:30:16.025775",
@@ -29894,5 +29830,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp"
+ },
+ "3333391": {
+  "quando": "2026-12-16T18:31:20.530773",
+  "titulo": "Mochila Esportiva Essential Olympikus",
+  "loja": "shopee"
+ },
+ "3333003": {
+  "quando": "2026-12-16T18:31:22.354770",
+  "titulo": "Shampoo Johnson's Baby Regular 750ml",
+  "link": "https://meli.la/1Rp9AJ4",
+  "publico": null,
+  "produto": "MLB24208936",
+  "preco": 29.93,
+  "cupom": {
+   "codigo": "MELIVO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Pso6RljRW8xo42o-wi4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso6RljRW8xo42o-wi4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psoj8fD71a3xuiY-11sBq53iqHP95g-CH4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Shampoo Johnson's Baby Glicerina Hipoalergênico 750ml*\n\nDe ~R$62~\nPor *R$30* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1Rp9AJ4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973923-MLA99918118901_112025-P.webp"
+ },
+ "3332619": {
+  "quando": "2026-12-16T18:32:32.695197",
+  "titulo": "Carregador Compativel Com Iphone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium",
+  "link": "https://meli.la/1hDmYcw",
+  "publico": null,
+  "produto": "MLB43351618",
+  "preco": 19.0,
+  "cupom": null,
+  "msg": "Psp8nwFmkSgO69I-wnQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp8nwFmkSgO69I-wnQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrovTifSBeTOx4-14UBq53iqHP95g-CH8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Compativel Com iPhone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium*\n\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hDmYcw",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_954912-MLB123225290673_122026-P.webp"
  }
 }

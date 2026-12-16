@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T18:03:07.879402",
+  "quando": "2026-12-16T18:33:49.121869",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -278,14 +278,7 @@
    1600988094,
    23694486645
   ],
-  "cupom": null,
-  "msg": "Psqi17VozCbfxdY-woYBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqi17VozCbfxdY-woYBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Veicular 4 em 1 Retrátil 120W*\n\nA partir de *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qHxV3BeHN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuh-mkojrzxcu1ohd8",
-  "conferido": "2026-12-15T18:03:25.613806"
+  "cupom": null
  },
  "3324503": {
   "quando": "2026-12-14T08:03:23.674824",
