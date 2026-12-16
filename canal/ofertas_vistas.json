@@ -1,61 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T10:00:33.573458",
+  "quando": "2026-12-16T10:30:36.578495",
   "titulo": "ultima rodada da nuvem"
- },
- "3217485": {
-  "quando": "2026-11-16T10:03:19.851364",
-  "titulo": "FONTE DE ALIMENTACAO DUEX PULSE PRO 850W DXFOPRO850WG3",
-  "loja": "shopee"
- },
- "3217483": {
-  "quando": "2026-11-16T10:03:21.289174",
-  "titulo": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon 8GB GDDR6 Triple Fan - 90",
-  "loja": "shopee"
- },
- "3217618": {
-  "quando": "2026-11-16T10:03:23.449157",
-  "titulo": "Gelatina Ativadora de Cachos SOS Cachos Kids Hidratação 400g",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/LoqVuB2rV",
-  "publico": null,
-  "produto": "shopee:21299037006",
-  "preco": 19.95,
-  "shopee": [
-   616222685,
-   21299037006
-  ],
-  "cupom": null
- },
- "3217914": {
-  "quando": "2026-11-16T10:30:28.958146",
-  "titulo": "Bicicleta Aro 29 Alumínio 24V Câmbio Shimano",
-  "loja": "shopee"
- },
- "3217752": {
-  "quando": "2026-11-16T10:30:31.124962",
-  "titulo": "PC Home Essential S Intel Core i3 8GB DE RAM SSD 120GB",
-  "loja": "shopee"
- },
- "3217754": {
-  "quando": "2026-11-16T10:30:32.124534",
-  "titulo": "PC Home Essential S, Intel Core i3, 8GB DE RAM, SSD 120GB",
-  "loja": "shopee"
- },
- "3217786": {
-  "quando": "2026-11-16T10:30:33.704929",
-  "titulo": "Placa Vídeo ASRock RX 7600 Challenger PRO OC 8GB",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5LDWUxXtWf",
-  "publico": null,
-  "produto": "shopee:22295378023",
-  "preco": 1979.99,
-  "shopee": [
-   1930141978,
-   22295378023
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-16T20:34:18.303243"
  },
  "cupom:QUEROPROMO30": {
   "quando": "2026-11-16T11:30:29.674158",
@@ -26703,15 +26649,7 @@
    316040723,
    22994071650
   ],
-  "cupom": null,
-  "msg": "Psp8wqZPomFTrpc-wiIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp8wqZPomFTrpc-wiIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrDrju5TDXgzRo-1zgBq53iqHP95g-B.Q"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creme de Avelã Com Cacau Prinknut 1Kg Chocolate P/ Pão Bolo Confeitaria*\n\nDe ~R$64~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gKvBqjn3c",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-ms4j8cn5lm2u8c",
-  "conferido": "2026-12-15T09:03:16.878574"
+  "cupom": null
  },
  "3323083": {
   "quando": "2026-12-13T10:25:38.370495",
@@ -26725,15 +26663,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psr.9JOJKDF92Bs-whcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr.9JOJKDF92Bs-whcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspvV.ZPTRO9t00-17UBq53iqHP95g-B.U"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Giorgio Armani Emporio Power Of You Eau De Parfum 90 Ml*\n\nDe ~R$989~\nPor *R$579* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$521*\n\n👉 *Pegar promoção:* https://meli.la/1vMoCua\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841226-MLA109726985683_032026-P.webp",
-  "conferido": "2026-12-15T09:32:05.004824"
+  }
  },
  "3323146": {
   "quando": "2026-12-13T11:00:42.463441",
@@ -29089,7 +29019,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto*\n\nDe ~R$849~\nPor *R$406* 🔥\n\n🎟️ Cupom: *MELIRO*\n💸 Com o cupom: *R$366*\n\n👉 *Pegar promoção:* https://meli.la/2L3fHfu\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
-  "conferido": "2026-12-15T20:32:58.230240"
+  "conferido": "2026-12-16T10:31:39.991290"
  },
  "3324892": {
   "quando": "2026-12-15T08:02:31.784263",
@@ -29605,7 +29535,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EQR1kz\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960707-MLB114023544123_072026-P.webp",
-  "conferido": "2026-12-15T20:04:08.704823"
+  "conferido": "2026-12-16T10:31:31.222037"
  },
  "3329341": {
   "quando": "2026-12-15T14:30:49.952184",
@@ -30137,7 +30067,8 @@
    "120363411869793766@newsletter": "Pspr7yaX_Pzctic-1ywBq53iqHP95g-CGU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gel Hidratante Antissinais Colágeno Efeito Lifting Collagel Vichy 50g*\n\nDe ~R$175~\nPor *R$108* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2PSr9sX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_969424-MLA116180830167_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_969424-MLA116180830167_082026-P.webp",
+  "conferido": "2026-12-16T10:31:25.453415"
  },
  "3328801": {
   "quando": "2026-12-15T20:01:49.572463",
@@ -30159,7 +30090,8 @@
    "120363411869793766@newsletter": "Psro40V1xibEpUo-1wsBq53iqHP95g-CGY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto*\n\nDe ~R$2212~\nPor *R$1367* 🔥 no pix\n\n🎟️ ~Cupom: VALEPROMOS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/15gUXix\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.webp",
+  "conferido": "2026-12-16T10:31:28.335387"
  },
  "3328674": {
   "quando": "2026-12-15T20:30:41.004557",
@@ -30181,7 +30113,8 @@
    "120363411869793766@newsletter": "PsrneocrOoCGq00-1_8Bq53iqHP95g-CGc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch9 LTE de 40mm com Galaxy AI e NFC - Preto*\n\nDe ~R$3299~\nPor *R$1889* 🔥 no pix\n\n🎟️ ~Cupom: VALEPROMOS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2dPqEAH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_880655-MLA114322912234_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_880655-MLA114322912234_082026-P.webp",
+  "conferido": "2026-12-16T10:31:34.116387"
  },
  "3328420": {
   "quando": "2026-12-15T20:31:51.013555",
@@ -30202,7 +30135,8 @@
    "120363411869793766@newsletter": "Psqgo31gdx5Yopw-1w8Bq53iqHP95g-CGg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tablet VAIO TL10 4GB RAM 128GB Octa-Core Tela 10.4” 2K - 4G WiFi Dual Band Câmera 8MP + Selfie 5MP - 7000mAh Android 16 com Teclado Magnético de Conexão Inteligente – Preto*\n\nDe ~R$2212~\nPor *R$1268* 🔥 no pix\n\n🎟️ Cupom: *VALEHOJEMELI*\n💸 Com o cupom: *R$1176*\n\n👉 *Pegar promoção:* https://meli.la/2ZHbZFQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_606484-MLA120431858206_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_606484-MLA120431858206_112026-P.webp",
+  "conferido": "2026-12-16T10:31:37.045512"
  },
  "3330590": {
   "quando": "2026-12-15T21:00:45.716031",
