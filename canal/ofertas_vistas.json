@@ -1,15 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T18:30:54.567771",
+  "quando": "2026-12-16T19:00:40.330659",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PESOPESADO": {
-  "quando": "2026-11-16T19:00:32.345190",
-  "titulo": "Cupom Mercado Livre: 15% OFF acima de R$ 79 (até R$ 60) em Ferramentas e Construção",
-  "id": "72056",
-  "publicado": "2026-11-16T09:16:17-03:00",
-  "ate": "2026-11-16T23:59:59-0300",
-  "encerrada": "2026-11-17T08:04:58.964054"
  },
  "3220396": {
   "quando": "2026-11-16T19:01:37.409252",
@@ -26594,14 +26586,6 @@
   "produto": "MLB5186402308",
   "preco": 59.99,
   "cupom": null,
-  "msg": "PsonMRqcc3g6FVA-wu8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsonMRqcc3g6FVA-wu8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoPzwx3CVeo.oo-17MBq53iqHP95g-CAY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 4 Cuecas Boxer Microfibra Mash Box Sem Costura*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CwzShS\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_938137-MLB98191733852_112025-P.webp",
-  "conferido": "2026-12-14T09:03:13.699495",
   "encerrada": "2026-12-14T09:04:24.639749"
  },
  "3322842": {
@@ -29369,7 +29353,8 @@
    "120363411869793766@newsletter": "PsrrvANLTKlMBzs-1w0Bq53iqHP95g-CGk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
+  "conferido": "2026-12-16T19:00:46.619496"
  },
  "3332273": {
   "quando": "2026-12-16T13:01:54.100645",
@@ -29872,5 +29857,10 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Compativel Com iPhone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium*\n\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hDmYcw",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954912-MLB123225290673_122026-P.webp"
+ },
+ "3333498": {
+  "quando": "2026-12-16T19:00:45.312271",
+  "titulo": "Aspirador de Pó WAP Automotivo Portátil 420ml 12v",
+  "loja": "shopee"
  }
 }
