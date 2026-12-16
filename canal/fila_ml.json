@@ -1,17 +1,5 @@
 [
  {
-  "id": "3332501",
-  "quando": "2026-12-16T13:53:19.602919",
-  "titulo": "Kit 8 Calcinhas Tanga Sem Costura A Laser Cor Lisa Atacado",
-  "texto": "*Kit 8 Calcinhas Tanga Sem Costura A Laser Cor Lisa Atacado*\n\nDe ~R$59~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DmoP72\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_719561-MLB83560293106_042025-P.webp",
-  "link": "https://meli.la/2DmoP72",
-  "produto": "MLB4439074928",
-  "publico": "feminino",
-  "preco": 45.37,
-  "cupom": null
- },
- {
   "id": "3332441",
   "quando": "2026-12-16T13:53:27.628079",
   "titulo": "Relogio Masculino Original Aco Inoxidavel Quartzo 8135",
@@ -41,15 +29,56 @@
   "cupom": null
  },
  {
-  "id": "3332475",
-  "quando": "2026-12-16T13:53:44.701559",
-  "titulo": "Kit Body Splash Masculino Adventus E Enigma 200ml",
-  "texto": "*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp",
-  "link": "https://meli.la/1EsZ5CV",
-  "produto": "MLB6297550136",
+  "id": "3332586",
+  "quando": "2026-12-16T14:28:18.724733",
+  "titulo": "Perfume Carolina Herrera Good Girl Eau de Parfum 150 ml feminino",
+  "texto": "*Perfume Carolina Herrera Good Girl Eau de Parfum 150 ml feminino*\n\nDe ~R$1128~\nPor *R$744* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$709*\n\n👉 *Pegar promoção:* https://meli.la/1GX1rhk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_950204-MLA49695604575_042022-P.webp",
+  "link": "https://meli.la/1GX1rhk",
+  "produto": "MLB6287898",
+  "publico": "feminino",
+  "preco": 744.0,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3332603",
+  "quando": "2026-12-16T14:28:29.841584",
+  "titulo": "Kit com 5 Camisetas Dry Fit Slim",
+  "texto": "*Kit 5 Camisetas Treino Masculina Lisa Básica Academia Secar*\n\nPor *R$51* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wSYqJZ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_789604-MLB117700299222_102026-P.webp",
+  "link": "https://meli.la/1wSYqJZ",
+  "produto": "MLB4672569081",
   "publico": "masculino",
-  "preco": 77.9,
+  "preco": 50.99,
+  "cupom": null
+ },
+ {
+  "id": "3332621",
+  "quando": "2026-12-16T14:28:44.382476",
+  "titulo": "Kit com 2 Camisetas Polo Aramis Piquet",
+  "texto": "*Kit Polo Aramis Masculina | Piquet Lisa Branca/preta Branca/preta M/m*\n\nDe ~R$556~\nPor *R$261* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16kFbgr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_962228-MLB109418436892_042026-P.webp",
+  "link": "https://meli.la/16kFbgr",
+  "produto": "MLB6601149406",
+  "publico": "masculino",
+  "preco": 261.0,
+  "cupom": null
+ },
+ {
+  "id": "3332619",
+  "quando": "2026-12-16T14:28:59.525487",
+  "titulo": "Carregador Compativel Com Iphone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium",
+  "texto": "*Carregador Compativel Com iPhone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hDmYcw",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632860-MLA117325498347_092026-P.webp",
+  "link": "https://meli.la/1hDmYcw",
+  "produto": "MLB43351618",
+  "publico": null,
+  "preco": 19.99,
   "cupom": null
  }
 ]
