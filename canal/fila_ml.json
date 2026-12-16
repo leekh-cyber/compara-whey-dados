@@ -29,23 +29,6 @@
   "cupom": null
  },
  {
-  "id": "3332684",
-  "quando": "2026-12-16T15:03:27.420513",
-  "titulo": "Kit 2 Pecas Moda Feminina Legging + Bermuda Blackout",
-  "texto": "*Kit 2 Peças Moda Feminina Legging + Bermuda Blackout*\n\nDe ~R$98~\nPor *R$79* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1FrZpuW",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_924992-MLB87323060558_072025-P.webp",
-  "link": "https://meli.la/1FrZpuW",
-  "produto": "MLB3595317131",
-  "publico": "feminino",
-  "preco": 78.9,
-  "cupom": {
-   "codigo": "MAISOFERTAS30",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3332702",
   "quando": "2026-12-16T15:03:49.454689",
   "titulo": "Coffret Lancome La Vie Est Belle Feminino Eau De Parfum 50 Ml",
@@ -63,18 +46,6 @@
   }
  },
  {
-  "id": "3332717",
-  "quando": "2026-12-16T15:03:53.300548",
-  "titulo": "Celebre Agora Feminino Kit Presente (2 Itens)",
-  "texto": "*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
-  "link": "https://meli.la/2Fq1i4A",
-  "produto": "MLB4271994243",
-  "publico": "feminino",
-  "preco": 119.9,
-  "cupom": null
- },
- {
   "id": "3332672",
   "quando": "2026-12-16T15:04:02.360592",
   "titulo": "Perfume Rayhaan Pacific Aura EDP 100ml",
@@ -85,5 +56,58 @@
   "publico": null,
   "preco": 212.7,
   "cupom": null
+ },
+ {
+  "id": "3332796",
+  "quando": "2026-12-16T15:38:18.412698",
+  "titulo": "Kit com 9 Pares de Meias Sapatilha Kappa",
+  "texto": "*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
+  "link": "https://meli.la/27bwa39",
+  "produto": "MLB4969918141",
+  "publico": "masculino",
+  "preco": 56.99,
+  "cupom": null
+ },
+ {
+  "id": "3332797",
+  "quando": "2026-12-16T15:38:27.653312",
+  "titulo": "Kit 3 regatinhas femininas suplex forro duplo basica casual",
+  "texto": "*Kit 3 Regatinhas Femininas Suplex Forro Duplo Básica Casual*\n\nDe ~R$48~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YdUWhS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846985-MLB114903938631_072026-P.webp",
+  "link": "https://meli.la/2YdUWhS",
+  "produto": "MLB4447184975",
+  "publico": "feminino",
+  "preco": 39.99,
+  "cupom": null
+ },
+ {
+  "id": "3332798",
+  "quando": "2026-12-16T15:38:39.112493",
+  "titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-rex Azul",
+  "texto": "*Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul*\n\nPor *R$67* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/14zRwD3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-P.webp",
+  "link": "https://meli.la/14zRwD3",
+  "produto": "MLB69284361",
+  "publico": null,
+  "preco": 67.49,
+  "cupom": null
+ },
+ {
+  "id": "3332774",
+  "quando": "2026-12-16T15:38:55.119383",
+  "titulo": "Perfume Rabanne Million Gold Elixir Intense 200ml",
+  "texto": "*Perfume Rabanne Million Gold Elixir Parfum Intense 200 ml Masculino*\n\nDe ~R$1248~\nPor *R$714* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$673*\n\n👉 *Pegar promoção:* https://meli.la/2x8y3zG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774366-MLA86942982293_062025-P.webp",
+  "link": "https://meli.la/2x8y3zG",
+  "produto": "MLB51857019",
+  "publico": null,
+  "preco": 713.91,
+  "cupom": {
+   "codigo": "MELIVO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
