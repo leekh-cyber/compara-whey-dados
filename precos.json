@@ -4745,7 +4745,7 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/233050717/20896854131",
-          "valor": 179.92,
+          "valor": 239.89,
           "data": "2026-12-16",
           "embalagem": 900,
           "historico": [
@@ -4895,7 +4895,7 @@
             },
             {
               "data": "2026-12-16",
-              "valor": 179.92
+              "valor": 239.89
             }
           ]
         }
@@ -20092,7 +20092,7 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/338537405/8658711360",
-          "valor": 209.99,
+          "valor": 228.0,
           "data": "2026-12-16",
           "embalagem": 900,
           "historico": [
@@ -20242,7 +20242,7 @@
             },
             {
               "data": "2026-12-16",
-              "valor": 209.99
+              "valor": 228.0
             }
           ],
           "aPartir": true
