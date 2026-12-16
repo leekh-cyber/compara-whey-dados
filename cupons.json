@@ -1,42 +1,5 @@
 {
-  "atualizado": "2026-12-15T03:40-03:00",
+  "atualizado": "2026-12-16T01:20-03:00",
   "fonte": "Promobit",
-  "cupons": [
-    {
-      "codigo": "EQUILIBRIOML",
-      "pct": 10,
-      "fixo": null,
-      "minimo": 129.0,
-      "teto": 50.0,
-      "categoria": "Saúde",
-      "suplementos": true,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-13T09:00-03:00"
-    },
-    {
-      "codigo": "BELEZAREAL",
-      "pct": 10,
-      "fixo": null,
-      "minimo": 129.0,
-      "teto": 20.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-13T09:00-03:00"
-    },
-    {
-      "codigo": "CONFEREAPROMO",
-      "pct": 8,
-      "fixo": null,
-      "minimo": 199.0,
-      "teto": 100.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-13T09:00-03:00"
-    }
-  ]
+  "cupons": []
 }
