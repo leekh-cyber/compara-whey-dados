@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-15T22:02:27.523868",
+  "quando": "2026-12-15T22:30:55.285817",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -18,26 +18,24 @@
   "cupom": null
  },
  "3306909": {
-  "quando": "2026-12-12T22:04:31.281584",
+  "quando": "2026-12-15T22:31:01.460027",
   "titulo": "Rastreador Gps Veicular Android Inteligente",
   "link": "https://meli.la/1vou7TN",
   "publico": null,
   "produto": "MLB4268465255",
-  "preco": 110.4,
+  "preco": 119.25,
   "cupom": {
    "codigo": "GANHEDESCONTO",
    "id": null,
    "publicado": null,
    "ate": null
   },
-  "msg": "PsrfV1J_YvxSGV8-wqcBq53n_rQM5A",
+  "msg": "PsphwAZeG97wXaw-wg4Bq53n_rQM5A",
   "msgs": {
-   "120363434791668964@g.us": "PsrfV1J_YvxSGV8-wqcBq53n_rQM5A"
+   "120363434791668964@g.us": "PsphwAZeG97wXaw-wg4Bq53n_rQM5A"
   },
-  "texto": "🛍️ *OFERTAS 12.12*\n\n*Rastreador Gps Veicular Android Inteligente*\n\nDe ~R$184~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vou7TN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644148-MLB116890408214_092026-P.webp",
-  "conferido": "2026-12-13T08:08:57.451039",
-  "encerrada": "2026-12-13T08:10:01.189927"
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rastreador Gps Veicular Android Inteligente*\n\nDe ~R$184~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vou7TN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644148-MLB116890408214_092026-P.webp"
  },
  "3306060": {
   "quando": "2026-12-12T22:34:12.728699",
