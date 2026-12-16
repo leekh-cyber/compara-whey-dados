@@ -1,89 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T12:30:29.367515",
+  "quando": "2026-12-16T13:00:36.769176",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MELIGARANTE30": {
-  "quando": "2026-11-16T13:00:38.449894",
-  "titulo": "Cupom Mercado Livre: 30% OFF acima de R$ 1 (até R$ 500) em Esportes, Casa e mais",
-  "id": "72061",
-  "publicado": "2026-11-16T10:16:41-03:00",
-  "ate": "2026-12-16T23:59:59-0300"
- },
- "3218680": {
-  "quando": "2026-11-16T13:01:43.758440",
-  "titulo": "Camiseta Masculino Light T-shirt Insider",
-  "loja": "shopee"
- },
- "3218715": {
-  "quando": "2026-11-16T13:01:46.697923",
-  "titulo": "Camiseta Light T-shirt Insider",
-  "loja": "shopee"
- },
- "3218733": {
-  "quando": "2026-11-16T13:02:06.807483",
-  "titulo": "KIT BODY SPLASH MASCULINO BARBARIUS E MIDTOWN 200ML - PRIMACIAL PERFUME FRESCO AMADEIRADO",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6AmdetppJ2",
-  "publico": "masculino",
-  "produto": "shopee:55050251437",
-  "preco": 60.71,
-  "shopee": [
-   1295467768,
-   55050251437
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-16T19:33:13.733438"
- },
- "3218732": {
-  "quando": "2026-11-16T13:01:49.865883",
-  "titulo": "Gabinete Gamer Mancer CV450 Mini-Tower Lateral de Vidro Preto, MCR-CV450-BK",
-  "loja": "shopee"
- },
- "3218683": {
-  "quando": "2026-11-16T13:01:51.341893",
-  "titulo": "Conjunto Rack Tannen com Painel Aegon para TV até 75 Polegadas 1,80m Ripado 2",
-  "loja": "shopee"
- },
- "3218671": {
-  "quando": "2026-11-16T13:01:53.124684",
-  "titulo": "Fralda Pampers Pants Premium Care Jumbo M com 78",
-  "loja": "shopee"
- },
- "3218669": {
-  "quando": "2026-11-16T13:01:54.801130",
-  "titulo": "Fralda Pampers Pants Premium Care Jumbo XG com 64",
-  "loja": "shopee"
- },
- "3218670": {
-  "quando": "2026-11-16T13:01:56.398434",
-  "titulo": "Fralda Pampers Pants Premium Care Jumbo G com 72",
-  "loja": "shopee"
- },
- "3218691": {
-  "quando": "2026-11-16T13:01:57.557689",
-  "titulo": "Rack com Painel para TV até 65'' New Oscar Caemmun 180cm",
-  "loja": "shopee"
- },
- "3218656": {
-  "quando": "2026-11-16T13:01:59.214225",
-  "titulo": "Rack com Painel TV até 65'' Caemmun",
-  "loja": "shopee"
- },
- "3218626": {
-  "quando": "2026-11-16T13:02:01.864262",
-  "titulo": "Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
-  "loja": "shopee"
- },
- "3218674": {
-  "quando": "2026-11-16T13:02:03.052308",
-  "titulo": "Notebook Lenovo IdeaPad Slim 3 AMD Ryzen 5 7535HS, 8GB, SSD 512GB, 15.3\" WUXGA 1920x1200, Linux 83MMS00300",
-  "loja": "shopee"
- },
- "3218663": {
-  "quando": "2026-11-16T13:02:05.751658",
-  "titulo": "Notebook Lenovo IdeaPad Slim 3 AMD Ryzen 5 7535HS 8GB SSD 512GB 15.3\" WUXGA 1920x120",
-  "loja": "shopee"
  },
  "3218878": {
   "quando": "2026-11-16T13:30:38.361663",
@@ -26714,15 +26632,7 @@
    1526576446,
    22394942664
   ],
-  "cupom": null,
-  "msg": "PsqyWTUsuI4isMg-wooBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqyWTUsuI4isMg-wooBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqU43SxPKH1aW0-1y8Bq53iqHP95g-B.4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Manta Cobertor Microfibra Casal Queen Super Quentinha Toque Macio Cereja Habitat*\n\nDe ~R$91~\nA partir de *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qloN3LZeq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mqxmwfekketj5a",
-  "conferido": "2026-12-15T12:03:17.281096"
+  "cupom": null
  },
  "3323275": {
   "quando": "2026-12-13T13:01:54.578328",
@@ -26736,15 +26646,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psr5sVqxBLtfsk0-whMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr5sVqxBLtfsk0-whMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqaN9Vg3T_PJiI-1.oBq53iqHP95g-B.8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisetas New Fluid Masculina Dry Alpha*\n\nDe ~R$99~\nPor *R$62* 🔥\n\n🎟️ Cupom: *VESTIDOSMELI*\n💸 Com o cupom: *R$47*\n\n👉 *Pegar promoção:* https://meli.la/2revUKX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_685971-MLB101655969279_122025-P.webp",
-  "conferido": "2026-12-15T11:01:07.189780"
+  }
  },
  "3323380": {
   "quando": "2026-12-13T13:30:40.113268",
@@ -30082,5 +29984,57 @@
   "quando": "2026-12-16T11:30:41.840588",
   "titulo": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0,5ms IPS HDR10 Base Ajustável Q27G4F",
   "loja": "shopee"
+ },
+ "3332247": {
+  "quando": "2026-12-16T13:00:41.160887",
+  "titulo": "Placa Mãe Maxsun Terminator B650M WiFi6 Chipset B650 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3332328": {
+  "quando": "2026-12-16T13:00:43.079315",
+  "titulo": "Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml",
+  "link": "https://meli.la/2xg3ymT",
+  "publico": "feminino",
+  "produto": "MLB4078840033",
+  "preco": 196.9,
+  "cupom": {
+   "codigo": "BSJMEL1",
+   "id": "73664",
+   "publicado": "2026-12-16T12:26:29-03:00",
+   "ate": null
+  },
+  "msg": "PsraAdOIRzRfrwQ-wv0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsraAdOIRzRfrwQ-wv0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrrvANLTKlMBzs-1w0Bq53iqHP95g-CGk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp"
+ },
+ "3332273": {
+  "quando": "2026-12-16T13:01:54.100645",
+  "titulo": "Perfume Feminino Lancôme Idôle Edt 25ml",
+  "fora": "R$276.79 -> R$307.55"
+ },
+ "3332324": {
+  "quando": "2026-12-16T13:01:56.930989",
+  "titulo": "Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino",
+  "link": "https://meli.la/1RyaYSN",
+  "publico": "masculino",
+  "produto": "MLB7153811758",
+  "preco": 194.14,
+  "cupom": {
+   "codigo": "BSJMEL1",
+   "id": "73664",
+   "publicado": "2026-12-16T12:26:29-03:00",
+   "ate": null
+  },
+  "msg": "Pso5vuac91lfupU-wpYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso5vuac91lfupU-wpYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspFy5rPja_PZ4c-1xABq53iqHP95g-CGo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino*\n\nDe ~R$352~\nPor *R$194* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$155*\n\n👉 *Pegar promoção:* https://meli.la/1RyaYSN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-P.webp"
  }
 }
