@@ -1,100 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T16:30:33.612135",
+  "quando": "2026-12-16T17:00:39.689193",
   "titulo": "ultima rodada da nuvem"
- },
- "3219899": {
-  "quando": "2026-11-16T17:00:33.827538",
-  "titulo": "Monitor Gamer ARZOPA 27\" QHD 180hz IPS 1ms M1RC",
-  "loja": "shopee"
- },
- "3219765": {
-  "quando": "2026-11-16T17:00:51.963734",
-  "titulo": "MONITOR GAMER DUEX PRO 27 QHD 180HZ 05MS 2HDMI 2DP PRETO",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMW5jA3Cw",
-  "publico": null,
-  "produto": "shopee:55406747465",
-  "preco": 758.9,
-  "shopee": [
-   1051446617,
-   55406747465
-  ],
-  "cupom": null
- },
- "3219863": {
-  "quando": "2026-11-16T17:00:36.446910",
-  "titulo": "DELUX M900 Pro Ultra-Light 50g Mouse Gamer Sem Fio 8K PAW3395 BK3633 Ice Coating 5",
-  "loja": "shopee"
- },
- "3219884": {
-  "quando": "2026-11-16T17:00:37.582237",
-  "titulo": "DELUX M900 Pro Ultra-Light 50g Mouse Gamer Sem Fio 8K – PAW3395, BK3633, Ice Coating, 500mAh",
-  "loja": "shopee"
- },
- "3219733": {
-  "quando": "2026-11-16T17:00:38.795753",
-  "titulo": "Water Cooler Gamer Ninja Yuki ARGB 360mm Intel-AMD Controladora Black GN-WC-YK360",
-  "loja": "shopee"
- },
- "3219926": {
-  "quando": "2026-11-16T17:00:39.659790",
-  "titulo": "Lava Louças Praxis Portátil LLPP 2.0 Semi-Automática 127V Pr",
-  "loja": "shopee"
- },
- "3219871": {
-  "quando": "2026-11-16T17:00:40.736363",
-  "titulo": "Fonte de Alimentação Duex Pulse White 1000W DXFOPRO1000WG3W",
-  "loja": "shopee"
- },
- "3219919": {
-  "quando": "2026-11-16T17:00:41.610244",
-  "titulo": "Smartphone Samsung Galaxy S25 Ultra 5G 256GB - Titânio Cinza",
-  "loja": "shopee"
- },
- "3219917": {
-  "quando": "2026-11-16T17:00:42.559661",
-  "titulo": "Notebook VAIO FE 16 AMD Ryzen 5-5625U Windows 11 Home 12GB 512GB SSD 16\" IPS - Cinza Grafite",
-  "loja": "shopee"
- },
- "3219864": {
-  "quando": "2026-11-16T17:00:43.946083",
-  "titulo": "Kit Teclado e Mouse Sem Fio Logitech MK540 Advanced Preto Wireless USB",
-  "loja": "shopee"
- },
- "3219853": {
-  "quando": "2026-11-16T17:00:45.019358",
-  "titulo": "Monitor AOC Série P 21,5\" VA Full HD 75Hz Base Ajustável com Pivô Hub USB HDMI e DisplayPort - 22P2UM Preto",
-  "loja": "shopee"
- },
- "3219882": {
-  "quando": "2026-11-16T17:00:46.263019",
-  "titulo": "Projetor Intelbras PFL6430 Full HD 6300 Lúmens Wi-Fi e Bluetooth Bivolt - 4290056",
-  "loja": "shopee"
- },
- "3219839": {
-  "quando": "2026-11-16T17:00:47.554086",
-  "titulo": "Caixa de Som JBL Partybox Stage 320 Bluetooth IPX4 Preta",
-  "loja": "shopee"
- },
- "3219902": {
-  "quando": "2026-11-16T17:00:48.426558",
-  "titulo": "Monitor Philips Gamer Evnia 23,8\" IPS FHD 200Hz 0,3ms Base Ajustável DisplayPort - 24M2N3200FQ57 Preto",
-  "loja": "shopee"
- },
- "3219946": {
-  "quando": "2026-11-16T17:00:49.602361",
-  "titulo": "Celular Samsung Galaxy S25 Ultra 5G 512GB 12GB RAM Câmera Quádrupla de 200+50+10+50 Tela Grande de 6.9\"",
-  "loja": "shopee"
- },
- "3219797": {
-  "quando": "2026-11-16T17:01:59.608265",
-  "titulo": "Perfume Árabe Ameerati EDP 100ml Feminino",
-  "link": "https://meli.la/2LbWb5v",
-  "publico": "feminino",
-  "produto": "MLB66782595",
-  "preco": 151.11,
-  "cupom": null
  },
  "cupom:CHEGOUCUPOM25": {
   "quando": "2026-11-16T17:30:26.356422",
@@ -26700,15 +26607,7 @@
    695223211,
    20597416999
   ],
-  "cupom": null,
-  "msg": "PsogNf4s_Zb.4ls-wkQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsogNf4s_Zb.4ls-wkQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspTiDkiCh4UfBk-11oBq53iqHP95g-B_4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Arvore Natal 150 / 120 cm de 200 a 520 Galhos Pinheiro Verde Canadense Cheio*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115EppVMar",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvlz26yfurybdb",
-  "conferido": "2026-12-15T16:03:00.655598"
+  "cupom": null
  },
  "3321845": {
   "quando": "2026-12-13T17:01:45.704946",
@@ -26723,14 +26622,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PspZ3ulQCqMyzes-wl8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZ3ulQCqMyzes-wl8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psog2PTvPXO4De0-1wQBq53iqHP95g-B_8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Saint Germain Murray Full Black de Couro Sintético Preto*\n\nDe ~R$246~\nPor *R$104* 🔥 no pix\n\n🎟️ Cupom: *DATADUPLAMELI*\n\n👉 *Pegar promoção:* https://meli.la/2b6hh8A\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992537-MLA119509432640_112026-P.webp",
-  "conferido": "2026-12-15T09:32:07.997234",
   "encerrada": "2026-12-15T09:33:19.185790"
  },
  "3321577": {
@@ -28387,7 +28278,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Carregador Portátil Power Bank 10000mah 22,5w Turbo Prateado*\n\nDe ~R$259~\nPor *R$132* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DU4pN9",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703655-MLB120131529501_102026-P.webp",
-  "conferido": "2026-12-16T11:00:42.315081"
+  "conferido": "2026-12-16T17:03:07.281068"
  },
  "3327930": {
   "quando": "2026-12-15T08:30:45.285680",
@@ -28419,7 +28310,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Protetor De Colchão Elástico Queen Impermeável Matelado*\n\nDe ~R$78~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1UmVHsY\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_634814-MLB123138346429_122026-P.webp",
-  "conferido": "2026-12-16T11:00:55.337816"
+  "conferido": "2026-12-16T17:03:16.171575"
  },
  "3324281": {
   "quando": "2026-12-15T08:31:57.449192",
@@ -28913,7 +28804,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone Bluetooth Para Capacete de Moto V10 a Prova d'água*\n\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CtDw4q",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989805-MLA121040800979_112026-P.webp",
-  "conferido": "2026-12-16T11:00:45.049064"
+  "conferido": "2026-12-16T17:03:10.143143"
  },
  "3329241": {
   "quando": "2026-12-15T14:32:03.239963",
@@ -28930,7 +28821,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio*\n\nDe ~R$119~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LAjB6R\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703362-MLA112276028083_052026-P.webp",
-  "conferido": "2026-12-16T11:00:47.631769"
+  "conferido": "2026-12-16T17:03:13.133515"
  },
  "3329357": {
   "quando": "2026-12-15T15:00:48.660601",
@@ -29979,5 +29870,52 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Principia Kit Rotina Essencial Olhos*\n\nDe ~R$206~\nPor *R$161* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/1egoZoW\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_730007-MLA114677865818_082026-P.webp"
+ },
+ "3326009": {
+  "quando": "2026-12-16T17:00:45.377403",
+  "titulo": "Placa Mãe B760M AORUS Elite DDR5 LGA1700",
+  "loja": "shopee"
+ },
+ "3332999": {
+  "quando": "2026-12-16T17:00:48.870059",
+  "titulo": "Kit 2 Panelas De Pressão 3,0 E 4,5 Lt Polida Classic Panelux",
+  "link": "https://meli.la/1iyiftF",
+  "publico": null,
+  "produto": "MLB22193741",
+  "preco": 148.0,
+  "cupom": {
+   "codigo": "JMLH18",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqHi9bXijhdqTY-wp0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqHi9bXijhdqTY-wp0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrtCihSx9A0KyI-1.8Bq53iqHP95g-CHg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Panelas De Pressão 3,0 E 4,5 Lt Polida Classic Panelux Cinza*\n\nPor *R$148* 🔥\n\n🎟️ Cupom: *JMLH18*\n💸 Com o cupom: *R$133*\n\n👉 *Pegar promoção:* https://meli.la/1iyiftF",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_697244-MLA108764207613_032026-P.webp"
+ },
+ "3332774": {
+  "quando": "2026-12-16T17:01:59.281180",
+  "titulo": "Perfume Rabanne Million Gold Elixir Intense 200ml",
+  "link": "https://meli.la/2x8y3zG",
+  "publico": null,
+  "produto": "MLB51857019",
+  "preco": 713.91,
+  "cupom": {
+   "codigo": "MELIVO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psrr_kNg_KtGlrs-wm4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrr_kNg_KtGlrs-wm4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psoa2rx3M8sA0yY-1x4Bq53iqHP95g-CHk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Million Gold Elixir Parfum Intense 200 ml Masculino*\n\nDe ~R$1248~\nPor *R$714* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$673*\n\n👉 *Pegar promoção:* https://meli.la/2x8y3zG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774366-MLA86942982293_062025-P.webp"
  }
 }
