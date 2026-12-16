@@ -1,22 +1,5 @@
 [
  {
-  "id": "3332441",
-  "quando": "2026-12-16T13:53:27.628079",
-  "titulo": "Relogio Masculino Original Aco Inoxidavel Quartzo 8135",
-  "texto": "*Opk Relógio Masculino Original Aço Inoxidável Quartzo 8135*\n\nDe ~R$225~\nPor *R$108* 🔥\n\n🎟️ Cupom: *EXCLUSIVONOMELI*\n💸 Com o cupom: *R$88*\n\n👉 *Pegar promoção:* https://meli.la/2ZoMBb3",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_949688-MLB97262014051_112025-P.webp",
-  "link": "https://meli.la/2ZoMBb3",
-  "produto": "MLB3977570781",
-  "publico": "masculino",
-  "preco": 108.0,
-  "cupom": {
-   "codigo": "EXCLUSIVONOMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3332619",
   "quando": "2026-12-16T14:28:59.525487",
   "titulo": "Carregador Compativel Com Iphone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium",
@@ -58,18 +41,6 @@
   "cupom": null
  },
  {
-  "id": "3332796",
-  "quando": "2026-12-16T15:38:18.412698",
-  "titulo": "Kit com 9 Pares de Meias Sapatilha Kappa",
-  "texto": "*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "link": "https://meli.la/27bwa39",
-  "produto": "MLB4969918141",
-  "publico": "masculino",
-  "preco": 56.99,
-  "cupom": null
- },
- {
   "id": "3332797",
   "quando": "2026-12-16T15:38:27.653312",
   "titulo": "Kit 3 regatinhas femininas suplex forro duplo basica casual",
@@ -103,6 +74,69 @@
   "produto": "MLB51857019",
   "publico": null,
   "preco": 713.91,
+  "cupom": {
+   "codigo": "MELIVO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3333003",
+  "quando": "2026-12-16T16:13:32.270753",
+  "titulo": "Shampoo Johnson's Baby Regular 750ml",
+  "texto": "*Shampoo Johnson's Baby Glicerina Hipoalergênico 750ml*\n\nDe ~R$62~\nPor *R$30* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1Rp9AJ4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973923-MLA99918118901_112025-P.webp",
+  "link": "https://meli.la/1Rp9AJ4",
+  "produto": "MLB24208936",
+  "publico": null,
+  "preco": 29.93,
+  "cupom": {
+   "codigo": "MELIVO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3332999",
+  "quando": "2026-12-16T16:13:43.410034",
+  "titulo": "Kit 2 Panelas De Pressão 3,0 E 4,5 Lt Polida Classic Panelux",
+  "texto": "*Kit 2 Panelas De Pressão 3,0 E 4,5 Lt Polida Classic Panelux Cinza*\n\nPor *R$148* 🔥\n\n🎟️ Cupom: *JMLH18*\n💸 Com o cupom: *R$133*\n\n👉 *Pegar promoção:* https://meli.la/1iyiftF",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_697244-MLA108764207613_032026-P.webp",
+  "link": "https://meli.la/1iyiftF",
+  "produto": "MLB22193741",
+  "publico": null,
+  "preco": 148.0,
+  "cupom": {
+   "codigo": "JMLH18",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3332896",
+  "quando": "2026-12-16T16:13:58.792367",
+  "titulo": "Loção Desodorante Hidratante Deleite Cuide-se Bem",
+  "texto": "*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp",
+  "link": "https://meli.la/1wRjeXM",
+  "produto": "MLB5239039807",
+  "publico": null,
+  "preco": 54.9,
+  "cupom": null
+ },
+ {
+  "id": "3332978",
+  "quando": "2026-12-16T16:14:03.140071",
+  "titulo": "Principia Kit Rotina Essencial Olhos",
+  "texto": "*Principia Kit Rotina Essencial Olhos*\n\nDe ~R$206~\nPor *R$161* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/1egoZoW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_730007-MLA114677865818_082026-P.webp",
+  "link": "https://meli.la/1egoZoW",
+  "produto": "MLB77139894",
+  "publico": null,
+  "preco": 160.68,
   "cupom": {
    "codigo": "MELIVO",
    "id": null,
