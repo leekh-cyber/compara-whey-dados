@@ -1,27 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T19:00:40.330659",
+  "quando": "2026-12-16T19:30:26.297057",
   "titulo": "ultima rodada da nuvem"
- },
- "3220396": {
-  "quando": "2026-11-16T19:01:37.409252",
-  "titulo": "Controle Nintendo Switch Pro - Preto",
-  "loja": "shopee"
- },
- "3220533": {
-  "quando": "2026-11-16T19:30:34.638324",
-  "titulo": "NESCAFÉ DOLCE GUSTO Espresso Intenso 10 cápsulas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8Kr8fYiCrt",
-  "publico": null,
-  "produto": "shopee:22994431256",
-  "preco": 15.9,
-  "shopee": [
-   1531827759,
-   22994431256
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-17T09:34:08.172983"
  },
  "3220489": {
   "quando": "2026-11-16T19:31:50.282037",
@@ -26595,15 +26575,7 @@
   "publico": null,
   "produto": "MLB61642613",
   "preco": 76.34,
-  "cupom": null,
-  "msg": "Psr7tI0HD4_RZ.8-wnoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr7tI0HD4_RZ.8-wnoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspxO8OTOBguc7Q-174Bq53iqHP95g-CAc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa*\n\nDe ~R$143~\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/317H5CW",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-P.webp",
-  "conferido": "2026-12-15T17:03:15.639012"
+  "cupom": null
  },
  "3321552": {
   "quando": "2026-12-13T19:30:33.993884",
@@ -26617,15 +26589,7 @@
    "id": "73529",
    "publicado": "2026-12-12T10:40:20-03:00",
    "ate": null
-  },
-  "msg": "Psq7aJGe7N2LX9Q-wiABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq7aJGe7N2LX9Q-wiABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq9_Q8HEHMV8B8-124Bq53iqHP95g-CAg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Saint Germain Bronx Rosé Gold 40mm Cor da correia Marrom Cor do fundo Branco*\n\nDe ~R$266~\nPor *R$122* 🔥 no pix\n\n🎟️ Cupom: *MODA1212* (15% OFF acima de R$59)\n\n👉 *Pegar promoção:* https://meli.la/221HgNB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_731982-MLA120469302456_112026-P.webp",
-  "conferido": "2026-12-15T17:03:18.121921"
+  }
  },
  "3323155": {
   "quando": "2026-12-13T19:31:44.650174",
@@ -29380,7 +29344,8 @@
    "120363411869793766@newsletter": "PspFy5rPja_PZ4c-1xABq53iqHP95g-CGo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino*\n\nDe ~R$352~\nPor *R$194* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$155*\n\n👉 *Pegar promoção:* https://meli.la/1RyaYSN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-P.webp",
+  "conferido": "2026-12-16T19:30:30.887240"
  },
  "3332344": {
   "quando": "2026-12-16T13:30:39.791318",
