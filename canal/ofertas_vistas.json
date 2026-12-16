@@ -1,38 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T17:00:39.689193",
+  "quando": "2026-12-16T17:30:28.343451",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:CHEGOUCUPOM25": {
-  "quando": "2026-11-16T17:30:26.356422",
-  "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Selecionados",
-  "id": "72059",
-  "publicado": "2026-11-16T10:16:40-03:00",
-  "ate": "2026-12-16T23:59:59-0300"
- },
- "3220085": {
-  "quando": "2026-11-16T17:31:31.692553",
-  "titulo": "QIAODAN TG 1.0 unissex",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3VlsmVBtAk",
-  "publico": "masculino",
-  "produto": "shopee:45962433905",
-  "preco": 274.0,
-  "shopee": [
-   1535859203,
-   45962433905
-  ],
-  "cupom": null
- },
- "3219949": {
-  "quando": "2026-11-16T17:32:41.587725",
-  "titulo": "Camiseta Tech Light Insider Masculino - R$ 53,86",
-  "link": "https://meli.la/1JoQFn4",
-  "publico": "masculino",
-  "produto": "MLB4232914111",
-  "preco": 53.86,
-  "cupom": null,
-  "encerrada": "2026-11-17T08:04:41.045688"
  },
  "3220088": {
   "quando": "2026-11-16T17:59:46.674654",
@@ -26636,15 +26605,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqYp7w9ee9SDhQ-wp4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqYp7w9ee9SDhQ-wp4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqGp73I4LwrDKM-11UBq53iqHP95g-CAA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Algodão Cano Médio Conforto Original Sortidas 38-43*\n\nDe ~R$99~\nPor *R$61* 🔥\n\n🎟️ Cupom: *MODAMELI15*\n\n👉 *Pegar promoção:* https://meli.la/2KGfp31\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636067-MLB120555526272_112026-P.webp",
-  "conferido": "2026-12-15T16:03:14.885409"
+  }
  },
  "3321370": {
   "quando": "2026-12-13T17:31:40.915074",
@@ -26659,15 +26620,7 @@
    "publicado": "2026-12-12T16:00:09-03:00",
    "ate": "2026-12-12T23:59:59-0300",
    "encerrado": "2026-12-13T17:33:02.568096"
-  },
-  "msg": "PspWMqt3dQaO5HE-wv8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspWMqt3dQaO5HE-wv8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspGV.VikCLsils-1_MBq53iqHP95g-CAE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Bazeli Amazônia 40mm Couro Preto Fundo Verde Caixa Prata Com Data e Lume*\n\nDe ~R$599~\nPor *R$266* 🔥\n\n🎟️ ~Cupom: MELHORESOFERTAS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2UYhT3D\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_859849-MLA99988756745_112025-P.webp",
-  "conferido": "2026-12-15T16:32:57.055266"
+  }
  },
  "3321327": {
   "quando": "2026-12-13T18:00:37.086664",
@@ -27900,7 +27853,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa Godaily Tote Loop Transversal Feminina Dia A Dia Preto*\n\nDe ~R$199~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$108*\n\n👉 *Pegar promoção:* https://meli.la/1HPibKN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662036-MLB120596700864_112026-P.webp",
-  "conferido": "2026-12-16T11:31:01.066313"
+  "conferido": "2026-12-16T17:33:05.026447"
  },
  "3326876": {
   "quando": "2026-12-14T18:30:37.906931",
@@ -28327,7 +28280,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo Unicorn Overlord Xbox Series X Midia Fisica*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Li7Szi",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_900932-MLA99520001420_112025-P.webp",
-  "conferido": "2026-12-16T11:30:46.420942"
+  "conferido": "2026-12-16T17:32:56.265403"
  },
  "3327992": {
   "quando": "2026-12-15T09:00:46.779098",
@@ -28838,7 +28791,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Orient Masculino Ref: Mbss1494 D1sx Social Prateado*\n\nDe ~R$747~\nPor *R$558* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24cogkK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_745158-MLA84233678370_052025-P.webp",
-  "conferido": "2026-12-16T11:30:49.661947"
+  "conferido": "2026-12-16T17:32:59.219478"
  },
  "3329362": {
   "quando": "2026-12-15T15:01:59.873108",
@@ -28855,7 +28808,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp",
-  "conferido": "2026-12-16T11:30:52.351668"
+  "conferido": "2026-12-16T17:33:01.836758"
  },
  "3329508": {
   "quando": "2026-12-15T15:30:42.344183",
@@ -29917,5 +29870,47 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Million Gold Elixir Parfum Intense 200 ml Masculino*\n\nDe ~R$1248~\nPor *R$714* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$673*\n\n👉 *Pegar promoção:* https://meli.la/2x8y3zG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774366-MLA86942982293_062025-P.webp"
+ },
+ "3333246": {
+  "quando": "2026-12-16T17:30:33.691243",
+  "titulo": "Tablet Positivo Vision TAB 10 128GB 4GB RAM Octa Core Tela 10.1 4G Wifi Bateria 6000mAh",
+  "loja": "shopee"
+ },
+ "3333256": {
+  "quando": "2026-12-16T17:30:36.460237",
+  "titulo": "Ar Condicionado Split Inverter 12000 Btus Frio 220v",
+  "loja": "shopee"
+ },
+ "3332798": {
+  "quando": "2026-12-16T17:30:39.668744",
+  "titulo": "Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-rex Azul",
+  "link": "https://meli.la/14zRwD3",
+  "publico": null,
+  "produto": "MLB69284361",
+  "preco": 67.49,
+  "cupom": null,
+  "msg": "PsqxU4H87_M9D9U-wkwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqxU4H87_M9D9U-wkwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrx3lPRNCuW9v0-16EBq53iqHP95g-CHo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul*\n\nPor *R$67* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/14zRwD3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-P.webp"
+ },
+ "3332672": {
+  "quando": "2026-12-16T17:31:50.037363",
+  "titulo": "Perfume Rayhaan Pacific Aura EDP 100ml",
+  "link": "https://meli.la/1xJZ2X3",
+  "publico": null,
+  "produto": "MLB62498423",
+  "preco": 212.7,
+  "cupom": null,
+  "msg": "PsooBuSfJv23foU-wukBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsooBuSfJv23foU-wukBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr7p9olL0d1Ys4-10kBq53iqHP95g-CHs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Rayhaan Pacific Aura Eau De Parfum 100 Ml*\n\nPor *R$213* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1xJZ2X3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_647450-MLA116516723502_092026-P.webp"
  }
 }
