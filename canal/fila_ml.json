@@ -243,18 +243,6 @@
   "cupom": null
  },
  {
-  "id": "3335953",
-  "quando": "2026-12-17T14:22:13.459011",
-  "titulo": "Kit 4 Cuecas Algodão Polo Wear Sortido",
-  "texto": "*Kit 4 Cuecas Algodão Polo Wear Sortido Sortido Liso M*\n\nDe ~R$129~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qrjePy\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_906047-MLB111188885833_052026-P.webp",
-  "link": "https://meli.la/2qrjePy",
-  "produto": "MLB4589990049",
-  "publico": "masculino",
-  "preco": 53.99,
-  "cupom": null
- },
- {
   "id": "3336143",
   "quando": "2026-12-17T14:57:55.001838",
   "titulo": "Progressiva Profissional Sem Formol 1l Com Reconstrutor Sos",
@@ -394,6 +382,59 @@
   "preco": 112.41,
   "cupom": {
    "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3336534",
+  "quando": "2026-12-17T16:42:14.667576",
+  "titulo": "Fone Bluetooth Invisível para Dormir com Cancelamento de Ruído",
+  "texto": "*Mini Fone De Ouvido Invisível Bluetooth Sem Fio para Dormir Cancelamento de Ruído ANC Touch Ultrafino com Estojo Preto*\n\nDe ~R$199~\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XYba7B",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_848797-MLA121455524705_112026-P.webp",
+  "link": "https://meli.la/2XYba7B",
+  "produto": "MLB82398006",
+  "publico": null,
+  "preco": 96.0,
+  "cupom": null
+ },
+ {
+  "id": "3336559",
+  "quando": "2026-12-17T16:42:29.036578",
+  "titulo": "Caixa de Som Speaker Philco Extreme 180W PBS60 Bivolt",
+  "texto": "*Caixa de Som Speaker Philco Extreme 180W PBS60 Bivolt*\n\nDe ~R$369~\nPor *R$208* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sNpj3Z\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_767187-MLA95475671615_102025-P.webp",
+  "link": "https://meli.la/2sNpj3Z",
+  "produto": "MLB60379536",
+  "publico": null,
+  "preco": 208.05,
+  "cupom": null
+ },
+ {
+  "id": "3336529",
+  "quando": "2026-12-17T16:42:34.004237",
+  "titulo": "Escova Secadora Space Shine Mondial Lilás 1300w - Es-21",
+  "texto": "*Escova Secadora Space Shine Mondial Lilás 1300w - ES-21*\n\nDe ~R$179~\nPor *R$109* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mhwiov\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_693496-MLA99949977371_112025-P.webp",
+  "link": "https://meli.la/1mhwiov",
+  "produto": "MLB44964696",
+  "publico": null,
+  "preco": 109.0,
+  "cupom": null
+ },
+ {
+  "id": "3336542",
+  "quando": "2026-12-17T16:42:42.030715",
+  "titulo": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki",
+  "texto": "*Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys*\n\nDe ~R$199~\nPor *R$140* 🔥\n\n🎟️ Cupom: *PLANETA12*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1hwy5fb\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp",
+  "link": "https://meli.la/1hwy5fb",
+  "produto": "MLB82682796",
+  "publico": null,
+  "preco": 139.9,
+  "cupom": {
+   "codigo": "PLANETA12",
    "id": null,
    "publicado": null,
    "ate": null
