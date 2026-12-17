@@ -843,37 +843,28 @@ def acabou(v, agora):
     return agora is None or agora > v["preco"] * (1 + TOLERANCIA_PRECO)
 
 
-MAX_REENVIOS_RODADA = 2     # ofertas encerradas reenviadas com o aviso nos grupos, por rodada
-_REENVIOS = {"feitos": 0}
+REACAO_ENCERRADA = "\u274c"  # X vermelho; a legenda esta na descricao dos grupos
 
 
-def editar_post(v, texto, imagem, reenviar=False):
+def editar_post(v, texto, imagem, reagir=False):
     """Edita o post em cada Canal em que saiu (o Canal aceita editar post antigo). Grupo: o WhatsApp so aceita
-    editar nos primeiros 15 min; com reenviar, o grupo recebe o texto novo como resposta ao post original
-    (pedido do usuario em 09/12/2026: grupo de carro e depois o grupo do canal geral). True se algo foi aceito."""
+    editar nos primeiros 15 min; com reagir, o post do grupo recebe a reacao de oferta encerrada (pedido do
+    usuario em 17/12/2026, no lugar do reenvio com aviso). True se algo foi aceito."""
     import whapi
     msgs = v.get("msgs") or {whapi.config()["canal"]: v["msg"]}  # posts de antes do grupo: so o Canal
-    grupos = {d: m for d, m in msgs.items() if not d.endswith("@newsletter")} if reenviar else {}
-    if grupos and _REENVIOS["feitos"] >= MAX_REENVIOS_RODADA:
-        # nem edita o Canal: se marcasse agora, o grupo nunca receberia o aviso
-        print("Limite de reenvios desta rodada; fica para a proxima.")
-        return False
     ok = False
     for destino, mid in msgs.items():
         try:
             if destino.endswith("@newsletter"):
                 print(destino, whapi.postar(texto, imagem, editar=mid, para=destino))
-                time.sleep(5)
-            elif destino in grupos:
-                print(destino, whapi.postar(texto, imagem, para=destino, citar=mid))
-                time.sleep(PAUSA_ENTRE_POSTS)
+            elif reagir:
+                print(destino, "reacao:", whapi.reagir(mid, REACAO_ENCERRADA))
             else:
                 continue
             ok = True
+            time.sleep(5)
         except BaseException as e:
             print(f"ERRO ao marcar em {destino}: {e}")
-    if grupos and ok:
-        _REENVIOS["feitos"] += 1
     return ok
 
 
@@ -881,7 +872,7 @@ def encerrar(v, imagem, motivo, enviar, aviso=ENCERRADA):
     """Edita o post: o aviso no topo e o texto original embaixo (o link continua, para quem quiser conferir)."""
     texto = f"{aviso}\n\n{v['texto']}"
     print(f"\n===== OFERTA ENCERRADA ({motivo}) | {v.get('titulo', '')[:50]} =====")
-    if enviar and not editar_post(v, texto, imagem or v.get("imagem"), reenviar=True):
+    if enviar and not editar_post(v, texto, imagem or v.get("imagem"), reagir=True):
         return False
     v["encerrada"] = datetime.now().isoformat()
     return True
@@ -1084,7 +1075,7 @@ def rodada_nuvem(a):
             # escolha do usuario no nicho: completa com achados antigos que ainda estao com desconto de verdade
             reposts = repostar(vistas, quantos - feitos - feitos_shopee, a.enviar)
         encerradas = 0
-        # nicho so com grupo: a oferta encerrada e reenviada com o aviso (o grupo nao aceita editar post antigo)
+        # grupo: a oferta encerrada recebe a reacao (o grupo nao aceita editar post antigo)
         encerradas = (conferir_shopee(vistas, a.enviar) + encerrar_ml_da_fila(vistas, a.enviar)
                       + conferir_ml(vistas, a.enviar))
         # cupom riscado so por edicao (no grupo nao vale um post novo so para isso)
