@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T13:00:30.056693",
+  "quando": "2026-12-17T13:30:28.549179",
   "titulo": "ultima rodada da nuvem"
- },
- "3222414": {
-  "quando": "2026-11-17T13:30:29.432761",
-  "titulo": "Aspirador de Pó Vertical Portátil 127V Idali Life",
-  "loja": "shopee"
- },
- "3222769": {
-  "quando": "2026-11-17T13:30:30.799748",
-  "titulo": "Piscina Estruturada Circular Steel Pro 4.678 Litros - Bestway",
-  "loja": "shopee"
- },
- "3222441": {
-  "quando": "2026-11-17T13:30:31.987195",
-  "titulo": "Caixa de Som JBL Boombox 4",
-  "loja": "shopee"
- },
- "3222496": {
-  "quando": "2026-11-17T13:30:33.239612",
-  "titulo": "Tinta para Parede Interna Anti Mofo Acrílica Sem Cheiro 3,6 Litros Peg e Pinte Eucatex",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8Kr9riz4Dj",
-  "publico": null,
-  "produto": "shopee:22697458873",
-  "preco": 45.9,
-  "shopee": [
-   1219384404,
-   22697458873
-  ],
-  "cupom": null
- },
- "3222932": {
-  "quando": "2026-11-17T13:31:49.894780",
-  "titulo": "O Boticário Glamour Midnight Feminino Colônia desodorante Spray 75ml",
-  "link": "https://meli.la/1BCE21k",
-  "publico": "feminino",
-  "produto": "MLB24310715",
-  "preco": 99.9,
-  "cupom": {
-   "codigo": "OFICIAIS1711",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:POUPAAGORA25": {
   "quando": "2026-11-17T14:00:32.469705",
@@ -26264,15 +26221,7 @@
    774814483,
    21197762225
   ],
-  "cupom": null,
-  "msg": "Psr_J1ZZyBLAPo8-wv0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr_J1ZZyBLAPo8-wv0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrkSXKpsxmRT.U-12cBq53iqHP95g-CCI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit De Maquiagem Infantil Completa Mochila Stitch*\n\nDe ~R$101~\nA partir de *R$61* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KrqvlzlkO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mrhk3yyvdurr34",
-  "conferido": "2026-12-16T11:30:43.530157"
+  "cupom": null
  },
  "3325483": {
   "quando": "2026-12-14T13:31:57.290182",
@@ -26282,14 +26231,6 @@
   "produto": "MLB1024693613",
   "preco": 184.3,
   "cupom": null,
-  "msg": "PsrZA2j7foS6.qY-wk4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrZA2j7foS6.qY-wk4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspL88DDfxd9mbk-13QBq53iqHP95g-CCM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Banderas The Icon Eau de Toilette 200 ml*\n\nDe ~R$359~\nPor *R$184* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1hVcJNg\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_921790-MLA101582098967_122025-P.webp",
-  "conferido": "2026-12-16T12:31:46.926735",
   "encerrada": "2026-12-16T12:32:56.941302"
  },
  "3325848": {
@@ -29450,5 +29391,40 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp"
+ },
+ "shopee:23092654743": {
+  "quando": "2026-12-17T13:31:15.899753",
+  "titulo": "Kit 3 Shorts de Tactel Com Elastano Masculino Básico Liso Moda Praia do P ao G1",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3g662Jj2eO",
+  "publico": "masculino",
+  "produto": "shopee:23092654743",
+  "preco": 69.55,
+  "shopee": [
+   980333477,
+   23092654743
+  ],
+  "msg": "PsrOdvadW3UtZVI-12ABq53iqHP95g-CI4",
+  "msgs": {
+   "120363411869793766@newsletter": "PsrOdvadW3UtZVI-12ABq53iqHP95g-CI4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts de Tactel Com Elastano Masculino Básico Liso Moda Praia do P ao G1*\n\nDe ~R$107~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g662Jj2eO",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg6k1iw63bpceb"
+ },
+ "3335760": {
+  "quando": "2026-12-17T13:33:26.497308",
+  "titulo": "Kit com 3 Camisetas de Algodão Milano Paris Califórnia",
+  "link": "https://meli.la/1jsVKTJ",
+  "publico": "masculino",
+  "produto": "MLB7646151328",
+  "preco": 55.23,
+  "cupom": null,
+  "msg": "Psoogez8Z2LcH.0-wjsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoogez8Z2LcH.0-wjsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqnsScM8SCFBk8-11sBq53iqHP95g-CI8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Masculina 100% Algodão Verão Casual Premium*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jsVKTJ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914268-MLB117709934141_092026-P.webp"
  }
 }
