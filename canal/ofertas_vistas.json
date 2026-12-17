@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T18:30:32.637738",
+  "quando": "2026-12-17T19:00:38.755531",
   "titulo": "ultima rodada da nuvem"
- },
- "3224412": {
-  "quando": "2026-11-17T19:00:30.839028",
-  "titulo": "Gabinete Gamer Aigo Darkflash FT350 Mid-Tower Lateral de Vidro Preto FT350-BK",
-  "loja": "shopee"
- },
- "3224307": {
-  "quando": "2026-11-17T19:00:32.379375",
-  "titulo": "Celular POCO X8 5G NFC Dual Sim 8GB RAM 256GB 12GB RAM 256GB Versão Global Lançamento",
-  "loja": "shopee"
- },
- "3224372": {
-  "quando": "2026-11-17T19:00:34.401984",
-  "titulo": "NESCAFÉ DOLCE GUSTO Café Au Lait 10 cápsulas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5VWyrBN4Ng",
-  "publico": null,
-  "produto": "shopee:23594636029",
-  "preco": 15.9,
-  "shopee": [
-   1531827759,
-   23594636029
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-19T08:02:55.990329"
- },
- "3223489": {
-  "quando": "2026-11-17T19:01:41.650566",
-  "titulo": "Camiseta Nike Sportswear Club Masculina",
-  "link": "https://meli.la/2MBCaU7",
-  "publico": "masculino",
-  "produto": "MLB2037012995",
-  "preco": 66.49,
-  "cupom": null
  },
  "3224367": {
   "quando": "2026-11-17T19:30:29.317456",
@@ -26118,15 +26084,7 @@
    1535859203,
    45962433905
   ],
-  "cupom": null,
-  "msg": "PsrGP_qR9hdrA9M-wrsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrGP_qR9hdrA9M-wrsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrTKpfKxMygJ60-1yABq53iqHP95g-CDg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sola Grossa E 2E De Largura À Prova Deqiaodan TG 1.0 Masculino Tênis De Corrida Profissional Respirável Rebote QDB0232*\n\nPor *R$274* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnMiSTcXZ",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mvlg7js571frbc",
-  "conferido": "2026-12-16T18:02:56.817668"
+  "cupom": null
  },
  "3322186": {
   "quando": "2026-12-14T19:01:50.522667",
@@ -26141,14 +26099,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PsqTFMMFbjj66MY-wuIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqTFMMFbjj66MY-wuIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrVzo3_5odfkxg-13gBq53iqHP95g-CDk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Calça Jeans Masculina Reta Hering Azul-marinho 042*\n\nPor *R$148* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$113*\n\n👉 *Pegar promoção:* https://meli.la/1oxafCk\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882548-MLB120882956365_112026-P.webp",
-  "conferido": "2026-12-15T09:03:23.707109",
   "encerrada": "2026-12-15T09:04:33.812048"
  },
  "3326712": {
@@ -28802,7 +28752,8 @@
    "120363411869793766@newsletter": "Psp.PIYci9tUgIk-16sBq53iqHP95g-CI0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp",
+  "conferido": "2026-12-17T19:03:21.945215"
  },
  "shopee:23092654743": {
   "quando": "2026-12-17T13:31:15.899753",
@@ -29006,7 +28957,8 @@
    "120363411869793766@newsletter": "PsqWtgXAOAlWVSE-1_cBq53iqHP95g-CJg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Peseira para Cama com 2 Capas de Almofada Tricô Luxo Decorativo Casal Queen Elegante*\n\nDe ~R$170~\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcEngFrm6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrbqr7j15nnrd8"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrbqr7j15nnrd8",
+  "conferido": "2026-12-17T19:03:21.527275"
  },
  "3336288": {
   "quando": "2026-12-17T16:02:07.701272",
@@ -29213,5 +29165,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 3 Camisetas Masculinas Básicas Slim Cor Preto Hering Preto Liso P*\n\nDe ~R$99~\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/324xm5A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768385-MLB89567140198_082025-P.webp"
+ },
+ "shopee:58218180115": {
+  "quando": "2026-12-17T19:01:06.595667",
+  "titulo": "Kit 4/8/12 Guardanapos De Natal Tecido Oxford  35x35cm Para Casa Cozinha Mesa De Jantar Decoração SA",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/60U1Ir4NJe",
+  "publico": null,
+  "produto": "shopee:58218180115",
+  "preco": 24.87,
+  "shopee": [
+   690466765,
+   58218180115
+  ],
+  "msg": "PsqZIk1RFbtQ6gE-wr8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqZIk1RFbtQ6gE-wr8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr96CvCl.3aw2c-1wsBq53iqHP95g-CKQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4/8/12 Guardanapos De Natal Tecido Oxford  35x35cm Para Casa Cozinha Mesa De Jantar Decoração SA*\n\nDe ~R$52~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1Ir4NJe",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mutjv825zldv18"
+ },
+ "3336629": {
+  "quando": "2026-12-17T19:02:15.260715",
+  "titulo": "Kit Presente Feminino Coffee Woman Seduction O Boticário",
+  "link": "https://meli.la/2A4oabi",
+  "publico": "feminino",
+  "produto": "MLB80529458",
+  "preco": 195.93,
+  "cupom": {
+   "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrUBLBrxnE7C0c-wkgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrUBLBrxnE7C0c-wkgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso86POLRSNF3T4-11sBq53iqHP95g-CKU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Presente Feminino Coffee Woman Seduction O Boticário*\n\nDe ~R$299~\nPor *R$196* 🔥 no pix\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$182*\n\n👉 *Pegar promoção:* https://meli.la/2A4oabi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp"
  }
 }
