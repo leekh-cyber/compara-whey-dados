@@ -1651,7 +1651,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-concentrado-80-whey-protein-1kg-growth-supplements-sabor-chocolate/p/MLB19049038",
-          "valor": 229.91,
+          "valor": 224.91,
           "data": "2026-12-17",
           "embalagem": 1000,
           "historico": [
@@ -1817,7 +1817,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 229.91
+              "valor": 224.91
             }
           ]
         }
@@ -1912,7 +1912,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-isolado-1kg-growth-supplements-chocolate/p/MLB26879184",
-          "valor": 379.9,
+          "valor": 399.9,
           "data": "2026-12-17",
           "embalagem": 1000,
           "historico": [
@@ -2078,7 +2078,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 379.9
+              "valor": 399.9
             }
           ]
         },
@@ -6151,11 +6151,11 @@
     },
     "atlhetica-best-whey": {
       "oferta": {
-        "valor": 197.71,
+        "afiliado": "",
+        "valor": 229.0,
         "loja": "Mercado Livre",
         "data": "2026-12-17",
-        "url": "https://www.mercadolivre.com.br/atlhetica-nutrition-best-whey-en-pote-sabor-original-900g/p/MLB15054380",
-        "afiliado": ""
+        "url": "https://www.mercadolivre.com.br/atlhetica-nutrition-best-whey-en-pote-sabor-original-900g/p/MLB15054380"
       },
       "historico": [
         {
@@ -6448,7 +6448,7 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 197.71,
+          "valor": 229.0,
           "loja": "Mercado Livre"
         }
       ],
@@ -6665,7 +6665,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/atlhetica-nutrition-best-whey-en-pote-sabor-original-900g/p/MLB15054380",
-          "valor": 197.71,
+          "valor": 229.0,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -6827,7 +6827,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 197.71
+              "valor": 229.0
             }
           ]
         },
@@ -11626,7 +11626,7 @@
     },
     "max-iso-whey": {
       "oferta": {
-        "valor": 299.0,
+        "valor": 295.9,
         "loja": "Mercado Livre",
         "data": "2026-12-17",
         "url": "https://www.mercadolivre.com.br/whey-protein-900g-iso-whey-max-titanium-baunilha-proteina-isolada/p/MLB20609445",
@@ -11860,7 +11860,7 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 299.0,
+          "valor": 295.9,
           "loja": "Mercado Livre"
         }
       ],
@@ -11868,7 +11868,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-900g-iso-whey-max-titanium-baunilha-proteina-isolada/p/MLB20609445",
-          "valor": 299.0,
+          "valor": 295.9,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -12018,7 +12018,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 299.0
+              "valor": 295.9
             }
           ]
         },
@@ -16495,7 +16495,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/best-whey-iso-whey-protein-isolado-atlhetica-nutrition-900g-baunilha/p/MLB19561624",
-          "valor": 399.0,
+          "valor": 346.0,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -16637,7 +16637,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 399.0
+              "valor": 346.0
             }
           ]
         },
@@ -17078,7 +17078,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/suplemento-alimentar-whey-fort-3w-sabor-frutas-vermelhas-900g-vitafor/p/MLB19772622",
-          "valor": 201.4,
+          "valor": 201.98,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -17228,7 +17228,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 201.4
+              "valor": 201.98
             }
           ]
         },
