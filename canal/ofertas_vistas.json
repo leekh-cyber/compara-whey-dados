@@ -1,56 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T09:30:34.144974",
+  "quando": "2026-12-17T10:00:31.141366",
   "titulo": "ultima rodada da nuvem"
- },
- "3221891": {
-  "quando": "2026-11-17T10:00:37.051689",
-  "titulo": "Monitor Gamer ASUS TUF 27\" 255Hz 0.3ms Fast IPS G-Sync Comp FreeSync Premium HDR1",
-  "loja": "shopee"
- },
- "3221266": {
-  "quando": "2026-11-17T10:00:38.824075",
-  "titulo": "Kit Panettone e Chocottone Bauducco 400g",
-  "loja": "shopee"
- },
- "3221320": {
-  "quando": "2026-11-17T10:00:40.031105",
-  "titulo": "Placa de Vídeo NVIDIA GeForce MSI RTX3050 LOW Profile OC 6GB",
-  "loja": "shopee"
- },
- "3221636": {
-  "quando": "2026-11-17T10:00:41.124861",
-  "titulo": "QCY MeloBuds A30 Bluetooth 6.0 8 Microfones",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5Au7rUkKTu",
-  "publico": null,
-  "produto": "shopee:56911083334",
-  "preco": 209.0,
-  "shopee": [
-   239168233,
-   56911083334
-  ],
-  "cupom": {
-   "codigo": "QCYOU2",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3221956": {
-  "quando": "2026-11-17T10:02:18.354518",
-  "titulo": "Perfume Sakeena Lattafa Edp Feminino 100ml Original",
-  "link": "https://meli.la/1vDS17f",
-  "publico": "feminino",
-  "produto": "MLB23793701",
-  "preco": 153.0,
-  "cupom": {
-   "codigo": "OFFHOJENOML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-17T16:32:55.088639"
  },
  "3222247": {
   "quando": "2026-11-17T10:30:30.089441",
@@ -26244,15 +26195,7 @@
    1917992475,
    58273634615
   ],
-  "cupom": null,
-  "msg": "Psq54N.m9yncKYo-wjYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq54N.m9yncKYo-wjYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoJBUQ6lZJUobg-18YBq53iqHP95g-CBQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Furadeira e Parafusadeira 48V, 2 Velocidades, 1 Bateria +10 Acessórios KL-5013*\n\nA partir de *R$111* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6mJh2WDe",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvv8qaip6igx98",
-  "conferido": "2026-12-16T08:02:02.335797"
+  "cupom": null
  },
  "3324872": {
   "quando": "2026-12-14T10:02:01.232647",
@@ -26261,15 +26204,7 @@
   "publico": "masculino",
   "produto": "MLB3880430531",
   "preco": 78.99,
-  "cupom": null,
-  "msg": "Psqomj_CWnBEB.E-whIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqomj_CWnBEB.E-whIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrWc0Wc1X1Zzyk-1_wBq53iqHP95g-CBU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camisas Camiseta Básica Lisa 100% Algodão Premium 30.1*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1kc6M2f",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_710441-MLB107341303873_022026-P.webp",
-  "conferido": "2026-12-15T21:00:49.757521"
+  "cupom": null
  },
  "3325062": {
   "quando": "2026-12-14T10:30:50.876190",
@@ -28148,7 +28083,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Versace Eau Fraiche Extreme Edp 200ml Masculino*\n\nDe ~R$1048~\nPor *R$608* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2bfnWwr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_878374-MLA111822320043_052026-P.webp",
-  "conferido": "2026-12-16T20:30:38.669552"
+  "conferido": "2026-12-17T10:03:14.785258",
+  "encerrada": "2026-12-17T10:04:25.616237"
  },
  "3329770": {
   "quando": "2026-12-15T16:31:32.397696",
@@ -28694,7 +28630,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
-  "conferido": "2026-12-16T19:00:46.619496"
+  "conferido": "2026-12-17T10:03:00.897315"
  },
  "3332273": {
   "quando": "2026-12-16T13:01:54.100645",
@@ -28721,7 +28657,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino*\n\nDe ~R$352~\nPor *R$194* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$155*\n\n👉 *Pegar promoção:* https://meli.la/1RyaYSN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-P.webp",
-  "conferido": "2026-12-16T19:30:30.887240"
+  "conferido": "2026-12-17T10:03:03.824227"
  },
  "3332344": {
   "quando": "2026-12-16T13:30:39.791318",
@@ -28763,7 +28699,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Deo Parfum Natura Essencial Desejos Masculino 100ml*\n\nPor *R$151* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$121*\n\n👉 *Pegar promoção:* https://meli.la/2FsJNwn",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_927625-MLA102451423011_122025-P.webp",
-  "conferido": "2026-12-16T20:00:40.265998"
+  "conferido": "2026-12-17T10:03:06.718495"
  },
  "3332541": {
   "quando": "2026-12-16T14:00:55.853314",
@@ -28785,7 +28721,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 8 Calcinhas Tanga Sem Costura A Laser Cor Lisa Atacado*\n\nDe ~R$59~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DmoP72\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_719561-MLB83560293106_042025-P.webp",
-  "conferido": "2026-12-16T20:30:33.013330"
+  "conferido": "2026-12-17T10:03:09.402818"
  },
  "3332475": {
   "quando": "2026-12-16T14:02:09.382925",
@@ -28802,7 +28738,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp",
-  "conferido": "2026-12-16T20:30:35.873164"
+  "conferido": "2026-12-17T10:03:12.032677"
  },
  "3332614": {
   "quando": "2026-12-16T14:30:55.843210",
@@ -29413,5 +29349,57 @@
   "quando": "2026-12-17T09:30:37.410386",
   "titulo": "Console Nintendo Switch Lite - Turquesa",
   "loja": "shopee"
+ },
+ "3335082": {
+  "quando": "2026-12-17T10:00:36.429851",
+  "titulo": "Smartphone Samsung Galaxy S25 Ultra 5G 256GB - Titânio Preto",
+  "loja": "shopee"
+ },
+ "3335060": {
+  "quando": "2026-12-17T10:00:38.040713",
+  "titulo": "Cooktop Itatiaia 5 Bocas Vidro Bivolt",
+  "loja": "shopee"
+ },
+ "3334998": {
+  "quando": "2026-12-17T10:00:38.683791",
+  "titulo": "Smart TV 50\" Philips 4K 50PUG7300 Bluetooth HDR Dolby Atmos HDMI USB Wi-Fi",
+  "loja": "shopee"
+ },
+ "3334909": {
+  "quando": "2026-12-17T10:00:40.346562",
+  "titulo": "Ar Condicionado Split HQ Hi Wall Inverter 12.000 BTUh Frio Monofásico Branco VIHT12CO3S2S713 220V",
+  "loja": "shopee"
+ },
+ "3334951": {
+  "quando": "2026-12-17T10:00:43.452831",
+  "titulo": "Kit 10 Potes 500ml Transparente Plástico Com Tampa De Encaixe Para Alimentos Marmita Fitness Reutilizável",
+  "link": "https://meli.la/1yGAVfd",
+  "publico": null,
+  "produto": "MLB75430600",
+  "preco": 23.89,
+  "cupom": null,
+  "msg": "PsozA_BfJzRZPNg-wtQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsozA_BfJzRZPNg-wtQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoHBO0NfOcrBRQ-1_YBq53iqHP95g-CIA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Potes 500ml Transparente Plástico Com Tampa De Encaixe Para Alimentos Marmita Fitness Reutilizável Apto Micro-ondas E Lava-louças Cozinha Geladeira Comida Mantimentos Ponte Lar Utilidades*\n\nDe ~R$49~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yGAVfd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930258-MLB121389232607_112026-P.webp"
+ },
+ "3334933": {
+  "quando": "2026-12-17T10:01:53.596116",
+  "titulo": "Picape Carro Brinquedo De Controle Remoto Com Duas Baterias",
+  "link": "https://meli.la/1koXqsd",
+  "publico": null,
+  "produto": "MLB4984280123",
+  "preco": 59.09,
+  "cupom": null,
+  "msg": "PsoP6.TslIl3EpY-wjwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoP6.TslIl3EpY-wjwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrww4__TOOGAzs-1ywBq53iqHP95g-CIE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Picape Carro Brinquedo De Controle Remoto Com Duas Baterias Cinza Carro De Controle*\n\nDe ~R$138~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1koXqsd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_753930-MLB123671255615_122026-P.webp"
  }
 }
