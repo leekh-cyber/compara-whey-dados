@@ -27,3 +27,13 @@ jobs:
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/coleta_ml_api.py
+      # O plano gratuito do Supabase pausa o banco depois de alguns dias sem uso: uma leitura por dia evita isso.
+      # A chave e a publica do site (a mesma do core.js).
+      - name: Manter o banco das avaliacoes ativo
+        if: always()
+        continue-on-error: true
+        run: |
+          curl -fsS -m 20 -o /dev/null -H "apikey: sb_publishable_lo9MH28JiQJW22qhLLNJIw_S_R8goJl" \
+            "https://pnhspufnboxubpbwabrg.supabase.co/rest/v1/avaliacoes_resumo?select=whey_id&limit=1" \
+            && echo "banco das avaliacoes respondeu" \
+            || echo "::warning::Banco das avaliacoes (Supabase) fora do ar: reative o projeto no painel"
