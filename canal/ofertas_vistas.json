@@ -1,30 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T21:00:42.844885",
+  "quando": "2026-12-16T21:30:27.622095",
   "titulo": "ultima rodada da nuvem"
- },
- "3220757": {
-  "quando": "2026-11-16T21:02:02.900791",
-  "titulo": "Perfume Duha Al Wataniah Edp 100ml Feminino Árabe",
-  "link": "https://meli.la/2EJpK1j",
-  "publico": "feminino",
-  "produto": "MLB25978683",
-  "preco": 134.0,
-  "cupom": null
- },
- "3220894": {
-  "quando": "2026-11-16T21:30:31.437934",
-  "titulo": "Tênis De Corrida Malha Respirável Absorção De Choque Profissional Maratona Treinamento CHUNTA",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3qOjRWddk7",
-  "publico": "masculino",
-  "produto": "shopee:46460073095",
-  "preco": 134.99,
-  "shopee": [
-   1783487305,
-   46460073095
-  ],
-  "cupom": null
  },
  "3220866": {
   "quando": "2026-11-16T21:31:37.910774",
@@ -28106,7 +28083,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bomber Party 600 Bluetooth 5.3 600W Led Usb Bateria Portátil Amplificada*\n\nDe ~R$800~\nPor *R$385* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15QsYf6\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_664337-MLA100068393997_122025-P.webp",
-  "conferido": "2026-12-16T15:03:03.699596"
+  "conferido": "2026-12-16T21:30:46.288186"
  },
  "3328705": {
   "quando": "2026-12-15T12:02:09.270808",
@@ -28653,7 +28630,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Analógico Masculino Orient Mbss1313 Fundo Azul Aço Inoxidável Prateado*\n\nDe ~R$542~\nPor *R$342* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2jWhhfo\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_917242-MLA118771930085_102026-P.webp",
-  "conferido": "2026-12-16T15:02:54.462084"
+  "conferido": "2026-12-16T21:30:37.726303"
  },
  "3329884": {
   "quando": "2026-12-15T17:31:45.528703",
@@ -28670,7 +28647,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Olevs Relógio Masculino A Prova D'água Couro 6898*\n\nDe ~R$254~\nPor *R$125* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2L8wZhd",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989799-MLB105059091527_012026-P.webp",
-  "conferido": "2026-12-16T15:02:57.639167"
+  "conferido": "2026-12-16T21:30:40.536690"
  },
  "3330103": {
   "quando": "2026-12-15T18:00:39.457410",
@@ -28702,7 +28679,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Alfajor Dr. Peanut Cookies & Cream Kit Com 12 Unidades De 35g*\n\nDe ~R$140~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Cag4FD\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_940099-MLA106731868450_022026-P.webp",
-  "conferido": "2026-12-16T15:03:00.412001"
+  "conferido": "2026-12-16T21:30:43.373072"
  },
  "3329117": {
   "quando": "2026-12-15T18:01:54.324180",
@@ -29296,7 +29273,8 @@
    "120363411869793766@newsletter": "PspAY5TQ8rEH5m0-15wBq53iqHP95g-CHE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Shorts Vôlei Liso Polo Wear Sortido Azul / Preto Liso P*\n\nDe ~R$169~\nPor *R$84* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ek3QrF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826440-MLB110082859116_042026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826440-MLB110082859116_042026-P.webp",
+  "conferido": "2026-12-16T21:30:34.955539"
  },
  "3332758": {
   "quando": "2026-12-16T15:30:34.010469",
@@ -29630,6 +29608,16 @@
  "3333764": {
   "quando": "2026-12-16T21:01:08.598444",
   "titulo": "Bolsa Térmica Tipo Lancheira camada unica",
+  "loja": "shopee"
+ },
+ "3333906": {
+  "quando": "2026-12-16T21:30:32.591053",
+  "titulo": "Kit 2 Whey Core 70% de Proteína Concentrada 900g Cada",
+  "loja": "shopee"
+ },
+ "3333885": {
+  "quando": "2026-12-16T21:30:33.661574",
+  "titulo": "Bolsa Feminina Casual Elegante",
   "loja": "shopee"
  }
 }
