@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T10:30:30.125609",
+  "quando": "2026-12-17T11:00:33.298641",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MAISOFERTAS30": {
-  "quando": "2026-11-17T11:00:34.102226",
-  "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72113",
-  "publicado": "2026-11-17T10:16:42-03:00",
-  "ate": "2026-12-17T23:59:59-0300"
- },
- "3222351": {
-  "quando": "2026-11-17T11:01:40.024027",
-  "titulo": "Calça infantil masculino jeans e esporte fino (2 a 16 anos, Diversas cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMXHwzRpj",
-  "publico": "masculino",
-  "produto": "shopee:22598402826",
-  "preco": 49.89,
-  "shopee": [
-   783640784,
-   22598402826
-  ],
-  "cupom": null
- },
- "3222410": {
-  "quando": "2026-11-17T11:02:46.716645",
-  "titulo": "Eudora Royal Perfume Feminino Deo Colônia 100ml Lançamento",
-  "link": "https://meli.la/1zXJ2DC",
-  "publico": "feminino",
-  "produto": "MLB6796913830",
-  "preco": 123.78,
-  "cupom": {
-   "codigo": "OFFHOJENOML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3222219": {
   "quando": "2026-11-17T11:30:29.177925",
@@ -26268,14 +26233,6 @@
    58209780774
   ],
   "cupom": null,
-  "msg": "PsrlJ4_cT0J0p1Q-wj4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrlJ4_cT0J0p1Q-wj4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqbmVyhVM6_Plc-15wBq53iqHP95g-CBg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Coluna Prime Air Silencioso 160W AVCE02*\n\nDe ~R$309~\nPor *R$127* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1Ciq0XFu1",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudirnz0hekn8e",
-  "conferido": "2026-12-15T08:03:43.172298",
   "encerrada": "2026-12-15T08:04:54.313239"
  },
  "3325025": {
@@ -26290,15 +26247,7 @@
    "id": "73551",
    "publicado": "2026-12-14T10:12:21-03:00",
    "ate": null
-  },
-  "msg": "PsrdH.HDrqjU6RE-wqIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrdH.HDrqjU6RE-wqIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspf01lweveynF4-1.cBq53iqHP95g-CBk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Tommy Hilfiger David Masculino Em Borracha Preta 171 Preto*\n\nPor *R$990* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$950*\n\n👉 *Pegar promoção:* https://meli.la/1E6wZfR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_985301-MLB117323025178_102026-P.webp",
-  "conferido": "2026-12-15T21:30:40.999990"
+  }
  },
  "3325333": {
   "quando": "2026-12-14T11:30:38.990165",
@@ -27599,7 +27548,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bomber Party 600 Bluetooth 5.3 600W Led Usb Bateria Portátil Amplificada*\n\nDe ~R$800~\nPor *R$385* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15QsYf6\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_664337-MLA100068393997_122025-P.webp",
-  "conferido": "2026-12-16T21:30:46.288186"
+  "conferido": "2026-12-17T11:04:26.601395"
  },
  "3328705": {
   "quando": "2026-12-15T12:02:09.270808",
@@ -28147,7 +28096,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Analógico Masculino Orient Mbss1313 Fundo Azul Aço Inoxidável Prateado*\n\nDe ~R$542~\nPor *R$342* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2jWhhfo\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_917242-MLA118771930085_102026-P.webp",
-  "conferido": "2026-12-16T21:30:37.726303"
+  "conferido": "2026-12-17T11:03:06.045384",
+  "encerrada": "2026-12-17T11:04:18.559392"
  },
  "3329884": {
   "quando": "2026-12-15T17:31:45.528703",
@@ -28164,7 +28114,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Olevs Relógio Masculino A Prova D'água Couro 6898*\n\nDe ~R$254~\nPor *R$125* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2L8wZhd",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989799-MLB105059091527_012026-P.webp",
-  "conferido": "2026-12-16T21:30:40.536690"
+  "conferido": "2026-12-17T11:04:20.559540"
  },
  "3330103": {
   "quando": "2026-12-15T18:00:39.457410",
@@ -28196,7 +28146,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Alfajor Dr. Peanut Cookies & Cream Kit Com 12 Unidades De 35g*\n\nDe ~R$140~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Cag4FD\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_940099-MLA106731868450_022026-P.webp",
-  "conferido": "2026-12-16T21:30:43.373072"
+  "conferido": "2026-12-17T11:04:23.562917"
  },
  "3329117": {
   "quando": "2026-12-15T18:01:54.324180",
@@ -28791,7 +28741,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Shorts Vôlei Liso Polo Wear Sortido Azul / Preto Liso P*\n\nDe ~R$169~\nPor *R$84* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ek3QrF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_826440-MLB110082859116_042026-P.webp",
-  "conferido": "2026-12-16T21:30:34.955539"
+  "conferido": "2026-12-17T11:03:03.289485"
  },
  "3332758": {
   "quando": "2026-12-16T15:30:34.010469",
@@ -28813,7 +28763,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
-  "conferido": "2026-12-16T22:00:36.548323"
+  "conferido": "2026-12-17T11:04:29.420225"
  },
  "3332684": {
   "quando": "2026-12-16T15:31:48.269517",
@@ -29453,5 +29403,67 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Britânia Bluetooth 350w Rms Bcx4601*\n\nDe ~R$599~\nPor *R$329* 🔥\n\n🎟️ Cupom: *TECHMELIMAIS* (10% OFF, até R$100)\n💸 Com o cupom: *R$296*\n\n👉 *Pegar promoção:* https://meli.la/2e3BxyJ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.webp"
+ },
+ "3335322": {
+  "quando": "2026-12-17T11:00:38.293342",
+  "titulo": "Bebida Alcoólica Mista de Panetone Dom Tapparo 750ml",
+  "loja": "shopee"
+ },
+ "3335261": {
+  "quando": "2026-12-17T11:00:39.544359",
+  "titulo": "Bicicleta Bike Aro 29 Ksw Xlt100 21 Velocidades Marcha Aero Alumínio Freio a disco Suspensão MTB",
+  "loja": "shopee"
+ },
+ "3335323": {
+  "quando": "2026-12-17T11:00:40.770722",
+  "titulo": "Conjunto de Louça Infantil de Silicone com 4 Peças",
+  "loja": "shopee"
+ },
+ "3335231": {
+  "quando": "2026-12-17T11:00:41.510897",
+  "titulo": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00 Inverter 220v",
+  "loja": "shopee"
+ },
+ "3335275": {
+  "quando": "2026-12-17T11:00:42.439834",
+  "titulo": "Colágeno Tipo II com Cúrcuma e Ácido Hialurônico Apex Vita 60 Cápsulas 60 Dias Articulações",
+  "loja": "shopee"
+ },
+ "3335276": {
+  "quando": "2026-12-17T11:00:43.201428",
+  "titulo": "Rede Cadeira Balanço Descanso Teto Suspensa Trançada Reforçada Varias Cores",
+  "loja": "shopee"
+ },
+ "3335282": {
+  "quando": "2026-12-17T11:00:45.652507",
+  "titulo": "Kit com 10 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
+  "link": "https://meli.la/1mFMWy3",
+  "publico": "masculino",
+  "produto": "MLB5387463700",
+  "preco": 78.69,
+  "cupom": null,
+  "msg": "PsqlcCNR5uFFkbg-woEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqlcCNR5uFFkbg-woEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspzrtTisYujYbA-10UBq53iqHP95g-CIQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Cuecas Reebok Masculino Boxer Box Microfibra Adulto*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mFMWy3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp"
+ },
+ "3335237": {
+  "quando": "2026-12-17T11:01:55.544156",
+  "titulo": "Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial",
+  "link": "https://meli.la/1E2ynDj",
+  "publico": null,
+  "produto": "MLB7217867616",
+  "preco": 72.65,
+  "cupom": null,
+  "msg": "PspGA8Xq1nOxzUo-wlUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspGA8Xq1nOxzUo-wlUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrrgyCkDecbRLY-18oBq53iqHP95g-CIU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp"
  }
 }
