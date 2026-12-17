@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T17:33:45.919229",
+  "quando": "2026-12-17T18:03:35.424257",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -493,7 +493,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2MdFgnnV",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
-  "conferido": "2026-12-17T15:04:46.986818"
+  "conferido": "2026-12-17T18:05:00.730086"
  },
  "3334710": {
   "quando": "2026-12-17T12:33:13.253585",
@@ -597,7 +597,8 @@
    "120363434791668964@g.us": "PsqMGVDNd.31xS8-woMBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Calibrador Digital Portátil Recarregável com Powerbank Compressor Elétrico para carro, moto, bicicleta*\n\nDe ~R$129~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907cc4EEsG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz1ko75qj2d95"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz1ko75qj2d95",
+  "conferido": "2026-12-17T18:05:00.483605"
  },
  "3335527": {
   "quando": "2026-12-17T15:33:10.811187",
@@ -681,5 +682,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716924-MLA120321913025_102026-P.webp"
+ },
+ "shopee:22892833180": {
+  "quando": "2026-12-17T18:03:57.878014",
+  "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9AR2aRNhOl",
+  "publico": null,
+  "produto": "shopee:22892833180",
+  "preco": 28.99,
+  "shopee": [
+   832036467,
+   22892833180
+  ],
+  "msg": "PsqdWjX0il5JJv8-wp0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqdWjX0il5JJv8-wp0Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR2aRNhOl",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
  }
 }

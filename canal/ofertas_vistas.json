@@ -1,45 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T17:30:28.918351",
+  "quando": "2026-12-17T18:00:31.568626",
   "titulo": "ultima rodada da nuvem"
- },
- "3224183": {
-  "quando": "2026-11-17T18:00:35.684516",
-  "titulo": "Central Multimidia Auto CarPlay Android Auto 7\" Polegadas USB Espelhamento Apps Entrada Câmera Ré",
-  "loja": "shopee"
- },
- "3223987": {
-  "quando": "2026-11-17T18:00:38.249708",
-  "titulo": "Memória RAM Para Notebook DDR4 8GB 3200Mhz Kingston Sodimm Preto",
-  "loja": "shopee"
- },
- "3224177": {
-  "quando": "2026-11-17T18:00:40.390441",
-  "titulo": "Conjunto regata infantil de menino 100% algodão (Tam. 1 a 7 anos, Diversas cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMXkizsTN",
-  "publico": null,
-  "produto": "shopee:42454939434",
-  "preco": 22.4,
-  "shopee": [
-   1157280425,
-   42454939434
-  ],
-  "cupom": null
- },
- "3224186": {
-  "quando": "2026-11-17T18:01:47.516154",
-  "titulo": "Camiseta Gola Polo Masculina Minimalista Tecido Texturizado Azul-marinho Liso G Texturizado",
-  "link": "https://meli.la/2kqSE4E",
-  "publico": "masculino",
-  "produto": "MLB4737899185",
-  "preco": 45.9,
-  "cupom": {
-   "codigo": "CLIENTEVIP",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:MLOFERTAS": {
   "quando": "2026-11-17T18:30:31.165656",
@@ -26125,15 +26087,7 @@
    1171941844,
    40858672179
   ],
-  "cupom": null,
-  "msg": "PsonpeWcaFcDcRM-wvABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsonpeWcaFcDcRM-wvABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrAQRuZAdnbmzU-16gBq53iqHP95g-CDQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Overboard Infantil 6.5\" - Skate Elétrico com Caixa de Som Bluetooth e Bateria Longa Duração*\n\nDe ~R$804~\nA partir de *R$539* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1X5lEPm4",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mu1ttz7ajdae46",
-  "conferido": "2026-12-16T14:33:16.950133"
+  "cupom": null
  },
  "3322419": {
   "quando": "2026-12-14T18:01:47.162441",
@@ -26147,15 +26101,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psq0Q6fzZbpRGDQ-wk0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq0Q6fzZbpRGDQ-wk0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqj.M7Xlaa.Jmo-18QBq53iqHP95g-CDU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bolsa Godaily Tote Loop Transversal Feminina Dia A Dia Preto*\n\nDe ~R$199~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$108*\n\n👉 *Pegar promoção:* https://meli.la/1HPibKN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662036-MLB120596700864_112026-P.webp",
-  "conferido": "2026-12-16T17:33:05.026447"
+  }
  },
  "3326876": {
   "quando": "2026-12-14T18:30:37.906931",
@@ -27484,7 +27430,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Apple Earpods Fone de ouvido USB-C Branco Distribuidor Autorizado - Distribuidor Autorizado*\n\nDe ~R$339~\nPor *R$159* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2PvzkgX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.webp",
-  "conferido": "2026-12-17T11:33:10.855175"
+  "conferido": "2026-12-17T18:03:16.909578"
  },
  "3328831": {
   "quando": "2026-12-15T19:04:06.491899",
@@ -28077,7 +28023,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-17T12:03:13.669787"
+  "conferido": "2026-12-17T18:03:21.833114"
  },
  "3332441": {
   "quando": "2026-12-16T16:01:52.611029",
@@ -28817,7 +28763,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Regata Canelada Feminina Lisa Blusa Básica Camiseta Casual*\n\nDe ~R$169~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnR0uVGGy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9rv53hodhc2c5",
-  "conferido": "2026-12-17T15:03:11.938842"
+  "conferido": "2026-12-17T18:03:16.168576"
  },
  "3335400": {
   "quando": "2026-12-17T12:02:07.098790",
@@ -28833,7 +28779,8 @@
    "120363411869793766@newsletter": "PsomwqehBJ5HhF4-18MBq53iqHP95g-CIk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp",
+  "conferido": "2026-12-17T18:03:19.312187"
  },
  "shopee:23093889978": {
   "quando": "2026-12-17T12:30:54.275014",
@@ -29041,7 +28988,8 @@
    "120363411869793766@newsletter": "Pso.30vqXn8CGBs-154Bq53iqHP95g-CJQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha*\n\nDe ~R$99~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKczyZautr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
+  "conferido": "2026-12-17T18:03:15.863021"
  },
  "3336148": {
   "quando": "2026-12-17T15:02:05.472723",
@@ -29243,5 +29191,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$56* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp"
+ },
+ "shopee:58204033687": {
+  "quando": "2026-12-17T18:00:58.782016",
+  "titulo": "85cm Escorredor De Louça Suspenso Boutique   Kitchen Rack Aço Inoxidável Organizador Louça  Qualidade Pra Cozinha",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgjnlnBe4",
+  "publico": null,
+  "produto": "shopee:58204033687",
+  "preco": 159.0,
+  "shopee": [
+   1023651899,
+   58204033687
+  ],
+  "msg": "Psqrfqc9ykGrJIA-wioBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqrfqc9ykGrJIA-wioBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoceqVKeemtSxs-15EBq53iqHP95g-CKA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*85cm Escorredor De Louça Suspenso Boutique   Kitchen Rack Aço Inoxidável Organizador Louça  Qualidade Pra Cozinha*\n\nDe ~R$397~\nA partir de *R$159* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgjnlnBe4",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262j-mjx7hh8t1wjk66"
+ },
+ "3336775": {
+  "quando": "2026-12-17T18:02:06.344323",
+  "titulo": "Kit Com 5 Calcinhas Básicas Caleçon Em Algodão Com Elastano",
+  "fora": "R$65.79 -> R$69.99"
+ },
+ "3336798": {
+  "quando": "2026-12-17T18:02:08.752348",
+  "titulo": "Relógio Anel Euro Dourado Unique Eu2035yyi4d Em Aço Com Aro De Pedras Feminino",
+  "link": "https://meli.la/1Z7G5JE",
+  "publico": "feminino",
+  "produto": "MLB49289075",
+  "preco": 69.9,
+  "cupom": null,
+  "msg": "Psqv5DSTBRW4tAg-wj0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqv5DSTBRW4tAg-wj0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrh9pidT9B0oQg-1zcBq53iqHP95g-CKE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Z7G5JE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637856-MLA95736961618_102025-P.webp"
  }
 }
