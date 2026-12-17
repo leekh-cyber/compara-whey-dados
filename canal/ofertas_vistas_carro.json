@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T11:33:13.827340",
+  "quando": "2026-12-17T12:03:39.461689",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -366,13 +366,6 @@
    43953939051
   ],
   "cupom": null,
-  "msg": "Pso2IoBEu5kgRsk-wtgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso2IoBEu5kgRsk-wtgBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*CFSTORE 2 Peças Tampa De Controle Do Interruptor Farol Volante Carro Acessórios De Acabamento Limpador Para VW Polo Golf*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6mRw7Hup",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratf-matcqd2wpqa92f",
-  "conferido": "2026-12-15T08:05:30.486446",
   "encerrada": "2026-12-15T08:06:33.190189"
  },
  "3326413": {
@@ -494,5 +487,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt*\n\nDe ~R$1499~\nPor *R$880* 🔥\n\n👉 *Pegar promoção:* https://meli.la/264YRnK",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp"
+ },
+ "shopee:22494275045": {
+  "quando": "2026-12-17T12:04:01.885681",
+  "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder ",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4B2MdFgnnV",
+  "publico": null,
+  "produto": "shopee:22494275045",
+  "preco": 42.9,
+  "shopee": [
+   1576328185,
+   22494275045
+  ],
+  "msg": "PsoSnkKbU.pKr2g-wlEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoSnkKbU.pKr2g-wlEBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2MdFgnnV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
  }
 }
