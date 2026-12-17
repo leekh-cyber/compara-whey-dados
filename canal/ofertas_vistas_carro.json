@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T12:33:12.143216",
+  "quando": "2026-12-17T13:03:37.724503",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -521,5 +521,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Viseira Capacete Turner X11 Cristal Original Escamoteável Transparente*\n\nDe ~R$90~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VjvcKE",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp"
+ },
+ "shopee:55702430893": {
+  "quando": "2026-12-17T13:04:01.214668",
+  "titulo": "Revitalizador de farol remove amarelado e aspecto fosco",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3qPWEdmXYb",
+  "publico": null,
+  "produto": "shopee:55702430893",
+  "preco": 16.0,
+  "shopee": [
+   739065041,
+   55702430893
+  ],
+  "msg": "PspJ3ZQN9KcqIVc-wlwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspJ3ZQN9KcqIVc-wlwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPWEdmXYb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
  }
 }
