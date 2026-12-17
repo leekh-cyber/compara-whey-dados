@@ -77,7 +77,10 @@ def produto(loja, item):
                  % (loja, item))["productOfferV2"]["nodes"]
     if not nos:
         raise RuntimeError("anuncio nao encontrado na API")
-    n = nos[0]
+    return _dados(nos[0], item)
+
+
+def _dados(n, item):
     por, teto = float(n["priceMin"]), float(n["priceMax"])
     taxa = float(n.get("priceDiscountRate") or 0)
     return {
@@ -90,6 +93,30 @@ def produto(loja, item):
         "imagem": n.get("imageUrl"),
         "produto": f"shopee:{item}",
     }
+
+
+def listar(paginas=20):
+    """Produtos em destaque na API de afiliados (50 por pagina, ~1.000 no total; testado em 17/12/2026).
+    A busca por palavra (keyword) e por categoria (productCatId) responde "System Error"."""
+    lista = {}
+    for p in range(1, paginas + 1):
+        try:
+            nos = chamar("{productOfferV2(page:%d,limit:50){nodes{productName priceMin priceMax priceDiscountRate "
+                         "imageUrl itemId shopId sales ratingStar}}}" % p)["productOfferV2"]["nodes"]
+        except (OSError, RuntimeError) as e:
+            if not lista:
+                raise
+            print(f"Shopee: pagina {p} falhou ({e}); sigo com {len(lista)} produtos")
+            break
+        for n in nos:
+            item, loja = int(n["itemId"]), int(n["shopId"])
+            lista[item] = {**_dados(n, item), "loja": loja, "item": item, "teto": float(n["priceMax"]),
+                           "desconto": float(n.get("priceDiscountRate") or 0) / 100,
+                           "vendas": int(n.get("sales") or 0), "nota": float(n.get("ratingStar") or 0)}
+        if len(nos) < 50:
+            break
+        time.sleep(0.5)
+    return list(lista.values())
 
 
 def gerar_link(loja, item):
