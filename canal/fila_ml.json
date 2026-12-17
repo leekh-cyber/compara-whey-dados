@@ -166,18 +166,6 @@
   "cupom": null
  },
  {
-  "id": "3335760",
-  "quando": "2026-12-17T13:12:22.594816",
-  "titulo": "Kit com 3 Camisetas de Algodão Milano Paris Califórnia",
-  "texto": "*Kit 3 Camisetas Masculina 100% Algodão Verão Casual Premium*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jsVKTJ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914268-MLB117709934141_092026-P.webp",
-  "link": "https://meli.la/1jsVKTJ",
-  "produto": "MLB7646151328",
-  "publico": "masculino",
-  "preco": 55.23,
-  "cupom": null
- },
- {
   "id": "3335582",
   "quando": "2026-12-17T13:12:33.960378",
   "titulo": "Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60hrs Ipx6 Anc Fone Bluetooth Gancho Estére Para Iphone Auricula Branc",
@@ -200,5 +188,58 @@
   "publico": null,
   "preco": 19.9,
   "cupom": null
+ },
+ {
+  "id": "3335887",
+  "quando": "2026-12-17T13:47:06.391225",
+  "titulo": "Kit 3 Camiseta Dry Fit Academia Esportiva Com Proteção Uv Preta Marinho Chumbo Lisa Gg",
+  "texto": "*Kit 3 Camiseta Dry Fit Academia Esportiva Com Proteção Uv Preta Marinho Chumbo Lisa Gg*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2bTBogV\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_631581-MLB120620805188_112026-P.webp",
+  "link": "https://meli.la/2bTBogV",
+  "produto": "MLB8054412720",
+  "publico": "masculino",
+  "preco": 17.99,
+  "cupom": null
+ },
+ {
+  "id": "3335868",
+  "quando": "2026-12-17T13:47:13.555106",
+  "titulo": "Kit 2 Camisetas Aramis Basic Lisa Brancaazul Marinho Xxlggg Lisa",
+  "texto": "*Kit 2 Camisetas Aramis Basic Lisa Branca/azul Marinho Xxl/ggg Lisa*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2wppe2D\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp",
+  "link": "https://meli.la/2wppe2D",
+  "produto": "MLB5573163091",
+  "publico": "masculino",
+  "preco": 199.99,
+  "cupom": null
+ },
+ {
+  "id": "3335907",
+  "quando": "2026-12-17T13:47:18.363832",
+  "titulo": "Fone Esportivo Hancdon Q16S Bluetooth 5.3",
+  "texto": "*Fone de Ouvido Esportivo Hancdon Q16S In-Ear Sem Fio Bluetooth 5.3 Preto*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mMZj5E",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778775-MLA108967815668_032026-P.webp",
+  "link": "https://meli.la/1mMZj5E",
+  "produto": "MLB67410385",
+  "publico": null,
+  "preco": 59.99,
+  "cupom": null
+ },
+ {
+  "id": "3335889",
+  "quando": "2026-12-17T13:47:27.828964",
+  "titulo": "Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 Tws Radio Fm Hifi Para Churrasco F",
+  "texto": "*Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 Tws Radio Fm Hifi Para Churrasco Festa Praia camuflagem BA-RAD508*\n\nDe ~R$483~\nPor *R$278* 🔥\n\n🎟️ Cupom: *TECHMELIMAIS* (10% OFF, até R$100)\n💸 Com o cupom: *R$250*\n\n👉 *Pegar promoção:* https://meli.la/1wmphD6\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703865-MLA120654137537_112026-P.webp",
+  "link": "https://meli.la/1wmphD6",
+  "produto": "MLB81218032",
+  "publico": null,
+  "preco": 277.99,
+  "cupom": {
+   "codigo": "TECHMELIMAIS",
+   "id": "73686",
+   "publicado": "2026-12-17T09:06:01-03:00",
+   "ate": "2026-12-17T23:59:59-0300"
+  }
  }
 ]
