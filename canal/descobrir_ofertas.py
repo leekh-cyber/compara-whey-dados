@@ -27,6 +27,7 @@ import argparse
 import base64
 import ctypes
 import json
+import math
 import os
 import re
 import socket
@@ -47,7 +48,6 @@ PASTA = os.path.dirname(os.path.abspath(__file__))
 ARQ_VISTAS = os.path.join(PASTA, "ofertas_vistas.json")
 ARQ_FILA = os.path.join(PASTA, "fila_posts.txt")
 FONTE = "https://www.promobit.com.br/promocoes/loja/mercado-livre/"
-FONTE_SHOPEE = "https://www.promobit.com.br/promocoes/loja/shopee/"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 
 # ---- Filtros (ajuste a vontade) ----
@@ -101,7 +101,7 @@ NICHOS = {
             r"|c[aâ]mera de r[eé]|sensor de estacionamento|\bengate\b|capa (para |de )?banco|\b[oó]leo (de )?motor"
             r"|\baditivo (de |para )?radiador|fluido de freio|\bvelas? de igni|filtro de (ar|[oó]leo|combust[ií]vel)"
             r"|\bmoura\b|\bheliar\b|lava ?jato|\bshampoo automotivo|\bpretinho|\bcheirinho", re.I),
-        "excluir": re.compile(r"infantil|brinquedo|controle remoto|miniatura|hot ?wheels|\blego\b|carrinho de"
+        "excluir": re.compile(r"caix(a|inha) (caixinha )?de som|\balaxe|\balexa|[aá]rvore de natal|\bla[cç]o\b|infantil|brinquedo|controle remoto|miniatura|hot ?wheels|\blego\b|carrinho de"
                               r"|\bbeb[eê]\b|\bmoto(cicleta)? el[eé]trica infantil", re.I),
         "achados_por_dia": 20,      # escolha do usuario: ~10 ofertas novas por dia + reposts com desconto real
         "idade_horas": 30,          # o nicho tem poucas ofertas: aceita as do ultimo dia e pouco
@@ -497,64 +497,89 @@ def cota_shopee(vistas, total):
     return 0 if max(postados, key=lambda v: v.get("quando", "")).get("loja") == "shopee" else 1
 
 
+# A lista da API nao tem a curadoria que o Promobit fazia: nota, vendas e assunto sao conferidos aqui
+NOTA_MINIMA_SHOPEE = 4.5
+VENDAS_MINIMAS_SHOPEE = 100
+VARIACAO_MAXIMA_SHOPEE = 2      # preco maximo ate 2x o minimo (evita isca: variacao barata que nao e o produto)
+DIAS_REPETIR_SHOPEE = 7         # canal geral: so repete o mesmo produto depois de N dias (nicho: DIAS_REPOST)
+BLOQUEADOS_SHOPEE = re.compile(
+    r"\bsexy?\b|sexual|er[oó]tic|vibrador|lubrificante [ií]ntim|preservativ|camisinha|[ií]ntim[ao]s?\b|virilha"
+    r"|canivete|\barmas?\b|airsoft|muni[cç][aã]o|\btaser|spray de pimenta|cigarr|\bvape|narguil|tabaco|\bbong\b"
+    r"|emagrec|detox|mounjaro|ozempic|termog[eê]nic|testoster|horm[oô]ni|rem[eé]dio|comprimido|minoxidil"
+    r"|r[eé]plica|primeira linha|\b1:1\b|iptv|tv ?box|desbloquead|jammer|c[aâ]mera (espi|escondida)|e-?book", re.I)
+_LISTA_SHOPEE = []
+GENERICAS = {"para", "mini", "conjunto", "jogo", "pecas", "peças", "unidades", "novo", "nova", "original", "produto"}
+
+
+def tipo_produto(titulo):
+    """Primeira palavra que diz o que e o produto (ex.: "Kit 2 Panelas..." -> "panel"), para variar os posts."""
+    for p in re.findall(r"[a-zà-ú]{4,}", titulo.lower()):
+        if p not in GENERICAS:
+            return p[:5]
+    return ""
+
+
+def candidatas_shopee(vistas):
+    """Produtos da API que passam nos filtros, melhores primeiro; os ja postados ha dias ficam por ultimo."""
+    if not _LISTA_SHOPEE:
+        _LISTA_SHOPEE.extend(shopee.listar())
+    agora = datetime.now()
+    ultimo, tipos = {}, set()
+    for v in vistas.values():
+        if v.get("link") and v.get("produto"):
+            ultimo[v["produto"]] = max(ultimo.get(v["produto"], ""), v.get("quando", ""))
+        if v.get("loja") == "shopee" and v.get("link") and v.get("quando", "") >= (agora - timedelta(hours=12)).isoformat():
+            tipos.add(tipo_produto(v.get("titulo", "")))
+    repetir = (agora - timedelta(days=DIAS_REPOST if NICHO else DIAS_REPETIR_SHOPEE)).isoformat()
+    boas = [d for d in _LISTA_SHOPEE
+            if d["desconto"] >= DESCONTO_MINIMO and d["por"] >= PRECO_MINIMO and d["nota"] >= NOTA_MINIMA_SHOPEE
+            and d["vendas"] >= VENDAS_MINIMAS_SHOPEE and d["teto"] <= d["por"] * VARIACAO_MAXIMA_SHOPEE
+            and d["imagem"] and not BLOQUEADOS_SHOPEE.search(d["titulo"])
+            and (not NICHO or do_nicho({"categoria": "", "titulo": d["titulo"]}))
+            and ultimo.get(d["produto"], "") < repetir]
+    vez = publico_da_vez(vistas)
+    # desconto acima de DESCONTO_SUSPEITO nao conta: costuma ser "De" inflado
+    boas.sort(key=lambda d: (d["produto"] in ultimo, tipo_produto(d["titulo"]) in tipos, na_campanha(d["titulo"]),
+                             prioridade(publico(d["titulo"]), vez),
+                             -((d["desconto"] if d["desconto"] <= DESCONTO_SUSPEITO else 0) + math.log10(d["vendas"]) / 10)))
+    print(f"\n{len(_LISTA_SHOPEE)} produtos na API da Shopee, {len(boas)} passaram nos filtros "
+          f"({sum(d['produto'] in ultimo for d in boas)} repeticoes).")
+    return boas
+
+
 def rodada_shopee(vistas, quantos, enviar):
-    """Posta ate N achados da Shopee, com preco e link vindos da API. Falha aqui nao derruba a rodada do ML."""
+    """Posta ate N achados da Shopee, da lista da API oficial. Falha aqui nao derruba a rodada do ML.
+    Ate 17/12/2026 as ofertas vinham do Promobit, que passou a recusar a nuvem (403) em 15/12."""
     if quantos <= 0 or not shopee.disponivel():
         return 0
     try:
-        pp = next_data(baixar(FONTE_SHOPEE, tentativas=2))
-    except (OSError, RuntimeError, ValueError) as e:
-        print(f"Shopee: ERRO ao ler o Promobit: {e}")
+        fila = candidatas_shopee(vistas)
+    except (OSError, RuntimeError, ValueError, KeyError) as e:
+        print(f"Shopee: ERRO ao ler a API: {e}")
         return 0
-    todas = ofertas_da_rodada(pp, "shopee")
-    candidatas, folga = filtrar(todas, vistas, False)
-    print(f"\n{len(todas)} ofertas da Shopee no Promobit, {len(candidatas)} passaram nos filtros, {len(folga)} de reserva.")
-    vez = publico_da_vez(vistas)
-    fila = sorted(candidatas + folga, key=lambda o: (na_campanha(o["titulo"], o["categoria"]),
-                                                     prioridade(publico(o["titulo"], o["categoria"]), vez)))
     feitos = 0
-    for o in fila:
+    tipos = set()
+    for d in fila:
         if feitos >= quantos:
             break
-        vistas[o["id"]] = {"quando": datetime.now().isoformat(), "titulo": o["titulo"], "loja": "shopee"}
+        if tipo_produto(d["titulo"]) in tipos:
+            continue
         try:
-            m = re.search(r"https://s\.shopee\.com\.br/\w+", baixar(f"https://www.promobit.com.br/Redirect/to/{o['id']}/"))
-            if not m:
-                print(f"[{o['id']}] sem link da Shopee na oferta; pulando")
-                continue
-            loja, item = shopee.ids_do_link(m.group(0))
-            d = shopee.produto(loja, item)
-            # Sem cupom na Shopee: os do Promobit sao de criador/afiliado (ex.: 40N0C4RR1NH0, P1XDAY15AF) e so valem
-            # pelo link de quem divulgou; pelo nosso link o seguidor nao consegue aplicar (03/12/2026)
-            cod = cdet = preco_cupom = None
-            if o.get("preco_atual"):
-                if not desconto_real(d):
-                    continue
-            elif (preco_cupom or d["por"]) > o["preco"] * (1 + TOLERANCIA_PRECO):
-                print(f"[{o['id']}] preco subiu (Shopee: R${preco_cupom or d['por']:.2f}"
-                      f"{' com cupom' if preco_cupom else ''}, anunciado R${o['preco']:.2f}); pulando")
-                if desconto_real(d):
-                    fila.append({**o, "preco_atual": True})
-                continue
-            if ja_postado(vistas, "", d["produto"]):
-                print(f"[{o['id']}] mesmo produto postado ha menos de {DIAS_REPOST} dias; pulando")
-                continue
-            if d["de"] and 1 - d["por"] / d["de"] > DESCONTO_SUSPEITO:
-                d["de"] = None
-            meu_link = shopee.gerar_link(loja, item)
-        except Exception as e:
-            print(f"[{o['id']}] ERRO: {e}")
+            meu_link = shopee.gerar_link(d["loja"], d["item"])
+        except (OSError, RuntimeError, ValueError, KeyError) as e:
+            print(f"[{d['produto']}] ERRO: {e}")
             if isinstance(e, OSError) and not internet_ok():
-                del vistas[o["id"]]
                 break
             continue
         feitos += 1
-        vistas[o["id"]].update(link=meu_link, publico=publico(o["titulo"], o["categoria"]), produto=d["produto"],
-                               preco=d["por"], shopee=[loja, item], cupom=cod and cupons.registro(cod, cdet))
-        texto = montar_post(d, meu_link, cupom=cod, cupom_detalhe=cdet and cupons.resumo(cdet),
-                            com_cupom=preco_cupom)
-        publicar(texto, d["imagem"], f"achado Shopee | {o['desconto'] * 100:.0f}% OFF | {o['titulo'][:50]}",
-                 enviar, registro=vistas[o["id"]])
+        tipos.add(tipo_produto(d["titulo"]))
+        post = {**d, "de": None} if d["desconto"] > DESCONTO_SUSPEITO else d
+        # Sem cupom na Shopee: os divulgados sao de criador/afiliado e so valem pelo link de quem divulgou (03/12/2026)
+        vistas[d["produto"]] = {"quando": datetime.now().isoformat(), "titulo": d["titulo"], "loja": "shopee",
+                                "link": meu_link, "publico": publico(d["titulo"]), "produto": d["produto"],
+                                "preco": d["por"], "shopee": [d["loja"], d["item"]]}
+        publicar(montar_post(post, meu_link), d["imagem"],
+                 f"achado Shopee | {d['desconto'] * 100:.0f}% OFF | {d['titulo'][:50]}", enviar, registro=vistas[d["produto"]])
     return feitos
 
 
@@ -1119,6 +1144,9 @@ def main():
 
 def abastecer_nichos(a):
     """PC: depois da fila do canal geral, abastece a fila de cada nicho (processo separado: outros arquivos)."""
+    # este processo ainda segura a trava do Chrome: sem soltar, o nicho espera ate o timeout (ate 17/12/2026)
+    from ml_afiliado import soltar_vez
+    soltar_vez()
     for nome, n in NICHOS.items():
         print(f"\n########## Nicho: {nome} ##########", flush=True)
         cmd = [sys.executable, os.path.abspath(__file__), "--abastecer", "--nicho", nome, "--max", str(n["max_abastecer"])]
