@@ -27,6 +27,8 @@ import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
+from limpar_precos import limpar
+
 AFILIADOS = "https://raw.githubusercontent.com/leekh-cyber/comparawhey/main/js/afiliados.js"
 API = "https://api.mercadolibre.com"
 CAMINHO = "precos.json"
@@ -136,6 +138,8 @@ def aplicar(dados, leituras, hoje):
             ponto_do_dia(w.setdefault("historico", []), hoje, valor, loja=LOJA_ML)
             print(f"  oferta {k}: -> R${valor:.2f}")
             ofertas += 1
+    for aviso in limpar(dados, hoje):
+        print(f"  conferido {aviso}")
     dados["atualizado"] = hoje
     return ofertas
 

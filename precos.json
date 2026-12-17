@@ -3,51 +3,16 @@
   "wheys": {
     "integralmedica-100-pure": {
       "oferta": {
-        "valor": 142.49,
-        "loja": "Centauro",
+        "afiliado": "",
+        "valor": 149.9,
+        "loja": "Pague Menos",
         "data": "2026-12-17",
-        "url": "https://www.centauro.com.br/nav/produto/wheyprotein/marca/integralmedica/preco/r100r200",
-        "afiliado": ""
+        "url": "https://www.paguemenos.com.br/whey-100porcento-pure-integral-chocolate-900g/p"
       },
       "historico": [
         {
           "data": "2026-10-14",
           "valor": 118.7
-        },
-        {
-          "data": "2026-10-17",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-18",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-19",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-20",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-21",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-22",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-23",
-          "valor": 142.49,
-          "loja": "Centauro"
         },
         {
           "data": "2026-10-24",
@@ -58,51 +23,6 @@
           "data": "2026-10-25",
           "valor": 122,
           "loja": "Mercado Livre"
-        },
-        {
-          "data": "2026-10-26",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-28",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-29",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-10-31",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-11-01",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-11-02",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-11-03",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-11-04",
-          "valor": 142.49,
-          "loja": "Centauro"
-        },
-        {
-          "data": "2026-11-06",
-          "valor": 142.49,
-          "loja": "Centauro"
         },
         {
           "data": "2026-11-07",
@@ -266,8 +186,8 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 142.49,
-          "loja": "Centauro"
+          "valor": 149.9,
+          "loja": "Pague Menos"
         }
       ],
       "lojas": [
@@ -695,19 +615,6 @@
             {
               "data": "2026-12-17",
               "valor": 149.9
-            }
-          ]
-        },
-        {
-          "loja": "Centauro",
-          "url": "https://www.centauro.com.br/nav/produto/wheyprotein/marca/integralmedica/preco/r100r200",
-          "valor": 142.49,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 142.49
             }
           ]
         }
@@ -1436,16 +1343,6 @@
           "loja": "Mercado Livre"
         },
         {
-          "data": "2026-11-04",
-          "valor": 208.91,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-05",
-          "valor": 208.91,
-          "loja": "Magazine Luiza"
-        },
-        {
           "data": "2026-11-06",
           "valor": 187.9,
           "loja": "Droga Raia"
@@ -1582,7 +1479,7 @@
           "url": "https://www.drogaraia.com.br/whey-protein-concentrado-80-growth-supplements-1kg-chocolate-com-morango-1040312.html",
           "valor": 187.9,
           "data": "2026-12-17",
-          "embalagem": 900,
+          "embalagem": 1000,
           "historico": [
             {
               "data": "2026-10-22",
@@ -1915,49 +1812,16 @@
               "valor": 229.91
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://www.magazineluiza.com.br/busca/growth+/",
-          "valor": 219.9,
-          "data": "2026-12-17",
-          "embalagem": 1000,
-          "historico": [
-            {
-              "data": "2026-11-01",
-              "valor": 208.91
-            },
-            {
-              "data": "2026-11-02",
-              "valor": 208.91
-            },
-            {
-              "data": "2026-11-04",
-              "valor": 208.91
-            },
-            {
-              "data": "2026-11-05",
-              "valor": 208.91
-            },
-            {
-              "data": "2026-11-06",
-              "valor": 208.91
-            },
-            {
-              "data": "2026-12-17",
-              "valor": 219.9
-            }
-          ]
         }
       ]
     },
     "growth-isolado": {
       "oferta": {
+        "afiliado": "",
         "valor": 299.9,
         "loja": "Growth (oficial)",
-        "data": "2026-12-03",
-        "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937",
-        "afiliado": ""
+        "data": "2026-12-11",
+        "url": "https://www.gsuplementos.com.br/top-whey-protein-isolado-1kg-growth-supplements-p985937"
       },
       "historico": [
         {
@@ -6498,19 +6362,6 @@
               "valor": 268.76
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/iso+whey+max+titanium/",
-          "valor": 223.11,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 223.11
-            }
-          ]
         }
       ]
     },
@@ -7566,11 +7417,6 @@
           "loja": "Droga Raia"
         },
         {
-          "data": "2026-10-21",
-          "valor": 313.5,
-          "loja": "Magazine Luiza"
-        },
-        {
           "data": "2026-10-22",
           "valor": 399.9,
           "loja": "Drogasil"
@@ -8174,19 +8020,6 @@
             {
               "data": "2026-12-17",
               "valor": 289.79
-            }
-          ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/isofort+sabor/",
-          "valor": 313.5,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 313.5
             }
           ]
         }
@@ -11334,19 +11167,6 @@
               "valor": 104.24
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/im+907g/",
-          "valor": 103.55,
-          "data": "2026-12-17",
-          "embalagem": 907,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 103.55
-            }
-          ]
         }
       ]
     },
@@ -12691,19 +12511,6 @@
               "valor": 359.26
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/iso+whey+max+titanium/",
-          "valor": 318.16,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 318.16
-            }
-          ]
         }
       ]
     },
@@ -13348,19 +13155,6 @@
             {
               "data": "2026-12-17",
               "valor": 89.92
-            }
-          ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://www.magazineluiza.com.br/busca/whey+hd+refil",
-          "valor": 91.91,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 91.91
             }
           ]
         }
@@ -18054,11 +17848,11 @@
     },
     "new-millen-whey-100": {
       "oferta": {
-        "valor": 123.41,
-        "loja": "Magazine Luiza",
+        "afiliado": "",
+        "valor": 183.12,
+        "loja": "Drogasil",
         "data": "2026-12-17",
-        "url": "https://m.magazineluiza.com.br/busca/whey+millen/",
-        "afiliado": ""
+        "url": "https://www.drogasil.com.br/whey-100-refil-900g-sabor-acai-com-banana-1000852.html"
       },
       "historico": [
         {
@@ -18115,41 +17909,6 @@
           "data": "2026-10-30",
           "valor": 138.0,
           "loja": "Drogasil"
-        },
-        {
-          "data": "2026-10-31",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-01",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-02",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-03",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-04",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-05",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-06",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
         },
         {
           "data": "2026-11-07",
@@ -18210,31 +17969,6 @@
           "data": "2026-11-20",
           "valor": 138.0,
           "loja": "Drogasil"
-        },
-        {
-          "data": "2026-11-21",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-22",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-23",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-24",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
-        },
-        {
-          "data": "2026-11-25",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
         },
         {
           "data": "2026-11-26",
@@ -18313,8 +18047,8 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 123.41,
-          "loja": "Magazine Luiza"
+          "valor": 183.12,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -18868,77 +18602,16 @@
               "valor": 357.43
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/whey+millen/",
-          "valor": 123.41,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-10-31",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-01",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-02",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-03",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-04",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-05",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-06",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-21",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-22",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-23",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-24",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-11-25",
-              "valor": 123.41
-            },
-            {
-              "data": "2026-12-17",
-              "valor": 123.41
-            }
-          ]
         }
       ]
     },
     "adaptogen-tasty-whey-3w": {
       "oferta": {
-        "valor": 180.41,
-        "loja": "Magazine Luiza",
+        "afiliado": "",
+        "valor": 215.0,
+        "loja": "Mercado Livre",
         "data": "2026-12-17",
-        "url": "https://www.magazineluiza.com.br/busca/whey+adaptgen",
-        "afiliado": ""
+        "url": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sem-sabor-x-900g/p/MLB61630221"
       },
       "historico": [
         {
@@ -19213,8 +18886,8 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 180.41,
-          "loja": "Magazine Luiza"
+          "valor": 215.0,
+          "loja": "Mercado Livre"
         }
       ],
       "lojas": [
@@ -19737,29 +19410,16 @@
             }
           ],
           "aPartir": true
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://www.magazineluiza.com.br/busca/whey+adaptgen",
-          "valor": 180.41,
-          "data": "2026-12-17",
-          "embalagem": 900,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 180.41
-            }
-          ]
         }
       ]
     },
     "essential-cacao-whey": {
       "oferta": {
-        "valor": 282.15,
-        "loja": "Magazine Luiza",
-        "data": "2026-12-17",
-        "url": "https://m.magazineluiza.com.br/busca/cacao+whey+essential/",
-        "afiliado": ""
+        "afiliado": "",
+        "valor": 286.0,
+        "loja": "Mercado Livre",
+        "data": "2026-12-16",
+        "url": "https://www.mercadolivre.com.br/cacao-whey-protein-isolado-e-hidrolisado-420g-essential-nutrition/p/MLB29712868"
       },
       "historico": [
         {
@@ -19816,11 +19476,6 @@
           "data": "2026-10-30",
           "valor": 269.77,
           "loja": "Mercado Livre"
-        },
-        {
-          "data": "2026-10-31",
-          "valor": 282.15,
-          "loja": "Magazine Luiza"
         },
         {
           "data": "2026-11-01",
@@ -20026,11 +19681,6 @@
           "data": "2026-12-16",
           "valor": 286.0,
           "loja": "Mercado Livre"
-        },
-        {
-          "data": "2026-12-17",
-          "valor": 282.15,
-          "loja": "Magazine Luiza"
         }
       ],
       "lojas": [
@@ -20416,29 +20066,16 @@
               "valor": 297.0
             }
           ]
-        },
-        {
-          "loja": "Magazine Luiza",
-          "url": "https://m.magazineluiza.com.br/busca/cacao+whey+essential/",
-          "valor": 282.15,
-          "data": "2026-12-17",
-          "embalagem": 420,
-          "historico": [
-            {
-              "data": "2026-12-17",
-              "valor": 282.15
-            }
-          ]
         }
       ]
     },
     "growth-3w": {
       "oferta": {
-        "valor": 236.9,
+        "afiliado": "",
+        "valor": 239.9,
         "loja": "Growth (oficial)",
-        "data": "2026-10-29",
-        "url": "https://www.gsuplementos.com.br/3-whey-protein-1kg-growth-supplements-p985944",
-        "afiliado": ""
+        "data": "2026-12-11",
+        "url": "https://www.gsuplementos.com.br/3-whey-protein-1kg-growth-supplements-p985944"
       },
       "historico": [
         {
@@ -20605,11 +20242,11 @@
     },
     "growth-hidrolisado": {
       "oferta": {
+        "afiliado": "",
         "valor": 399.9,
         "loja": "Growth (oficial)",
-        "data": "2026-11-24",
-        "url": "https://www.gsuplementos.com.br/whey-protein-hidrolisado-1kg-sabor-natural-growth-supplements-p985872",
-        "afiliado": ""
+        "data": "2026-12-11",
+        "url": "https://www.gsuplementos.com.br/whey-protein-hidrolisado-1kg-sabor-natural-growth-supplements-p985872"
       },
       "historico": [
         {
@@ -20791,11 +20428,11 @@
     },
     "growth-zero-lactose": {
       "oferta": {
+        "afiliado": "",
         "valor": 259.9,
         "loja": "Growth (oficial)",
-        "data": "2026-10-29",
-        "url": "https://www.gsuplementos.com.br/whey-protein-zero-lactose",
-        "afiliado": ""
+        "data": "2026-12-11",
+        "url": "https://www.gsuplementos.com.br/whey-protein-zero-lactose"
       },
       "historico": [
         {
@@ -21277,11 +20914,11 @@
     },
     "growth-medium": {
       "oferta": {
-        "valor": 99.9,
-        "loja": "Mercado Livre",
-        "data": "2026-11-29",
-        "url": "https://www.mercadolivre.com.br/whey-protein-medium-1kg-growth-supplementos-chocolate/p/MLB23982703",
-        "afiliado": ""
+        "afiliado": "",
+        "valor": 129.9,
+        "loja": "Growth (oficial)",
+        "data": "2026-12-11",
+        "url": "https://www.gsuplementos.com.br/medium-whey-protein-1kg-growth-supplements-p986001"
       },
       "historico": [
         {

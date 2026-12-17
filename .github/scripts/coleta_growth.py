@@ -27,6 +27,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 from coleta_ml_api import CAMINHO, FAIXA, gh, ponto_do_dia
+from limpar_precos import limpar
 
 LOJA = "Growth (oficial)"
 PAUSA = 3
@@ -122,6 +123,8 @@ def aplicar(dados, leituras, hoje):
             ponto_do_dia(w.setdefault("historico", []), hoje, valor, loja=LOJA)
             print(f"  oferta {k}: -> R${valor:.2f}")
             ofertas += 1
+    for aviso in limpar(dados, hoje):
+        print(f"  conferido {aviso}")
     dados["atualizado"] = hoje
     return ofertas
 
