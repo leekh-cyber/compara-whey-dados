@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T18:00:31.568626",
+  "quando": "2026-12-17T18:30:32.637738",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MLOFERTAS": {
-  "quando": "2026-11-17T18:30:31.165656",
-  "titulo": "Use o cupom Mercado Livre e ganhe 18% OFF em Automotivo",
-  "id": "72111",
-  "publicado": "2026-11-17T09:17:11-03:00",
-  "ate": "2026-11-17T23:59:59-0300",
-  "encerrada": "2026-11-18T08:03:17.705317"
- },
- "3224371": {
-  "quando": "2026-11-17T18:31:37.192151",
-  "titulo": "Livro Infantil Bilíngue Interativo com Som",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B1bEkKhjx",
-  "publico": null,
-  "produto": "shopee:22894741735",
-  "preco": 42.51,
-  "shopee": [
-   1429973941,
-   22894741735
-  ],
-  "cupom": {
-   "codigo": "AUXOTYH45",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3224350": {
-  "quando": "2026-11-17T18:32:23.196279",
-  "titulo": "Penteadeira Camarim Jolie Com LED Espelho E 2 Gavetas Organizadora Maquiagem Para Stu",
-  "link": "https://meli.la/2rrVMhJ",
-  "publico": "feminino",
-  "produto": "MLB61373993",
-  "preco": 370.41,
-  "cupom": {
-   "codigo": "MELIGARANTE30",
-   "id": "72061",
-   "publicado": "2026-11-16T10:16:41-03:00",
-   "ate": "2026-12-16T23:59:59-0300"
-  }
  },
  "3224412": {
   "quando": "2026-11-17T19:00:30.839028",
@@ -26120,15 +26079,7 @@
    1917097379,
    58172531444
   ],
-  "cupom": null,
-  "msg": "PspKHxMW9Y1U.gg-wr8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspKHxMW9Y1U.gg-wr8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrpRKTnNxlt3zQ-1_ABq53iqHP95g-CDY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lapis De Olhos Dear Hello Kitty Ruby Rose Delineador*\n\nDe ~R$26~\nPor *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fr65TqqNE",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mw8w7dwnixaef9",
-  "conferido": "2026-12-16T18:02:56.540211"
+  "cupom": null
  },
  "3322243": {
   "quando": "2026-12-14T18:31:48.208908",
@@ -26148,15 +26099,7 @@
    "publicado": "2026-12-12T15:07:19-03:00",
    "ate": null,
    "encerrado": "2026-12-16T16:03:23.664802"
-  },
-  "msg": "PspaGgFZCUw7YQo-wpwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspaGgFZCUw7YQo-wpwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso75M2eSWN1yyA-1x4Bq53iqHP95g-CDc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Tn Max Plus Masculino Treino Balada Casual Bolha Top*\n\nPor *R$127* 🔥\n\n🎟️ ~Cupom: TQMELI1~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2NAexnY",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_722690-MLB106685927366_022026-P.webp",
-  "conferido": "2026-12-16T18:03:05.153358"
+  }
  },
  "3327069": {
   "quando": "2026-12-14T19:00:35.681574",
@@ -27447,7 +27390,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relogio Casio Middle East & Africa Mtp-b315d-1avdf Prateado Preto*\n\nDe ~R$1318~\nPor *R$843* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WmeEfH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777765-MLA115322702843_072026-P.webp",
-  "conferido": "2026-12-17T12:03:32.245394"
+  "conferido": "2026-12-17T18:33:17.001667"
  },
  "3330251": {
   "quando": "2026-12-15T19:30:30.636107",
@@ -28801,7 +28744,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão*\n\nDe ~R$85~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrPorWD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65",
-  "conferido": "2026-12-17T15:33:06.921146"
+  "conferido": "2026-12-17T18:33:16.673841"
  },
  "3335568": {
   "quando": "2026-12-17T12:32:02.923140",
@@ -28817,7 +28760,8 @@
    "120363411869793766@newsletter": "PsqO6xiicZ.DIa8-13oBq53iqHP95g-CIs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp",
+  "conferido": "2026-12-17T18:33:19.885334"
  },
  "shopee:58216012662": {
   "quando": "2026-12-17T13:00:56.059177",
@@ -29025,7 +28969,8 @@
    "120363411869793766@newsletter": "PspaN0uOU9JjiAU-1zcBq53iqHP95g-CJY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz*\n\nDe ~R$284~\nPor *R$114* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Autp5Cb5a",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04"
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
+  "conferido": "2026-12-17T18:33:16.206456"
  },
  "3336015": {
   "quando": "2026-12-17T15:32:00.345531",
@@ -29232,5 +29177,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Z7G5JE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_637856-MLA95736961618_102025-P.webp"
+ },
+ "shopee:53471480969": {
+  "quando": "2026-12-17T18:31:00.045708",
+  "titulo": "Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/60U1GmuYKY",
+  "publico": null,
+  "produto": "shopee:53471480969",
+  "preco": 40.99,
+  "shopee": [
+   442496621,
+   53471480969
+  ],
+  "msg": "PsrqeTe6fiHu7fo-wjsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrqeTe6fiHu7fo-wjsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqGZxKP5S06f5U-16MBq53iqHP95g-CKI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado*\n\nDe ~R$80~\nA partir de *R$41* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1GmuYKY",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdfgcii677maa"
+ },
+ "3336895": {
+  "quando": "2026-12-17T18:32:09.899596",
+  "titulo": "Kit com 3 Camisetas Hering Slim Basicas",
+  "link": "https://meli.la/324xm5A",
+  "publico": "masculino",
+  "produto": "MLB6415235420",
+  "preco": 61.83,
+  "cupom": null,
+  "msg": "Psp2nv_stnyjN3c-wq4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp2nv_stnyjN3c-wq4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspb4jq7LNNW6HA-1wQBq53iqHP95g-CKM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 3 Camisetas Masculinas Básicas Slim Cor Preto Hering Preto Liso P*\n\nDe ~R$99~\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/324xm5A\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768385-MLB89567140198_082025-P.webp"
  }
 }

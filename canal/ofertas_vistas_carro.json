@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T18:03:35.424257",
+  "quando": "2026-12-17T18:33:23.043295",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -398,14 +398,7 @@
    411060907,
    19848960746
   ],
-  "cupom": null,
-  "msg": "PsoDsI5dxwJ_g5A-wpoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoDsI5dxwJ_g5A-wpoBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador de Audio Taramps Pro 2.4s Equalizador Crossover Limiter 4 canais Pro2.4*\n\nDe ~R$346~\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAWI1sXP4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mwlif7o0agw1f2",
-  "conferido": "2026-12-16T18:03:12.063072"
+  "cupom": null
  },
  "3327546": {
   "quando": "2026-12-15T11:30:42.517000",
@@ -508,7 +501,8 @@
    "120363434791668964@g.us": "PsppAFy7OMfVXY4-wikBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Viseira Capacete Turner X11 Cristal Original Escamoteável Transparente*\n\nDe ~R$90~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VjvcKE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp",
+  "conferido": "2026-12-17T18:34:26.769064"
  },
  "shopee:55702430893": {
   "quando": "2026-12-17T13:04:01.214668",
@@ -701,5 +695,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR2aRNhOl",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
+ },
+ "3336839": {
+  "quando": "2026-12-17T18:33:23.721771",
+  "titulo": "Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal",
+  "link": "https://meli.la/277rGwZ",
+  "publico": null,
+  "produto": "MLB7585971452",
+  "preco": 65.99,
+  "cupom": null,
+  "msg": "Psot0CDCxVAb0aE-wvwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psot0CDCxVAb0aE-wvwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal*\n\nDe ~R$157~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/277rGwZ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_691881-MLB110762131192_052026-P.webp"
  }
 }
