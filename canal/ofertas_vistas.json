@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T12:00:33.189648",
+  "quando": "2026-12-17T12:30:29.381540",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MELIVIP25": {
-  "quando": "2026-11-17T12:30:31.814379",
-  "titulo": "25% OFF em Casa, Esportes e mais com cupom Mercado Livre",
-  "id": "72116",
-  "publicado": "2026-11-17T10:16:43-03:00",
-  "ate": "2026-12-17T23:59:59-0300"
- },
- "3222760": {
-  "quando": "2026-11-17T12:31:37.430359",
-  "titulo": "Kit 3 Camisas Masculinas Algodão Premium Verão",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80EJP49Kgg",
-  "publico": "masculino",
-  "produto": "shopee:58216012662",
-  "preco": 59.87,
-  "shopee": [
-   427471230,
-   58216012662
-  ],
-  "cupom": null
- },
- "3222149": {
-  "quando": "2026-11-17T12:32:43.983970",
-  "titulo": "Polo Feminina Listrada Em Algodão Hering",
-  "link": "https://meli.la/1pyNmBd",
-  "publico": "feminino",
-  "produto": "MLB7420233754",
-  "preco": 80.74,
-  "cupom": {
-   "codigo": "OFFHOJENOML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3222416": {
   "quando": "2026-11-17T13:00:47.976638",
@@ -26265,15 +26230,7 @@
    992983813,
    18498287388
   ],
-  "cupom": null,
-  "msg": "PsqRGo.s3bzc.tw-wpUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqRGo.s3bzc.tw-wpUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqSsm9VkOsi.mQ-134Bq53iqHP95g-CB4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*100 Tiras de Cera Depilatória Facial Morango 50 Pares Unidades Sobrancelhas Buço — Prontas para Uso Depilflax*\n\nDe ~R$32~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJV31gzWK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mrrj092q86brfe",
-  "conferido": "2026-12-16T11:30:45.961777"
+  "cupom": null
  },
  "3325528": {
   "quando": "2026-12-14T12:31:48.975266",
@@ -26288,14 +26245,6 @@
    "publicado": "2026-12-14T09:06:03-03:00",
    "ate": "2026-12-14T23:59:59-0300"
   },
-  "msg": "PsrFrZVdl9IkY7Y-wlcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrFrZVdl9IkY7Y-wlcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqdUyR4vp9IG_A-13EBq53iqHP95g-CB8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto*\n\nDe ~R$219~\nPor *R$197* 🔥 no pix\n\n🎟️ Cupom: *VALEHOJEMELI* (8% OFF, até R$100)\n💸 Com o cupom: *R$181*\n\n👉 *Pegar promoção:* https://meli.la/2BAuNk4\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-P.webp",
-  "conferido": "2026-12-14T18:32:57.615114",
   "encerrada": "2026-12-14T18:34:07.178482"
  },
  "3325300": {
@@ -29474,5 +29423,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp"
+ },
+ "shopee:23093889978": {
+  "quando": "2026-12-17T12:30:54.275014",
+  "titulo": "KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/115KrPorWD",
+  "publico": "masculino",
+  "produto": "shopee:23093889978",
+  "preco": 45.9,
+  "shopee": [
+   1477292472,
+   23093889978
+  ],
+  "msg": "PspD8Otd7ziWcOg-wqkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspD8Otd7ziWcOg-wqkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrYc6qhvMQh07o-18UBq53iqHP95g-CIo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão*\n\nDe ~R$85~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrPorWD",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65"
+ },
+ "3335568": {
+  "quando": "2026-12-17T12:32:02.923140",
+  "titulo": "Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M",
+  "link": "https://meli.la/16Epz7F",
+  "publico": "feminino",
+  "produto": "MLB5042068349",
+  "preco": 100.99,
+  "cupom": null,
+  "msg": "PsrT.fHzkehMHuQ-woUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrT.fHzkehMHuQ-woUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqO6xiicZ.DIa8-13oBq53iqHP95g-CIs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp"
  }
 }
