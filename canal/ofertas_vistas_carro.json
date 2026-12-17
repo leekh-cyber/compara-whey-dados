@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T11:04:45.255436",
+  "quando": "2026-12-17T11:33:13.827340",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -351,14 +351,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsooNMIjPvToEgs-wroBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsooNMIjPvToEgs-wroBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Chuva(olho Preto)*\n\nDe ~R$49~\nPor *R$36* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1v1nA5T",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866498-MLB114584034111_072026-P.webp",
-  "conferido": "2026-12-16T08:04:54.733510"
+  }
  },
  "3325496": {
   "quando": "2026-12-14T12:03:24.489665",
@@ -486,5 +479,20 @@
   "quando": "2026-12-17T08:30:59.514927",
   "titulo": "Aspirador para Carro Portátil 12v Wap",
   "loja": "shopee"
+ },
+ "3334897": {
+  "quando": "2026-12-17T11:33:17.077571",
+  "titulo": "Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt",
+  "link": "https://meli.la/264YRnK",
+  "publico": null,
+  "produto": "MLB7609333840",
+  "preco": 880.0,
+  "cupom": null,
+  "msg": "PspfT39vzkQULh4-whEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspfT39vzkQULh4-whEBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt*\n\nDe ~R$1499~\nPor *R$880* 🔥\n\n👉 *Pegar promoção:* https://meli.la/264YRnK",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp"
  }
 }

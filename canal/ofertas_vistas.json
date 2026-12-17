@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T11:00:33.298641",
+  "quando": "2026-12-17T11:30:30.027762",
   "titulo": "ultima rodada da nuvem"
- },
- "3222219": {
-  "quando": "2026-11-17T11:30:29.177925",
-  "titulo": "Colete Salva Vidas Inflável infantil (Tam. M e G, 2 cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5q9oksz4U4",
-  "publico": null,
-  "produto": "shopee:23399029450",
-  "preco": 19.69,
-  "shopee": [
-   1298416721,
-   23399029450
-  ],
-  "cupom": null
- },
- "3222536": {
-  "quando": "2026-11-17T11:31:37.007476",
-  "titulo": "Kit Body Splash Masculino Adventus E Enigma 200ml",
-  "link": "https://meli.la/1EsZ5CV",
-  "publico": "masculino",
-  "produto": "MLB6297550136",
-  "preco": 73.8,
-  "cupom": {
-   "codigo": "OFFHOJENOML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-18T16:03:08.221020"
  },
  "3222609": {
   "quando": "2026-11-17T12:00:36.662321",
@@ -26261,15 +26232,7 @@
    1495837089,
    20898274012
   ],
-  "cupom": null,
-  "msg": "PsqsqWToexKhvIQ-wj8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqsqWToexKhvIQ-wj8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoIzhm9uEiaxKE-16UBq53iqHP95g-CBo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inalador Nebulizador Portátil Ultrassônico Atomizador De Baixo Nó Para Crianças E Adultos*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKcvBDMaEL",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxj-mc9i6l642l7k02",
-  "conferido": "2026-12-16T08:02:04.633410"
+  "cupom": null
  },
  "3324965": {
   "quando": "2026-12-14T11:31:48.728190",
@@ -26283,15 +26246,7 @@
    "id": "73551",
    "publicado": "2026-12-14T10:12:21-03:00",
    "ate": null
-  },
-  "msg": "PspLbIK58odlxI0-wsIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspLbIK58odlxI0-wsIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoNIhJMANlfYC4-1yMBq53iqHP95g-CBs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80 ml Feminino*\n\nDe ~R$1088~\nPor *R$606* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$566*\n\n👉 *Pegar promoção:* https://meli.la/2GaBZUB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769081-MLA84848524423_052025-P.webp",
-  "conferido": "2026-12-16T11:30:58.138114"
+  }
  },
  "3325379": {
   "quando": "2026-12-14T12:00:48.782820",
@@ -27570,7 +27525,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash Feminino Lavine Exclusif 200ml - Primacial Floral Frutado*\n\nDe ~R$69~\nPor *R$44* 🔥 no pix\n\n🎟️ Cupom: *DESCONTOMELI30*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/15bsXd1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_990484-MLA120371365953_102026-P.webp",
-  "conferido": "2026-12-16T22:00:41.689362"
+  "conferido": "2026-12-17T11:33:00.569520"
  },
  "3328694": {
   "quando": "2026-12-15T12:30:53.538398",
@@ -27612,7 +27567,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2A1q6n6\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872253-MLB96642336275_102025-P.webp",
-  "conferido": "2026-12-16T22:00:46.689104"
+  "conferido": "2026-12-17T11:33:05.770636"
  },
  "3328838": {
   "quando": "2026-12-15T12:32:13.285614",
@@ -27629,7 +27584,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ferramentas 46 Peças Jogo de Soquetes Chave Catraca Reversível 1/4 Maleta Completa Bits Allen Torx Phillips Fenda Chaves Mecânica Automotiva Moto Carro Bicicleta Manutenção e Reparo*\n\nDe ~R$38~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qRpjFM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_658797-MLA121914345401_112026-P.webp",
-  "conferido": "2026-12-16T22:00:49.078317"
+  "conferido": "2026-12-17T11:33:08.246487"
  },
  "3328996": {
   "quando": "2026-12-15T13:00:48.669673",
@@ -28191,7 +28146,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 4 Festões 8 Metros Total Decoração De Natal Festa Dourado Metalizado*\n\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ic8wN1",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_910946-MLB113752723224_072026-P.webp",
-  "conferido": "2026-12-16T22:00:44.192598"
+  "conferido": "2026-12-17T11:33:03.200049"
  },
  "3329092": {
   "quando": "2026-12-15T18:31:43.612811",
@@ -28226,7 +28181,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Apple Earpods Fone de ouvido USB-C Branco Distribuidor Autorizado - Distribuidor Autorizado*\n\nDe ~R$339~\nPor *R$159* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2PvzkgX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.webp",
-  "conferido": "2026-12-16T22:25:42.560987"
+  "conferido": "2026-12-17T11:33:10.855175"
  },
  "3328831": {
   "quando": "2026-12-15T19:04:06.491899",
@@ -28785,7 +28740,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Peças Moda Feminina Legging + Bermuda Blackout*\n\nDe ~R$98~\nPor *R$79* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1FrZpuW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924992-MLB87323060558_072025-P.webp",
-  "conferido": "2026-12-16T22:00:39.224046"
+  "conferido": "2026-12-17T11:32:58.020698"
  },
  "3332944": {
   "quando": "2026-12-16T16:00:37.082970",
@@ -29465,5 +29420,67 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp"
+ },
+ "3335451": {
+  "quando": "2026-12-17T11:30:33.434376",
+  "titulo": "Chinelo Havaianas Top Max Comfort Original",
+  "loja": "shopee"
+ },
+ "3335337": {
+  "quando": "2026-12-17T11:30:34.613807",
+  "titulo": "Smart Tv Philco 43\" Full Hd Roku Tv P43cra",
+  "loja": "shopee"
+ },
+ "3335352": {
+  "quando": "2026-12-17T11:30:35.493791",
+  "titulo": "TOYADENT PRO Escova de Dental Com Cerdas Premium Alemãs da Pedex +Capa Protetora",
+  "loja": "shopee"
+ },
+ "3335336": {
+  "quando": "2026-12-17T11:30:37.242631",
+  "titulo": "Smart TV SEMP 55\" 4K Roku HDR10 Dolby Audio",
+  "loja": "shopee"
+ },
+ "3335467": {
+  "quando": "2026-12-17T11:30:38.428372",
+  "titulo": "Sofá Baú Sem Caixa Retrátil 1,60m SoftGel Petit Boucle Bege Claro Cama inBox",
+  "loja": "shopee"
+ },
+ "3335466": {
+  "quando": "2026-12-17T11:30:40.713538",
+  "titulo": "Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida",
+  "link": "https://meli.la/29md7S6",
+  "publico": "masculino",
+  "produto": "MLB6257162386",
+  "preco": 111.89,
+  "cupom": {
+   "codigo": "CHEGOUCUPOM30",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspMlnp26S59c4M-wg8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspMlnp26S59c4M-wg8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspgf1hFh8rxcBY-1x8Bq53iqHP95g-CIY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$112* 🔥\n\n🎟️ Cupom: *CHEGOUCUPOM30*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/29md7S6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612869-MLB119394044955_102026-P.webp"
+ },
+ "3335441": {
+  "quando": "2026-12-17T11:31:50.883839",
+  "titulo": "Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg",
+  "link": "https://meli.la/1ygqMNz",
+  "publico": "masculino",
+  "produto": "MLB4836810617",
+  "preco": 75.66,
+  "cupom": null,
+  "msg": "PspyI2IjlnhwjlU-wrQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspyI2IjlnhwjlU-wrQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqzlC_Mqd_TV.c-1.wBq53iqHP95g-CIc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg- 50 A 52*\n\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ygqMNz",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830468-MLB114008819997_072026-P.webp"
  }
 }
