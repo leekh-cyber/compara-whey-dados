@@ -187,6 +187,11 @@ def postar_(texto, imagem=None, editar=None, para=None, _extra=None):
     return chamar("POST", "/messages/text", {"to": para, "body": texto, "no_link_preview": True, **extra})
 
 
+def reagir(mid, emoji):
+    """Reage a um post ja enviado. Em grupo funciona em post antigo, sem criar mensagem (testado em 17/12/2026)."""
+    return chamar("PUT", f"/messages/{mid}/reaction", {"emoji": emoji})
+
+
 def postar_em_todos(texto, imagem=None):
     """Posta em cada destino; erro em um nao impede os outros. Devolve {destino: id do post} dos que sairam."""
     ids = {}
