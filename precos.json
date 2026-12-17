@@ -2917,6 +2917,19 @@
               "valor": 349.99
             }
           ]
+        },
+        {
+          "loja": "Shopee",
+          "url": "https://shopee.com.br/product/677860531/27395457246",
+          "valor": 345.99,
+          "data": "2026-12-17",
+          "embalagem": 907,
+          "historico": [
+            {
+              "data": "2026-12-17",
+              "valor": 345.99
+            }
+          ]
         }
       ]
     },
@@ -5321,6 +5334,19 @@
             {
               "data": "2026-12-17",
               "valor": 209.9
+            }
+          ]
+        },
+        {
+          "loja": "Shopee",
+          "url": "https://shopee.com.br/product/904040298/23809608575",
+          "valor": 244.99,
+          "data": "2026-12-17",
+          "embalagem": 900,
+          "historico": [
+            {
+              "data": "2026-12-17",
+              "valor": 244.99
             }
           ]
         }
@@ -13441,6 +13467,19 @@
               "valor": 409.9
             }
           ]
+        },
+        {
+          "loja": "Shopee",
+          "url": "https://shopee.com.br/product/426138211/19697276686",
+          "valor": 418.9,
+          "data": "2026-12-17",
+          "embalagem": 900,
+          "historico": [
+            {
+              "data": "2026-12-17",
+              "valor": 418.9
+            }
+          ]
         }
       ]
     },
@@ -17586,10 +17625,10 @@
     "new-millen-whey-100": {
       "oferta": {
         "afiliado": "",
-        "valor": 183.12,
-        "loja": "Drogasil",
+        "valor": 138.0,
+        "loja": "Shopee",
         "data": "2026-12-17",
-        "url": "https://www.drogasil.com.br/whey-100-refil-900g-sabor-acai-com-banana-1000852.html"
+        "url": "https://shopee.com.br/product/310627364/22098729445"
       },
       "historico": [
         {
@@ -17784,8 +17823,8 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 183.12,
-          "loja": "Drogasil"
+          "valor": 138.0,
+          "loja": "Shopee"
         }
       ],
       "lojas": [
@@ -18337,6 +18376,19 @@
             {
               "data": "2026-12-17",
               "valor": 357.43
+            }
+          ]
+        },
+        {
+          "loja": "Shopee",
+          "url": "https://shopee.com.br/product/310627364/22098729445",
+          "valor": 138.0,
+          "data": "2026-12-17",
+          "embalagem": 900,
+          "historico": [
+            {
+              "data": "2026-12-17",
+              "valor": 138.0
             }
           ]
         }
@@ -19786,6 +19838,19 @@
               "data": "2026-12-16",
               "valor": 286.0
             },
+            {
+              "data": "2026-12-17",
+              "valor": 337.5
+            }
+          ]
+        },
+        {
+          "loja": "Shopee",
+          "url": "https://shopee.com.br/product/407386544/23593862332",
+          "valor": 337.5,
+          "data": "2026-12-17",
+          "embalagem": 420,
+          "historico": [
             {
               "data": "2026-12-17",
               "valor": 337.5
