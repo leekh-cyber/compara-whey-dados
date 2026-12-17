@@ -1,61 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-16T22:25:36.792157",
+  "quando": "2026-12-17T08:00:34.280109",
   "titulo": "ultima rodada da nuvem"
- },
- "3221067": {
-  "quando": "2026-11-16T22:30:34.689661",
-  "titulo": "Caixa de Som Speaker Philco Extreme 45W PBSE46",
-  "loja": "shopee"
- },
- "3221023": {
-  "quando": "2026-11-16T22:30:33.658701",
-  "titulo": "Placa de Vídeo Husky Alpha RTX 3060 Ti 8GB Gddr6 256-bit",
-  "loja": "shopee"
- },
- "3220928": {
-  "quando": "2026-11-16T22:30:35.761143",
-  "titulo": "Top Calvin Klein Regata Fitness Cotton Conforto Original",
-  "link": "https://meli.la/1Ln1TK7",
-  "publico": "feminino",
-  "produto": "MLB6646572560",
-  "preco": 49.99,
-  "cupom": null
- },
- "3220996": {
-  "quando": "2026-11-16T22:31:40.553408",
-  "titulo": "Abajur Luminária De Mesa Cabeceira Quarto Sala Escritório Marrom Branco 127220v",
-  "link": "https://meli.la/15JQmZe",
-  "publico": null,
-  "produto": "MLB4790259427",
-  "preco": 29.89,
-  "cupom": {
-   "codigo": "FESTIVALDECUPONS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "cupom:72095": {
-  "quando": "2026-11-17T08:00:42.993998",
-  "titulo": "A chance de economizar R$ 120 em compras na Mercado Livre",
-  "id": "72095",
-  "publicado": "2026-11-16T15:38:30-03:00",
-  "ate": "2026-12-16T23:59:59-0300"
- },
- "3221458": {
-  "quando": "2026-11-17T08:01:47.541117",
-  "titulo": "Kit 10 Cuecas Boxer Microfibra Masculina Premium Selene",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7pusuEGBku",
-  "publico": "masculino",
-  "produto": "shopee:53765554957",
-  "preco": 109.99,
-  "shopee": [
-   1559054473,
-   53765554957
-  ],
-  "cupom": null
  },
  "3220984": {
   "quando": "2026-11-17T08:02:54.955598",
@@ -26325,15 +26271,7 @@
    1541994310,
    22098699572
   ],
-  "cupom": null,
-  "msg": "Psolb6KMPhBpCWo-wqoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psolb6KMPhBpCWo-wqoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspre8v2uoySfjM-1.MBq53iqHP95g-CAw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Maquina De Barbear e Aparador Pelos Elétrico 3 Em 1 Kemei 6558*\n\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjca3S1gC",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbh1jysdwd0i68",
-  "conferido": "2026-12-15T22:00:49.888492"
+  "cupom": null
  },
  "3322604": {
   "quando": "2026-12-14T08:01:51.131119",
@@ -26348,14 +26286,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PspZ9d0tjs9NNjs-wjIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZ9d0tjs9NNjs-wjIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoXGc1QMY8.dmc-1.MBq53iqHP95g-CA0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Vestido Feminino Recanto De Flor Farm Recanto De Flor_bg Seda Florido P*\n\nDe ~R$449~\nPor *R$282* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n\n👉 *Pegar promoção:* https://meli.la/1ve8RCx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_808975-MLB118630453477_102026-P.webp",
-  "conferido": "2026-12-14T14:02:56.556509",
   "encerrada": "2026-12-14T14:04:07.136313"
  },
  "3324557": {
@@ -28209,7 +28139,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EQR1kz\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960707-MLB114023544123_072026-P.webp",
-  "conferido": "2026-12-16T16:34:09.504234"
+  "conferido": "2026-12-17T08:02:25.946108"
  },
  "3329341": {
   "quando": "2026-12-15T14:30:49.952184",
@@ -28703,7 +28633,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Versace Eros Flame Eau de Parfum Masculino 200ml*\n\nDe ~R$988~\nPor *R$486* 🔥 no pix\n\n🎟️ Cupom: *MELI8R*\n💸 Com o cupom: *R$472*\n\n👉 *Pegar promoção:* https://meli.la/1CSia7B\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_738103-MLA83560850518_042025-P.webp",
-  "conferido": "2026-12-16T16:03:07.899949"
+  "conferido": "2026-12-17T08:00:58.614526"
  },
  "3329378": {
   "quando": "2026-12-15T19:31:44.417054",
@@ -28725,7 +28655,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Asmodee Jogo De Tabuleiro Dixit Classic 8+ Diversão Familiar*\n\nDe ~R$199~\nPor *R$147* 🔥 no pix\n\n🎟️ Cupom: *PARABABYS* (12% OFF acima de R$129, até R$50)\n💸 Com o cupom: *R$129*\n\n👉 *Pegar promoção:* https://meli.la/2uLK5zG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_809675-MLA85087983411_052025-P.webp",
-  "conferido": "2026-12-16T16:03:10.837973"
+  "conferido": "2026-12-17T08:01:01.423392"
  },
  "3329355": {
   "quando": "2026-12-15T20:00:39.693452",
@@ -28766,7 +28696,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartphone Samsung Galaxy A36 5g 128gb 6gb Ram Câmera Tripla De Até 50mp Selfie De 12mp Ip67 Super Amoled 6.7'' Nfc Recursos Ai Android E Segurança Snapdragon - Preto*\n\nDe ~R$2212~\nPor *R$1367* 🔥 no pix\n\n🎟️ ~Cupom: VALEPROMOS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/15gUXix\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.webp",
-  "conferido": "2026-12-16T16:34:06.813270"
+  "conferido": "2026-12-17T08:02:23.243318"
  },
  "3328674": {
   "quando": "2026-12-15T20:30:41.004557",
@@ -29293,7 +29223,9 @@
    "120363411869793766@newsletter": "PsolHXF4xTuJ9hg-11ABq53iqHP95g-CHY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Regatinhas Femininas Suplex Forro Duplo Básica Casual*\n\nDe ~R$48~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YdUWhS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846985-MLB114903938631_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846985-MLB114903938631_072026-P.webp",
+  "conferido": "2026-12-17T08:01:06.450364",
+  "encerrada": "2026-12-17T08:02:18.378955"
  },
  "3332978": {
   "quando": "2026-12-16T16:31:48.092847",
@@ -29314,7 +29246,8 @@
    "120363411869793766@newsletter": "Psp1b8s4oYGKfPw-1_sBq53iqHP95g-CHc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Principia Kit Rotina Essencial Olhos*\n\nDe ~R$206~\nPor *R$161* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/1egoZoW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_730007-MLA114677865818_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_730007-MLA114677865818_082026-P.webp",
+  "conferido": "2026-12-17T08:02:20.379081"
  },
  "3326009": {
   "quando": "2026-12-16T17:00:45.377403",
@@ -29537,6 +29470,91 @@
  "3334039": {
   "quando": "2026-12-16T22:25:41.444900",
   "titulo": "Furadeira Parafusadeira Elétrica e Chave de Impacto A Bateria Potente Brushless 21V",
+  "loja": "shopee"
+ },
+ "3334376": {
+  "quando": "2026-12-17T08:00:39.296324",
+  "titulo": "Caixa de Som Bluetooth Basike RAD438 Boombox 200W 18000mAh IPX6 à prova d'água RGB TWS Graves Potentes",
+  "loja": "shopee"
+ },
+ "3334483": {
+  "quando": "2026-12-17T08:00:40.642130",
+  "titulo": "Caneca Xícara Personalizada Copo GTA 325ml | | Gamer | Presente para Fãs de Grand Theft Auto",
+  "loja": "shopee"
+ },
+ "3334370": {
+  "quando": "2026-12-17T08:00:42.341439",
+  "titulo": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis Maleta e Kit de Acessórios Controle de Torque",
+  "loja": "shopee"
+ },
+ "3334228": {
+  "quando": "2026-12-17T08:00:43.259373",
+  "titulo": "Kit 2 Pneus 17565R14 Continental PowerContact 2 82T Aro 14",
+  "loja": "shopee"
+ },
+ "3334269": {
+  "quando": "2026-12-17T08:00:44.963938",
+  "titulo": "Kit 7 Marmitas 900ml Travas Laterais Herméticas",
+  "loja": "shopee"
+ },
+ "3334375": {
+  "quando": "2026-12-17T08:00:45.618156",
+  "titulo": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Env io Imediato",
+  "loja": "shopee"
+ },
+ "3334251": {
+  "quando": "2026-12-17T08:00:46.782993",
+  "titulo": "Pré Treino Black Skull B.O.P.E - 150g",
+  "loja": "shopee"
+ },
+ "3334264": {
+  "quando": "2026-12-17T08:00:48.535630",
+  "titulo": "Monitor TCL 25 Gamer FHD QD MINI LED 300HZ HDR10 F-SYNC AJ ALTURA D-PORT 25G64",
+  "loja": "shopee"
+ },
+ "3334276": {
+  "quando": "2026-12-17T08:00:49.435602",
+  "titulo": "Monitor Gamer Curvo AOC AGON QUAD 32 Polegadas 180Hz 0,5ms HDR10 CQ32G4E",
+  "loja": "shopee"
+ },
+ "3334226": {
+  "quando": "2026-12-17T08:00:50.085656",
+  "titulo": "Mousepad GTA 6 Grande Antiderrapante Costurado",
+  "loja": "shopee"
+ },
+ "3334221": {
+  "quando": "2026-12-17T08:00:51.299902",
+  "titulo": "Mouse Pad Grande Couro",
+  "loja": "shopee"
+ },
+ "3334231": {
+  "quando": "2026-12-17T08:00:52.192674",
+  "titulo": "Soundbar JBL Bluetooth Cinema SB180 2.1 Canais Subwoofer de 6,5 Sem Fio 110W RMS",
+  "loja": "shopee"
+ },
+ "3334252": {
+  "quando": "2026-12-17T08:00:54.085414",
+  "titulo": "Cama Elastica Infantil 1,80M Pula Pula Trampolim Rede de Protecao Colorida Aco Galvanizado Externa",
+  "loja": "shopee"
+ },
+ "3334223": {
+  "quando": "2026-12-17T08:00:54.717295",
+  "titulo": "Cadeira Gamer TGT Heron TC3 Preto e Vermelho TGT-HRTC3-BLRD",
+  "loja": "shopee"
+ },
+ "3334253": {
+  "quando": "2026-12-17T08:00:55.341978",
+  "titulo": "Lavadora de Alta Pressão Vonder LAV1300 1200W",
+  "loja": "shopee"
+ },
+ "3334247": {
+  "quando": "2026-12-17T08:00:57.046487",
+  "titulo": "Guarda-Roupa Casal Paris 8 Portas 4 Gavetas Off WhiteCinamomo",
+  "loja": "shopee"
+ },
+ "3334245": {
+  "quando": "2026-12-17T08:00:57.978550",
+  "titulo": "Jogo de Jantar Canyon Porcelana Decorada 30 Peças Tramontina",
   "loja": "shopee"
  }
 }
