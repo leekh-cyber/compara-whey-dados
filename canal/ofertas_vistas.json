@@ -1,130 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T14:00:33.433467",
+  "quando": "2026-12-17T14:30:53.691643",
   "titulo": "ultima rodada da nuvem"
- },
- "3223318": {
-  "quando": "2026-11-17T14:30:36.983095",
-  "titulo": "Mesa com Regulagem de Altura Elétrica Estrutura Mesa com regulagem eletrônica e memória",
-  "loja": "shopee"
- },
- "3223289": {
-  "quando": "2026-11-17T14:30:58.902490",
-  "titulo": "Pasta de Amendoim com Whey Protein 600g Dr Peanut",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3B93mNXiMA",
-  "publico": null,
-  "produto": "shopee:52352168399",
-  "preco": 47.5,
-  "shopee": [
-   338537405,
-   52352168399
-  ],
-  "cupom": null
- },
- "3223296": {
-  "quando": "2026-11-17T14:30:39.461218",
-  "titulo": "Lenço Umedecido Cuidado e Carinho (6 Pacotes com 96 unidades cada)",
-  "loja": "shopee"
- },
- "3223297": {
-  "quando": "2026-11-17T14:30:40.340200",
-  "titulo": "Balança Digital De Vidro até 180Kg Portátil Corporal",
-  "loja": "shopee"
- },
- "3223300": {
-  "quando": "2026-11-17T14:30:41.370032",
-  "titulo": "Kit 3 Formas com Fundo Removível Antiaderente para torta Bolo",
-  "loja": "shopee"
- },
- "3223346": {
-  "quando": "2026-11-17T14:30:42.323964",
-  "titulo": "Fralda Turma da Mônica Baby G 24 Unidades",
-  "loja": "shopee"
- },
- "3223276": {
-  "quando": "2026-11-17T14:30:43.231562",
-  "titulo": "Café Torrado E Moído Extraforte Café Italle Cafe em Pó 500g",
-  "loja": "shopee"
- },
- "3223255": {
-  "quando": "2026-11-17T14:30:44.151405",
-  "titulo": "Principia Kit 2 Protetores Solares Corporal PS-03 FPS60",
-  "loja": "shopee"
- },
- "3223340": {
-  "quando": "2026-11-17T14:30:45.534963",
-  "titulo": "Fralda Cremer XG 24 Unidades",
-  "loja": "shopee"
- },
- "3223282": {
-  "quando": "2026-11-17T14:30:46.459132",
-  "titulo": "Fralda Pampers Confort Sec Jumbo Plus M com 148 unid.",
-  "loja": "shopee"
- },
- "3223351": {
-  "quando": "2026-11-17T14:30:47.481694",
-  "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas",
-  "loja": "shopee"
- },
- "3223258": {
-  "quando": "2026-11-17T14:30:48.619844",
-  "titulo": "Suporte Articulado de Mesa para Monitor Compativel Com Telas de Até 32 Polegadas Fitter",
-  "loja": "shopee"
- },
- "3223322": {
-  "quando": "2026-11-17T14:30:49.871915",
-  "titulo": "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U706678G",
-  "loja": "shopee"
- },
- "3222864": {
-  "quando": "2026-11-17T14:30:50.731206",
-  "titulo": "Controle Playstation 5 Sem Fio Dualsense Chroma Teal - PS5",
-  "loja": "shopee"
- },
- "3222812": {
-  "quando": "2026-11-17T14:30:51.626648",
-  "titulo": "Fonte XPG Kyber 750W 80 Plus Gold PFC Ativo Cabo Fixo Preta - KYBER750G-BKCBR",
-  "loja": "shopee"
- },
- "3222800": {
-  "quando": "2026-11-17T14:30:52.504067",
-  "titulo": "Kit 2 Pneus 19555R15 85H Firestone F-600",
-  "loja": "shopee"
- },
- "3223280": {
-  "quando": "2026-11-17T14:30:53.449994",
-  "titulo": "Loção Hidratante Fortalecedora - Hidratante Corporal - Ceramide Body Cream - Creamy Skincare",
-  "loja": "shopee"
- },
- "3223275": {
-  "quando": "2026-11-17T14:30:54.944652",
-  "titulo": "Bombom Ferrero Rocher Com 8 Unidades",
-  "loja": "shopee"
- },
- "3223267": {
-  "quando": "2026-11-17T14:30:55.845821",
-  "titulo": "Creme Hidratante Facial 5% Manteiga de Karité + 5% Glicerina + 2% Niacinamida CH-01 Principia",
-  "loja": "shopee"
- },
- "3223317": {
-  "quando": "2026-11-17T14:30:56.866513",
-  "titulo": "Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable F75 Free Wo",
-  "loja": "shopee"
- },
- "3223246": {
-  "quando": "2026-11-17T14:30:57.845995",
-  "titulo": "Headset Gamer Havit Fuxi-H5D P2 3.5Mm Drivers De 50Mm Preto Multiplataforma",
-  "loja": "shopee"
- },
- "3223313": {
-  "quando": "2026-11-17T14:32:05.180207",
-  "titulo": "Perfume Árabe Durrat Al Aroos 85ml EDP Feminino",
-  "link": "https://meli.la/2DFwQmd",
-  "publico": "feminino",
-  "produto": "MLB6416778118",
-  "preco": 151.36,
-  "cupom": null
  },
  "3223452": {
   "quando": "2026-11-17T15:00:37.184467",
@@ -26232,15 +26109,7 @@
    1925389733,
    58267795135
   ],
-  "cupom": null,
-  "msg": "PsrUHNNL7OypJtY-wpkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrUHNNL7OypJtY-wpkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspmuIQDAhFUo7A-164Bq53iqHP95g-CCY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Churrasco Espetos Para Air Fryer Com Suporte Rack Grelha Espetinho Ponta Portátil Multiuso Forno*\n\nDe ~R$49~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpZTCjfuN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mw609ndzxp1ec5",
-  "conferido": "2026-12-16T11:30:44.495030"
+  "cupom": null
  },
  "3325369": {
   "quando": "2026-12-14T14:31:56.224824",
@@ -26254,15 +26123,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsowvVWMBWgsriA-wgsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsowvVWMBWgsriA-wgsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoLaYKsvdQMrR8-1wcBq53iqHP95g-CCc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys*\n\nDe ~R$199~\nPor *R$135* 🔥\n\n🎟️ Cupom: *PLANETA12*\n\n👉 *Pegar promoção:* https://meli.la/1hwy5fb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp",
-  "conferido": "2026-12-16T14:03:18.152665"
+  }
  },
  "3326152": {
   "quando": "2026-12-14T15:00:36.370958",
@@ -28050,7 +27911,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch9 LTE de 40mm com Galaxy AI e NFC - Preto*\n\nDe ~R$3299~\nPor *R$1889* 🔥 no pix\n\n🎟️ ~Cupom: VALEPROMOS~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2dPqEAH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_880655-MLA114322912234_082026-P.webp",
-  "conferido": "2026-12-17T08:30:36.726127"
+  "conferido": "2026-12-17T14:33:55.142313"
  },
  "3328420": {
   "quando": "2026-12-15T20:31:51.013555",
@@ -28072,7 +27933,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tablet VAIO TL10 4GB RAM 128GB Octa-Core Tela 10.4” 2K - 4G WiFi Dual Band Câmera 8MP + Selfie 5MP - 7000mAh Android 16 com Teclado Magnético de Conexão Inteligente – Preto*\n\nDe ~R$2212~\nPor *R$1268* 🔥 no pix\n\n🎟️ Cupom: *VALEHOJEMELI*\n💸 Com o cupom: *R$1176*\n\n👉 *Pegar promoção:* https://meli.la/2ZHbZFQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_606484-MLA120431858206_112026-P.webp",
-  "conferido": "2026-12-17T08:30:39.956203"
+  "conferido": "2026-12-17T14:33:58.097428"
  },
  "3330590": {
   "quando": "2026-12-15T21:00:45.716031",
@@ -28606,7 +28467,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Panelas De Pressão 3,0 E 4,5 Lt Polida Classic Panelux Cinza*\n\nPor *R$148* 🔥\n\n🎟️ Cupom: *JMLH18*\n💸 Com o cupom: *R$133*\n\n👉 *Pegar promoção:* https://meli.la/1iyiftF",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_697244-MLA108764207613_032026-P.webp",
-  "conferido": "2026-12-17T08:30:42.922006"
+  "conferido": "2026-12-17T14:34:01.070112"
  },
  "3332774": {
   "quando": "2026-12-16T17:01:59.281180",
@@ -28628,7 +28489,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Million Gold Elixir Parfum Intense 200 ml Masculino*\n\nDe ~R$1248~\nPor *R$714* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$673*\n\n👉 *Pegar promoção:* https://meli.la/2x8y3zG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774366-MLA86942982293_062025-P.webp",
-  "conferido": "2026-12-17T08:30:45.867768"
+  "conferido": "2026-12-17T14:34:04.042979"
  },
  "3333246": {
   "quando": "2026-12-16T17:30:33.691243",
@@ -29405,5 +29266,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisetas Aramis Basic Lisa Branca/azul Marinho Xxl/ggg Lisa*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2wppe2D\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp"
+ },
+ "shopee:19099896868": {
+  "quando": "2026-12-17T14:31:38.218871",
+  "titulo": "KIT 2 pijama americano feminino pijama feminino cirúrgico baby doll amamentação camisola gestante maternidade",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3Vmfq0o8z2",
+  "publico": "feminino",
+  "produto": "shopee:19099896868",
+  "preco": 72.5,
+  "shopee": [
+   273768903,
+   19099896868
+  ],
+  "msg": "PsrZobMqez7dQoc-wpUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrZobMqez7dQoc-wpUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJtQbt5Q5qgYc-16ABq53iqHP95g-CJI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 2 pijama americano feminino pijama feminino cirúrgico baby doll amamentação camisola gestante maternidade*\n\nDe ~R$161~\nA partir de *R$72* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vmfq0o8z2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqeb8lvr5ekh13"
+ },
+ "3336014": {
+  "quando": "2026-12-17T14:32:47.749376",
+  "titulo": "Kit com 6 Pares Meias Sapatilha Lupo",
+  "link": "https://meli.la/1gx3iRz",
+  "publico": "masculino",
+  "produto": "MLB6433765644",
+  "preco": 34.2,
+  "cupom": null,
+  "msg": "PsoPVEdPrOcPKLk-wv4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoPVEdPrOcPKLk-wv4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspxbkxLgHUQ74M-15cBq53iqHP95g-CJM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo Branco Liso 45-48*\n\nDe ~R$79~\nPor *R$34* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1gx3iRz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_610282-MLB108041403060_032026-P.webp"
  }
 }
