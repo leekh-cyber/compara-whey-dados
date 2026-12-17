@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T17:03:37.943799",
+  "quando": "2026-12-17T17:33:45.919229",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -384,14 +384,7 @@
   "publico": null,
   "produto": "MLB57490795",
   "preco": 61.99,
-  "cupom": null,
-  "msg": "PsreV_lDeQJ3yOs-wqgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsreV_lDeQJ3yOs-wqgBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta Com Calibrador De Ar Preto*\n\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1viFgvv\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.webp",
-  "conferido": "2026-12-16T14:33:51.588639"
+  "cupom": null
  },
  "3326920": {
   "quando": "2026-12-14T18:34:11.370901",
@@ -479,7 +472,8 @@
    "120363434791668964@g.us": "PspfT39vzkQULh4-whEBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt*\n\nDe ~R$1499~\nPor *R$880* 🔥\n\n👉 *Pegar promoção:* https://meli.la/264YRnK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp",
+  "conferido": "2026-12-17T17:34:48.591915"
  },
  "shopee:22494275045": {
   "quando": "2026-12-17T12:04:01.885681",
@@ -672,5 +666,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmgCDd3pA",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6"
+ },
+ "3336321": {
+  "quando": "2026-12-17T17:33:46.633636",
+  "titulo": "Óleo Mobil Super Moto 10w30 1l",
+  "link": "https://meli.la/19Pz7bY",
+  "publico": null,
+  "produto": "MLB25255024",
+  "preco": 44.99,
+  "cupom": null,
+  "msg": "PsqnUHGz5XsjCYY-wi8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqnUHGz5XsjCYY-wi8Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716924-MLA120321913025_102026-P.webp"
  }
 }
