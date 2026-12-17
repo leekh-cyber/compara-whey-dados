@@ -19045,7 +19045,7 @@
         {
           "loja": "Shopee",
           "url": "https://shopee.com.br/product/338537405/8658711360",
-          "valor": 228.0,
+          "valor": 199.99,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -19199,7 +19199,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 228.0
+              "valor": 199.99
             }
           ],
           "aPartir": true
