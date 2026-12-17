@@ -1,55 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T14:30:53.691643",
+  "quando": "2026-12-17T15:00:32.083284",
   "titulo": "ultima rodada da nuvem"
- },
- "3223452": {
-  "quando": "2026-11-17T15:00:37.184467",
-  "titulo": "Gabinete Gamer Mancer CV450 Mini-Tower Lateral de Vidro Preto, MCR-CV450-BK",
-  "loja": "shopee"
- },
- "3223436": {
-  "quando": "2026-11-17T15:00:48.067082",
-  "titulo": "Fralda Cremer XG 24 Unidades",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2LZwotc2Pm",
-  "publico": null,
-  "produto": "shopee:46162907935",
-  "preco": 29.99,
-  "shopee": [
-   943292360,
-   46162907935
-  ],
-  "cupom": null
- },
- "3223382": {
-  "quando": "2026-11-17T15:00:40.314177",
-  "titulo": "Kit Shampoo + Condicionador + Máscara + Ativador de Cachos + Creme de Pentear SOS Cachos Kids Hidratação",
-  "loja": "shopee"
- },
- "3223409": {
-  "quando": "2026-11-17T15:00:42.114627",
-  "titulo": "Toalha Umedecida Meu Bebê Ultra 500 Folhas (10 pacotes 50 unidades cada)",
-  "loja": "shopee"
- },
- "3223435": {
-  "quando": "2026-11-17T15:00:43.271690",
-  "titulo": "YoPRO Chocolate 15g de proteínas 250ml - 12 unidades",
-  "loja": "shopee"
- },
- "3223403": {
-  "quando": "2026-11-17T15:00:44.933250",
-  "titulo": "Chocolate Quente Sem Glúten Cremoso Campos Do Jordão Suisse",
-  "loja": "shopee"
- },
- "3223450": {
-  "quando": "2026-11-17T15:01:55.697653",
-  "titulo": "Kit com 3 Camisas Polo Canelada Gola Italiana",
-  "link": "https://meli.la/1ndPaj7",
-  "publico": "masculino",
-  "produto": "MLB5342037181",
-  "preco": 99.0,
-  "cupom": null
  },
  "cupom:HORADOCUPOM25": {
   "quando": "2026-11-17T15:30:30.297600",
@@ -26142,15 +26094,7 @@
    375065208,
    58257350363
   ],
-  "cupom": null,
-  "msg": "PsrvPz0aTwQm33Y-wsUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrvPz0aTwQm33Y-wsUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqHxCcd2RUXlAg-16EBq53iqHP95g-CCg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Correspondência De Garrafas , Emparelhamento De Memória Criativa De Pensamento Lógico , Educação Infantil*\n\nDe ~R$28~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AQy1ULrQC",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mm37e0y14d1jf4",
-  "conferido": "2026-12-16T14:33:17.223852"
+  "cupom": null
  },
  "3324996": {
   "quando": "2026-12-14T15:01:46.766387",
@@ -26159,15 +26103,7 @@
   "publico": null,
   "produto": "MLB7613818424",
   "preco": 66.39,
-  "cupom": null,
-  "msg": "PspFBUn9O_qJP4E-wrUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspFBUn9O_qJP4E-wrUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqufmXMzPAwNMg-15wBq53iqHP95g-CCk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Gel De Limpeza Darrow Actine 400g 40g*\n\nDe ~R$96~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hLUkjb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_605602-MLB117380330334_102026-P.webp",
-  "conferido": "2026-12-16T14:03:25.881532"
+  "cupom": null
  },
  "3326269": {
   "quando": "2026-12-14T15:30:38.052441",
@@ -28516,7 +28452,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul*\n\nPor *R$67* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/14zRwD3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-P.webp",
-  "conferido": "2026-12-17T09:00:43.312893"
+  "conferido": "2026-12-17T15:03:12.333378"
  },
  "3332672": {
   "quando": "2026-12-16T17:31:50.037363",
@@ -28533,7 +28469,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Rayhaan Pacific Aura Eau De Parfum 100 Ml*\n\nPor *R$213* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1xJZ2X3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647450-MLA116516723502_092026-P.webp",
-  "conferido": "2026-12-17T09:00:46.212407"
+  "conferido": "2026-12-17T15:03:15.332216"
  },
  "3333334": {
   "quando": "2026-12-16T18:00:36.940289",
@@ -28578,7 +28514,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp",
-  "conferido": "2026-12-17T09:02:08.789031"
+  "conferido": "2026-12-17T15:03:18.159354"
  },
  "3333391": {
   "quando": "2026-12-16T18:31:20.530773",
@@ -29102,7 +29038,8 @@
    "120363411869793766@newsletter": "PsrKg_XN8aae6A4-12kBq53iqHP95g-CIg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Regata Canelada Feminina Lisa Blusa Básica Camiseta Casual*\n\nDe ~R$169~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnR0uVGGy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9rv53hodhc2c5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9rv53hodhc2c5",
+  "conferido": "2026-12-17T15:03:11.938842"
  },
  "3335400": {
   "quando": "2026-12-17T12:02:07.098790",
@@ -29302,5 +29239,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo Branco Liso 45-48*\n\nDe ~R$79~\nPor *R$34* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1gx3iRz\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_610282-MLB108041403060_032026-P.webp"
+ },
+ "shopee:46360468172": {
+  "quando": "2026-12-17T15:00:56.299427",
+  "titulo": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKczyZautr",
+  "publico": null,
+  "produto": "shopee:46360468172",
+  "preco": 39.99,
+  "shopee": [
+   408653169,
+   46360468172
+  ],
+  "msg": "PsrSR.wLHSiec7I-ws0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSR.wLHSiec7I-ws0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso.30vqXn8CGBs-154Bq53iqHP95g-CJQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha*\n\nDe ~R$99~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKczyZautr",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23"
+ },
+ "3336148": {
+  "quando": "2026-12-17T15:02:05.472723",
+  "titulo": "Perfume Feminino Touti My Soul Floral Frutado 100 ml",
+  "link": "https://meli.la/1NEnzeC",
+  "publico": "feminino",
+  "produto": "MLB49492439",
+  "preco": 122.99,
+  "cupom": null,
+  "msg": "PspGpKhoHSIm.aA-wtoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspGpKhoHSIm.aA-wtoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrvSBqAHlmanSY-1yQBq53iqHP95g-CJU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Touti My Soul Floral Frutado 100 ml*\n\nDe ~R$149~\nPor *R$123* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NEnzeC\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926294-MLA113770016325_062026-P.webp"
  }
 }

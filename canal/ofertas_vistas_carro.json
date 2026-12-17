@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T14:34:16.156406",
+  "quando": "2026-12-17T15:03:21.324656",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -505,7 +505,8 @@
    "120363434791668964@g.us": "PsoSnkKbU.pKr2g-wlEBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2MdFgnnV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
+  "conferido": "2026-12-17T15:04:46.986818"
  },
  "3334710": {
   "quando": "2026-12-17T12:33:13.253585",
@@ -589,5 +590,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Cavalete Automotivo 3000kg Apoio Para Carro Veículos*\n\nDe ~R$189~\nPor *R$142* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2az1f9P",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_773966-MLB120697159323_112026-P.webp"
+ },
+ "shopee:58200560185": {
+  "quando": "2026-12-17T15:03:44.269762",
+  "titulo": "Bomba de Ar Calibrador Digital Portátil Recarregável com Powerbank Compressor Elétrico para carro, moto, bicicleta",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/907cc4EEsG",
+  "publico": null,
+  "produto": "shopee:58200560185",
+  "preco": 59.7,
+  "shopee": [
+   1661007426,
+   58200560185
+  ],
+  "msg": "PsqMGVDNd.31xS8-woMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqMGVDNd.31xS8-woMBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Calibrador Digital Portátil Recarregável com Powerbank Compressor Elétrico para carro, moto, bicicleta*\n\nDe ~R$129~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907cc4EEsG",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz1ko75qj2d95"
  }
 }
