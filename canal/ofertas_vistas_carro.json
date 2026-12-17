@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T13:34:36.601579",
+  "quando": "2026-12-17T14:03:39.961102",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -36,7 +36,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rastreador Gps Veicular Android Inteligente*\n\nDe ~R$184~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vou7TN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_644148-MLB116890408214_092026-P.webp",
-  "conferido": "2026-12-17T08:02:41.393474"
+  "conferido": "2026-12-17T14:05:09.596834"
  },
  "3306060": {
   "quando": "2026-12-16T08:02:38.172534",
@@ -52,7 +52,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*3 Câmera Automotiva Veicular Carro Hd Noturna 1080p*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Xo2sD6",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985060-MLB118222114722_102026-P.webp",
-  "conferido": "2026-12-17T08:02:33.217653"
+  "conferido": "2026-12-17T14:05:06.929704"
  },
  "3311646": {
   "quando": "2026-12-10T13:33:00.691440",
@@ -264,7 +264,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Adaptador NOHARA CarPlay e Android Auto Sem Fio p/ USB e USB-C*\n\nDe ~R$139~\nPor *R$91* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2sUhfo4\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686925-MLA117764075555_092026-P.webp",
-  "conferido": "2026-12-17T08:02:44.041968"
+  "conferido": "2026-12-17T14:05:12.254527"
  },
  "3323914": {
   "quando": "2026-12-13T18:32:55.736296",
@@ -555,5 +555,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo Vela Bosch Corsa Wind 1.0 8v 94 95 96 97 98 99 2000 01*\n\nDe ~R$92~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Konrby",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960452-MLB78927321180_092024-P.webp"
+ },
+ "shopee:58214180851": {
+  "quando": "2026-12-17T14:04:01.641499",
+  "titulo": "Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1gL1oUPy0e",
+  "publico": null,
+  "produto": "shopee:58214180851",
+  "preco": 503.15,
+  "shopee": [
+   1827668023,
+   58214180851
+  ],
+  "msg": "PsodhPB0EcZaKXM-wmcBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsodhPB0EcZaKXM-wmcBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit*\n\nDe ~R$1143~\nPor *R$503* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1oUPy0e",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw74ua5fo7pe57"
  }
 }
