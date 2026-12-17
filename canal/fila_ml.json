@@ -53,18 +53,6 @@
   "cupom": null
  },
  {
-  "id": "3335282",
-  "quando": "2026-12-17T10:52:06.735114",
-  "titulo": "Kit com 10 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
-  "texto": "*Kit 10 Cuecas Reebok Masculino Boxer Box Microfibra Adulto*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mFMWy3\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp",
-  "link": "https://meli.la/1mFMWy3",
-  "produto": "MLB5387463700",
-  "publico": "masculino",
-  "preco": 78.69,
-  "cupom": null
- },
- {
   "id": "3335254",
   "quando": "2026-12-17T10:52:33.656356",
   "titulo": "Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos",
@@ -89,15 +77,61 @@
   "cupom": null
  },
  {
-  "id": "3335237",
-  "quando": "2026-12-17T10:53:05.627252",
-  "titulo": "Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial",
-  "texto": "*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp",
-  "link": "https://meli.la/1E2ynDj",
-  "produto": "MLB7217867616",
-  "publico": null,
-  "preco": 72.65,
+  "id": "3335441",
+  "quando": "2026-12-17T11:27:05.721413",
+  "titulo": "Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg",
+  "texto": "*Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg- 50 A 52*\n\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ygqMNz",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830468-MLB114008819997_072026-P.webp",
+  "link": "https://meli.la/1ygqMNz",
+  "produto": "MLB4836810617",
+  "publico": "masculino",
+  "preco": 75.66,
   "cupom": null
+ },
+ {
+  "id": "3335466",
+  "quando": "2026-12-17T11:27:13.363107",
+  "titulo": "Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida",
+  "texto": "*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$112* 🔥\n\n🎟️ Cupom: *CHEGOUCUPOM30*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/29md7S6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612869-MLB119394044955_102026-P.webp",
+  "link": "https://meli.la/29md7S6",
+  "produto": "MLB6257162386",
+  "publico": "masculino",
+  "preco": 111.89,
+  "cupom": {
+   "codigo": "CHEGOUCUPOM30",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3335400",
+  "quando": "2026-12-17T11:27:19.074352",
+  "titulo": "Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Enfeite Decoração Natalina",
+  "texto": "*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp",
+  "link": "https://meli.la/2BzfxbD",
+  "produto": "MLB4191026407",
+  "publico": null,
+  "preco": 87.2,
+  "cupom": null
+ },
+ {
+  "id": "3335470",
+  "quando": "2026-12-17T11:27:26.788269",
+  "titulo": "Primer Iluminador Aurora Shine Aura Beauty Jade Picon 30ml",
+  "texto": "*Primer Iluminador Aurora Shine Aura Beauty Jade Picon 30ml*\n\nDe ~R$129~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MELITEMCUPOM*\n💸 Com o cupom: *R$70*\n\n👉 *Pegar promoção:* https://meli.la/1LCqV9J\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_664163-MLB118281901812_102026-P.webp",
+  "link": "https://meli.la/1LCqV9J",
+  "produto": "MLB6696844526",
+  "publico": null,
+  "preco": 99.9,
+  "cupom": {
+   "codigo": "MELITEMCUPOM",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
