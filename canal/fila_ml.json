@@ -53,37 +53,51 @@
   "cupom": null
  },
  {
-  "id": "3335120",
-  "quando": "2026-12-17T10:17:58.902517",
-  "titulo": "Caixa de Som Britania 350W Bluetooth com LED",
-  "texto": "*Caixa De Som Britânia Bluetooth 350w Rms Bcx4601*\n\nDe ~R$599~\nPor *R$329* 🔥\n\n🎟️ Cupom: *TECHMELIMAIS* (10% OFF, até R$100)\n💸 Com o cupom: *R$296*\n\n👉 *Pegar promoção:* https://meli.la/2e3BxyJ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.webp",
-  "link": "https://meli.la/2e3BxyJ",
-  "produto": "MLB42868543",
-  "publico": null,
-  "preco": 329.0,
-  "cupom": {
-   "codigo": "TECHMELIMAIS",
-   "id": "73686",
-   "publicado": "2026-12-17T09:06:01-03:00",
-   "ate": "2026-12-17T23:59:59-0300"
-  }
+  "id": "3335282",
+  "quando": "2026-12-17T10:52:06.735114",
+  "titulo": "Kit com 10 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
+  "texto": "*Kit 10 Cuecas Reebok Masculino Boxer Box Microfibra Adulto*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mFMWy3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp",
+  "link": "https://meli.la/1mFMWy3",
+  "produto": "MLB5387463700",
+  "publico": "masculino",
+  "preco": 78.69,
+  "cupom": null
  },
  {
-  "id": "3335150",
-  "quando": "2026-12-17T10:18:05.686112",
-  "titulo": "Kit Presente Natal Malbec Gold 3 itens O Boticário",
-  "texto": "*Kit Presente Natal Malbec Gold (3 itens) 2026 O Boticário*\n\nDe ~R$382~\nPor *R$250* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n\n👉 *Pegar promoção:* https://meli.la/1JahqGR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864006-MLA117724018120_102026-P.webp",
-  "link": "https://meli.la/1JahqGR",
-  "produto": "MLB80548897",
+  "id": "3335254",
+  "quando": "2026-12-17T10:52:33.656356",
+  "titulo": "Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos",
+  "texto": "*Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos*\n\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pLQN96",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850858-MLB110004900341_042026-P.webp",
+  "link": "https://meli.la/1pLQN96",
+  "produto": "MLB6172401058",
   "publico": null,
-  "preco": 250.0,
-  "cupom": {
-   "codigo": "KITSDEPRESENTE",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
+  "preco": 38.5,
+  "cupom": null
+ },
+ {
+  "id": "3335228",
+  "quando": "2026-12-17T10:52:46.595225",
+  "titulo": "Kit Reparo Caixa Acoplada Completo Mecanismo Universal",
+  "texto": "*Kit Reparo Caixa Acoplada Completo Mecanismo Universal*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppFguu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930662-MLA99627272872_122025-P.webp",
+  "link": "https://meli.la/1ppFguu",
+  "produto": "MLB42328562",
+  "publico": null,
+  "preco": 38.39,
+  "cupom": null
+ },
+ {
+  "id": "3335237",
+  "quando": "2026-12-17T10:53:05.627252",
+  "titulo": "Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial",
+  "texto": "*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp",
+  "link": "https://meli.la/1E2ynDj",
+  "produto": "MLB7217867616",
+  "publico": null,
+  "preco": 72.65,
+  "cupom": null
  }
 ]
