@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T08:02:28.568490",
+  "quando": "2026-12-17T08:30:54.828662",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -292,14 +292,7 @@
    1534000949,
    23294140061
   ],
-  "cupom": null,
-  "msg": "Pspm3NPYLL0Ria8-wm4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pspm3NPYLL0Ria8-wm4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V Baterias Linha Premium Para Carros e Jardins*\n\nA partir de *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2Vu3caLa27",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtxysxdl90jma6",
-  "conferido": "2026-12-15T21:30:52.833100"
+  "cupom": null
  },
  "3324530": {
   "quando": "2026-12-14T08:35:32.762588",
@@ -508,6 +501,11 @@
  "3334375": {
   "quando": "2026-12-17T08:02:31.864178",
   "titulo": "Mini Compressor de Ar Portatil Recarregavél Digital USB Calibrador Pneu Env io Imediato",
+  "loja": "shopee"
+ },
+ "3334650": {
+  "quando": "2026-12-17T08:30:59.514927",
+  "titulo": "Aspirador para Carro Portátil 12v Wap",
   "loja": "shopee"
  }
 }
