@@ -342,23 +342,6 @@
   }
  },
  {
-  "id": "3336458",
-  "quando": "2026-12-17T16:07:21.613651",
-  "titulo": "Perfume Jean Paul Gaultier Divine EDP 30ml Feminino",
-  "texto": "*Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL*\n\nDe ~R$548~\nPor *R$350* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$315*\n\n👉 *Pegar promoção:* https://meli.la/2j729yT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_698840-MLA99902359374_122025-P.webp",
-  "link": "https://meli.la/2j729yT",
-  "produto": "MLB26828241",
-  "publico": "feminino",
-  "preco": 350.0,
-  "cupom": {
-   "codigo": "GSBMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3336469",
   "quando": "2026-12-17T16:07:26.363945",
   "titulo": "Kit 6 Potes 260ml Vidro Com Colher Temperos Condimentos Sal Açúcar Hermético Tampa Cozinha Organização Madock Variedades",
@@ -439,5 +422,58 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3336676",
+  "quando": "2026-12-17T17:17:14.085956",
+  "titulo": "Kit 3 Camiseta Masculina Lisa Básica 100% Algodão",
+  "texto": "*Kit 3 Camiseta Masculina Lisa Básica 100% Algodão*\n\nDe ~R$117~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aqSmNt",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp",
+  "link": "https://meli.la/1aqSmNt",
+  "produto": "MLB5228870088",
+  "publico": "masculino",
+  "preco": 69.56,
+  "cupom": null
+ },
+ {
+  "id": "3336692",
+  "quando": "2026-12-17T17:17:28.076489",
+  "titulo": "Kit com 5 Cuecas Samba Canção Short Malha",
+  "texto": "*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$56* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp",
+  "link": "https://meli.la/2DVkD1t",
+  "produto": "MLB3250794241",
+  "publico": "masculino",
+  "preco": 55.95,
+  "cupom": null
+ },
+ {
+  "id": "3336629",
+  "quando": "2026-12-17T17:17:34.190549",
+  "titulo": "Kit Presente Feminino Coffee Woman Seduction O Boticário",
+  "texto": "*Kit Presente Feminino Coffee Woman Seduction O Boticário*\n\nDe ~R$299~\nPor *R$196* 🔥 no pix\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$182*\n\n👉 *Pegar promoção:* https://meli.la/2A4oabi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp",
+  "link": "https://meli.la/2A4oabi",
+  "produto": "MLB80529458",
+  "publico": "feminino",
+  "preco": 195.93,
+  "cupom": {
+   "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3336607",
+  "quando": "2026-12-17T17:17:49.182331",
+  "titulo": "LEGO Ferrari F2004 e Schumacher 11375",
+  "texto": "*LEGO Icons Ferrari F2004 e Michael Schumacher 11375; Carro de Fórmula 1 para montar; Inclui minifigura de Michael Schumacher; Modelo colecionável para fãs da Fórmula 1; Presente de Natal; 18+*\n\nDe ~R$799~\nPor *R$332* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2bj1Dqc\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759393-MLA120493000811_102026-P.webp",
+  "link": "https://meli.la/2bj1Dqc",
+  "produto": "MLB65450806",
+  "publico": null,
+  "preco": 332.4,
+  "cupom": null
  }
 ]
