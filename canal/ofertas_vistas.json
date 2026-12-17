@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T15:00:32.083284",
+  "quando": "2026-12-17T15:30:26.560312",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:HORADOCUPOM25": {
-  "quando": "2026-11-17T15:30:30.297600",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72114",
-  "publicado": "2026-11-17T10:16:43-03:00",
-  "ate": "2026-12-17T23:59:59-0300"
- },
- "3223498": {
-  "quando": "2026-11-17T15:31:35.645831",
-  "titulo": "Fonte ATX Gamemax 600W GS600 com Cabo PFC Ativo 80 Plus White Preto",
-  "loja": "shopee"
- },
- "3220623": {
-  "quando": "2026-11-17T15:31:37.826587",
-  "titulo": "Fonte Carregador Dell DE-08 65W 110-220V",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3g5KRSoRMi",
-  "publico": null,
-  "produto": "shopee:21099599873",
-  "preco": 48.99,
-  "shopee": [
-   1401777129,
-   21099599873
-  ],
-  "cupom": null
- },
- "3223113": {
-  "quando": "2026-11-17T15:32:46.225544",
-  "titulo": "Tênis Feminino Questar 3 adidas Tecindsilvmtglopur Liso 35 Br",
-  "link": "https://meli.la/2f7zGok",
-  "publico": "feminino",
-  "produto": "MLB4342608635",
-  "preco": 260.09,
-  "cupom": {
-   "codigo": "OFFHOJENOML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-18T11:32:49.938890"
  },
  "3223664": {
   "quando": "2026-11-17T16:00:33.711550",
@@ -26122,15 +26081,7 @@
    1505596012,
    58272487779
   ],
-  "cupom": null,
-  "msg": "PsrPro5l4cBDf0Y-wkwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrPro5l4cBDf0Y-wkwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqNFSuURu8oZKg-18kBq53iqHP95g-CCo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sandália Feminina Rasteira Injetada Leve e Antiderrapante Promoção Envio Imediato*\n\nDe ~R$49~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6mgLPHZb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mv87arunzbiab8",
-  "conferido": "2026-12-16T14:33:17.714210"
+  "cupom": null
  },
  "3325471": {
   "quando": "2026-12-14T15:32:01.395712",
@@ -26144,15 +26095,7 @@
    "id": "73543",
    "publicado": "2026-12-13T09:00:11-03:00",
    "ate": null
-  },
-  "msg": "Pso3yQwsrVn42.U-wtsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso3yQwsrVn42.U-wtsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspnRLmXTK_viVI-1.MBq53iqHP95g-CCs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Camisa Básica Masculina Manga Longa Slim Hering Azul-marinho Lisa M*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n🎟️ Cupom: *PROMOPRAMODA* (10% OFF acima de R$79, até R$20)\n\n👉 *Pegar promoção:* https://meli.la/1fgQRRT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_979625-MLB115382118167_072026-P.webp",
-  "conferido": "2026-12-16T14:33:18.444211"
+  }
  },
  "3326323": {
   "quando": "2026-12-14T16:00:37.989496",
@@ -29075,7 +29018,8 @@
    "120363411869793766@newsletter": "PsrYc6qhvMQh07o-18UBq53iqHP95g-CIo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão*\n\nDe ~R$85~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrPorWD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65",
+  "conferido": "2026-12-17T15:33:06.921146"
  },
  "3335568": {
   "quando": "2026-12-17T12:32:02.923140",
@@ -29275,5 +29219,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Touti My Soul Floral Frutado 100 ml*\n\nDe ~R$149~\nPor *R$123* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NEnzeC\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926294-MLA113770016325_062026-P.webp"
+ },
+ "shopee:55416913665": {
+  "quando": "2026-12-17T15:30:51.666940",
+  "titulo": "Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5Autp5Cb5a",
+  "publico": null,
+  "produto": "shopee:55416913665",
+  "preco": 113.9,
+  "shopee": [
+   1262200225,
+   55416913665
+  ],
+  "msg": "PspYIBu5.Y.dXKM-wkgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspYIBu5.Y.dXKM-wkgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspaN0uOU9JjiAU-1zcBq53iqHP95g-CJY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz*\n\nDe ~R$284~\nPor *R$114* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Autp5Cb5a",
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04"
+ },
+ "3336015": {
+  "quando": "2026-12-17T15:32:00.345531",
+  "titulo": "Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado",
+  "link": "https://meli.la/2cSbsSw",
+  "publico": "masculino",
+  "produto": "MLB79786562",
+  "preco": 37.9,
+  "cupom": null,
+  "msg": "PsrkB2njAfpKsug-wlABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrkB2njAfpKsug-wlABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqU5Gt0dVy_gek-19kBq53iqHP95g-CJc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado*\n\nDe ~R$79~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2cSbsSw\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742801-MLA118694317242_102026-P.webp"
  }
 }
