@@ -1,31 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T10:00:31.141366",
+  "quando": "2026-12-17T10:30:30.125609",
   "titulo": "ultima rodada da nuvem"
- },
- "3222247": {
-  "quando": "2026-11-17T10:30:30.089441",
-  "titulo": "Vestido Curto Manga Longa em Ribana Com Sobreposição",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVRwLs0Fj",
-  "publico": "feminino",
-  "produto": "shopee:58221005025",
-  "preco": 139.99,
-  "shopee": [
-   1024179833,
-   58221005025
-  ],
-  "cupom": null
- },
- "3221978": {
-  "quando": "2026-11-17T10:31:36.918977",
-  "titulo": "Mochila Masculina Couro Sintetico Escolar Executiva Grande",
-  "link": "https://meli.la/1ZnbVoT",
-  "publico": "masculino",
-  "produto": "MLB7381665554",
-  "preco": 55.69,
-  "cupom": null,
-  "encerrada": "2026-11-18T08:02:58.773140"
  },
  "cupom:MAISOFERTAS30": {
   "quando": "2026-11-17T11:00:34.102226",
@@ -26218,15 +26194,7 @@
    1494995608,
    53972299823
   ],
-  "cupom": null,
-  "msg": "Pspe4d5Qtm_HbO4-ws4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspe4d5Qtm_HbO4-ws4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqFC2VJXHzO4J8-1wMBq53iqHP95g-CBY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*HUAWEI WATCH GT 7 46mm | Smartwatch Relógio | GPS Integrado | AMOLED 1,47\" | 5 ATM + IP69*\n\nDe ~R$2284~\nPor *R$1599* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pva8VpVqT",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw040zl1nitcd4",
-  "conferido": "2026-12-16T08:02:03.499441"
+  "cupom": null
  },
  "3325103": {
   "quando": "2026-12-14T10:30:35.957234",
@@ -26285,15 +26253,7 @@
    "id": "73551",
    "publicado": "2026-12-14T10:12:21-03:00",
    "ate": null
-  },
-  "msg": "Psr5oCvm57poiMA-wjMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr5oCvm57poiMA-wjMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrxTJ9bL9ElA0E-18sBq53iqHP95g-CBc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Burberry Goddess Perfume Feminino Edp 50ml*\n\nDe ~R$808~\nPor *R$508* 🔥\n\n🎟️ Cupom: *MELIRO* (R$40 OFF acima de R$399)\n💸 Com o cupom: *R$468*\n\n👉 *Pegar promoção:* https://meli.la/15LVAk9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964704-MLA84841212117_052025-P.webp",
-  "conferido": "2026-12-15T21:00:55.592744"
+  }
  },
  "3325158": {
   "quando": "2026-12-14T10:58:22.913742",
@@ -28101,7 +28061,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml*\n\nDe ~R$309~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2gRbtb9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948431-MLB113906318145_062026-P.webp",
-  "conferido": "2026-12-16T20:30:41.352588"
+  "conferido": "2026-12-17T10:33:18.806840"
  },
  "3329961": {
   "quando": "2026-12-15T17:00:37.111375",
@@ -28153,7 +28113,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jean Paul Gaultier Le Beau Narcisse Eau De Parfum - Perfume Masculino 75ml*\n\nPor *R$694* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ViDMSb\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740741-MLB117960795458_102026-P.webp",
-  "conferido": "2026-12-16T21:01:15.154069"
+  "conferido": "2026-12-17T10:33:27.950721"
  },
  "3329920": {
   "quando": "2026-12-15T17:02:02.565506",
@@ -28170,7 +28130,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Masculinas Academia + 3 Camisetas Dry Fit*\n\nDe ~R$149~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RneSVx",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_664505-MLB120909948967_112026-P.webp",
-  "conferido": "2026-12-16T21:01:17.837957"
+  "conferido": "2026-12-17T10:33:30.730871"
  },
  "3329864": {
   "quando": "2026-12-15T17:30:33.874668",
@@ -28775,7 +28735,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera Good Girl Eau de Parfum 150 ml feminino*\n\nDe ~R$1128~\nPor *R$744* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$709*\n\n👉 *Pegar promoção:* https://meli.la/1GX1rhk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_950204-MLA49695604575_042022-P.webp",
-  "conferido": "2026-12-16T21:01:09.386609"
+  "conferido": "2026-12-17T10:33:21.981724"
  },
  "3332621": {
   "quando": "2026-12-16T14:32:09.370252",
@@ -28792,7 +28752,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Polo Aramis Masculina | Piquet Lisa Branca/preta Branca/preta M/m*\n\nDe ~R$556~\nPor *R$261* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16kFbgr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962228-MLB109418436892_042026-P.webp",
-  "conferido": "2026-12-16T21:01:12.337947"
+  "conferido": "2026-12-17T10:33:24.926219"
  },
  "3332630": {
   "quando": "2026-12-16T15:00:35.701734",
@@ -28814,7 +28774,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Treino Masculina Lisa Básica Academia Secar*\n\nPor *R$51* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wSYqJZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789604-MLB117700299222_102026-P.webp",
-  "conferido": "2026-12-16T21:01:20.594585"
+  "conferido": "2026-12-17T10:33:33.597657"
  },
  "3332488": {
   "quando": "2026-12-16T15:01:47.168549",
@@ -29401,5 +29361,97 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Picape Carro Brinquedo De Controle Remoto Com Duas Baterias Cinza Carro De Controle*\n\nDe ~R$138~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1koXqsd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_753930-MLB123671255615_122026-P.webp"
+ },
+ "3335175": {
+  "quando": "2026-12-17T10:30:38.179416",
+  "titulo": "Motorola Moto G17 4G 128GB Rosa",
+  "loja": "shopee"
+ },
+ "3335199": {
+  "quando": "2026-12-17T10:30:40.940088",
+  "titulo": "Paçoca Pouco Açúcar Pacote 2Kg com 50 und",
+  "loja": "shopee"
+ },
+ "3335153": {
+  "quando": "2026-12-17T10:30:42.227918",
+  "titulo": "Sandalia 3D Menino e Menina",
+  "loja": "shopee"
+ },
+ "3335176": {
+  "quando": "2026-12-17T10:30:46.019804",
+  "titulo": "FENO GREGO FÓRMULA COMPLETA - 60 CÁPSULAS - TESTO APEX VITA",
+  "loja": "shopee"
+ },
+ "3335187": {
+  "quando": "2026-12-17T10:30:49.613716",
+  "titulo": "Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43LR6700PSA HDR10 Pro",
+  "loja": "shopee"
+ },
+ "3335105": {
+  "quando": "2026-12-17T10:30:50.368259",
+  "titulo": "Beliche Madeira Maciça Dubai Multimóveis 2 em 1 Vira 2 Camas Colchão 78 ou 88x188cm CR4137",
+  "loja": "shopee"
+ },
+ "3335203": {
+  "quando": "2026-12-17T10:30:52.918907",
+  "titulo": "Lavadora Automática 13kg Colormaq LCA 13 Branca 110V",
+  "loja": "shopee"
+ },
+ "3335151": {
+  "quando": "2026-12-17T10:30:54.204089",
+  "titulo": "Smart TV Hisense 55 UHD 4K QLED 55Q6QV com HDR10+",
+  "loja": "shopee"
+ },
+ "3335213": {
+  "quando": "2026-12-17T10:30:54.974441",
+  "titulo": "Jogo de toalhas Buddemeyer Doris Banho 5 peças",
+  "loja": "shopee"
+ },
+ "3335117": {
+  "quando": "2026-12-17T10:30:57.583800",
+  "titulo": "Memória Ram DDR5 8GB para Pc 5600mhz SAMSUNGADATAZILIAKingston para PC GAMER UPGRADE",
+  "loja": "shopee"
+ },
+ "3335150": {
+  "quando": "2026-12-17T10:30:59.688657",
+  "titulo": "Kit Presente Natal Malbec Gold 3 itens O Boticário",
+  "link": "https://meli.la/1JahqGR",
+  "publico": null,
+  "produto": "MLB80548897",
+  "preco": 250.0,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspUjW7aklQm1W8-wqEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspUjW7aklQm1W8-wqEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoCZGPRuBFPjw0-16sBq53iqHP95g-CII"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Presente Natal Malbec Gold (3 itens) 2026 O Boticário*\n\nDe ~R$382~\nPor *R$250* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n\n👉 *Pegar promoção:* https://meli.la/1JahqGR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864006-MLA117724018120_102026-P.webp"
+ },
+ "3335120": {
+  "quando": "2026-12-17T10:32:10.821529",
+  "titulo": "Caixa de Som Britania 350W Bluetooth com LED",
+  "link": "https://meli.la/2e3BxyJ",
+  "publico": null,
+  "produto": "MLB42868543",
+  "preco": 329.0,
+  "cupom": {
+   "codigo": "TECHMELIMAIS",
+   "id": "73686",
+   "publicado": "2026-12-17T09:06:01-03:00",
+   "ate": "2026-12-17T23:59:59-0300"
+  },
+  "msg": "PsoTUxkI5CkKMx8-wt8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoTUxkI5CkKMx8-wt8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspKzt8tmvhuzUg-138Bq53iqHP95g-CIM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Britânia Bluetooth 350w Rms Bcx4601*\n\nDe ~R$599~\nPor *R$329* 🔥\n\n🎟️ Cupom: *TECHMELIMAIS* (10% OFF, até R$100)\n💸 Com o cupom: *R$296*\n\n👉 *Pegar promoção:* https://meli.la/2e3BxyJ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.webp"
  }
 }
