@@ -202,18 +202,6 @@
   "cupom": null
  },
  {
-  "id": "3335868",
-  "quando": "2026-12-17T13:47:13.555106",
-  "titulo": "Kit 2 Camisetas Aramis Basic Lisa Brancaazul Marinho Xxlggg Lisa",
-  "texto": "*Kit 2 Camisetas Aramis Basic Lisa Branca/azul Marinho Xxl/ggg Lisa*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2wppe2D\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp",
-  "link": "https://meli.la/2wppe2D",
-  "produto": "MLB5573163091",
-  "publico": "masculino",
-  "preco": 199.99,
-  "cupom": null
- },
- {
   "id": "3335907",
   "quando": "2026-12-17T13:47:18.363832",
   "titulo": "Fone Esportivo Hancdon Q16S Bluetooth 5.3",
@@ -241,5 +229,53 @@
    "publicado": "2026-12-17T09:06:01-03:00",
    "ate": "2026-12-17T23:59:59-0300"
   }
+ },
+ {
+  "id": "3336020",
+  "quando": "2026-12-17T14:22:05.662126",
+  "titulo": "Kit Com 4 Cuecas Microfibra Mash Sem Costura",
+  "texto": "*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp",
+  "link": "https://meli.la/1VKkMx9",
+  "produto": "MLB5186467460",
+  "publico": "masculino",
+  "preco": 64.72,
+  "cupom": null
+ },
+ {
+  "id": "3335953",
+  "quando": "2026-12-17T14:22:13.459011",
+  "titulo": "Kit 4 Cuecas Algodão Polo Wear Sortido",
+  "texto": "*Kit 4 Cuecas Algodão Polo Wear Sortido Sortido Liso M*\n\nDe ~R$129~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qrjePy\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_906047-MLB111188885833_052026-P.webp",
+  "link": "https://meli.la/2qrjePy",
+  "produto": "MLB4589990049",
+  "publico": "masculino",
+  "preco": 53.99,
+  "cupom": null
+ },
+ {
+  "id": "3336015",
+  "quando": "2026-12-17T14:22:18.094235",
+  "titulo": "Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado",
+  "texto": "*Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado*\n\nDe ~R$79~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2cSbsSw\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742801-MLA118694317242_102026-P.webp",
+  "link": "https://meli.la/2cSbsSw",
+  "produto": "MLB79786562",
+  "publico": "masculino",
+  "preco": 37.9,
+  "cupom": null
+ },
+ {
+  "id": "3336014",
+  "quando": "2026-12-17T14:22:26.422424",
+  "titulo": "Kit com 6 Pares Meias Sapatilha Lupo",
+  "texto": "*Kit De 6 Pares De Meias Masculino E Feminino Sapatilha Lupo Branco Liso 45-48*\n\nDe ~R$79~\nPor *R$34* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1gx3iRz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_610282-MLB108041403060_032026-P.webp",
+  "link": "https://meli.la/1gx3iRz",
+  "produto": "MLB6433765644",
+  "publico": "masculino",
+  "preco": 34.2,
+  "cupom": null
  }
 ]
