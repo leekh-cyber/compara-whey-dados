@@ -77,18 +77,6 @@
   "cupom": null
  },
  {
-  "id": "3335400",
-  "quando": "2026-12-17T11:27:19.074352",
-  "titulo": "Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Enfeite Decoração Natalina",
-  "texto": "*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp",
-  "link": "https://meli.la/2BzfxbD",
-  "produto": "MLB4191026407",
-  "publico": null,
-  "preco": 87.2,
-  "cupom": null
- },
- {
   "id": "3335470",
   "quando": "2026-12-17T11:27:26.788269",
   "titulo": "Primer Iluminador Aurora Shine Aura Beauty Jade Picon 30ml",
@@ -104,18 +92,6 @@
    "publicado": null,
    "ate": null
   }
- },
- {
-  "id": "3335568",
-  "quando": "2026-12-17T12:02:06.087990",
-  "titulo": "Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M",
-  "texto": "*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp",
-  "link": "https://meli.la/16Epz7F",
-  "produto": "MLB5042068349",
-  "publico": "feminino",
-  "preco": 100.99,
-  "cupom": null
  },
  {
   "id": "3334717",
@@ -151,6 +127,54 @@
   "produto": "MLB5533671703",
   "publico": null,
   "preco": 63.48,
+  "cupom": null
+ },
+ {
+  "id": "3335650",
+  "quando": "2026-12-17T12:37:05.743052",
+  "titulo": "Perfume Al Wataniah Attar Al Wesal Gold Edp Masculino -100ml",
+  "texto": "*Al Wataniah Attar Al Wesal EDP 100ml*\n\nDe ~R$319~\nPor *R$139* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2T4GSdx",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_901115-MLA97791891666_112025-P.webp",
+  "link": "https://meli.la/2T4GSdx",
+  "produto": "MLB62129517",
+  "publico": "masculino",
+  "preco": 138.59,
+  "cupom": null
+ },
+ {
+  "id": "3335675",
+  "quando": "2026-12-17T12:37:16.823307",
+  "titulo": "Versace Eros Parfum Masculino Amadeirado 200ml",
+  "texto": "*Versace Eros Parfum Masculino Amadeirado 200ml*\n\nDe ~R$1399~\nPor *R$760* 🔥\n\n👉 *Pegar promoção:* https://meli.la/14ib3cX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_736859-MLU73570680922_122023-P.webp",
+  "link": "https://meli.la/14ib3cX",
+  "produto": "MLB29340161",
+  "publico": "masculino",
+  "preco": 759.86,
+  "cupom": null
+ },
+ {
+  "id": "3335644",
+  "quando": "2026-12-17T12:37:25.943061",
+  "titulo": "Perfume Arabe Rayhaan Lion EDP 100ml",
+  "texto": "*Perfume Árabe Rayhaan Lion Masculino Eau de Parfum 100ml*\n\nPor *R$166* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PE7LNk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636704-MLA98805275789_112025-P.webp",
+  "link": "https://meli.la/1PE7LNk",
+  "produto": "MLB51434741",
+  "publico": null,
+  "preco": 166.0,
+  "cupom": null
+ },
+ {
+  "id": "3335619",
+  "quando": "2026-12-17T12:37:37.882571",
+  "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI",
+  "texto": "*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp",
+  "link": "https://meli.la/2vxKX6e",
+  "produto": "MLB52053574",
+  "publico": null,
+  "preco": 937.8,
   "cupom": null
  }
 ]
