@@ -8344,7 +8344,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/tasty-iso-proteina-isolada-hidrolisada-adaptogen-900g-whey-sabor-doce-de-leite/p/MLB51911002",
-          "valor": 351.71,
+          "valor": 367.68,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -8494,7 +8494,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 351.71
+              "valor": 367.68
             }
           ]
         },
@@ -18608,7 +18608,7 @@
     "adaptogen-tasty-whey-3w": {
       "oferta": {
         "afiliado": "",
-        "valor": 215.0,
+        "valor": 216.0,
         "loja": "Mercado Livre",
         "data": "2026-12-17",
         "url": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sem-sabor-x-900g/p/MLB61630221"
@@ -18886,7 +18886,7 @@
         },
         {
           "data": "2026-12-17",
-          "valor": 215.0,
+          "valor": 216.0,
           "loja": "Mercado Livre"
         }
       ],
@@ -19099,7 +19099,7 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/whey-protein-adaptogen-science-tasty-gourmet-3w-em-po-sem-sabor-x-900g/p/MLB61630221",
-          "valor": 215.0,
+          "valor": 216.0,
           "data": "2026-12-17",
           "embalagem": 900,
           "historico": [
@@ -19249,7 +19249,7 @@
             },
             {
               "data": "2026-12-17",
-              "valor": 215.0
+              "valor": 216.0
             }
           ]
         },
@@ -19416,10 +19416,10 @@
     "essential-cacao-whey": {
       "oferta": {
         "afiliado": "",
-        "valor": 286.0,
-        "loja": "Mercado Livre",
-        "data": "2026-12-16",
-        "url": "https://www.mercadolivre.com.br/cacao-whey-protein-isolado-e-hidrolisado-420g-essential-nutrition/p/MLB29712868"
+        "valor": 297.0,
+        "loja": "Droga Raia",
+        "data": "2026-12-17",
+        "url": "https://www.drogaraia.com.br/cacao-whey-essential-nutrition-420g-948525.html"
       },
       "historico": [
         {
@@ -19681,6 +19681,11 @@
           "data": "2026-12-16",
           "valor": 286.0,
           "loja": "Mercado Livre"
+        },
+        {
+          "data": "2026-12-17",
+          "valor": 297.0,
+          "loja": "Droga Raia"
         }
       ],
       "lojas": [
@@ -19892,8 +19897,8 @@
         {
           "loja": "Mercado Livre",
           "url": "https://www.mercadolivre.com.br/cacao-whey-protein-isolado-e-hidrolisado-420g-essential-nutrition/p/MLB29712868",
-          "valor": 286.0,
-          "data": "2026-12-16",
+          "valor": 337.5,
+          "data": "2026-12-17",
           "embalagem": 420,
           "historico": [
             {
@@ -20039,6 +20044,10 @@
             {
               "data": "2026-12-16",
               "valor": 286.0
+            },
+            {
+              "data": "2026-12-17",
+              "valor": 337.5
             }
           ]
         },
