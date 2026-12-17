@@ -1,73 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T09:00:33.129798",
+  "quando": "2026-12-17T09:30:34.144974",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:CARRINHONOML": {
-  "quando": "2026-11-17T09:30:35.704606",
-  "titulo": "Mercado Livre: cupom de 20% OFF em Casa e Decoração",
-  "id": "72112",
-  "publicado": "2026-11-17T09:17:12-03:00",
-  "ate": "2026-11-17T23:59:59-0300",
-  "encerrada": "2026-11-18T08:03:06.590131"
- },
- "3221789": {
-  "quando": "2026-11-17T09:31:40.922716",
-  "titulo": "KIT NIVEA Loção Hidratante Milk Pele Seca a Extrasseca 400ml 2 Unidades",
-  "loja": "shopee"
- },
- "3221586": {
-  "quando": "2026-11-17T09:31:41.814974",
-  "titulo": "Fralda Pampers Confort Sec Jumbo Plus M com 148 Unidades",
-  "loja": "shopee"
- },
- "3221757": {
-  "quando": "2026-11-17T09:31:42.632435",
-  "titulo": "Shampoo Mamãe e Bebê 200ml",
-  "loja": "shopee"
- },
- "3221644": {
-  "quando": "2026-11-17T09:31:43.524866",
-  "titulo": "Lenços Umedecidos Pampers Carícia de Bebê 576 unidades",
-  "loja": "shopee"
- },
- "3221668": {
-  "quando": "2026-11-17T09:31:44.386089",
-  "titulo": "Shampoo Mamãe e Bebê 200ml - Natura",
-  "loja": "shopee"
- },
- "3221895": {
-  "quando": "2026-11-17T09:31:45.217287",
-  "titulo": "Console Nintendo Switch OLED + Super Mario Bros + 3 Meses NSO",
-  "loja": "shopee"
- },
- "3221695": {
-  "quando": "2026-11-17T09:31:46.143225",
-  "titulo": "Caixa de Som JBL Partybox Stage 320",
-  "loja": "shopee"
- },
- "3221608": {
-  "quando": "2026-11-17T09:31:46.977903",
-  "titulo": "Tapete de Porta Natalino 40x60cm Emborrachado Antiderrapante Feliz Natal Papai Noel Decoração Natal Estampado",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5q9ocjWDwH",
-  "publico": null,
-  "produto": "shopee:58270326089",
-  "preco": 25.9,
-  "shopee": [
-   1767477931,
-   58270326089
-  ],
-  "cupom": null
- },
- "3221602": {
-  "quando": "2026-11-17T09:32:52.778115",
-  "titulo": "Kit 4 Camisetas Sandrini Dry-Fit",
-  "link": "https://meli.la/2pae6io",
-  "publico": "masculino",
-  "produto": "MLB4592320910",
-  "preco": 78.99,
-  "cupom": null
  },
  "3221891": {
   "quando": "2026-11-17T10:00:37.051689",
@@ -26267,14 +26201,6 @@
    23394735827
   ],
   "cupom": null,
-  "msg": "PsqjHDnKvzJ3q6g-wr0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqjHDnKvzJ3q6g-wr0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq3KYUwhHqjBAo-19MBq53iqHP95g-CBI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som K12 Bluetooth Portátil com 1 ou 2 Microfones Mini Alto-Falante Karaokê*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOg87mJMR",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zu0-mikpskoj21og40",
-  "conferido": "2026-12-16T08:00:50.216404",
   "encerrada": "2026-12-16T08:02:01.791111"
  },
  "3322531": {
@@ -26294,15 +26220,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqpioXAnYo5Zxw-ws8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqpioXAnYo5Zxw-ws8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspKy87ARsYsXdo-19sBq53iqHP95g-CBM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tenis Mormaii Masculino Urban One Casual Conforto Original*\n\nDe ~R$189~\nPor *R$140* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$115*\n\n👉 *Pegar promoção:* https://meli.la/2gjAZQM",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914778-MLB100279473276_122025-P.webp",
-  "conferido": "2026-12-16T09:00:42.637527"
+  }
  },
  "3324858": {
   "quando": "2026-12-14T10:00:46.807639",
@@ -28112,7 +28030,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Phantom Masculino Eau de Toilette 150 mL Recarregável*\n\nDe ~R$999~\nPor *R$669* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$634*\n\n👉 *Pegar promoção:* https://meli.la/23LiVLa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_935666-MLA93897088621_102025-P.webp",
-  "conferido": "2026-12-16T18:02:57.050235"
+  "conferido": "2026-12-17T09:30:37.984172"
  },
  "3329485": {
   "quando": "2026-12-15T15:31:56.282123",
@@ -28134,7 +28052,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rabanne Phantom Elixir - Perfume Masculino 100ml*\n\nPor *R$530* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$482*\n\n👉 *Pegar promoção:* https://meli.la/1amtHgW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_878837-MLA82771455843_022025-P.webp",
-  "conferido": "2026-12-16T18:02:59.972782"
+  "conferido": "2026-12-17T09:30:41.085003"
  },
  "3329505": {
   "quando": "2026-12-15T16:00:35.747449",
@@ -28181,7 +28099,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Asad Bourbon 100ml marca Isabelle La Belle*\n\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1R5rdgk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_682372-MLA103217659554_012026-P.webp",
-  "conferido": "2026-12-16T18:33:39.273521"
+  "conferido": "2026-12-17T09:33:10.118897"
  },
  "3329518": {
   "quando": "2026-12-15T16:01:53.012330",
@@ -28198,7 +28116,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista De Carrinhos Policial Brinquedo Infantil Corrida Azul*\n\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22J3XDU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_625524-MLA117438820942_102026-P.webp",
-  "conferido": "2026-12-16T18:33:42.388155"
+  "conferido": "2026-12-17T09:33:13.180052"
  },
  "3329718": {
   "quando": "2026-12-15T16:30:16.025775",
@@ -29284,7 +29202,9 @@
    "120363411869793766@newsletter": "Psoj8fD71a3xuiY-11sBq53iqHP95g-CH4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Shampoo Johnson's Baby Glicerina Hipoalergênico 750ml*\n\nDe ~R$62~\nPor *R$30* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1Rp9AJ4\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973923-MLA99918118901_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_973923-MLA99918118901_112025-P.webp",
+  "conferido": "2026-12-17T09:30:44.113860",
+  "encerrada": "2026-12-17T09:31:55.259537"
  },
  "3332619": {
   "quando": "2026-12-16T18:32:32.695197",
@@ -29300,7 +29220,9 @@
    "120363411869793766@newsletter": "PsrovTifSBeTOx4-14UBq53iqHP95g-CH8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Compativel Com iPhone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium*\n\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hDmYcw",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_954912-MLB123225290673_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_954912-MLB123225290673_122026-P.webp",
+  "conferido": "2026-12-17T09:31:57.259677",
+  "encerrada": "2026-12-17T09:33:08.118764"
  },
  "3333498": {
   "quando": "2026-12-16T19:00:45.312271",
@@ -29470,6 +29392,26 @@
  "3334694": {
   "quando": "2026-12-17T09:00:42.149024",
   "titulo": "Gabinete Gamer Mancer CV700B, Mini-Tower, Lateral de Vidro, Com 2 Fans, Preto",
+  "loja": "shopee"
+ },
+ "3334801": {
+  "quando": "2026-12-17T09:30:35.889916",
+  "titulo": "Smart Tv 40 Aoc Led Full Hd Roku Tv Conversor Digital",
+  "loja": "shopee"
+ },
+ "3334788": {
+  "quando": "2026-12-17T09:30:36.386612",
+  "titulo": "Placa Mãe Maxsun Challenger B850M-K Chipset B850 AMD AM5 mATX DDR5",
+  "loja": "shopee"
+ },
+ "3334789": {
+  "quando": "2026-12-17T09:30:36.872304",
+  "titulo": "Monitor Gamer Pichau Athen V3S 27 Pol IPS FHD 1ms 100Hz HDMIVGA PG-ATH27V3S-BL0",
+  "loja": "shopee"
+ },
+ "3334790": {
+  "quando": "2026-12-17T09:30:37.410386",
+  "titulo": "Console Nintendo Switch Lite - Turquesa",
   "loja": "shopee"
  }
 }
