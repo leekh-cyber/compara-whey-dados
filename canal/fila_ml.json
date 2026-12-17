@@ -77,35 +77,6 @@
   "cupom": null
  },
  {
-  "id": "3335441",
-  "quando": "2026-12-17T11:27:05.721413",
-  "titulo": "Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg",
-  "texto": "*Kit 6 Camisas Masculinas Para Academia Leve Confortável Marinho | Branco | Cinza | Preto | Verde Militar | Vermelho Xgg- 50 A 52*\n\nPor *R$76* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ygqMNz",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830468-MLB114008819997_072026-P.webp",
-  "link": "https://meli.la/1ygqMNz",
-  "produto": "MLB4836810617",
-  "publico": "masculino",
-  "preco": 75.66,
-  "cupom": null
- },
- {
-  "id": "3335466",
-  "quando": "2026-12-17T11:27:13.363107",
-  "titulo": "Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida",
-  "texto": "*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$112* 🔥\n\n🎟️ Cupom: *CHEGOUCUPOM30*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/29md7S6",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612869-MLB119394044955_102026-P.webp",
-  "link": "https://meli.la/29md7S6",
-  "produto": "MLB6257162386",
-  "publico": "masculino",
-  "preco": 111.89,
-  "cupom": {
-   "codigo": "CHEGOUCUPOM30",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3335400",
   "quando": "2026-12-17T11:27:19.074352",
   "titulo": "Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Enfeite Decoração Natalina",
@@ -133,5 +104,53 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3335568",
+  "quando": "2026-12-17T12:02:06.087990",
+  "titulo": "Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M",
+  "texto": "*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp",
+  "link": "https://meli.la/16Epz7F",
+  "produto": "MLB5042068349",
+  "publico": "feminino",
+  "preco": 100.99,
+  "cupom": null
+ },
+ {
+  "id": "3334717",
+  "quando": "2026-12-17T12:02:23.987309",
+  "titulo": "Pulseira De Relógio Para Omega X Swatch Moonswatch 20 Mm Bra Branco 2 Cm",
+  "texto": "*Pulseira De Relógio Para Omega X Swatch Moonswatch 20 Mm Bra Branco 2 Cm*\n\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2bseoJR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_763068-MLA113971389735_062026-P.webp",
+  "link": "https://meli.la/2bseoJR",
+  "produto": "MLB74699344",
+  "publico": null,
+  "preco": 89.9,
+  "cupom": null
+ },
+ {
+  "id": "3335557",
+  "quando": "2026-12-17T12:03:00.446979",
+  "titulo": "Kit Canetinhas Touch 60 Cores Colorir Desenho Bobbie Goods Colorido",
+  "texto": "*Kit Canetinhas Touch 60 Cores Colorir Desenho Bobbie Goods Colorido*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19x9F92",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993506-MLB112358960834_062026-P.webp",
+  "link": "https://meli.la/19x9F92",
+  "produto": "MLB6935837446",
+  "publico": null,
+  "preco": 22.99,
+  "cupom": null
+ },
+ {
+  "id": "3335166",
+  "quando": "2026-12-17T12:03:12.138160",
+  "titulo": "Kit colcha cobre leito boutis ultrasonic dupla face 3 pecas",
+  "texto": "*Kit Colcha Cobre Leito Boutis Ultrasonic Dupla Face 3 Peças Coral-claro Casal - Aurora*\n\nDe ~R$74~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/14ZfukD\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842082-MLB121124838687_112026-P.webp",
+  "link": "https://meli.la/14ZfukD",
+  "produto": "MLB5533671703",
+  "publico": null,
+  "preco": 63.48,
+  "cupom": null
  }
 ]
