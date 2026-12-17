@@ -267,18 +267,6 @@
   "cupom": null
  },
  {
-  "id": "3336148",
-  "quando": "2026-12-17T14:57:45.922052",
-  "titulo": "Perfume Feminino Touti My Soul Floral Frutado 100 ml",
-  "texto": "*Perfume Feminino Touti My Soul Floral Frutado 100 ml*\n\nDe ~R$149~\nPor *R$123* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NEnzeC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926294-MLA113770016325_062026-P.webp",
-  "link": "https://meli.la/1NEnzeC",
-  "produto": "MLB49492439",
-  "publico": "feminino",
-  "preco": 122.99,
-  "cupom": null
- },
- {
   "id": "3336143",
   "quando": "2026-12-17T14:57:55.001838",
   "titulo": "Progressiva Profissional Sem Formol 1l Com Reconstrutor Sos",
@@ -312,6 +300,64 @@
   "produto": "MLB61642613",
   "publico": null,
   "preco": 76.34,
+  "cupom": null
+ },
+ {
+  "id": "3336266",
+  "quando": "2026-12-17T15:32:05.595707",
+  "titulo": "Essencial Ato Deo Parfum Natura Masculino 100 Ml",
+  "texto": "*Essencial Ato Deo Parfum Natura Masculino 100 Ml*\n\nDe ~R$199~\nPor *R$140* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$104*\n\n👉 *Pegar promoção:* https://meli.la/2WHgh1V",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_737860-MLA117096376941_092026-P.webp",
+  "link": "https://meli.la/2WHgh1V",
+  "produto": "MLB23248424",
+  "publico": "masculino",
+  "preco": 139.93,
+  "cupom": {
+   "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3336291",
+  "quando": "2026-12-17T15:32:13.139257",
+  "titulo": "Perfume Carolina Herrera Good Girl Blush Elixir EDP 30ml Feminino",
+  "texto": "*Good Girl Blush Elixir Carolina Herrera Eau De Parfum - Perfume Feminino 30ml*\n\nDe ~R$548~\nPor *R$315* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$283*\n\n👉 *Pegar promoção:* https://meli.la/19YMgzK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_962088-MLB119737454498_112026-P.webp",
+  "link": "https://meli.la/19YMgzK",
+  "produto": "MLB3722220179",
+  "publico": "feminino",
+  "preco": 315.0,
+  "cupom": {
+   "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3336288",
+  "quando": "2026-12-17T15:32:17.049002",
+  "titulo": "Perfume Arabe Armaf Club De Nuit Maleka Edp Feminino 105ml",
+  "texto": "*Perfume Árabe Armaf Club De Nuit Maleka Edp Feminino 105ml*\n\nDe ~R$396~\nPor *R$278* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HrrXmJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_640798-MLB115398441616_082026-P.webp",
+  "link": "https://meli.la/1HrrXmJ",
+  "produto": "MLB5105663095",
+  "publico": "feminino",
+  "preco": 277.83,
+  "cupom": null
+ },
+ {
+  "id": "3336277",
+  "quando": "2026-12-17T15:32:27.020504",
+  "titulo": "Smartwatch Foxbox Bw0639 Sport Preto Com Tela De 2.01\" E Resistência Ip68",
+  "texto": "*Smartwatch FoxBox BW0639 Sport Preto com Tela de 2.01\" e Resistência IP68*\n\nPor *R$143* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1MzN55a",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_818519-MLA109955677689_042026-P.webp",
+  "link": "https://meli.la/1MzN55a",
+  "produto": "MLB64214429",
+  "publico": null,
+  "preco": 143.19,
   "cupom": null
  }
 ]
