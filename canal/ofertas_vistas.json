@@ -1,38 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T16:30:27.780205",
+  "quando": "2026-12-17T17:00:38.673628",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MEUDESCONTOOBRA": {
-  "quando": "2026-11-17T17:00:29.791128",
-  "titulo": "20% OFF em Ferramentas e Construção com cupom Mercado Livre",
-  "id": "72110",
-  "publicado": "2026-11-17T09:17:11-03:00",
-  "ate": "2026-11-17T23:59:59-0300",
-  "encerrada": "2026-11-18T08:03:12.154497"
- },
- "3223768": {
-  "quando": "2026-11-17T17:01:35.432887",
-  "titulo": "Lanolina EllaMamy 50g",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/60TFJvjeFf",
-  "publico": null,
-  "produto": "shopee:58250622619",
-  "preco": 25.79,
-  "shopee": [
-   1561230028,
-   58250622619
-  ],
-  "cupom": null
- },
- "3223868": {
-  "quando": "2026-11-17T17:02:45.121295",
-  "titulo": "Kit 2 Camiseta Lupo Masculina Básica Raglan Dry-fit Sport.",
-  "link": "https://meli.la/1a9Sjc2",
-  "publico": "masculino",
-  "produto": "MLB6777317000",
-  "preco": 121.0,
-  "cupom": null
  },
  "3224140": {
   "quando": "2026-11-17T17:30:30.751332",
@@ -26123,15 +26092,7 @@
    482939517,
    22694758903
   ],
-  "cupom": null,
-  "msg": "PsodE1SZUzu6XI4-wuwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsodE1SZUzu6XI4-wuwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqbpOmRvJ2Nw8g-1ygBq53iqHP95g-CDA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Processador Elétrico de Alimentos 2/3L para Carne e Legumes com 5 Modos e Fácil Limpeza*\n\nDe ~R$154~\nA partir de *R$74* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjdB8nl6B",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mw9oe1igrw8wae",
-  "conferido": "2026-12-16T14:33:16.120512"
+  "cupom": null
  },
  "3322496": {
   "quando": "2026-12-14T17:01:51.655899",
@@ -26145,15 +26106,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsppT2vxBbHRbtY-wg0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsppT2vxBbHRbtY-wg0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoP4be9SnNCeEA-1zUBq53iqHP95g-CDE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Calça Alfaiataria Vicenza Masculina Confort Em Promoção*\n\nDe ~R$259~\nPor *R$166* 🔥\n\n🎟️ Cupom: *CORREAGORA*\n💸 Com o cupom: *R$143*\n\n👉 *Pegar promoção:* https://meli.la/2UajYFA",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641674-MLB110932497672_052026-P.webp",
-  "conferido": "2026-12-16T11:00:52.741230"
+  }
  },
  "3326730": {
   "quando": "2026-12-14T17:30:31.298226",
@@ -28031,7 +27984,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera Good Girl Eau de Parfum 150 ml feminino*\n\nDe ~R$1128~\nPor *R$744* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$709*\n\n👉 *Pegar promoção:* https://meli.la/1GX1rhk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_950204-MLA49695604575_042022-P.webp",
-  "conferido": "2026-12-17T10:33:21.981724"
+  "conferido": "2026-12-17T17:03:20.733517"
  },
  "3332621": {
   "quando": "2026-12-16T14:32:09.370252",
@@ -28048,7 +28001,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Polo Aramis Masculina | Piquet Lisa Branca/preta Branca/preta M/m*\n\nDe ~R$556~\nPor *R$261* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16kFbgr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962228-MLB109418436892_042026-P.webp",
-  "conferido": "2026-12-17T10:33:24.926219"
+  "conferido": "2026-12-17T17:03:23.642176"
  },
  "3332630": {
   "quando": "2026-12-16T15:00:35.701734",
@@ -28070,7 +28023,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Treino Masculina Lisa Básica Academia Secar*\n\nPor *R$51* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wSYqJZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789604-MLB117700299222_102026-P.webp",
-  "conferido": "2026-12-17T10:33:33.597657"
+  "conferido": "2026-12-17T17:03:26.690892"
  },
  "3332488": {
   "quando": "2026-12-16T15:01:47.168549",
@@ -28087,7 +28040,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Shorts Vôlei Liso Polo Wear Sortido Azul / Preto Liso P*\n\nDe ~R$169~\nPor *R$84* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ek3QrF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_826440-MLB110082859116_042026-P.webp",
-  "conferido": "2026-12-17T11:03:03.289485"
+  "conferido": "2026-12-17T17:03:35.203181"
  },
  "3332758": {
   "quando": "2026-12-16T15:30:34.010469",
@@ -28799,7 +28752,8 @@
    "120363411869793766@newsletter": "PspzrtTisYujYbA-10UBq53iqHP95g-CIQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Cuecas Reebok Masculino Boxer Box Microfibra Adulto*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mFMWy3\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp",
+  "conferido": "2026-12-17T17:03:29.507694"
  },
  "3335237": {
   "quando": "2026-12-17T11:01:55.544156",
@@ -28815,7 +28769,8 @@
    "120363411869793766@newsletter": "PsrrgyCkDecbRLY-18oBq53iqHP95g-CIU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp",
+  "conferido": "2026-12-17T17:03:32.438679"
  },
  "3335451": {
   "quando": "2026-12-17T11:30:33.434376",
@@ -29048,7 +29003,8 @@
    "120363411869793766@newsletter": "PsqUK0rrgmsuc0o-19ABq53iqHP95g-CJA"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit calças jeans masculina skinny com elastano original direto da fabrica NF*\n\nDe ~R$230~\nA partir de *R$136* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUlzVYSii",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8k6ynton21d33"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8k6ynton21d33",
+  "conferido": "2026-12-17T17:03:20.499601"
  },
  "3335868": {
   "quando": "2026-12-17T14:02:07.662787",
@@ -29245,5 +29201,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Cuecas Algodão Polo Wear Sortido Sortido Liso M*\n\nDe ~R$129~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qrjePy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_906047-MLB111188885833_052026-P.webp"
+ },
+ "shopee:58218836111": {
+  "quando": "2026-12-17T17:01:03.966476",
+  "titulo": "Kit 4 Capas Almofadas de Natal Decoração Natalina Promoção Envio Já Ziper Sofa Cama",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9KkT8ji6Wd",
+  "publico": null,
+  "produto": "shopee:58218836111",
+  "preco": 44.99,
+  "shopee": [
+   908282350,
+   58218836111
+  ],
+  "msg": "PsqKHya_3q7nfQc-wuQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqKHya_3q7nfQc-wuQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqdNaKZBv_3NJ4-194Bq53iqHP95g-CJw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Capas Almofadas de Natal Decoração Natalina Promoção Envio Já Ziper Sofa Cama*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkT8ji6Wd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134275-820le-mtb6ld81pkaod8"
+ },
+ "3336458": {
+  "quando": "2026-12-17T17:02:13.748498",
+  "titulo": "Perfume Jean Paul Gaultier Divine EDP 30ml Feminino",
+  "link": "https://meli.la/2j729yT",
+  "publico": "feminino",
+  "produto": "MLB26828241",
+  "preco": 350.0,
+  "cupom": {
+   "codigo": "GSBMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrcM4O1yOQU9Y0-wvEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrcM4O1yOQU9Y0-wvEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq184BsgEqigYw-1wABq53iqHP95g-CJ0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL*\n\nDe ~R$548~\nPor *R$350* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$315*\n\n👉 *Pegar promoção:* https://meli.la/2j729yT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_698840-MLA99902359374_122025-P.webp"
  }
 }

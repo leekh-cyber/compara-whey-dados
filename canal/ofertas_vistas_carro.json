@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T16:33:26.289165",
+  "quando": "2026-12-17T17:03:37.943799",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -375,14 +375,7 @@
   "publico": null,
   "produto": "MLB37821126",
   "preco": 168.79,
-  "cupom": null,
-  "msg": "PsrjgyRHtfFF5yw-wq4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrjgyRHtfFF5yw-wq4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lavagem Shampoo Cera Tok Final Intense Sintra Fast Vonixx*\n\nDe ~R$204~\nPor *R$169* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Xj8rjC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_659633-MLA117032776949_092026-P.webp",
-  "conferido": "2026-12-16T14:33:48.745707"
+  "cupom": null
  },
  "3325519": {
   "quando": "2026-12-14T17:32:55.335797",
@@ -575,7 +568,8 @@
    "120363434791668964@g.us": "PsodhPB0EcZaKXM-wmcBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit*\n\nDe ~R$1143~\nPor *R$503* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1oUPy0e",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw74ua5fo7pe57"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw74ua5fo7pe57",
+  "conferido": "2026-12-17T17:05:03.378861"
  },
  "3335915": {
   "quando": "2026-12-17T14:34:17.022034",
@@ -659,5 +653,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavagem Automotiva Kit Acessórios Para Limpeza Completa*\n\nDe ~R$38~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aU77RQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959271-MLB119778141511_102026-P.webp"
+ },
+ "shopee:58263968484": {
+  "quando": "2026-12-17T17:04:00.252123",
+  "titulo": "Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3VmgCDd3pA",
+  "publico": null,
+  "produto": "shopee:58263968484",
+  "preco": 39.9,
+  "shopee": [
+   1520796626,
+   58263968484
+  ],
+  "msg": "Psqel6rWRXmBquU-wscBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psqel6rWRXmBquU-wscBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmgCDd3pA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6"
  }
 }
