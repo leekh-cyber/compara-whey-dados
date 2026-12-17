@@ -436,23 +436,6 @@
   "cupom": null
  },
  {
-  "id": "3336629",
-  "quando": "2026-12-17T17:17:34.190549",
-  "titulo": "Kit Presente Feminino Coffee Woman Seduction O Boticário",
-  "texto": "*Kit Presente Feminino Coffee Woman Seduction O Boticário*\n\nDe ~R$299~\nPor *R$196* 🔥 no pix\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$182*\n\n👉 *Pegar promoção:* https://meli.la/2A4oabi\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp",
-  "link": "https://meli.la/2A4oabi",
-  "produto": "MLB80529458",
-  "publico": "feminino",
-  "preco": 195.93,
-  "cupom": {
-   "codigo": "GSBMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3336607",
   "quando": "2026-12-17T17:17:49.182331",
   "titulo": "LEGO Ferrari F2004 e Schumacher 11375",
@@ -489,18 +472,6 @@
   "cupom": null
  },
  {
-  "id": "3336873",
-  "quando": "2026-12-17T18:27:41.958107",
-  "titulo": "Kit 2 Chinelos Estampados Polo Wear",
-  "texto": "*Kit 2 Chinelos Estampados Polo Wear*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31SR6Vd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
-  "link": "https://meli.la/31SR6Vd",
-  "produto": "MLB5292468551",
-  "publico": "masculino",
-  "preco": 59.99,
-  "cupom": null
- },
- {
   "id": "3336839",
   "quando": "2026-12-17T18:28:07.262885",
   "titulo": "Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal",
@@ -523,5 +494,34 @@
   "publico": "feminino",
   "preco": 163.93,
   "cupom": null
+ },
+ {
+  "id": "3336981",
+  "quando": "2026-12-17T19:37:06.453006",
+  "titulo": "Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex",
+  "texto": "*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$41* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
+  "link": "https://meli.la/2en4Hyy",
+  "produto": "MLB4983153156",
+  "publico": "masculino",
+  "preco": 41.0,
+  "cupom": null
+ },
+ {
+  "id": "3336988",
+  "quando": "2026-12-17T19:37:23.839229",
+  "titulo": "La Roche-Posay Sérum Antimanchas Mela B3 com Ativo Patenteado Melasyl 30ml",
+  "texto": "*La Roche-Posay Sérum Antimanchas Mela B3 com Ativo Patenteado Melasyl 30ml dia/noite*\n\nDe ~R$329~\nPor *R$185* 🔥 no pix\n\n🎟️ Cupom: *LAROCHE15OFF*\n💸 Com o cupom: *R$157*\n\n👉 *Pegar promoção:* https://meli.la/1Hh5jEj\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602307-MLA122197244694_122026-P.webp",
+  "link": "https://meli.la/1Hh5jEj",
+  "produto": "MLB63945788",
+  "publico": null,
+  "preco": 184.93,
+  "cupom": {
+   "codigo": "LAROCHE15OFF",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
