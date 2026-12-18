@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T19:00:35.304793",
+  "quando": "2026-12-18T19:30:29.201469",
   "titulo": "ultima rodada da nuvem"
- },
- "3228803": {
-  "quando": "2026-11-18T19:30:29.313464",
-  "titulo": "Gabinete Gamer Mancer CV450, Mini-Tower, Lateral de Vidro, Preto, MCR-CV450-BK",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9V39FTnNGj",
-  "publico": null,
-  "produto": "shopee:22898984823",
-  "preco": 206.9,
-  "shopee": [
-   627750190,
-   22898984823
-  ],
-  "cupom": {
-   "codigo": "SHO1125",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-19T18:04:09.520668"
- },
- "3228755": {
-  "quando": "2026-11-18T19:31:38.036179",
-  "titulo": "Perfume Feminino Floral Almiscarado Com Baunilha Glaceada, Almíscar Branco E Jasmim Solar, Alta Fixação E Fragrância De Longa Duração, La Vie Es",
-  "link": "https://meli.la/19WEBhX",
-  "publico": "feminino",
-  "produto": "MLB57080574",
-  "preco": 297.33,
-  "cupom": null
  },
  "3228928": {
   "quando": "2026-11-18T20:00:35.051209",
@@ -26069,15 +26040,7 @@
   "publico": null,
   "produto": "MLB75982072",
   "preco": 843.0,
-  "cupom": null,
-  "msg": "Pso4p28U5UU1Q6E-wjgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso4p28U5UU1Q6E-wjgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrp0zgt_4UUoyc-17sBq53iqHP95g-CGI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relogio Casio Middle East & Africa Mtp-b315d-1avdf Prateado Preto*\n\nDe ~R$1318~\nPor *R$843* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WmeEfH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_777765-MLA115322702843_072026-P.webp",
-  "conferido": "2026-12-17T18:33:17.001667"
+  "cupom": null
  },
  "3330251": {
   "quando": "2026-12-15T19:30:30.636107",
@@ -26097,14 +26060,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PspjiavDCajotQc-whoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspjiavDCajotQc-whoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsryOv2QkmQo3.g-10QBq53iqHP95g-CGM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Versace Eros Flame Eau de Parfum Masculino 200ml*\n\nDe ~R$988~\nPor *R$486* 🔥 no pix\n\n🎟️ Cupom: *MELI8R*\n💸 Com o cupom: *R$472*\n\n👉 *Pegar promoção:* https://meli.la/1CSia7B\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_738103-MLA83560850518_042025-P.webp",
-  "conferido": "2026-12-17T14:03:14.251493",
   "encerrada": "2026-12-17T14:03:28.663943"
  },
  "3329378": {
@@ -26119,15 +26074,7 @@
    "id": "73547",
    "publicado": "2026-12-13T09:00:13-03:00",
    "ate": null
-  },
-  "msg": "Psp7VM9a4nBogbQ-wtUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp7VM9a4nBogbQ-wtUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrT6gObE4xjI3k-1xcBq53iqHP95g-CGQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Asmodee Jogo De Tabuleiro Dixit Classic 8+ Diversão Familiar*\n\nDe ~R$199~\nPor *R$147* 🔥 no pix\n\n🎟️ Cupom: *PARABABYS* (12% OFF acima de R$129, até R$50)\n💸 Com o cupom: *R$129*\n\n👉 *Pegar promoção:* https://meli.la/2uLK5zG\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_809675-MLA85087983411_052025-P.webp",
-  "conferido": "2026-12-17T14:03:30.664093"
+  }
  },
  "3329355": {
   "quando": "2026-12-15T20:00:39.693452",
@@ -28406,7 +28353,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres*\n\nDe ~R$311~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ixuz3tVs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
-  "conferido": "2026-12-18T16:03:20.841030"
+  "conferido": "2026-12-18T19:33:10.720908"
  },
  "3336559": {
   "quando": "2026-12-18T10:02:12.024930",
@@ -28655,7 +28602,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Rolos Sacos de Lixo 10L 160 Unidades Perfumado Cheiroso Lavanda Tira Odores Pia Banheiro*\n\nDe ~R$46~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qQvVAJYi",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msh3377vw3d37d",
-  "conferido": "2026-12-18T16:03:20.446672"
+  "conferido": "2026-12-18T19:33:10.304385"
  },
  "3335166": {
   "quando": "2026-12-18T13:02:09.548631",
@@ -28709,7 +28656,8 @@
    "120363411869793766@newsletter": "PsrPnrhXzc5xy08-1xMBq53iqHP95g-CMo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Canetinhas Touch 60 Cores Colorir Desenho Bobbie Goods Colorido*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19x9F92",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993506-MLB112358960834_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993506-MLB112358960834_062026-P.webp",
+  "conferido": "2026-12-18T19:33:11.151682"
  },
  "shopee:21299238183": {
   "quando": "2026-12-18T14:01:06.506776",
@@ -28940,7 +28888,8 @@
    "120363411869793766@newsletter": "PsoQ5jW3B21Ic3o-10YBq53iqHP95g-CNU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo Taças de Vidro Diamond Furta-Cor 330ml Kit 6 ou 12 Taças Bico de Jaca Vinho Água Suco Pratitudo Essencial*\n\nDe ~R$90~\nA partir de *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcGiUjsTu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvjaa9s9d5353c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvjaa9s9d5353c",
+  "conferido": "2026-12-18T19:33:10.893827"
  },
  "3339596": {
   "quando": "2026-12-18T16:32:06.762419",
@@ -29157,5 +29106,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Olympéa Parfum 80ml feminino*\n\nDe ~R$999~\nPor *R$521* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$442*\n\n👉 *Pegar promoção:* https://meli.la/1gahB75\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_876666-MLU76050542695_042024-P.webp"
+ },
+ "shopee:58220253408": {
+  "quando": "2026-12-18T19:30:55.082403",
+  "titulo": "Enfeites de Natal 9 cm Papai Noel, Rena e Árvore – Kit, Dupla ou Avulso",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8Krxi569nW",
+  "publico": null,
+  "produto": "shopee:58220253408",
+  "preco": 18.9,
+  "shopee": [
+   1096468658,
+   58220253408
+  ],
+  "msg": "PsrOgd4Vr0Vtpq0-wpIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrOgd4Vr0Vtpq0-wpIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psom3FkjmcC7qzI-11QBq53iqHP95g-COE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Enfeites de Natal 9 cm Papai Noel, Rena e Árvore – Kit, Dupla ou Avulso*\n\nDe ~R$32~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8Krxi569nW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvw2wk2b277k8c"
+ },
+ "3337557": {
+  "quando": "2026-12-18T19:32:03.194887",
+  "titulo": "Kit 15 Pares Meias Sport Algodão Cano Alto Sandrini",
+  "link": "https://meli.la/2p4n1Yt",
+  "publico": "masculino",
+  "produto": "MLB3616720913",
+  "preco": 49.99,
+  "cupom": null,
+  "msg": "Psok9vdfjoTubS0-wmsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psok9vdfjoTubS0-wmsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspG_2fLrgXmBNs-16MBq53iqHP95g-COI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort Sortidos 39-43*\n\nDe ~R$109~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2p4n1Yt\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_910476-MLB113033587620_072026-P.webp"
  }
 }
