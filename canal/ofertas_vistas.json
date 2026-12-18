@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T12:30:34.461046",
+  "quando": "2026-12-18T13:00:34.370735",
   "titulo": "ultima rodada da nuvem"
- },
- "3227196": {
-  "quando": "2026-11-18T13:00:35.899554",
-  "titulo": "Tênis QIAODAN LEILI 2.0 masculino",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5LDZr2ryDc",
-  "publico": "masculino",
-  "produto": "shopee:53064516146",
-  "preco": 297.99,
-  "shopee": [
-   1535859203,
-   53064516146
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-18T16:03:01.386850"
- },
- "3227043": {
-  "quando": "2026-11-18T13:01:42.329010",
-  "titulo": "Perfume Mercedes-benz Club Black Eau De Toilette Masculino 100 Ml",
-  "link": "https://meli.la/1kgSGuV",
-  "publico": "masculino",
-  "produto": "MLB42420820",
-  "preco": 286.0,
-  "cupom": {
-   "codigo": "MODA1811",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3227249": {
   "quando": "2026-11-18T13:30:51.595182",
@@ -26153,15 +26124,7 @@
   "publico": "feminino",
   "produto": "MLB6783730624",
   "preco": 164.9,
-  "cupom": null,
-  "msg": "Psp9LV92rDvfBaw-wiMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp9LV92rDvfBaw-wiMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqZsYQQ0nVrpEA-1z8Bq53iqHP95g-CEk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe - Maison Alhambra Reyna Pour Femme Edp 100ml*\n\nDe ~R$249~\nPor *R$165* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dX1Uwg\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972769-MLB111752758765_052026-P.webp",
-  "conferido": "2026-12-17T12:03:34.816571"
+  "cupom": null
  },
  "3328964": {
   "quando": "2026-12-15T13:02:02.454443",
@@ -26170,15 +26133,7 @@
   "publico": "masculino",
   "produto": "MLB46210433",
   "preco": 109.0,
-  "cupom": null,
-  "msg": "PspGrxj4lRvWqoM-whQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspGrxj4lRvWqoM-whQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspOuBEZK5eXVik-11MBq53iqHP95g-CEo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio de Pulso Poedagar 613 com Corria de Aço Inoxidável Cor Prateado Fondo Preto e Caixinha Original Poedagar*\n\nPor *R$109* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1K3AbXY",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_820803-MLA121029405131_112026-P.webp",
-  "conferido": "2026-12-17T12:03:37.323691"
+  "cupom": null
  },
  "3329075": {
   "quando": "2026-12-15T13:30:30.617952",
@@ -29071,7 +29026,8 @@
    "120363411869793766@newsletter": "Pspwb_rdxApfYYU-16kBq53iqHP95g-CLs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres*\n\nDe ~R$311~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ixuz3tVs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
+  "conferido": "2026-12-18T13:03:17.048309"
  },
  "3336559": {
   "quando": "2026-12-18T10:02:12.024930",
@@ -29288,5 +29244,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Rayhaan Lion Masculino Eau de Parfum 100ml*\n\nPor *R$155* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PE7LNk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_865726-MLA122828632507_112026-P.webp"
+ },
+ "shopee:58210485465": {
+  "quando": "2026-12-18T13:00:59.898326",
+  "titulo": "Kit 4 Rolos Sacos de Lixo 10L 160 Unidades Perfumado Cheiroso Lavanda Tira Odores Pia Banheiro",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/30qQvVAJYi",
+  "publico": null,
+  "produto": "shopee:58210485465",
+  "preco": 25.9,
+  "shopee": [
+   1824045901,
+   58210485465
+  ],
+  "msg": "PsruskTJ56Amj.I-ws8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsruskTJ56Amj.I-ws8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoTNeoLEwmdoLQ-18EBq53iqHP95g-CMc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Rolos Sacos de Lixo 10L 160 Unidades Perfumado Cheiroso Lavanda Tira Odores Pia Banheiro*\n\nDe ~R$46~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qQvVAJYi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msh3377vw3d37d"
+ },
+ "3335166": {
+  "quando": "2026-12-18T13:02:09.548631",
+  "titulo": "Kit colcha cobre leito boutis ultrasonic dupla face 3 pecas",
+  "link": "https://meli.la/14ZfukD",
+  "publico": null,
+  "produto": "MLB5533671703",
+  "preco": 63.48,
+  "cupom": null,
+  "msg": "PsqBbO9LMLJBkcA-wlABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqBbO9LMLJBkcA-wlABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqoOzu0uk3o6VE-11MBq53iqHP95g-CMg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Colcha Cobre Leito Boutis Ultrasonic Dupla Face 3 Peças Coral-claro Casal - Aurora*\n\nDe ~R$74~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/14ZfukD\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842082-MLB121124838687_112026-P.webp"
  }
 }

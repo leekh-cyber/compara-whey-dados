@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T12:33:17.739946",
+  "quando": "2026-12-18T13:03:17.568186",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -873,7 +873,8 @@
    "120363434791668964@g.us": "PsrtZ317IvbPe9M-wscBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Magnético Maxmay Para Celular Universal C/ Ventosa Multiuso Mesa Carro*\n\nDe ~R$44~\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIq5cOycX",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfwuhn3b6brjbe"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfwuhn3b6brjbe",
+  "conferido": "2026-12-18T13:05:40.201001"
  },
  "3334578": {
   "quando": "2026-12-18T10:33:44.116880",
@@ -927,5 +928,18 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 4 PNEUS 195/65R15 WESTLAKE ZUPERECO Z-108 91V ARO 15*\n\nDe ~R$1916~\nPor *R$1303* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U2R6ZSLI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtz8glr5pngh89"
+ },
+ "shopee:58206133021": {
+  "quando": "2026-12-18T13:03:39.907823",
+  "titulo": "Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W94GW3Ys3",
+  "publico": null,
+  "produto": "shopee:58206133021",
+  "preco": 91.99,
+  "shopee": [
+   1241281618,
+   58206133021
+  ]
  }
 }
