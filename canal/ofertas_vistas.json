@@ -1,44 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T16:30:30.102286",
+  "quando": "2026-12-18T17:00:54.324600",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:VEICPROMO": {
-  "quando": "2026-11-18T17:00:32.235657",
-  "titulo": "Cupom Mercado Livre: 18% OFF em Automotivo acima de R$ 99",
-  "id": "72223",
-  "publicado": "2026-11-18T09:17:22-03:00",
-  "ate": "2026-11-18T23:59:59-0300",
-  "encerrada": "2026-11-19T08:03:20.812698"
- },
- "3228132": {
-  "quando": "2026-11-18T17:01:38.899207",
-  "titulo": "Bolinha de Natal personalizadas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B1cjSH3JH",
-  "publico": null,
-  "produto": "shopee:58219307274",
-  "preco": 16.9,
-  "shopee": [
-   909483181,
-   58219307274
-  ],
-  "cupom": null
- },
- "3227839": {
-  "quando": "2026-11-18T17:02:45.840160",
-  "titulo": "Perfume Árabe Sabah Al Ward Sugar EDP 100ml Feminino",
-  "link": "https://meli.la/2Eqe3fh",
-  "publico": "feminino",
-  "produto": "MLB80322864",
-  "preco": 124.75,
-  "cupom": {
-   "codigo": "FULL1811ENTREGAS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-19T20:02:55.279423"
  },
  "3228336": {
   "quando": "2026-11-18T17:30:30.665341",
@@ -26107,15 +26070,7 @@
   "publico": "masculino",
   "produto": "MLB7828545030",
   "preco": 694.0,
-  "cupom": null,
-  "msg": "PsrprTm1y.46RT0-wi8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrprTm1y.46RT0-wi8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso_dfKB1KFmtGQ-13kBq53iqHP95g-CFk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jean Paul Gaultier Le Beau Narcisse Eau De Parfum - Perfume Masculino 75ml*\n\nPor *R$694* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ViDMSb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740741-MLB117960795458_102026-P.webp",
-  "conferido": "2026-12-17T10:33:27.950721"
+  "cupom": null
  },
  "3329920": {
   "quando": "2026-12-15T17:02:02.565506",
@@ -26124,15 +26079,7 @@
   "publico": "masculino",
   "produto": "MLB4701320352",
   "preco": 109.97,
-  "cupom": null,
-  "msg": "Psoe8njOC6UGX8w-whIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psoe8njOC6UGX8w-whIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspZuUWY8bo52EA-13gBq53iqHP95g-CFo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Masculinas Academia + 3 Camisetas Dry Fit*\n\nDe ~R$149~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RneSVx",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_664505-MLB120909948967_112026-P.webp",
-  "conferido": "2026-12-17T10:33:30.730871"
+  "cupom": null
  },
  "3329864": {
   "quando": "2026-12-15T17:30:33.874668",
@@ -27018,7 +26965,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Caminhão Dinossauro Carrinhos Garage Brinquedo Cor T-Rex Azul*\n\nPor *R$67* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/14zRwD3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963379-MLA110403398404_052026-P.webp",
-  "conferido": "2026-12-18T10:33:34.509908"
+  "conferido": "2026-12-18T17:04:04.340816"
  },
  "3332672": {
   "quando": "2026-12-16T17:31:50.037363",
@@ -27035,7 +26982,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Rayhaan Pacific Aura Eau De Parfum 100 Ml*\n\nPor *R$213* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1xJZ2X3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647450-MLA116516723502_092026-P.webp",
-  "conferido": "2026-12-18T10:33:37.396701"
+  "conferido": "2026-12-18T17:04:07.254513"
  },
  "3333334": {
   "quando": "2026-12-16T18:00:36.940289",
@@ -27080,7 +27027,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp",
-  "conferido": "2026-12-18T11:03:20.549320"
+  "conferido": "2026-12-18T17:04:15.790485"
  },
  "3333391": {
   "quando": "2026-12-16T18:31:20.530773",
@@ -27864,7 +27811,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Touti My Soul Floral Frutado 100 ml*\n\nDe ~R$149~\nPor *R$123* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NEnzeC\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926294-MLA113770016325_062026-P.webp",
-  "conferido": "2026-12-18T10:33:31.516866"
+  "conferido": "2026-12-18T17:04:01.405281"
  },
  "shopee:55416913665": {
   "quando": "2026-12-17T15:30:51.666940",
@@ -28380,7 +28327,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Good Girl Blush Elixir Carolina Herrera Eau De Parfum - Perfume Feminino 30ml*\n\nDe ~R$548~\nPor *R$315* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$283*\n\n👉 *Pegar promoção:* https://meli.la/19YMgzK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962088-MLB119737454498_112026-P.webp",
-  "conferido": "2026-12-18T10:33:40.422599"
+  "conferido": "2026-12-18T17:04:10.124844"
  },
  "shopee:58259749592": {
   "quando": "2026-12-17T22:00:55.838452",
@@ -28440,7 +28387,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Femininas Dry Fit Academia Fitness Corrida Treino Esportivo Confortável Fresquinha*\n\nDe ~R$169~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLmpXXqEf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggyrnts0wec73",
-  "conferido": "2026-12-18T14:03:28.675692"
+  "conferido": "2026-12-18T17:04:01.032562"
  },
  "3336676": {
   "quando": "2026-12-18T08:02:25.998859",
@@ -28716,7 +28663,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 KIT CAPAS DE ALMOFADAS NATALINAS LUXO DECORATIVAS 45X45 CM – ESTAMPADAS – SEM ENCHIMENTO*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyemKCoNS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2dpu2n4f0gce",
-  "conferido": "2026-12-18T14:03:27.804256"
+  "conferido": "2026-12-18T17:04:00.820179"
  },
  "3335889": {
   "quando": "2026-12-18T11:02:10.096238",
@@ -28737,7 +28684,8 @@
    "120363411869793766@newsletter": "Pso7tPh.pmOcAsU-13YBq53iqHP95g-CMA"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido Esportivo Hancdon Q16S In-Ear Sem Fio Bluetooth 5.3 Preto*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mMZj5E",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778775-MLA108967815668_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778775-MLA108967815668_032026-P.webp",
+  "conferido": "2026-12-18T17:04:12.907499"
  },
  "shopee:23694031516": {
   "quando": "2026-12-18T11:31:09.920910",
@@ -28942,7 +28890,8 @@
    "120363411869793766@newsletter": "PspjNxc5.su633Q-19kBq53iqHP95g-CMs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Marinex  Kit  Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYX97oqAk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mptj149szbb7de"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mptj149szbb7de",
+  "conferido": "2026-12-18T17:04:00.522920"
  },
  "3334717": {
   "quando": "2026-12-18T14:02:15.802578",
@@ -29168,5 +29117,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Casio Masculino G-shock Digital Preto Dw-5600bb-1dr Preto*\n\nDe ~R$599~\nPor *R$301* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$256*\n\n👉 *Pegar promoção:* https://meli.la/1zWXEVJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613661-MLB79368247808_092024-P.webp"
+ },
+ "shopee:21749998832": {
+  "quando": "2026-12-18T17:01:39.486313",
+  "titulo": "Relógio Inteligente Smartwatch Serie 10 Tela 45mm Com Película Feminino Masculino - Fere Fit",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/gSWPk1bfi",
+  "publico": null,
+  "produto": "shopee:21749998832",
+  "preco": 99.99,
+  "shopee": [
+   370062047,
+   21749998832
+  ],
+  "msg": "PsqAscD.oJZS7ps-wtUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqAscD.oJZS7ps-wtUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp2l9EgpVTYEPM-13UBq53iqHP95g-CNc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Inteligente Smartwatch Serie 10 Tela 45mm Com Película Feminino Masculino - Fere Fit*\n\nDe ~R$199~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSWPk1bfi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqjiibci162r12"
+ },
+ "3339674": {
+  "quando": "2026-12-18T17:02:52.164647",
+  "titulo": "Armani Beauty Perfume Feminino My Way Eau de Parfum, Refilável 30ml",
+  "link": "https://meli.la/1jkuZ85",
+  "publico": "feminino",
+  "produto": "MLB17941252",
+  "preco": 333.18,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrVwdmmJJozUJk-wqEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrVwdmmJJozUJk-wqEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspQDzWYTymI4e8-14MBq53iqHP95g-CNg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Armani Beauty Perfume Feminino My Way Eau de Parfum, Refilável 30ml*\n\nDe ~R$649~\nPor *R$333* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$299*\n\n👉 *Pegar promoção:* https://meli.la/1jkuZ85\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681683-MLA116326302862_092026-P.webp"
  }
 }
