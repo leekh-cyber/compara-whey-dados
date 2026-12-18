@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-17T21:33:08.202406",
+  "quando": "2026-12-17T22:03:13.460717",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -609,7 +609,8 @@
    "120363434791668964@g.us": "Psp9mlPVKB73e.k-wtYBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador de Bateria 12V 6A Inteligente Bivolt com Display LCD, Reparo por Pulso e Mantenedor Automotivo para Carro, Moto, AGM, GEL, WET e MF Chumbo-Ácido de 2 a 100Ah, com Garras e Modos Automáticos*\n\nDe ~R$78~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33tsZVZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_980959-MLA120942714015_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_980959-MLA120942714015_112026-P.webp",
+  "conferido": "2026-12-17T22:04:40.086297"
  },
  "shopee:20898029183": {
   "quando": "2026-12-17T16:04:13.720908",
@@ -733,7 +734,8 @@
    "120363434791668964@g.us": "PsrHN150x2SSUUk-wpMBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor De Ar Portátil Recarregável Digital USB Calibrador De Pneus Carro Moto Bicicleta Infláveis Automático*\n\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrR1aYq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7r1faf4n6ivbc"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7r1faf4n6ivbc",
+  "conferido": "2026-12-17T22:04:39.726044"
  },
  "3336318": {
   "quando": "2026-12-17T19:33:27.079803",
@@ -788,5 +790,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*2 Aditivo Fluido 2016 Á 2025 Hb20 Fiat Vw Gm Fiat Pronto Uso Rosa*\n\nDe ~R$46~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qp8XZR",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890076-MLA113772182701_062026-P.webp"
+ },
+ "shopee:22698547403": {
+  "quando": "2026-12-17T22:03:36.935055",
+  "titulo": "Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3VmgWnGjgx",
+  "publico": null,
+  "produto": "shopee:22698547403",
+  "preco": 53.99,
+  "shopee": [
+   1103946075,
+   22698547403
+  ],
+  "msg": "Pso2IvLnfgfiR18-wpIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso2IvLnfgfiR18-wpIBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls*\n\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmgWnGjgx",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9vuzkgahfab7"
  }
 }
