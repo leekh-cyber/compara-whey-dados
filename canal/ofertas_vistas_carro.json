@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T17:04:17.074853",
+  "quando": "2026-12-18T17:33:34.625465",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -919,7 +919,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LELbok2w4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-18T14:34:54.836299"
+  "conferido": "2026-12-18T17:34:59.004553"
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -992,7 +992,8 @@
    "120363434791668964@g.us": "PsqwU8AqDZfJ50A-wl4Bq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador De Pó Usb Portátil Completo Linha Premium Carro E Casa 2000mAh*\n\nDe ~R$59~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX0pZaB2h",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4b-lvsywtugxlksf9"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4b-lvsywtugxlksf9",
+  "conferido": "2026-12-18T17:34:58.713004"
  },
  "3338361": {
   "quando": "2026-12-18T16:03:56.844510",
@@ -1028,5 +1029,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Quebra Sol Eletro*\n\nDe ~R$43~\nPor *R$30* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/1CRADTj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768391-MLB114357470047_072026-P.webp"
+ },
+ "3339706": {
+  "quando": "2026-12-18T17:33:55.850725",
+  "titulo": "Kit Polimento Automotivo 5 Pol. 11pçs Boinas P Furadeira",
+  "link": "https://meli.la/2mHHjAz",
+  "publico": null,
+  "produto": "MLB3964628739",
+  "preco": 41.5,
+  "cupom": null,
+  "msg": "PsrZvi7TEJY2IxU-wnMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrZvi7TEJY2IxU-wnMBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Polimento Automotivo 5 Pol. 11pçs Boinas P/ Furadeira*\n\nDe ~R$48~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2mHHjAz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653865-MLB81915017916_012025-P.webp"
  }
 }
