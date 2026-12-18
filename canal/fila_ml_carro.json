@@ -22,5 +22,34 @@
   "publico": null,
   "preco": 61.99,
   "cupom": null
+ },
+ {
+  "id": "3339617",
+  "quando": "2026-12-18T15:59:51.752906",
+  "titulo": "Carregador Veicular Usb 12v Para Carro Automotivo",
+  "texto": "*Carregador Veicular Usb 12v Para Carro Automotivo*\n\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yiMkMS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620853-MLB118413404891_092026-P.webp",
+  "link": "https://meli.la/2yiMkMS",
+  "produto": "MLB4517432247",
+  "publico": null,
+  "preco": 34.59,
+  "cupom": null
+ },
+ {
+  "id": "3338458",
+  "quando": "2026-12-18T15:59:58.807464",
+  "titulo": "Quebra Sol Para Brisa Carro Protetor Solar Quebra Sol Eletro",
+  "texto": "*Quebra Sol Para Brisa Carro Protetor Solar Quebra Sol Eletro*\n\nDe ~R$43~\nPor *R$30* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/1CRADTj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768391-MLB114357470047_072026-P.webp",
+  "link": "https://meli.la/1CRADTj",
+  "produto": "MLB4873619057",
+  "publico": null,
+  "preco": 29.8,
+  "cupom": {
+   "codigo": "VANTAGEMMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
