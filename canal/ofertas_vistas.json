@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T13:30:30.012316",
+  "quando": "2026-12-18T14:00:39.783514",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTAJA25": {
-  "quando": "2026-11-18T14:00:35.147146",
-  "titulo": "Mercado Livre: cupom de 25% OFF em produtos selecionados",
-  "id": "72228",
-  "publicado": "2026-11-18T10:16:45-03:00",
-  "ate": "2026-12-18T23:59:59-0300"
- },
- "3227340": {
-  "quando": "2026-11-18T14:01:40.572644",
-  "titulo": "Fonte Atx Gamemax 600W Gs600 com Cabo Pfc Ativo 80 Plus White Preto",
-  "loja": "shopee"
- },
- "3227434": {
-  "quando": "2026-11-18T14:01:45.099651",
-  "titulo": "Huawei Watch Fit 4 Pro – Smartwatch para Esportes ao Ar Livre, Nível Profissional",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6q2Ni08l0I",
-  "publico": null,
-  "produto": "shopee:21898149418",
-  "preco": 1199.0,
-  "shopee": [
-   1494995608,
-   21898149418
-  ],
-  "cupom": null
- },
- "3227392": {
-  "quando": "2026-11-18T14:02:52.093506",
-  "titulo": "Camiseta Básica Slim Algodão Ogochi",
-  "link": "https://meli.la/2yCEESv",
-  "publico": "masculino",
-  "produto": "MLB4486290011",
-  "preco": 53.82,
-  "cupom": null
  },
  "3227500": {
   "quando": "2026-11-18T14:30:29.393591",
@@ -26109,14 +26074,6 @@
   "produto": "MLB5234611627",
   "preco": 60.79,
   "cupom": null,
-  "msg": "PsoUjfNpustsjD8-wlIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoUjfNpustsjD8-wlIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsryoBaRw4VHmVg-18UBq53iqHP95g-CE0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camiseta Texas Country Básica Masculina Farm Rancho Preto/cafe/caqui Gg*\n\nPor *R$61* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2AtVXZw",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_600813-MLB117667802131_092026-P.webp",
-  "conferido": "2026-12-15T20:02:55.549939",
   "encerrada": "2026-12-15T20:04:06.704660"
  },
  "3329248": {
@@ -26126,15 +26083,7 @@
   "publico": null,
   "produto": "MLB3797223687",
   "preco": 39.99,
-  "cupom": null,
-  "msg": "PsoYlmxppyxoWwM-wigBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoYlmxppyxoWwM-wigBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrgFW7tTcIzPCs-120Bq53iqHP95g-CE4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Anel De Vedação Oring Jogo Estojo Borracha Kit 419 Peças Nbr*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EQR1kz\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960707-MLB114023544123_072026-P.webp",
-  "conferido": "2026-12-17T08:02:25.946108"
+  "cupom": null
  },
  "3329341": {
   "quando": "2026-12-15T14:30:49.952184",
@@ -28745,7 +28694,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Femininas Dry Fit Academia Fitness Corrida Treino Esportivo Confortável Fresquinha*\n\nDe ~R$169~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLmpXXqEf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggyrnts0wec73",
-  "conferido": "2026-12-18T11:03:20.191093"
+  "conferido": "2026-12-18T14:03:28.675692"
  },
  "3336676": {
   "quando": "2026-12-18T08:02:25.998859",
@@ -28761,7 +28710,8 @@
    "120363411869793766@newsletter": "PsqoiWxQlFY5LhI-1xYBq53iqHP95g-CLM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camiseta Masculina Lisa Básica 100% Algodão*\n\nDe ~R$117~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aqSmNt",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp",
+  "conferido": "2026-12-18T14:03:29.469906"
  },
  "shopee:13527371956": {
   "quando": "2026-12-18T08:30:57.917010",
@@ -29015,7 +28965,8 @@
    "120363411869793766@newsletter": "PsqVMoARzXxyrZU-1zEBq53iqHP95g-CL8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 KIT CAPAS DE ALMOFADAS NATALINAS LUXO DECORATIVAS 45X45 CM – ESTAMPADAS – SEM ENCHIMENTO*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyemKCoNS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2dpu2n4f0gce"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2dpu2n4f0gce",
+  "conferido": "2026-12-18T14:03:27.804256"
  },
  "3335889": {
   "quando": "2026-12-18T11:02:10.096238",
@@ -29217,5 +29168,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Canetinhas Touch 60 Cores Colorir Desenho Bobbie Goods Colorido*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19x9F92",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_993506-MLB112358960834_062026-P.webp"
+ },
+ "shopee:21299238183": {
+  "quando": "2026-12-18T14:01:06.506776",
+  "titulo": "Conjunto Marinex  Kit  Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8AYX97oqAk",
+  "publico": null,
+  "produto": "shopee:21299238183",
+  "preco": 79.88,
+  "shopee": [
+   1138184210,
+   21299238183
+  ],
+  "msg": "PsrLAxxjXRZNKYQ-wkgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrLAxxjXRZNKYQ-wkgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspjNxc5.su633Q-19kBq53iqHP95g-CMs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Marinex  Kit  Jogo de Travessas 7 peças Variadas em Vidro Temperado próprias P/ Forno*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYX97oqAk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mptj149szbb7de"
+ },
+ "3334717": {
+  "quando": "2026-12-18T14:02:15.802578",
+  "titulo": "Pulseira De Relógio Para Omega X Swatch Moonswatch 20 Mm Bra Branco 2 Cm",
+  "fora": "R$89.90 -> R$96.90"
+ },
+ "3335254": {
+  "quando": "2026-12-18T14:02:21.877393",
+  "titulo": "Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos",
+  "link": "https://meli.la/1pLQN96",
+  "publico": null,
+  "produto": "MLB6172401058",
+  "preco": 38.5,
+  "cupom": null,
+  "msg": "PsrSAcXlJl5h8l8-wu8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSAcXlJl5h8l8-wu8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspAmEIZXa0l1us-1_ABq53iqHP95g-CMw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos*\n\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pLQN96",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850858-MLB110004900341_042026-P.webp"
  }
 }
