@@ -1,38 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T09:00:36.938954",
+  "quando": "2026-12-18T09:30:33.338104",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:PARCEIRODAOBRA": {
-  "quando": "2026-11-18T09:30:30.229061",
-  "titulo": "20% OFF em Ferramentas e Construção com cupom Mercado Livre",
-  "id": "72222",
-  "publicado": "2026-11-18T09:17:22-03:00",
-  "ate": "2026-11-18T23:59:59-0300",
-  "encerrada": "2026-11-19T08:03:15.114090"
- },
- "3225744": {
-  "quando": "2026-11-18T09:31:35.519373",
-  "titulo": "SHORTS SAIA VAELA FEMININO ESPORTE PADEL TENIS FITNESS ACADEMIA COM DESCRIÇAO E BELEZA FLEXIBILIDADE",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7fbUOyqUBj",
-  "publico": "feminino",
-  "produto": "shopee:58269884787",
-  "preco": 169.99,
-  "shopee": [
-   1409759902,
-   58269884787
-  ],
-  "cupom": null
- },
- "3225721": {
-  "quando": "2026-11-18T09:32:57.674728",
-  "titulo": "Birken Masculina Birken Chinelo Em Couro Ecológico Leve",
-  "link": "https://meli.la/2VCHxpP",
-  "publico": "masculino",
-  "produto": "MLB3188524349",
-  "preco": 84.77,
-  "cupom": null
  },
  "3225898": {
   "quando": "2026-11-18T10:00:35.706257",
@@ -26319,15 +26288,7 @@
   "publico": null,
   "produto": "MLB62387232",
   "preco": 65.68,
-  "cupom": null,
-  "msg": "PsrdgItTmD7GLWE-wt4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrdgItTmD7GLWE-wt4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqyY7QvG.LeUhQ-13UBq53iqHP95g-CEQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lixeira Inteligente 18L Sensor Infravermelho Recarregável USB-C Anti Odor Cozinha Banheiro*\n\nDe ~R$78~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZaD7yD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_783569-MLA116636591925_082026-P.webp",
-  "conferido": "2026-12-16T18:33:45.240947"
+  "cupom": null
  },
  "3323256": {
   "quando": "2026-12-15T09:31:53.301121",
@@ -28491,7 +28452,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp",
-  "conferido": "2026-12-17T18:33:19.885334"
+  "conferido": "2026-12-18T09:33:13.715179"
  },
  "shopee:58216012662": {
   "quando": "2026-12-17T13:00:56.059177",
@@ -28533,7 +28494,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp",
-  "conferido": "2026-12-17T19:03:21.945215"
+  "conferido": "2026-12-18T09:33:18.639203"
  },
  "shopee:23092654743": {
   "quando": "2026-12-17T13:31:15.899753",
@@ -28960,7 +28921,8 @@
    "120363411869793766@newsletter": "Pspb4jq7LNNW6HA-1wQBq53iqHP95g-CKM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 3 Camisetas Masculinas Básicas Slim Cor Preto Hering Preto Liso P*\n\nDe ~R$99~\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/324xm5A\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768385-MLB89567140198_082025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768385-MLB89567140198_082025-P.webp",
+  "conferido": "2026-12-18T09:33:11.140355"
  },
  "shopee:58218180115": {
   "quando": "2026-12-17T19:01:06.595667",
@@ -29002,7 +28964,8 @@
    "120363411869793766@newsletter": "Pso86POLRSNF3T4-11sBq53iqHP95g-CKU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Presente Feminino Coffee Woman Seduction O Boticário*\n\nDe ~R$299~\nPor *R$196* 🔥 no pix\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$182*\n\n👉 *Pegar promoção:* https://meli.la/2A4oabi\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp",
+  "conferido": "2026-12-18T09:33:16.152766"
  },
  "shopee:20897680699": {
   "quando": "2026-12-17T19:30:55.587610",
@@ -29039,7 +29002,8 @@
    "120363411869793766@newsletter": "PsoaGaK0T0AJhro-120Bq53iqHP95g-CKc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Chinelos Estampados Polo Wear*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31SR6Vd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
+  "conferido": "2026-12-18T09:33:21.080240"
  },
  "shopee:15996815127": {
   "quando": "2026-12-17T20:01:05.714693",
@@ -29076,7 +29040,8 @@
    "120363411869793766@newsletter": "PsqgDYfuNhyADNQ-140Bq53iqHP95g-CKk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$41* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
+  "conferido": "2026-12-18T09:33:23.453724"
  },
  "shopee:21099552315": {
   "quando": "2026-12-17T20:30:53.546326",
@@ -29366,5 +29331,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente*\n\nDe ~R$98~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwRaxqWjd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c"
+ },
+ "shopee:22194238759": {
+  "quando": "2026-12-18T09:30:57.450957",
+  "titulo": "BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACIAL PERFUME ORIENTAL",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8fUnRUXuJq",
+  "publico": "feminino",
+  "produto": "shopee:22194238759",
+  "preco": 24.9,
+  "shopee": [
+   1295467768,
+   22194238759
+  ],
+  "msg": "Pson3rwXFwA2N80-wvoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pson3rwXFwA2N80-wvoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsopgY7DL1Do4vc-11UBq53iqHP95g-CLk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACIAL PERFUME ORIENTAL*\n\nDe ~R$40~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUnRUXuJq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53"
+ },
+ "3336542": {
+  "quando": "2026-12-18T09:32:05.082764",
+  "titulo": "Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki",
+  "link": "https://meli.la/1hwy5fb",
+  "publico": null,
+  "produto": "MLB82682796",
+  "preco": 139.9,
+  "cupom": {
+   "codigo": "PLANETA12",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psr9h3B2O_f8.WE-wj8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr9h3B2O_f8.WE-wj8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsopQmMLlstAfas-10wBq53iqHP95g-CLo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys*\n\nDe ~R$199~\nPor *R$140* 🔥\n\n🎟️ Cupom: *PLANETA12*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1hwy5fb\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp"
  }
 }
