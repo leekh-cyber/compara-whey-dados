@@ -1,37 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T11:30:45.382620",
+  "quando": "2026-12-18T12:00:37.492710",
   "titulo": "ultima rodada da nuvem"
- },
- "3226813": {
-  "quando": "2026-11-18T12:00:42.542536",
-  "titulo": "Árvore de Natal 2 Metros Completa com Pisca Pisca Bolinhas Laços Estrela Decoração Natalina",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2VtOPj45WU",
-  "publico": null,
-  "produto": "shopee:45021494431",
-  "preco": 49.99,
-  "shopee": [
-   1412587205,
-   45021494431
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-18T15:02:59.144718"
- },
- "3226276": {
-  "quando": "2026-11-18T12:01:49.966326",
-  "titulo": "Kit 3 Calças Masculina Tactel Leve Bolso Zíper Premium",
-  "link": "https://meli.la/245GRxD",
-  "publico": "masculino",
-  "produto": "MLB5024787607",
-  "preco": 79.9,
-  "cupom": {
-   "codigo": "CORREHOJEPROML",
-   "id": "72220",
-   "publicado": "2026-11-18T09:17:21-03:00",
-   "ate": "2026-11-18T23:59:59-0300"
-  },
-  "encerrada": "2026-11-18T20:02:56.592188"
  },
  "cupom:MAISOFERTAS25": {
   "quando": "2026-11-18T12:30:46.448921",
@@ -26178,15 +26148,7 @@
   "publico": null,
   "produto": "MLB47126222",
   "preco": 385.0,
-  "cupom": null,
-  "msg": "Psr_X50wXRDLkis-wj0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr_X50wXRDLkis-wj0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psowxxxe7.1oS2U-11gBq53iqHP95g-CEU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Bomber Party 600 Bluetooth 5.3 600W Led Usb Bateria Portátil Amplificada*\n\nDe ~R$800~\nPor *R$385* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15QsYf6\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_664337-MLA100068393997_122025-P.webp",
-  "conferido": "2026-12-17T11:04:26.601395"
+  "cupom": null
  },
  "3328705": {
   "quando": "2026-12-15T12:02:09.270808",
@@ -26200,15 +26162,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrzhL.D0YJqtZs-wp0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrzhL.D0YJqtZs-wp0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspqdyfHK9_uE7s-15oBq53iqHP95g-CEY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash Feminino Lavine Exclusif 200ml - Primacial Floral Frutado*\n\nDe ~R$69~\nPor *R$44* 🔥 no pix\n\n🎟️ Cupom: *DESCONTOMELI30*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/15bsXd1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_990484-MLA120371365953_102026-P.webp",
-  "conferido": "2026-12-17T11:33:00.569520"
+  }
  },
  "3328694": {
   "quando": "2026-12-15T12:30:53.538398",
@@ -27170,14 +27124,15 @@
    "codigo": "BSJMEL1",
    "id": "73664",
    "publicado": "2026-12-16T12:26:29-03:00",
-   "ate": null
+   "ate": null,
+   "encerrado": "2026-12-18T12:03:31.063469"
   },
   "msg": "PsraAdOIRzRfrwQ-wv0Bq53jF1LjNQ",
   "msgs": {
    "120363413729895221@g.us": "PsraAdOIRzRfrwQ-wv0Bq53jF1LjNQ",
    "120363411869793766@newsletter": "PsrrvANLTKlMBzs-1w0Bq53iqHP95g-CGk"
   },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ ~Cupom: BSJMEL1~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
   "conferido": "2026-12-18T11:33:31.072120"
  },
@@ -27197,14 +27152,15 @@
    "codigo": "BSJMEL1",
    "id": "73664",
    "publicado": "2026-12-16T12:26:29-03:00",
-   "ate": null
+   "ate": null,
+   "encerrado": "2026-12-18T12:03:39.682941"
   },
   "msg": "Pso5vuac91lfupU-wpYBq53jF1LjNQ",
   "msgs": {
    "120363413729895221@g.us": "Pso5vuac91lfupU-wpYBq53jF1LjNQ",
    "120363411869793766@newsletter": "PspFy5rPja_PZ4c-1xABq53iqHP95g-CGo"
   },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino*\n\nDe ~R$352~\nPor *R$194* 🔥\n\n🎟️ Cupom: *BSJMEL1* (20% OFF acima de R$149)\n💸 Com o cupom: *R$155*\n\n👉 *Pegar promoção:* https://meli.la/1RyaYSN\n\nLoja oficial no MELI!",
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Lattafa Al Noble Wazeer Edp 100ml Masculino*\n\nDe ~R$352~\nPor *R$194* 🔥\n\n🎟️ ~Cupom: BSJMEL1~ _(venceu ou esgotou)_\n\n👉 *Pegar promoção:* https://meli.la/1RyaYSN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_624232-MLB114779910889_072026-P.webp",
   "conferido": "2026-12-18T11:33:34.076418"
  },
@@ -28236,7 +28192,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão*\n\nDe ~R$85~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrPorWD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65",
-  "conferido": "2026-12-18T08:33:16.219054"
+  "conferido": "2026-12-18T12:03:20.143734"
  },
  "3335568": {
   "quando": "2026-12-17T12:32:02.923140",
@@ -28467,7 +28423,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz*\n\nDe ~R$284~\nPor *R$114* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Autp5Cb5a",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
-  "conferido": "2026-12-18T08:33:15.969763"
+  "conferido": "2026-12-18T12:03:19.950183"
  },
  "3336015": {
   "quando": "2026-12-17T15:32:00.345531",
@@ -28505,7 +28461,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Peseira para Cama com 2 Capas de Almofada Tricô Luxo Decorativo Casal Queen Elegante*\n\nDe ~R$170~\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcEngFrm6",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrbqr7j15nnrd8",
-  "conferido": "2026-12-18T08:33:16.693307"
+  "conferido": "2026-12-18T12:03:20.583554"
  },
  "3336288": {
   "quando": "2026-12-17T16:02:07.701272",
@@ -28706,7 +28662,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado*\n\nDe ~R$80~\nA partir de *R$41* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1GmuYKY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdfgcii677maa",
-  "conferido": "2026-12-18T08:33:15.209239"
+  "conferido": "2026-12-18T12:03:19.515269"
  },
  "3336895": {
   "quando": "2026-12-17T18:32:09.899596",
@@ -28744,7 +28700,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4/8/12 Guardanapos De Natal Tecido Oxford  35x35cm Para Casa Cozinha Mesa De Jantar Decoração SA*\n\nDe ~R$52~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1Ir4NJe",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mutjv825zldv18",
-  "conferido": "2026-12-18T08:33:16.455221"
+  "conferido": "2026-12-18T12:03:20.347425"
  },
  "3336629": {
   "quando": "2026-12-17T19:02:15.260715",
@@ -28982,7 +28938,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android*\n\nDe ~R$50~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR3H1UsUM",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
-  "conferido": "2026-12-18T08:33:15.710768"
+  "conferido": "2026-12-18T12:03:19.700096"
  },
  "3336795": {
   "quando": "2026-12-17T22:02:03.251288",
@@ -29057,7 +29013,8 @@
    "120363411869793766@newsletter": "PsovRXPCu0zcq8c-10ABq53iqHP95g-CLQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*LIGE Relógio inteligente masculino à prova d'água com Bluetooth de freqüência cardíaca*\n\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkUAb2Nv8",
-  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnbbdry6953ca2"
+  "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnbbdry6953ca2",
+  "conferido": "2026-12-18T12:03:19.203864"
  },
  "3336020": {
   "quando": "2026-12-18T08:32:07.980521",
@@ -29097,7 +29054,8 @@
    "120363411869793766@newsletter": "Psqu1BwPjgPtz2A-1yUBq53iqHP95g-CLc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem*\n\nDe ~R$299~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1eeCirG",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
+  "conferido": "2026-12-18T12:03:20.822755"
  },
  "3335887": {
   "quando": "2026-12-18T09:03:12.574447",
@@ -29343,5 +29301,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Balão Feliz Natal Pequeno Metalizado Centro De Mesa Natalino*\n\nDe ~R$44~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19yFBLA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830374-MLU78001715425_072024-P.webp"
+ },
+ "shopee:58270705886": {
+  "quando": "2026-12-18T12:01:03.189799",
+  "titulo": "Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6L6spVmEpS",
+  "publico": null,
+  "produto": "shopee:58270705886",
+  "preco": 33.22,
+  "shopee": [
+   787840001,
+   58270705886
+  ],
+  "msg": "PsqretG7bPuVFUY-wvcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqretG7bPuVFUY-wvcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrWUHS_d0.jqRg-1xkBq53iqHP95g-CMM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina*\n\nDe ~R$63~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6spVmEpS",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1"
+ },
+ "3335582": {
+  "quando": "2026-12-18T12:02:11.417225",
+  "titulo": "Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60hrs Ipx6 Anc Fone Bluetooth Gancho Estére Para Iphone Auricula Branc",
+  "link": "https://meli.la/13K25pk",
+  "publico": null,
+  "produto": "MLB60073309",
+  "preco": 77.17,
+  "cupom": null,
+  "msg": "PsoRDcTx.LVhuR4-wvYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoRDcTx.LVhuR4-wvYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqf.gAN41HvoQg-1xUBq53iqHP95g-CMQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60Hrs IPX6 ANC Fone Bluetooth Gancho Estére Para Iphone Auricula Branco*\n\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13K25pk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992324-MLA111684484647_052026-P.webp"
  }
 }

@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T11:33:38.755360",
+  "quando": "2026-12-18T12:03:39.782409",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -416,14 +416,7 @@
   "publico": null,
   "produto": "MLB4206360459",
   "preco": 351.48,
-  "cupom": null,
-  "msg": "Psp83Kh3crz6MJI-whkBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psp83Kh3crz6MJI-whkBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Som Automotivo Radio Pioneer Bluetooth Usb Lançamento Mp3*\n\nDe ~R$699~\nPor *R$351* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1iQKTor\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_969746-MLB111907140959_052026-P.webp",
-  "conferido": "2026-12-17T08:02:38.681094"
+  "cupom": null
  },
  "3333498": {
   "quando": "2026-12-16T19:00:54.004857",
@@ -915,5 +908,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LELbok2w4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e"
+ },
+ "shopee:22695005585": {
+  "quando": "2026-12-18T12:04:03.011291",
+  "titulo": "KIT 4 PNEUS 195/65R15 WESTLAKE ZUPERECO Z-108 91V ARO 15",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/60U2R6ZSLI",
+  "publico": null,
+  "produto": "shopee:22695005585",
+  "preco": 1302.99,
+  "shopee": [
+   1505522904,
+   22695005585
+  ],
+  "msg": "PsrWg1qmpKPBwoQ-wngBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrWg1qmpKPBwoQ-wngBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 4 PNEUS 195/65R15 WESTLAKE ZUPERECO Z-108 91V ARO 15*\n\nDe ~R$1916~\nPor *R$1303* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U2R6ZSLI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtz8glr5pngh89"
  }
 }
