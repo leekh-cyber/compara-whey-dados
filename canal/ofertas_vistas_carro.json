@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T09:33:26.191733",
+  "quando": "2026-12-18T10:03:38.004511",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -867,5 +867,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carplay Adaptador Sem Fio Car Play Android 2 Em 1 Usb*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wd5KQN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680256-MLB118992812352_112026-P.webp"
+ },
+ "shopee:23598880061": {
+  "quando": "2026-12-18T10:04:01.425955",
+  "titulo": "Suporte Magnético Maxmay Para Celular Universal C/ Ventosa Multiuso Mesa Carro",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7VIq5cOycX",
+  "publico": null,
+  "produto": "shopee:23598880061",
+  "preco": 18.42,
+  "shopee": [
+   376716003,
+   23598880061
+  ],
+  "msg": "PsrtZ317IvbPe9M-wscBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrtZ317IvbPe9M-wscBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Magnético Maxmay Para Celular Universal C/ Ventosa Multiuso Mesa Carro*\n\nDe ~R$44~\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIq5cOycX",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfwuhn3b6brjbe"
  }
 }
