@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T10:30:34.818267",
+  "quando": "2026-12-18T11:00:34.163310",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:ECONOMIZEI30": {
-  "quando": "2026-11-18T11:00:39.198081",
-  "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72227",
-  "publicado": "2026-11-18T10:16:45-03:00",
-  "ate": "2026-12-18T23:59:59-0300"
- },
- "3225511": {
-  "quando": "2026-11-18T11:01:44.862674",
-  "titulo": "Fones QCY H6Neo Bluetooth cancelamento ruído",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1gKHM9GbKQ",
-  "publico": null,
-  "produto": "shopee:45265889080",
-  "preco": 215.19,
-  "shopee": [
-   239168233,
-   45265889080
-  ],
-  "cupom": {
-   "codigo": "QCYOM20",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-19T08:32:59.240286"
- },
- "3226511": {
-  "quando": "2026-11-18T11:03:46.826576",
-  "titulo": "Kit 6 Cuecas Lupo Am Boxer Esp. 00523-938",
-  "link": "https://meli.la/1TP1tp3",
-  "publico": "masculino",
-  "produto": "MLB6887598180",
-  "preco": 53.63,
-  "cupom": null
  },
  "3226610": {
   "quando": "2026-11-18T11:30:30.022902",
@@ -27734,7 +27698,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp",
-  "conferido": "2026-12-17T21:33:01.593859"
+  "conferido": "2026-12-18T11:03:20.549320"
  },
  "3333391": {
   "quando": "2026-12-16T18:31:20.530773",
@@ -28007,7 +27971,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Potes 500ml Transparente Plástico Com Tampa De Encaixe Para Alimentos Marmita Fitness Reutilizável Apto Micro-ondas E Lava-louças Cozinha Geladeira Comida Mantimentos Ponte Lar Utilidades*\n\nDe ~R$49~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yGAVfd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930258-MLB121389232607_112026-P.webp",
-  "conferido": "2026-12-17T22:30:46.713001"
+  "conferido": "2026-12-18T11:03:43.726684"
  },
  "3334933": {
   "quando": "2026-12-17T10:01:53.596116",
@@ -28024,7 +27988,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Picape Carro Brinquedo De Controle Remoto Com Duas Baterias Cinza Carro De Controle*\n\nDe ~R$138~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1koXqsd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_753930-MLB123671255615_122026-P.webp",
-  "conferido": "2026-12-17T22:30:49.680951"
+  "conferido": "2026-12-18T11:03:46.211417"
  },
  "3335175": {
   "quando": "2026-12-17T10:30:38.179416",
@@ -28555,7 +28519,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado*\n\nDe ~R$79~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2cSbsSw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742801-MLA118694317242_102026-P.webp",
-  "conferido": "2026-12-17T21:33:04.412367"
+  "conferido": "2026-12-18T11:03:23.331989"
  },
  "shopee:22895154190": {
   "quando": "2026-12-17T16:00:59.742857",
@@ -28593,7 +28557,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Armaf Club De Nuit Maleka Edp Feminino 105ml*\n\nDe ~R$396~\nPor *R$278* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HrrXmJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_640798-MLB115398441616_082026-P.webp",
-  "conferido": "2026-12-17T22:03:10.728613"
+  "conferido": "2026-12-18T11:03:41.188345"
  },
  "shopee:22094484158": {
   "quando": "2026-12-17T16:31:02.730267",
@@ -29069,7 +29033,9 @@
    "120363411869793766@newsletter": "PsqJN1h91IbJSlo-174Bq53iqHP95g-CLE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 10 Cueca Slip Masculino Mash Preto/ Cinza Mescla Escuro/ Azul Marinho/ Cinza Mescla Claro Liso G*\n\nDe ~R$244~\nPor *R$108* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2udPat7\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_688104-MLB70387165566_072023-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_688104-MLB70387165566_072023-P.webp",
+  "conferido": "2026-12-18T11:03:25.920450",
+  "encerrada": "2026-12-18T11:03:39.188194"
  },
  "shopee:23799143609": {
   "quando": "2026-12-18T08:01:17.472466",
@@ -29089,7 +29055,8 @@
    "120363411869793766@newsletter": "PsrcKaM9rsvfMXU-1ywBq53iqHP95g-CLI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Femininas Dry Fit Academia Fitness Corrida Treino Esportivo Confortável Fresquinha*\n\nDe ~R$169~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLmpXXqEf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggyrnts0wec73"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mggyrnts0wec73",
+  "conferido": "2026-12-18T11:03:20.191093"
  },
  "3336676": {
   "quando": "2026-12-18T08:02:25.998859",
@@ -29334,5 +29301,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa*\n\nDe ~R$143~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/317H5CW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-P.webp"
+ },
+ "shopee:58270080538": {
+  "quando": "2026-12-18T11:01:00.654086",
+  "titulo": "4 KIT CAPAS DE ALMOFADAS NATALINAS LUXO DECORATIVAS 45X45 CM – ESTAMPADAS – SEM ENCHIMENTO",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fyemKCoNS",
+  "publico": null,
+  "produto": "shopee:58270080538",
+  "preco": 44.99,
+  "shopee": [
+   908282350,
+   58270080538
+  ],
+  "msg": "PsplbU0hGkbFlpY-woMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsplbU0hGkbFlpY-woMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqVMoARzXxyrZU-1zEBq53iqHP95g-CL8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 KIT CAPAS DE ALMOFADAS NATALINAS LUXO DECORATIVAS 45X45 CM – ESTAMPADAS – SEM ENCHIMENTO*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyemKCoNS",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2dpu2n4f0gce"
+ },
+ "3335889": {
+  "quando": "2026-12-18T11:02:10.096238",
+  "titulo": "Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 Tws Radio Fm Hifi Para Churrasco F",
+  "fora": "R$277.99 -> R$295.14"
+ },
+ "3335907": {
+  "quando": "2026-12-18T11:02:12.599239",
+  "titulo": "Fone Esportivo Hancdon Q16S Bluetooth 5.3",
+  "link": "https://meli.la/1mMZj5E",
+  "publico": null,
+  "produto": "MLB67410385",
+  "preco": 59.99,
+  "cupom": null,
+  "msg": "PsoKZ3g4_qf6iHI-wj8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoKZ3g4_qf6iHI-wj8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso7tPh.pmOcAsU-13YBq53iqHP95g-CMA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido Esportivo Hancdon Q16S In-Ear Sem Fio Bluetooth 5.3 Preto*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mMZj5E",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778775-MLA108967815668_032026-P.webp"
  }
 }
