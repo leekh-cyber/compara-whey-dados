@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T15:00:54.654007",
+  "quando": "2026-12-18T15:30:34.838929",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:LEVEAGORA22": {
-  "quando": "2026-11-18T15:30:27.913425",
-  "titulo": "22% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72230",
-  "publicado": "2026-11-18T10:16:49-03:00",
-  "ate": "2026-12-18T23:59:59-0300"
- },
- "3227824": {
-  "quando": "2026-11-18T15:31:32.943811",
-  "titulo": "Cadeira Gamer TGT Heron TX Tecido Preto TGT-HRTX-FB03",
-  "loja": "shopee"
- },
- "3227790": {
-  "quando": "2026-11-18T15:31:35.335271",
-  "titulo": "Kit Body Splash My Sweet Delight e Very Sexy Barbour's 200ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/AKcFybPyvA",
-  "publico": null,
-  "produto": "shopee:58257610378",
-  "preco": 63.92,
-  "shopee": [
-   1579330222,
-   58257610378
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-19T12:03:11.929699"
- },
- "3225671": {
-  "quando": "2026-11-18T15:32:55.651415",
-  "titulo": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
-  "link": "https://meli.la/28quE5a",
-  "publico": "masculino",
-  "produto": "MLB3443829616",
-  "preco": 77.9,
-  "cupom": {
-   "codigo": "LEVEAGORA25",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3227963": {
   "quando": "2026-11-18T16:00:35.236945",
@@ -26070,15 +26029,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrRJTKAVj60gt8-wvQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrRJTKAVj60gt8-wvQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqYvztHWFeOtSM-14sBq53iqHP95g-CFM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Phantom Masculino Eau de Toilette 150 mL Recarregável*\n\nDe ~R$999~\nPor *R$669* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$634*\n\n👉 *Pegar promoção:* https://meli.la/23LiVLa\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935666-MLA93897088621_102025-P.webp",
-  "conferido": "2026-12-17T09:30:37.984172"
+  }
  },
  "3329485": {
   "quando": "2026-12-15T15:31:56.282123",
@@ -26092,15 +26043,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoEQq5sUuEMkOs-wlQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoEQq5sUuEMkOs-wlQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqW_cBKoETwCGA-1_MBq53iqHP95g-CFQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rabanne Phantom Elixir - Perfume Masculino 100ml*\n\nPor *R$530* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$482*\n\n👉 *Pegar promoção:* https://meli.la/1amtHgW",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_878837-MLA82771455843_022025-P.webp",
-  "conferido": "2026-12-17T09:30:41.085003"
+  }
  },
  "3329505": {
   "quando": "2026-12-15T16:00:35.747449",
@@ -27025,7 +26968,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-18T09:04:56.761665"
+  "conferido": "2026-12-18T15:33:36.108118"
  },
  "3332441": {
   "quando": "2026-12-16T16:01:52.611029",
@@ -27727,7 +27670,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$112* 🔥\n\n🎟️ Cupom: *CHEGOUCUPOM30*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/29md7S6",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612869-MLB119394044955_102026-P.webp",
-  "conferido": "2026-12-18T09:04:32.162543"
+  "conferido": "2026-12-18T15:33:29.519742"
  },
  "3335441": {
   "quando": "2026-12-17T11:31:50.883839",
@@ -27783,7 +27726,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp",
-  "conferido": "2026-12-18T09:04:53.787925"
+  "conferido": "2026-12-18T15:33:32.645215"
  },
  "shopee:23093889978": {
   "quando": "2026-12-17T12:30:54.275014",
@@ -27804,7 +27747,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT Bermuda Masculina 2 em 1 Treino Academia Dry Fit com Compressão*\n\nDe ~R$85~\nA partir de *R$46* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115KrPorWD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mw8pnw60g1kx65",
-  "conferido": "2026-12-18T12:03:20.143734"
+  "conferido": "2026-12-18T15:33:27.664051"
  },
  "3335568": {
   "quando": "2026-12-17T12:32:02.923140",
@@ -27821,7 +27764,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pijama Feminino Adulto Fleece Peluciado Smile Rosa Com Punho Rosa Smile M*\n\nDe ~R$189~\nPor *R$101* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16Epz7F",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_823069-MLB123055328313_122026-P.webp",
-  "conferido": "2026-12-18T09:33:13.715179"
+  "conferido": "2026-12-18T15:33:44.754204"
  },
  "shopee:58216012662": {
   "quando": "2026-12-17T13:00:56.059177",
@@ -28035,7 +27978,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz*\n\nDe ~R$284~\nPor *R$114* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Autp5Cb5a",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-msfdha7va1af04",
-  "conferido": "2026-12-18T12:03:19.950183"
+  "conferido": "2026-12-18T15:33:27.414386"
  },
  "3336015": {
   "quando": "2026-12-17T15:32:00.345531",
@@ -28073,7 +28016,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Peseira para Cama com 2 Capas de Almofada Tricô Luxo Decorativo Casal Queen Elegante*\n\nDe ~R$170~\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcEngFrm6",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrbqr7j15nnrd8",
-  "conferido": "2026-12-18T12:03:20.583554"
+  "conferido": "2026-12-18T15:33:28.129626"
  },
  "3336288": {
   "quando": "2026-12-17T16:02:07.701272",
@@ -28275,7 +28218,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cápsulas Lava Roupas com Fragrância Sabão em Cápsula com Amaciante Perfume Prolongado*\n\nDe ~R$80~\nA partir de *R$41* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1GmuYKY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mvdfgcii677maa",
-  "conferido": "2026-12-18T12:03:19.515269"
+  "conferido": "2026-12-18T15:33:26.819738"
  },
  "3336895": {
   "quando": "2026-12-17T18:32:09.899596",
@@ -28292,7 +28235,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 3 Camisetas Masculinas Básicas Slim Cor Preto Hering Preto Liso P*\n\nDe ~R$99~\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/324xm5A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768385-MLB89567140198_082025-P.webp",
-  "conferido": "2026-12-18T09:33:11.140355"
+  "conferido": "2026-12-18T15:33:41.915375"
  },
  "shopee:58218180115": {
   "quando": "2026-12-17T19:01:06.595667",
@@ -28313,7 +28256,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4/8/12 Guardanapos De Natal Tecido Oxford  35x35cm Para Casa Cozinha Mesa De Jantar Decoração SA*\n\nDe ~R$52~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U1Ir4NJe",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mutjv825zldv18",
-  "conferido": "2026-12-18T12:03:20.347425"
+  "conferido": "2026-12-18T15:33:27.921362"
  },
  "3336629": {
   "quando": "2026-12-17T19:02:15.260715",
@@ -28551,7 +28494,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android*\n\nDe ~R$50~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR3H1UsUM",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
-  "conferido": "2026-12-18T12:03:19.700096"
+  "conferido": "2026-12-18T15:33:27.042385"
  },
  "3336795": {
   "quando": "2026-12-17T22:02:03.251288",
@@ -28628,7 +28571,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*LIGE Relógio inteligente masculino à prova d'água com Bluetooth de freqüência cardíaca*\n\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkUAb2Nv8",
   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnbbdry6953ca2",
-  "conferido": "2026-12-18T12:03:19.203864"
+  "conferido": "2026-12-18T15:33:26.507784"
  },
  "3336020": {
   "quando": "2026-12-18T08:32:07.980521",
@@ -28670,7 +28613,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem*\n\nDe ~R$299~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1eeCirG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2",
-  "conferido": "2026-12-18T12:03:20.822755"
+  "conferido": "2026-12-18T15:33:28.520827"
  },
  "3335887": {
   "quando": "2026-12-18T09:03:12.574447",
@@ -28711,7 +28654,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente*\n\nDe ~R$98~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwRaxqWjd",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
-  "conferido": "2026-12-18T12:33:17.028083"
+  "conferido": "2026-12-18T15:33:29.054848"
  },
  "shopee:22194238759": {
   "quando": "2026-12-18T09:30:57.450957",
@@ -28732,7 +28675,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACIAL PERFUME ORIENTAL*\n\nDe ~R$40~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUnRUXuJq",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53",
-  "conferido": "2026-12-18T12:33:17.316137"
+  "conferido": "2026-12-18T15:33:29.344485"
  },
  "3336542": {
   "quando": "2026-12-18T09:32:05.082764",
@@ -28753,7 +28696,8 @@
    "120363411869793766@newsletter": "PsopQmMLlstAfas-10wBq53iqHP95g-CLo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Inflável Redonda 1400 Litros PVC 1.83 x 1.83m Kit Reparo Válvula Drenagem Wiki Maxi Toys*\n\nDe ~R$199~\nPor *R$140* 🔥\n\n🎟️ Cupom: *PLANETA12*\n💸 Com o cupom: *R$123*\n\n👉 *Pegar promoção:* https://meli.la/1hwy5fb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939877-MLA120072840884_112026-P.webp",
+  "conferido": "2026-12-18T15:33:39.026095"
  },
  "shopee:53750943172": {
   "quando": "2026-12-18T10:01:04.157857",
@@ -28941,7 +28885,8 @@
    "120363411869793766@newsletter": "PsrWUHS_d0.jqRg-1xkBq53iqHP95g-CMM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Casinhas de Natal com Luz LED e Vela Inclusa 10 cm e 7 cm Enfeite de Mesa Aparador Vila Natalina*\n\nDe ~R$63~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6spVmEpS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1"
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lp-mueavqsjhwxtb1",
+  "conferido": "2026-12-18T15:33:25.911794"
  },
  "3335582": {
   "quando": "2026-12-18T12:02:11.417225",
@@ -28977,7 +28922,8 @@
    "120363411869793766@newsletter": "Psq1rtANiF5NB1s-15oBq53iqHP95g-CMU"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Roçadeira Aparador Cortador De Grama Elétrico Recarregável Com Rodas 2 Baterias de Lítio kit completo*\n\nDe ~R$313~\nA partir de *R$160* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfEgCPVjM",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mpxs829vhqm8eb"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mpxs829vhqm8eb",
+  "conferido": "2026-12-18T15:33:28.869997"
  },
  "3335644": {
   "quando": "2026-12-18T12:32:10.229523",
@@ -29193,5 +29139,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tapete Bolinha KIT 4 Unidades Microfibra Banheiro Popcorn 38x58 Antiderrapante Macio Alta Absorção*\n\nDe ~R$94~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2OS03tbD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mm7hso6y7fgk10"
+ },
+ "shopee:56566083337": {
+  "quando": "2026-12-18T15:31:10.347091",
+  "titulo": "Kit Lavabo Pet Ambar Difusor de Varetas e Saboneteira Luxo Bandeja Banheiro Casa",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7VIqS5LSFk",
+  "publico": null,
+  "produto": "shopee:56566083337",
+  "preco": 29.0,
+  "shopee": [
+   1178246276,
+   56566083337
+  ],
+  "msg": "Pso3.GVOaa4clc4-wiABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso3.GVOaa4clc4-wiABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoMbbA98nFQ60M-1xEBq53iqHP95g-CNE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lavabo Pet Ambar Difusor de Varetas e Saboneteira Luxo Bandeja Banheiro Casa*\n\nDe ~R$46~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIqS5LSFk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-msw3jsy4v7k471"
+ },
+ "3335228": {
+  "quando": "2026-12-18T15:32:19.380831",
+  "titulo": "Kit Reparo Caixa Acoplada Completo Mecanismo Universal",
+  "link": "https://meli.la/1ppFguu",
+  "publico": null,
+  "produto": "MLB42328562",
+  "preco": 38.39,
+  "cupom": null,
+  "msg": "PsqIQnti0c7ZHkc-wiUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqIQnti0c7ZHkc-wiUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psposxx0GP5ZZdw-10MBq53iqHP95g-CNI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Caixa Acoplada Completo Mecanismo Universal*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppFguu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_930662-MLA99627272872_122025-P.webp"
  }
 }
