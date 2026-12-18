@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T08:30:32.949302",
+  "quando": "2026-12-18T09:00:36.938954",
   "titulo": "ultima rodada da nuvem"
- },
- "3225701": {
-  "quando": "2026-11-18T09:00:39.004716",
-  "titulo": "Conjunto Infantil Camiseta e Short Moletinho (Tam. 2 ao 16, 2 cores)",
-  "loja": "shopee"
- },
- "3225700": {
-  "quando": "2026-11-18T09:00:42.329940",
-  "titulo": "Cadeira Gamer TGT Heron, Preta, TGT-HR-BL01",
-  "loja": "shopee"
- },
- "3225599": {
-  "quando": "2026-11-18T09:00:43.855378",
-  "titulo": "Placa mãe ASUS Prime B550M-A AMD B550 soquete AM4 Micro ATX DDR4-SDRAM",
-  "loja": "shopee"
- },
- "3225532": {
-  "quando": "2026-11-18T09:00:44.856138",
-  "titulo": "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost Camera 50MP - Azul Náutico",
-  "loja": "shopee"
- },
- "3225590": {
-  "quando": "2026-11-18T09:00:45.968553",
-  "titulo": "Colcha Cobre Leito Solteiro Studio MIx Premium Matêlado (Diversas Estampas)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5q9qBUfduT",
-  "publico": null,
-  "produto": "shopee:23797476147",
-  "preco": 45.9,
-  "shopee": [
-   311485828,
-   23797476147
-  ],
-  "cupom": null
- },
- "3225619": {
-  "quando": "2026-11-18T09:01:52.343926",
-  "titulo": "Camiseta Nike Sportswear Just Do It Masculina",
-  "link": "https://meli.la/1usnR8E",
-  "publico": "masculino",
-  "produto": "MLB2206088307",
-  "preco": 69.99,
-  "cupom": null
  },
  "cupom:PARCEIRODAOBRA": {
   "quando": "2026-11-18T09:30:30.229061",
@@ -26329,14 +26286,6 @@
   "produto": "MLB66722525",
   "preco": 96.89,
   "cupom": null,
-  "msg": "PsoUEPvSIy8czpQ-wr8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoUEPvSIy8czpQ-wr8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrxRK7ok9lQz_Y-10cBq53iqHP95g-CEI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Copo Térmico Stanley Everyday Tumbler 473 mL na Cor Dried Pine*\n\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1UqF343\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993033-MLA114542713388_082026-P.webp",
-  "conferido": "2026-12-15T22:00:51.728419",
   "encerrada": "2026-12-15T22:02:02.012489"
  },
  "3324286": {
@@ -26346,15 +26295,7 @@
   "publico": null,
   "produto": "MLB29120602",
   "preco": 99.99,
-  "cupom": null,
-  "msg": "PsqGqE7bj0_1n2o-wnUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqGqE7bj0_1n2o-wnUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq957m.a3P.r80-18EBq53iqHP95g-CEM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tales Of Vesperia Xbox One / Mídia Física*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1JB6Woy",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp",
-  "conferido": "2026-12-16T18:03:02.470388"
+  "cupom": null
  },
  "3328146": {
   "quando": "2026-12-15T09:30:34.556594",
@@ -27700,7 +27641,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Celebre Agora Feminino Kit Presente (2 Itens)*\n\nDe ~R$149~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Fq1i4A\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633200-MLB111643755459_052026-P.webp",
-  "conferido": "2026-12-17T17:33:18.457217"
+  "conferido": "2026-12-18T09:04:29.316812"
  },
  "3332684": {
   "quando": "2026-12-16T15:31:48.269517",
@@ -27722,7 +27663,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Peças Moda Feminina Legging + Bermuda Blackout*\n\nDe ~R$98~\nPor *R$79* 🔥\n\n🎟️ Cupom: *MAISOFERTAS30*\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1FrZpuW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924992-MLB87323060558_072025-P.webp",
-  "conferido": "2026-12-17T17:33:39.981626"
+  "conferido": "2026-12-18T09:04:34.800129"
  },
  "3332944": {
   "quando": "2026-12-16T16:00:37.082970",
@@ -27754,7 +27695,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "conferido": "2026-12-17T18:03:21.833114"
+  "conferido": "2026-12-18T09:04:56.761665"
  },
  "3332441": {
   "quando": "2026-12-16T16:01:52.611029",
@@ -28456,7 +28397,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$112* 🔥\n\n🎟️ Cupom: *CHEGOUCUPOM30*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/29md7S6",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612869-MLB119394044955_102026-P.webp",
-  "conferido": "2026-12-17T17:33:21.298259"
+  "conferido": "2026-12-18T09:04:32.162543"
  },
  "3335441": {
   "quando": "2026-12-17T11:31:50.883839",
@@ -28512,7 +28453,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 100 Bolas De Natal Estrela Ponteira Topo De Árvore Brinde Bolinhas Enfeite Decoração Natalina Enfance Vermelho Decoração Natalina*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BzfxbD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988762-MLB93582574698_102025-P.webp",
-  "conferido": "2026-12-17T18:03:19.312187"
+  "conferido": "2026-12-18T09:04:53.787925"
  },
  "shopee:23093889978": {
   "quando": "2026-12-17T12:30:54.275014",
@@ -28980,7 +28921,9 @@
    "120363411869793766@newsletter": "Psrh9pidT9B0oQg-1zcBq53iqHP95g-CKE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Anel Euro Dourado Unique Eu2035yyi/4d em Aço com aro de pedras Feminino*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Z7G5JE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637856-MLA95736961618_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637856-MLA95736961618_102025-P.webp",
+  "conferido": "2026-12-18T09:04:37.463861",
+  "encerrada": "2026-12-18T09:04:51.787819"
  },
  "shopee:53471480969": {
   "quando": "2026-12-17T18:31:00.045708",
@@ -29359,5 +29302,69 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp"
+ },
+ "aviso:Natal:2026-12-18": {
+  "quando": "2026-12-18T09:00:36.938954",
+  "titulo": "aviso:Natal:2026-12-18"
+ },
+ "shopee:20997608223": {
+  "quando": "2026-12-18T09:02:04.652667",
+  "titulo": "Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1gL1eeCirG",
+  "publico": null,
+  "produto": "shopee:20997608223",
+  "preco": 119.96,
+  "shopee": [
+   717396632,
+   20997608223
+  ],
+  "msg": "PsoFaABjBaOFC1M-wp0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoFaABjBaOFC1M-wp0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqu1BwPjgPtz2A-1yUBq53iqHP95g-CLc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de som Bluetooth Portátil Com Led RGB Portátil FM USB TWS 30W Para Praia, Festa ou Viagem*\n\nDe ~R$299~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1eeCirG",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqo1mmf95gcjc2"
+ },
+ "3335887": {
+  "quando": "2026-12-18T09:03:12.574447",
+  "titulo": "Kit 3 Camiseta Dry Fit Academia Esportiva Com Proteção Uv Preta Marinho Chumbo Lisa Gg",
+  "fora": "R$17.99 -> R$34.99"
+ },
+ "3335806": {
+  "quando": "2026-12-18T09:03:15.211038",
+  "titulo": "Kit 10 Cueca Boxer Lisa Sem Costura Logo Mash",
+  "fora": "R$140.12 -> R$170.99"
+ },
+ "3336839": {
+  "quando": "2026-12-18T09:03:17.876651",
+  "titulo": "Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal",
+  "fora": "R$65.99 -> R$78.99"
+ },
+ "3336607": {
+  "quando": "2026-12-18T09:03:20.511117",
+  "titulo": "LEGO Ferrari F2004 e Schumacher 11375",
+  "fora": "R$332.40 -> R$378.95"
+ },
+ "shopee:58267485793": {
+  "quando": "2026-12-18T09:03:20.998864",
+  "titulo": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AUwRaxqWjd",
+  "publico": null,
+  "produto": "shopee:58267485793",
+  "preco": 44.51,
+  "shopee": [
+   1661007426,
+   58267485793
+  ],
+  "msg": "PsqkhlvsfHybDn0-wtsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqkhlvsfHybDn0-wtsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsryxxOYeiFEZnU-11MBq53iqHP95g-CLg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente*\n\nDe ~R$98~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwRaxqWjd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c"
  }
 }
