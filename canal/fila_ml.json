@@ -186,23 +186,6 @@
   }
  },
  {
-  "id": "3339691",
-  "quando": "2026-12-18T16:33:00.894521",
-  "titulo": "Perfume Rabanne Olympéa Parfum 80ml Feminino",
-  "texto": "*Perfume Rabanne Olympéa Parfum 80ml feminino*\n\nDe ~R$999~\nPor *R$521* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$442*\n\n👉 *Pegar promoção:* https://meli.la/1gahB75\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_876666-MLU76050542695_042024-P.webp",
-  "link": "https://meli.la/1gahB75",
-  "produto": "MLB36240047",
-  "publico": "feminino",
-  "preco": 520.8,
-  "cupom": {
-   "codigo": "VSUIKEN",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3339752",
   "quando": "2026-12-18T16:33:13.191300",
   "titulo": "Kit com 2 Chinelos Polo Wear",
@@ -374,5 +357,68 @@
   "publico": null,
   "preco": 2998.0,
   "cupom": null
+ },
+ {
+  "id": "3340183",
+  "quando": "2026-12-18T19:27:49.148299",
+  "titulo": "Principia Kit Primeira Rotina C Gl-02 + Ah-2 + Ps-01 Fps60",
+  "texto": "*Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60*\n\nDe ~R$162~\nPor *R$85* 🔥\n\n🎟️ Cupom: *20BELEZA*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/1wjViwb\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805750-MLA101175903019_122025-P.webp",
+  "link": "https://meli.la/1wjViwb",
+  "produto": "MLB43444252",
+  "publico": null,
+  "preco": 85.0,
+  "cupom": {
+   "codigo": "20BELEZA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3340197",
+  "quando": "2026-12-18T19:28:03.562500",
+  "titulo": "Body Splash Primacial Vibration",
+  "texto": "*Body Splash Masculino Vibration 200ml - Primacial Perfume Bergamota Fresco*\n\nDe ~R$69~\nPor *R$38* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/17zxzQt\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_617155-MLA118231595864_102026-P.webp",
+  "link": "https://meli.la/17zxzQt",
+  "produto": "MLB70449712",
+  "publico": null,
+  "preco": 38.08,
+  "cupom": null
+ },
+ {
+  "id": "3340216",
+  "quando": "2026-12-18T19:28:08.861166",
+  "titulo": "Principia Kit Completo Para Pele Sensível Com Fps 60",
+  "texto": "*Principia Kit Completo Para Pele Sensível Com Fps 60*\n\nDe ~R$137~\nPor *R$98* 🔥\n\n🎟️ Cupom: *20BELEZA*\n💸 Com o cupom: *R$78*\n\n👉 *Pegar promoção:* https://meli.la/1zXgxAf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675028-MLB114531335704_082026-P.webp",
+  "link": "https://meli.la/1zXgxAf",
+  "produto": "MLB5528202674",
+  "publico": null,
+  "preco": 98.14,
+  "cupom": {
+   "codigo": "20BELEZA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3340204",
+  "quando": "2026-12-18T19:28:16.808971",
+  "titulo": "Kit Limpeza e Hidratação Principia (Creme Hidratante CH-01, Gel de Limpeza GL-02, Óleo de Limpeza OL-01)",
+  "texto": "*Principia Kit Limpeza E Hidratação Ch-01 + Ol-01 + Gl-02 Todo Tipo De Pele Dia/noite*\n\nDe ~R$147~\nPor *R$115* 🔥\n\n🎟️ Cupom: *20BELEZA*\n💸 Com o cupom: *R$91*\n\n👉 *Pegar promoção:* https://meli.la/1WtssG9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_609209-MLA94364515810_102025-P.webp",
+  "link": "https://meli.la/1WtssG9",
+  "produto": "MLB59774342",
+  "publico": null,
+  "preco": 114.66,
+  "cupom": {
+   "codigo": "20BELEZA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
