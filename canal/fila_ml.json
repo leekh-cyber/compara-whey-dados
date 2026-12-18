@@ -169,23 +169,6 @@
   }
  },
  {
-  "id": "3339616",
-  "quando": "2026-12-18T15:57:51.478235",
-  "titulo": "Perfume Carolina Herrera Bad Boy Extreme Eau De Parfum Extreme 100 Ml Masculino",
-  "texto": "*Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino*\n\nDe ~R$849~\nPor *R$543* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$463*\n\n👉 *Pegar promoção:* https://meli.la/2EFkGUo\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853207-MLU73267261259_122023-P.webp",
-  "link": "https://meli.la/2EFkGUo",
-  "produto": "MLB28658901",
-  "publico": "masculino",
-  "preco": 543.36,
-  "cupom": {
-   "codigo": "VSUIKEN",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3339612",
   "quando": "2026-12-18T15:59:33.720710",
   "titulo": "Perfume Jean Paul Le Male Le Parfum 75ml",
@@ -201,5 +184,68 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3339697",
+  "quando": "2026-12-18T16:32:43.953020",
+  "titulo": "Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume Da Unidade 50 Ml",
+  "texto": "*Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume da unidade 50 mL*\n\nDe ~R$887~\nPor *R$430* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$365*\n\n👉 *Pegar promoção:* https://meli.la/1EC1VUW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_750952-MLA84840628987_052025-P.webp",
+  "link": "https://meli.la/1EC1VUW",
+  "produto": "MLB28053519",
+  "publico": "feminino",
+  "preco": 429.99,
+  "cupom": {
+   "codigo": "VSUIKEN",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3339691",
+  "quando": "2026-12-18T16:33:00.894521",
+  "titulo": "Perfume Rabanne Olympéa Parfum 80ml Feminino",
+  "texto": "*Perfume Rabanne Olympéa Parfum 80ml feminino*\n\nDe ~R$999~\nPor *R$521* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$442*\n\n👉 *Pegar promoção:* https://meli.la/1gahB75\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_876666-MLU76050542695_042024-P.webp",
+  "link": "https://meli.la/1gahB75",
+  "produto": "MLB36240047",
+  "publico": "feminino",
+  "preco": 520.8,
+  "cupom": {
+   "codigo": "VSUIKEN",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3339674",
+  "quando": "2026-12-18T16:33:05.303255",
+  "titulo": "Armani Beauty Perfume Feminino My Way Eau de Parfum, Refilável 30ml",
+  "texto": "*Armani Beauty Perfume Feminino My Way Eau de Parfum, Refilável 30ml*\n\nDe ~R$649~\nPor *R$333* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$299*\n\n👉 *Pegar promoção:* https://meli.la/1jkuZ85\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681683-MLA116326302862_092026-P.webp",
+  "link": "https://meli.la/1jkuZ85",
+  "produto": "MLB17941252",
+  "publico": "feminino",
+  "preco": 333.18,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3339752",
+  "quando": "2026-12-18T16:33:13.191300",
+  "titulo": "Kit com 2 Chinelos Polo Wear",
+  "texto": "*Kit 2 Chinelos Antiderrapantes Polo Wear Original Branco 43/44*\n\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tLwqmr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715301-MLB110999825223_042026-P.webp",
+  "link": "https://meli.la/1tLwqmr",
+  "produto": "MLB4475276699",
+  "publico": "masculino",
+  "preco": 44.99,
+  "cupom": null
  }
 ]
