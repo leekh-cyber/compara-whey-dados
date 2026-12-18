@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T15:30:34.838929",
+  "quando": "2026-12-18T16:00:35.259129",
   "titulo": "ultima rodada da nuvem"
- },
- "3227963": {
-  "quando": "2026-11-18T16:00:35.236945",
-  "titulo": "Bicicleta Infantil Aro 12 Balance Menino",
-  "loja": "shopee"
- },
- "3227783": {
-  "quando": "2026-11-18T16:00:36.583706",
-  "titulo": "Kit com 2 Shampoos e 2 Condicionadores Hidra + Máscara SOS Hidratação Bio-Reconstrução Salon Line",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3Vlvs2Nld2",
-  "publico": null,
-  "produto": "shopee:23699308150",
-  "preco": 49.25,
-  "shopee": [
-   616222685,
-   23699308150
-  ],
-  "cupom": null
- },
- "3227837": {
-  "quando": "2026-11-18T16:01:45.180244",
-  "titulo": "Kit 3 Calças Legging Cintura Alta Grossa",
-  "link": "https://meli.la/2ggpKBJ",
-  "publico": "feminino",
-  "produto": "MLB4067115699",
-  "preco": 69.54,
-  "cupom": null
  },
  "3228067": {
   "quando": "2026-11-18T16:23:54.917585",
@@ -26082,15 +26054,7 @@
   "publico": "masculino",
   "produto": "MLB49948227",
   "preco": 71.99,
-  "cupom": null,
-  "msg": "PsrX6QMA54ZOPsw-wk4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrX6QMA54ZOPsw-wk4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqdCOYJIISbPW8-19oBq53iqHP95g-CFU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Asad Bourbon 100ml marca Isabelle La Belle*\n\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1R5rdgk",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682372-MLA103217659554_012026-P.webp",
-  "conferido": "2026-12-17T09:33:10.118897"
+  "cupom": null
  },
  "3329518": {
   "quando": "2026-12-15T16:01:53.012330",
@@ -26099,15 +26063,7 @@
   "publico": null,
   "produto": "MLB36540358",
   "preco": 49.9,
-  "cupom": null,
-  "msg": "PsoaNHneL_h2B00-whEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoaNHneL_h2B00-whEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspMZ8dwHuhVhI8-1.kBq53iqHP95g-CFY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista De Carrinhos Policial Brinquedo Infantil Corrida Azul*\n\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22J3XDU\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_625524-MLA117438820942_102026-P.webp",
-  "conferido": "2026-12-17T09:33:13.180052"
+  "cupom": null
  },
  "3329718": {
   "quando": "2026-12-15T16:30:16.025775",
@@ -27806,7 +27762,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp",
-  "conferido": "2026-12-18T09:33:18.639203"
+  "conferido": "2026-12-18T16:03:24.064094"
  },
  "shopee:23092654743": {
   "quando": "2026-12-17T13:31:15.899753",
@@ -28278,7 +28234,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Presente Feminino Coffee Woman Seduction O Boticário*\n\nDe ~R$299~\nPor *R$196* 🔥 no pix\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$182*\n\n👉 *Pegar promoção:* https://meli.la/2A4oabi\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_745580-MLA119282825841_102026-P.webp",
-  "conferido": "2026-12-18T09:33:16.152766"
+  "conferido": "2026-12-18T16:03:21.050998"
  },
  "shopee:20897680699": {
   "quando": "2026-12-17T19:30:55.587610",
@@ -28316,7 +28272,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Chinelos Estampados Polo Wear*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31SR6Vd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
-  "conferido": "2026-12-18T09:33:21.080240"
+  "conferido": "2026-12-18T16:03:26.698038"
  },
  "shopee:15996815127": {
   "quando": "2026-12-17T20:01:05.714693",
@@ -28354,7 +28310,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$41* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
-  "conferido": "2026-12-18T09:33:23.453724"
+  "conferido": "2026-12-18T16:03:29.363304"
  },
  "shopee:21099552315": {
   "quando": "2026-12-17T20:30:53.546326",
@@ -28718,7 +28674,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres*\n\nDe ~R$311~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40ixuz3tVs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
-  "conferido": "2026-12-18T13:03:17.048309"
+  "conferido": "2026-12-18T16:03:20.841030"
  },
  "3336559": {
   "quando": "2026-12-18T10:02:12.024930",
@@ -28739,7 +28695,8 @@
    "120363411869793766@newsletter": "PsoOCLA0_aIa9_A-1y0Bq53iqHP95g-CLw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Fone De Ouvido Invisível Bluetooth Sem Fio para Dormir Cancelamento de Ruído ANC Touch Ultrafino com Estojo Preto*\n\nDe ~R$199~\nPor *R$98* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XYba7B",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_848797-MLA121455524705_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_848797-MLA121455524705_112026-P.webp",
+  "conferido": "2026-12-18T16:03:32.066113"
  },
  "shopee:22394465191": {
   "quando": "2026-12-18T10:31:01.292874",
@@ -28959,7 +28916,8 @@
    "120363411869793766@newsletter": "PsoTNeoLEwmdoLQ-18EBq53iqHP95g-CMc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Rolos Sacos de Lixo 10L 160 Unidades Perfumado Cheiroso Lavanda Tira Odores Pia Banheiro*\n\nDe ~R$46~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qQvVAJYi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msh3377vw3d37d"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msh3377vw3d37d",
+  "conferido": "2026-12-18T16:03:20.446672"
  },
  "3335166": {
   "quando": "2026-12-18T13:02:09.548631",
@@ -29175,5 +29133,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Caixa Acoplada Completo Mecanismo Universal*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppFguu",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930662-MLA99627272872_122025-P.webp"
+ },
+ "shopee:23998779906": {
+  "quando": "2026-12-18T16:01:01.911259",
+  "titulo": "Inova caixa de som bluetooth tws Luz RGB Xtreme 4 Pen Drive FM Tipo-C Resistente A Água IPX6 Caixinha de Som Boombox",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7fcGgRQmgA",
+  "publico": null,
+  "produto": "shopee:23998779906",
+  "preco": 161.42,
+  "shopee": [
+   1573953914,
+   23998779906
+  ],
+  "msg": "PspgEhRLLpQNgVA-wksBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspgEhRLLpQNgVA-wksBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqZoGKin9I2kmk-180Bq53iqHP95g-CNM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inova caixa de som bluetooth tws Luz RGB Xtreme 4 Pen Drive FM Tipo-C Resistente A Água IPX6 Caixinha de Som Boombox*\n\nDe ~R$343~\nPor *R$161* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcGgRQmgA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md18ytp2loaa9c"
+ },
+ "3339616": {
+  "quando": "2026-12-18T16:02:13.095323",
+  "titulo": "Perfume Carolina Herrera Bad Boy Extreme Eau De Parfum Extreme 100 Ml Masculino",
+  "link": "https://meli.la/2EFkGUo",
+  "publico": "masculino",
+  "produto": "MLB28658901",
+  "preco": 543.36,
+  "cupom": {
+   "codigo": "VSUIKEN",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psr2rj31yXNcRlc-whMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr2rj31yXNcRlc-whMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr8oxOOkBQ_Tws-1ywBq53iqHP95g-CNQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera Bad Boy Extreme Eau de Parfum Extreme 100 ml Masculino*\n\nDe ~R$849~\nPor *R$543* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$463*\n\n👉 *Pegar promoção:* https://meli.la/2EFkGUo\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853207-MLU73267261259_122023-P.webp"
  }
 }
