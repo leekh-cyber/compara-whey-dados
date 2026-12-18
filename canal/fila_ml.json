@@ -169,23 +169,6 @@
   }
  },
  {
-  "id": "3339697",
-  "quando": "2026-12-18T16:32:43.953020",
-  "titulo": "Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume Da Unidade 50 Ml",
-  "texto": "*Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume da unidade 50 mL*\n\nDe ~R$887~\nPor *R$430* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$365*\n\n👉 *Pegar promoção:* https://meli.la/1EC1VUW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_750952-MLA84840628987_052025-P.webp",
-  "link": "https://meli.la/1EC1VUW",
-  "produto": "MLB28053519",
-  "publico": "feminino",
-  "preco": 429.99,
-  "cupom": {
-   "codigo": "VSUIKEN",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3339752",
   "quando": "2026-12-18T16:33:13.191300",
   "titulo": "Kit com 2 Chinelos Polo Wear",
@@ -323,18 +306,6 @@
   "cupom": null
  },
  {
-  "id": "3337557",
-  "quando": "2026-12-18T18:52:48.082453",
-  "titulo": "Kit 15 Pares Meias Sport Algodão Cano Alto Sandrini",
-  "texto": "*Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort Sortidos 39-43*\n\nDe ~R$109~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2p4n1Yt\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_910476-MLB113033587620_072026-P.webp",
-  "link": "https://meli.la/2p4n1Yt",
-  "produto": "MLB3616720913",
-  "publico": "masculino",
-  "preco": 49.99,
-  "cupom": null
- },
- {
   "id": "3340091",
   "quando": "2026-12-18T18:52:52.380510",
   "titulo": "Perfume Banderas The Secret Absolu Eau De Parfum 100 Ml",
@@ -420,5 +391,53 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3340337",
+  "quando": "2026-12-18T20:37:41.705191",
+  "titulo": "Kit Pincel De Maquiagem Com 13 Unidades Sombra Blush Cor Marrom",
+  "texto": "*Kit Pincel De Maquiagem Com 13 Unidades Sombra Blush Cor Marrom*\n\nDe ~R$29~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/23DSVYq",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_672781-MLA92082962837_092025-P.webp",
+  "link": "https://meli.la/23DSVYq",
+  "produto": "MLB55458883",
+  "publico": "feminino",
+  "preco": 19.0,
+  "cupom": null
+ },
+ {
+  "id": "3340414",
+  "quando": "2026-12-18T20:37:48.815731",
+  "titulo": "Carregador Turbo Para iPhone Modelos Compatíveis 6 7 8 X Xr 11 12 13 14 Cabo Reforçado Alta Qualidade Personalized Vie",
+  "texto": "*Carregador Turbo Para iPhone Modelos Compatíveis 6 7 8 X Xr 11 12 13 14 Cabo Reforçado Alta Qualidade Personalized View*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WKUQhE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_862309-MLA113300750227_062026-P.webp",
+  "link": "https://meli.la/2WKUQhE",
+  "produto": "MLB70295753",
+  "publico": null,
+  "preco": 19.99,
+  "cupom": null
+ },
+ {
+  "id": "3340422",
+  "quando": "2026-12-18T20:37:54.689510",
+  "titulo": "Braé Essential Hair Repair Fluído Reparador Capilar 260ml",
+  "texto": "*Braé Essential Hair Repair Fluído Reparador Capilar 260ml*\n\nDe ~R$99~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qdgVNu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_990793-MLA117958496153_092026-P.webp",
+  "link": "https://meli.la/2qdgVNu",
+  "produto": "MLB49152378",
+  "publico": null,
+  "preco": 63.24,
+  "cupom": null
+ },
+ {
+  "id": "3340396",
+  "quando": "2026-12-18T20:38:01.911902",
+  "titulo": "Carrinho Transformável Dinossauro 2 Em 1 Magnético Transformers Azul",
+  "texto": "*Carrinho Transformável Dinossauro 2 Em 1 Magnético Transformers Azul*\n\nDe ~R$78~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pgyZF9",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_678102-MLB110952337759_042026-P.webp",
+  "link": "https://meli.la/1pgyZF9",
+  "produto": "MLB4637706271",
+  "publico": null,
+  "preco": 38.99,
+  "cupom": null
  }
 ]
