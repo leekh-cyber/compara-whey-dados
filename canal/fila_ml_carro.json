@@ -24,23 +24,6 @@
   "cupom": null
  },
  {
-  "id": "3338458",
-  "quando": "2026-12-18T15:59:58.807464",
-  "titulo": "Quebra Sol Para Brisa Carro Protetor Solar Quebra Sol Eletro",
-  "texto": "*Quebra Sol Para Brisa Carro Protetor Solar Quebra Sol Eletro*\n\nDe ~R$43~\nPor *R$30* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$22*\n\n👉 *Pegar promoção:* https://meli.la/1CRADTj",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_768391-MLB114357470047_072026-P.webp",
-  "link": "https://meli.la/1CRADTj",
-  "produto": "MLB4873619057",
-  "publico": null,
-  "preco": 29.8,
-  "cupom": {
-   "codigo": "VANTAGEMMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3339706",
   "quando": "2026-12-18T16:33:27.667712",
   "titulo": "Kit Polimento Automotivo 5 Pol. 11pçs Boinas P Furadeira",
@@ -62,6 +45,30 @@
   "produto": "MLB7933467540",
   "publico": null,
   "preco": 34.5,
+  "cupom": null
+ },
+ {
+  "id": "3338287",
+  "quando": "2026-12-18T17:09:34.033061",
+  "titulo": "Par Amortecedor Traseiro Nmax 160 2016 A 2022 Mola Preta",
+  "texto": "*Amortecedor Nmax 160 2017 2018 2019 Original Gp7*\n\nDe ~R$189~\nPor *R$137* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Wmrp5X",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925120-MLB74998483141_032024-P.webp",
+  "link": "https://meli.la/1Wmrp5X",
+  "produto": "MLB2081359577",
+  "publico": null,
+  "preco": 137.0,
+  "cupom": null
+ },
+ {
+  "id": "3338854",
+  "quando": "2026-12-18T17:09:41.863810",
+  "titulo": "Polia Roda Livre Alternador Para Toro Compass Renegade 5708",
+  "texto": "*Polia Roda Livre Alternador Para Toro Compass Renegade 5708*\n\nDe ~R$229~\nPor *R$155* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EtKSqo\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_877278-MLB104769859589_012026-P.webp",
+  "link": "https://meli.la/1EtKSqo",
+  "produto": "MLB3806619197",
+  "publico": null,
+  "preco": 154.99,
   "cupom": null
  }
 ]
