@@ -1,78 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-18T12:00:37.492710",
+  "quando": "2026-12-18T12:30:34.461046",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MAISOFERTAS25": {
-  "quando": "2026-11-18T12:30:46.448921",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72229",
-  "publicado": "2026-11-18T10:16:48-03:00",
-  "ate": "2026-12-18T23:59:59-0300"
- },
- "3227059": {
-  "quando": "2026-11-18T12:31:52.444730",
-  "titulo": "Gabinete Gamer Acegeek Stratus Mesh, Mid-Tower, Lateral de Vidro, Preto, AG-STRATUS-MESH-BK",
-  "loja": "shopee"
- },
- "3226829": {
-  "quando": "2026-11-18T12:31:53.614684",
-  "titulo": "Árvore Natal 2m Completa Pisca Pisca Bolinhas",
-  "loja": "shopee"
- },
- "3226876": {
-  "quando": "2026-11-18T12:31:54.714257",
-  "titulo": "Creality K2 Combo impressora 3d profissional com CFS Oficial 127-220V - IA 600mms Alta Precisão",
-  "loja": "shopee"
- },
- "3227057": {
-  "quando": "2026-11-18T12:31:55.855170",
-  "titulo": "Fralda Cremer Magic Care M 68 Unidades",
-  "loja": "shopee"
- },
- "3227046": {
-  "quando": "2026-11-18T12:31:56.911245",
-  "titulo": "Fralda Cremer Magic Care G 60 Unidades",
-  "loja": "shopee"
- },
- "3226764": {
-  "quando": "2026-11-18T12:31:58.072192",
-  "titulo": "Lixeira Inox 5 Litros Cesto Com Pedal E Balde Removível",
-  "loja": "shopee"
- },
- "3226995": {
-  "quando": "2026-11-18T12:31:59.161916",
-  "titulo": "Perfume Mini Afrodite - Yasmin Beauty - 25ml",
-  "loja": "shopee"
- },
- "3227013": {
-  "quando": "2026-11-18T12:32:00.442908",
-  "titulo": "Papel Sulfite A4 Branco 75g 500 Folhas",
-  "loja": "shopee"
- },
- "3225427": {
-  "quando": "2026-11-18T12:32:01.509924",
-  "titulo": "Joystick Gamer Xbox 360 Wireless PC PS3 2 Análises",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80EKzz4Z1e",
-  "publico": null,
-  "produto": "shopee:11126002016",
-  "preco": 65.99,
-  "shopee": [
-   391739739,
-   11126002016
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-19T09:03:08.819419"
- },
- "3226916": {
-  "quando": "2026-11-18T12:33:08.579708",
-  "titulo": "Blazer Feminino Alfaiataria Terninho Social Com Botões",
-  "link": "https://meli.la/2PEZjhZ",
-  "publico": "feminino",
-  "produto": "MLB3383765063",
-  "preco": 50.4,
-  "cupom": null
  },
  "3227196": {
   "quando": "2026-11-18T13:00:35.899554",
@@ -26196,15 +26125,7 @@
   "publico": "masculino",
   "produto": "MLB3240424598",
   "preco": 69.8,
-  "cupom": null,
-  "msg": "PsodILrXCxgV98U-wqcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsodILrXCxgV98U-wqcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsopJSY_yPgWzfk-13gBq53iqHP95g-CEc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Puma Algodão Sapatilha Invisível Original*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2A1q6n6\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_872253-MLB96642336275_102025-P.webp",
-  "conferido": "2026-12-17T11:33:05.770636"
+  "cupom": null
  },
  "3328838": {
   "quando": "2026-12-15T12:32:13.285614",
@@ -26213,15 +26134,7 @@
   "publico": null,
   "produto": "MLB82830389",
   "preco": 24.9,
-  "cupom": null,
-  "msg": "PsqJgpFJ2FVr_ek-wqoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqJgpFJ2FVr_ek-wqoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrwCQUlTM4e2bE-1y4Bq53iqHP95g-CEg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ferramentas 46 Peças Jogo de Soquetes Chave Catraca Reversível 1/4 Maleta Completa Bits Allen Torx Phillips Fenda Chaves Mecânica Automotiva Moto Carro Bicicleta Manutenção e Reparo*\n\nDe ~R$38~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qRpjFM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_658797-MLA121914345401_112026-P.webp",
-  "conferido": "2026-12-17T11:33:08.246487"
+  "cupom": null
  },
  "3328996": {
   "quando": "2026-12-15T13:00:48.669673",
@@ -29095,7 +29008,8 @@
    "120363411869793766@newsletter": "PsryxxOYeiFEZnU-11MBq53iqHP95g-CLg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente*\n\nDe ~R$98~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwRaxqWjd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
+  "conferido": "2026-12-18T12:33:17.028083"
  },
  "shopee:22194238759": {
   "quando": "2026-12-18T09:30:57.450957",
@@ -29115,7 +29029,8 @@
    "120363411869793766@newsletter": "PsopgY7DL1Do4vc-11UBq53iqHP95g-CLk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*BODY SPLASH FEMININO ARABE AMBER ROYALE 100ML - PRIMACIAL PERFUME ORIENTAL*\n\nDe ~R$40~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUnRUXuJq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mukoqlfbx98j53",
+  "conferido": "2026-12-18T12:33:17.316137"
  },
  "3336542": {
   "quando": "2026-12-18T09:32:05.082764",
@@ -29337,5 +29252,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Basike Fone De Ouvido Sem Fio Bluetooth Esportivo 60Hrs IPX6 ANC Fone Bluetooth Gancho Estére Para Iphone Auricula Branco*\n\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13K25pk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992324-MLA111684484647_052026-P.webp"
+ },
+ "shopee:23493174538": {
+  "quando": "2026-12-18T12:31:00.530921",
+  "titulo": "Roçadeira Aparador Cortador De Grama Elétrico Recarregável Com Rodas 2 Baterias de Lítio kit completo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4VfEgCPVjM",
+  "publico": null,
+  "produto": "shopee:23493174538",
+  "preco": 159.9,
+  "shopee": [
+   828971089,
+   23493174538
+  ],
+  "msg": "PsoT.RA0mfvHZb0-wucBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoT.RA0mfvHZb0-wucBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq1rtANiF5NB1s-15oBq53iqHP95g-CMU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Roçadeira Aparador Cortador De Grama Elétrico Recarregável Com Rodas 2 Baterias de Lítio kit completo*\n\nDe ~R$313~\nA partir de *R$160* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfEgCPVjM",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mpxs829vhqm8eb"
+ },
+ "3335644": {
+  "quando": "2026-12-18T12:32:10.229523",
+  "titulo": "Perfume Arabe Rayhaan Lion EDP 100ml",
+  "link": "https://meli.la/1PE7LNk",
+  "publico": null,
+  "produto": "MLB51434741",
+  "preco": 155.0,
+  "cupom": null,
+  "msg": "PsoyBuecEbZWzIA-wmYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoyBuecEbZWzIA-wmYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspTYY9.BpafpDk-14wBq53iqHP95g-CMY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Rayhaan Lion Masculino Eau de Parfum 100ml*\n\nPor *R$155* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PE7LNk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_865726-MLA122828632507_112026-P.webp"
  }
 }
