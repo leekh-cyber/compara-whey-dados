@@ -227,18 +227,6 @@
   "cupom": null
  },
  {
-  "id": "3339804",
-  "quando": "2026-12-18T17:07:55.763127",
-  "titulo": "Kit 6 Pares Meias Lupo Algodão Soquete Invisível Sapatilha Todos Pretos G - 41",
-  "texto": "*Kit 6 Pares Meias Lupo Algodão Soquete Invisível Sapatilha Todos Pretos G - 41 A 44*\n\nDe ~R$99~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TsYe5T\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_820038-MLB112385577291_052026-P.webp",
-  "link": "https://meli.la/1TsYe5T",
-  "produto": "MLB7893679814",
-  "publico": "masculino",
-  "preco": 49.97,
-  "cupom": null
- },
- {
   "id": "3339849",
   "quando": "2026-12-18T17:08:13.034391",
   "titulo": "Perfume Banderas The Golden Secret EDT 200ml",
@@ -260,6 +248,64 @@
   "produto": "MLB74346039",
   "publico": null,
   "preco": 59.99,
+  "cupom": null
+ },
+ {
+  "id": "3339980",
+  "quando": "2026-12-18T17:42:40.544587",
+  "titulo": "Body Splash Feminino Arabe Ayra 100ml By Primacial Perfume Floral",
+  "texto": "*Body Splash Feminino Árabe Ayra 100ml By Primacial Perfume Floral*\n\nDe ~R$39~\nPor *R$25* 🔥 no pix\n\n🎟️ Cupom: *MELICOMPRAAI*\n💸 Com o cupom: *R$18*\n\n👉 *Pegar promoção:* https://meli.la/2Q7niXK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641898-MLA122850732911_122026-P.webp",
+  "link": "https://meli.la/2Q7niXK",
+  "produto": "MLB53351918",
+  "publico": "feminino",
+  "preco": 24.6,
+  "cupom": {
+   "codigo": "MELICOMPRAAI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3339971",
+  "quando": "2026-12-18T17:42:48.843534",
+  "titulo": "Batom Cremoso, Tom 253, Lancome L'Absolu Rouge Cream, 3.4g",
+  "texto": "*Batom Cremoso, Tom 253, Lancôme L'Absolu Rouge Cream, 3.4g*\n\nDe ~R$399~\nPor *R$209* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$187*\n\n👉 *Pegar promoção:* https://meli.la/1Ppj2zJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745545-MLA115688593622_092026-P.webp",
+  "link": "https://meli.la/1Ppj2zJ",
+  "produto": "MLB24075905",
+  "publico": "feminino",
+  "preco": 208.55,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3339986",
+  "quando": "2026-12-18T17:42:57.748402",
+  "titulo": "Perfume Masculino Banderas The Secret Edt 200 Ml",
+  "texto": "*Perfume Masculino Banderas The Secret EDT 200 ml*\n\nDe ~R$329~\nPor *R$141* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2gfQmdd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662524-MLA80089375935_102024-P.webp",
+  "link": "https://meli.la/2gfQmdd",
+  "produto": "MLB1019175924",
+  "publico": "masculino",
+  "preco": 140.79,
+  "cupom": null
+ },
+ {
+  "id": "3339959",
+  "quando": "2026-12-18T17:43:43.824200",
+  "titulo": "Super Pró-colágeno 10% Peptídeos Sallve 30ml Momento De Aplicação Dianoite Tipo De Pele Normal",
+  "texto": "*Super Pró-colágeno 10% Peptídeos Sallve 30ml Momento de aplicação Dia/Noite Tipo de pele Normal*\n\nDe ~R$79~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LEhWHT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900776-MLA87303887014_072025-P.webp",
+  "link": "https://meli.la/2LEhWHT",
+  "produto": "MLB41935182",
+  "publico": null,
+  "preco": 62.9,
   "cupom": null
  }
 ]
