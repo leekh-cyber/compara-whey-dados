@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T12:56:22.962802",
+  "quando": "2026-12-19T13:34:47.640140",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -387,13 +387,19 @@
   "cupom": null
  },
  "3327546": {
-  "quando": "2026-12-15T11:30:42.517000",
+  "quando": "2026-12-19T13:35:14.769098",
   "titulo": "Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara",
   "link": "https://meli.la/13wc3ZA",
   "publico": null,
   "produto": "MLB3946528893",
   "preco": 26.99,
-  "cupom": null
+  "cupom": null,
+  "msg": "PsrJ8FULLmvtPhQ-wrwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrJ8FULLmvtPhQ-wrwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp"
  },
  "3327994": {
   "quando": "2026-12-15T12:03:36.365252",
