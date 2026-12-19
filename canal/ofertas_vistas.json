@@ -1,52 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T17:30:43.758328",
+  "quando": "2026-12-19T18:00:32.922301",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72338": {
-  "quando": "2026-11-19T18:00:34.034337",
-  "titulo": "Garanta 30% OFF em Colgate com cupom Mercado Livre",
-  "id": "72338",
-  "publicado": "2026-11-19T14:59:45-03:00",
-  "ate": "2026-12-19T23:59:59-0300"
- },
- "3233328": {
-  "quando": "2026-11-19T18:01:39.824726",
-  "titulo": "Pegboard Painel Organizador em MDF 59x34cm",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4qHLBgzsgn",
-  "publico": null,
-  "produto": "shopee:23792886917",
-  "preco": 39.85,
-  "shopee": [
-   328536526,
-   23792886917
-  ],
-  "cupom": null
- },
- "3233203": {
-  "quando": "2026-11-19T18:02:50.604331",
-  "titulo": "Mochila Escolar de rodinha Minnie + Lancheira TÉRMICA + Estojo",
-  "loja": "shopee"
- },
- "3233026": {
-  "quando": "2026-11-19T18:02:52.170850",
-  "titulo": "Monitor Gamer 34\" Curvo 1ms 165Hz UltraWide (QHD) - 3440x1440 AMD FreeSync HDMI DP,",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5VX1z0HOJF",
-  "publico": null,
-  "produto": "shopee:23298915759",
-  "preco": 1238.04,
-  "shopee": [
-   1388709282,
-   23298915759
-  ],
-  "cupom": {
-   "codigo": "P1XDAY15AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3233430": {
   "quando": "2026-11-19T18:30:27.909981",
@@ -25757,14 +25712,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "Psq3zCFqUNdVMac-wngBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq3zCFqUNdVMac-wngBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqEtwaGySBwNRc-10EBq53iqHP95g-CHw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Coffret Lancôme La Vie Est Belle Feminino Eau De Parfum 50 Ml*\n\nDe ~R$959~\nPor *R$604* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$544*\n\n👉 *Pegar promoção:* https://meli.la/1Q9Rdxz\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_942798-MLB119936584680_112026-P.webp",
-  "conferido": "2026-12-17T09:00:54.232900",
   "encerrada": "2026-12-17T09:02:06.788899"
  },
  "3332896": {
@@ -25774,15 +25721,7 @@
   "publico": null,
   "produto": "MLB5239039807",
   "preco": 54.9,
-  "cupom": null,
-  "msg": "PsrMGrm9oxXZwAw-wiABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrMGrm9oxXZwAw-wiABq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspsb1H9hv3eXa8-14sBq53iqHP95g-CH0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*O Boticário Cuide-se Bem Loção Desodorante Hidratante Deleit*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wRjeXM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898457-MLB118992247536_112026-P.webp",
-  "conferido": "2026-12-18T17:04:15.790485"
+  "cupom": null
  },
  "3333391": {
   "quando": "2026-12-16T18:31:20.530773",
@@ -28548,7 +28487,8 @@
    "120363411869793766@newsletter": "PsoHxPBUT0G9FdM-1zcBq53iqHP95g-CPc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Principia Kit Primeira Rotina C/ Gl-02 + Ah-2 + Ps-01 Fps60*\n\nDe ~R$162~\nPor *R$85* 🔥\n\n🎟️ Cupom: *20BELEZA*\n💸 Com o cupom: *R$68*\n\n👉 *Pegar promoção:* https://meli.la/1wjViwb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805750-MLA101175903019_122025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_805750-MLA101175903019_122025-P.webp",
+  "conferido": "2026-12-19T18:03:13.851896"
  },
  "shopee:58270123146": {
   "quando": "2026-12-19T12:31:06.026349",
@@ -28777,7 +28717,8 @@
    "120363411869793766@newsletter": "PsrhYU5TwSPaeQI-1yQBq53iqHP95g-CQI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Caixas Organizadoras com Tampa Cesto Grande de Plástico 2 Litros 4,5 Litros 17 Litros*\n\nDe ~R$106~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIs0u3Chb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqvxcnrv84joe4",
+  "conferido": "2026-12-19T18:03:13.345714"
  },
  "3340418": {
   "quando": "2026-12-19T15:02:07.827790",
@@ -28979,5 +28920,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carrinho Transformável Dinossauro 2 Em 1 Magnético Transformers Azul*\n\nDe ~R$78~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pgyZF9",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_678102-MLB110952337759_042026-P.webp"
+ },
+ "shopee:52860576113": {
+  "quando": "2026-12-19T18:00:57.328111",
+  "titulo": "Kit 10 Marmitas Potes 800ml Travas Laterais hermeticas - Livres de BPA Alimentos organiza congelador - KAZIVA",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5AuxQySJJh",
+  "publico": null,
+  "produto": "shopee:52860576113",
+  "preco": 29.9,
+  "shopee": [
+   1520238103,
+   52860576113
+  ],
+  "msg": "PsrXo0Dd_o3WGnY-wpIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrXo0Dd_o3WGnY-wpIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsopvzW5yDytoQQ-1zUBq53iqHP95g-CQ4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Marmitas Potes 800ml Travas Laterais hermeticas - Livres de BPA Alimentos organiza congelador - KAZIVA*\n\nDe ~R$44~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AuxQySJJh",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-moa4eh3e81kza4"
+ },
+ "3340422": {
+  "quando": "2026-12-19T18:02:06.538936",
+  "titulo": "Braé Essential Hair Repair Fluído Reparador Capilar 260ml",
+  "link": "https://meli.la/2qdgVNu",
+  "publico": null,
+  "produto": "MLB49152378",
+  "preco": 63.61,
+  "cupom": null,
+  "msg": "Psr_nKuhmV_3rz4-wgMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr_nKuhmV_3rz4-wgMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoZ33lhRzLi7Jo-16sBq53iqHP95g-CQ8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Braé Essential Hair Repair Fluído Reparador Capilar 260ml*\n\nDe ~R$99~\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qdgVNu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_990793-MLA117958496153_092026-P.webp"
  }
 }
