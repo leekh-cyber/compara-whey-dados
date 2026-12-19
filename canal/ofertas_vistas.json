@@ -1,56 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T14:00:36.605604",
+  "quando": "2026-12-19T14:30:29.121791",
   "titulo": "ultima rodada da nuvem"
- },
- "3232139": {
-  "quando": "2026-11-19T14:30:32.078862",
-  "titulo": "Notebook Gamer Acer Nitro V16 ANV16-I31-541M Intel Core 5 210H 16GB RAM 512GB SSD RTX 5060 Windows 11 Home 16\"",
-  "loja": "shopee"
- },
- "3232136": {
-  "quando": "2026-11-19T14:30:40.759318",
-  "titulo": "Notebook Gamer Acer Nitro V16 ANV16-I31-541M Intel Core 5 210H 16GB RAM 512GB SSD RTX",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6VPYwGmhk5",
-  "publico": null,
-  "produto": "shopee:58220258643",
-  "preco": 7504.0,
-  "shopee": [
-   1702485473,
-   58220258643
-  ],
-  "cupom": {
-   "codigo": "P1XDAY15AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-20T08:32:57.559869"
- },
- "3232147": {
-  "quando": "2026-11-19T14:31:53.858321",
-  "titulo": "Notebook Gamer Acer Nitro V16 Intel Core 5 210H, Rtx 5060 (Versão Com 16GB Ram + W11)",
-  "loja": "shopee"
- },
- "3231615": {
-  "quando": "2026-11-19T14:31:58.747236",
-  "titulo": "Placa de Video Asus Radeon RX 9060 XT Dual White 16GB GDDR6 128-bit DUAL-RX 9060 X",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/AUvhhhr70i",
-  "publico": null,
-  "produto": "shopee:58251005916",
-  "preco": 4516.9,
-  "shopee": [
-   627750190,
-   58251005916
-  ],
-  "cupom": {
-   "codigo": "P1XDAY15AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:72334": {
   "quando": "2026-11-19T15:00:33.950522",
@@ -25831,15 +25782,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoebkwNl1gJaYI-wlcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoebkwNl1gJaYI-wlcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq9vZ18vmtChag-114Bq53iqHP95g-CG4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera Good Girl Eau de Parfum 150 ml feminino*\n\nDe ~R$1128~\nPor *R$744* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$709*\n\n👉 *Pegar promoção:* https://meli.la/1GX1rhk\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_950204-MLA49695604575_042022-P.webp",
-  "conferido": "2026-12-18T08:03:48.440241"
+  }
  },
  "3332621": {
   "quando": "2026-12-16T14:32:09.370252",
@@ -25848,15 +25791,7 @@
   "publico": "masculino",
   "produto": "MLB6601149406",
   "preco": 261.0,
-  "cupom": null,
-  "msg": "PsqTBDAP4z5se.8-wqgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqTBDAP4z5se.8-wqgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqDVanI_F38bDA-18cBq53iqHP95g-CG8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Polo Aramis Masculina | Piquet Lisa Branca/preta Branca/preta M/m*\n\nDe ~R$556~\nPor *R$261* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16kFbgr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_962228-MLB109418436892_042026-P.webp",
-  "conferido": "2026-12-18T08:33:16.952074"
+  "cupom": null
  },
  "3332630": {
   "quando": "2026-12-16T15:00:35.701734",
@@ -27398,7 +27333,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp",
-  "conferido": "2026-12-19T08:03:50.390180"
+  "conferido": "2026-12-19T14:33:12.063063"
  },
  "shopee:19499850339": {
   "quando": "2026-12-17T21:00:58.014896",
@@ -27436,7 +27371,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógios Inteligentes Masculina Smartwatch Original Esportes*\n\nDe ~R$305~\nPor *R$177* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21fBXaJ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_760264-MLB100801419825_122025-P.webp",
-  "conferido": "2026-12-19T08:03:52.843196"
+  "conferido": "2026-12-19T14:33:14.653055"
  },
  "shopee:23394523052": {
   "quando": "2026-12-17T21:30:44.015415",
@@ -27795,7 +27730,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa*\n\nDe ~R$143~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/317H5CW",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-P.webp",
-  "conferido": "2026-12-19T08:03:55.241470"
+  "conferido": "2026-12-19T14:33:17.254364"
  },
  "shopee:58270080538": {
   "quando": "2026-12-18T11:01:00.654086",
@@ -28288,7 +28223,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Casio Masculino G-shock Digital Preto Dw-5600bb-1dr Preto*\n\nDe ~R$599~\nPor *R$301* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$256*\n\n👉 *Pegar promoção:* https://meli.la/1zWXEVJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613661-MLB79368247808_092024-P.webp",
-  "conferido": "2026-12-19T08:03:42.983386"
+  "conferido": "2026-12-19T14:33:09.414854"
  },
  "shopee:21749998832": {
   "quando": "2026-12-18T17:01:39.486313",
@@ -28597,7 +28532,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 11 potes de vidro com tampa de bambu herméticos redondos - Tüd*\n\nDe ~R$297~\nPor *R$140* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7KzRLkiXlX",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261r-mlg5xx4bedqg53",
-  "conferido": "2026-12-19T11:03:18.818548"
+  "conferido": "2026-12-19T14:33:08.723044"
  },
  "3340089": {
   "quando": "2026-12-19T08:02:05.210070",
@@ -28656,7 +28591,8 @@
    "120363411869793766@newsletter": "PsqEAU6B3rsuDyE-1.QBq53iqHP95g-COg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pincel De Maquiagem Com 13 Unidades Sombra Blush Cor Marrom*\n\nDe ~R$29~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/23DSVYq",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_672781-MLA92082962837_092025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_672781-MLA92082962837_092025-P.webp",
+  "conferido": "2026-12-19T14:33:19.795924"
  },
  "aviso:Natal:2026-12-19": {
   "quando": "2026-12-19T09:00:35.914866",
@@ -28870,7 +28806,8 @@
    "120363411869793766@newsletter": "Psru_zKDtEh2mUQ-1.cBq53iqHP95g-CPQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Campainha Sem Fio Externa 100m | Kit Interfone Portão Porteiro com Dourado, Preto e Azul*\n\nDe ~R$99~\nPor *R$44* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W94GVYLl0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msd29fybv30m3f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-msd29fybv30m3f",
+  "conferido": "2026-12-19T14:33:09.113832"
  },
  "3340216": {
   "quando": "2026-12-19T11:32:02.734273",
@@ -29101,5 +29038,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Asics Esportivo Gel Revelation Corrida Caminhada Marinho E Laranja 43 Br*\n\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24TkAMD",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956550-MLB123896004399_122026-P.webp"
+ },
+ "shopee:58215949856": {
+  "quando": "2026-12-19T14:30:53.628516",
+  "titulo": "Kit Cafeteira Dolce Gusto Mini Me 2.0 Cinza Chumbo + 30 cápsulas",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fygbd41wI",
+  "publico": null,
+  "produto": "shopee:58215949856",
+  "preco": 442.0,
+  "shopee": [
+   1531827759,
+   58215949856
+  ],
+  "msg": "PsqSM98TEEOFLHY-wnMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqSM98TEEOFLHY-wnMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsojFQiVwIjabzk-13wBq53iqHP95g-CQA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Cafeteira Dolce Gusto Mini Me 2.0 Cinza Chumbo + 30 cápsulas*\n\nDe ~R$669~\nPor *R$442* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fygbd41wI",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mrrdpcso9seed3"
+ },
+ "3340541": {
+  "quando": "2026-12-19T14:32:02.296677",
+  "titulo": "Tênis Feminino Jogging Vizzano Tratorado Lançamento 1429.103",
+  "link": "https://meli.la/2dbwPRY",
+  "publico": "feminino",
+  "produto": "MLB5042073792",
+  "preco": 133.49,
+  "cupom": null,
+  "msg": "Pspt_ASMj_xM8rQ-wp8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspt_ASMj_xM8rQ-wp8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqlhpndpeJ2R8w-1zoBq53iqHP95g-CQE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tênis Feminino Jogging Vizzano Tratorado Lançamento 1429.103*\n\nDe ~R$179~\nPor *R$133* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dbwPRY",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_719501-MLB115029427119_072026-P.webp"
  }
 }
