@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T12:30:30.770730",
+  "quando": "2026-12-19T12:53:18.373216",
   "titulo": "ultima rodada da nuvem"
  },
  "3231618": {
@@ -29140,5 +29140,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rayhaan Corium for Him Eau de Parfum Amadeirado 100ml*\n\nDe ~R$299~\nPor *R$181* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vpR8pP",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_937496-MLA114336760089_072026-P.webp"
+ },
+ "shopee:43134494949": {
+  "quando": "2026-12-19T12:54:03.266627",
+  "titulo": "Kit Balões 2027 + Bexiga Cromado + 2 cortinas Dourado Metalizado Decoração Festa Ano Novo Réveillon Natal Personalizado",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2VuBuztZaW",
+  "publico": null,
+  "produto": "shopee:43134494949",
+  "preco": 47.9,
+  "shopee": [
+   1642383129,
+   43134494949
+  ],
+  "msg": "PsqpXfg6ReL9vI0-wskBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqpXfg6ReL9vI0-wskBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoTsrs8Cu_qWb4-1y4Bq53iqHP95g-CPo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Balões 2027 + Bexiga Cromado + 2 cortinas Dourado Metalizado Decoração Festa Ano Novo Réveillon Natal Personalizado*\n\nDe ~R$78~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VuBuztZaW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mt8i5szvgyyq4a"
+ },
+ "3340044": {
+  "quando": "2026-12-19T12:55:11.695842",
+  "titulo": "Relógio Smartwatch Wisme Ws10-2 Com 7 Pulseiras Dourado",
+  "fora": "R$89.99 -> R$125.93"
+ },
+ "3339535": {
+  "quando": "2026-12-19T12:55:14.612118",
+  "titulo": "Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha Super Vedação Lavável Livre De Bpa Transparente",
+  "link": "https://meli.la/2Q2ypm6",
+  "publico": null,
+  "produto": "MLB74346039",
+  "preco": 59.99,
+  "cupom": null,
+  "msg": "Psp3Dsm_3r8IvUQ-wrEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp3Dsm_3r8IvUQ-wrEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr5dDaNf41Oclw-11oBq53iqHP95g-CPs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 8 Potes Hermético Starhouse Mantimentos Quadrado Cozinha Super Vedação Lavável Livre De Bpa Transparente*\n\nDe ~R$110~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Q2ypm6\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_670369-MLA117584905813_092026-P.webp"
  }
 }
