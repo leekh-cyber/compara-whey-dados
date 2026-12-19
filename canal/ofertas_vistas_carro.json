@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T10:03:37.588986",
+  "quando": "2026-12-19T10:33:30.612858",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1184,5 +1184,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Pneus Dianteiro + Traseiro Cg Titan Fan 125 150 160*\n\nDe ~R$287~\nPor *R$205* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1MKud1h",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_726848-MLB117089673299_092026-P.webp"
+ },
+ "3340666": {
+  "quando": "2026-12-19T10:33:53.557357",
+  "titulo": "Pneu Traseiro 9090 Aro 18 Titan Fan Cg Start 125 150 160",
+  "link": "https://meli.la/21AuSHQ",
+  "publico": null,
+  "produto": "MLB68044017",
+  "preco": 118.78,
+  "cupom": null,
+  "msg": "PspaywA0_1rKEfo-wngBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspaywA0_1rKEfo-wngBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pneu Traseiro 90/90 Aro 18 Titan Fan Cg Start 125 150 160*\n\nDe ~R$185~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21AuSHQ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_707449-MLA109598470516_042026-P.webp"
  }
 }
