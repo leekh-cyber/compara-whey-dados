@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-19T16:00:34.543804",
+  "quando": "2026-12-19T16:30:46.439108",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:GANHEDESCONTO": {
-  "quando": "2026-11-19T16:28:32.786571",
-  "titulo": "Use o cupom Mercado Livre e ganhe 25% OFF em selecionados",
-  "id": "72340",
-  "publicado": "2026-11-19T15:03:43-03:00",
-  "ate": "2026-12-31T23:59:59-0300"
- },
- "3232792": {
-  "quando": "2026-11-19T16:29:39.002002",
-  "titulo": "Xiaomi Redmi Note 17 PRO 5G, Bateria 8340mAh, Versão Global, Snapdragon 6s de 4ª gen, 128-512GB + 6-8GB RAM",
-  "loja": "shopee"
- },
- "3232782": {
-  "quando": "2026-11-19T16:29:40.492386",
-  "titulo": "Xiaomi Redmi Note 17 PRO 5G Bateria 8340mAh Versão Global Snapdragon 6s de 4ª gen 1",
-  "loja": "shopee"
- },
- "3232242": {
-  "quando": "2026-11-19T16:29:41.685063",
-  "titulo": "Capa Para Transporte De Pets Couro Impermeavel",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1C5KUnAqf",
-  "publico": null,
-  "produto": "shopee:22118399105",
-  "preco": 20.99,
-  "shopee": [
-   929113911,
-   22118399105
-  ],
-  "cupom": null
- },
- "3232866": {
-  "quando": "2026-11-19T16:30:52.047399",
-  "titulo": "Xiaomi Poco F8 Ultra 512GB  256GB 5g Nfc Versão Global",
-  "loja": "shopee"
  },
  "3232950": {
   "quando": "2026-11-19T17:00:32.952613",
@@ -25785,14 +25749,6 @@
   "produto": "MLB4447184975",
   "preco": 39.99,
   "cupom": null,
-  "msg": "PspMtf0YFGtFS8s-wlMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspMtf0YFGtFS8s-wlMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsolHXF4xTuJ9hg-11ABq53iqHP95g-CHY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Regatinhas Femininas Suplex Forro Duplo Básica Casual*\n\nDe ~R$48~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YdUWhS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846985-MLB114903938631_072026-P.webp",
-  "conferido": "2026-12-17T08:01:06.450364",
   "encerrada": "2026-12-17T08:02:18.378955"
  },
  "3332978": {
@@ -25807,15 +25763,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsodxNp1yPI5iYs-wrgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsodxNp1yPI5iYs-wrgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp1b8s4oYGKfPw-1_sBq53iqHP95g-CHc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Principia Kit Rotina Essencial Olhos*\n\nDe ~R$206~\nPor *R$161* 🔥\n\n🎟️ Cupom: *MELIVO*\n💸 Com o cupom: *R$144*\n\n👉 *Pegar promoção:* https://meli.la/1egoZoW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_730007-MLA114677865818_082026-P.webp",
-  "conferido": "2026-12-18T10:03:29.751616"
+  }
  },
  "3326009": {
   "quando": "2026-12-16T17:00:45.377403",
@@ -26896,7 +26844,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Eau de Parfum Jean Paul Gaultier Divine Feminino 30 mL*\n\nDe ~R$548~\nPor *R$350* 🔥\n\n🎟️ Cupom: *GSBMELI*\n💸 Com o cupom: *R$315*\n\n👉 *Pegar promoção:* https://meli.la/2j729yT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_698840-MLA99902359374_122025-P.webp",
-  "conferido": "2026-12-19T10:03:36.369543"
+  "conferido": "2026-12-19T16:33:58.055017"
  },
  "shopee:58214180851": {
   "quando": "2026-12-17T17:30:53.816998",
@@ -27332,7 +27280,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camiseta Masculina Lisa Básica 100% Algodão*\n\nDe ~R$117~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aqSmNt",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611416-MLB94450459506_102025-P.webp",
-  "conferido": "2026-12-19T10:03:24.634931"
+  "conferido": "2026-12-19T16:33:52.073896"
  },
  "shopee:13527371956": {
   "quando": "2026-12-18T08:30:57.917010",
@@ -27370,7 +27318,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp",
-  "conferido": "2026-12-19T10:33:15.203327"
+  "conferido": "2026-12-19T16:34:03.917864"
  },
  "aviso:Natal:2026-12-18": {
   "quando": "2026-12-18T09:00:36.938954",
@@ -27849,7 +27797,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos*\n\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pLQN96",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850858-MLB110004900341_042026-P.webp",
-  "conferido": "2026-12-19T10:03:21.382667"
+  "conferido": "2026-12-19T16:33:49.203552"
  },
  "shopee:58208026413": {
   "quando": "2026-12-18T14:30:58.146747",
@@ -27887,7 +27835,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Benetton We Are Tribe Edt 90ml*\n\nDe ~R$239~\nPor *R$112* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eBcFRs\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_994300-MLA80306497877_102024-P.webp",
-  "conferido": "2026-12-19T10:03:27.574329"
+  "conferido": "2026-12-19T16:33:55.013743"
  },
  "shopee:10170714204": {
   "quando": "2026-12-18T15:01:20.451663",
@@ -28588,7 +28536,8 @@
    "120363411869793766@newsletter": "PsrTLZB9vstE4zo-1ywBq53iqHP95g-CPE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Essencial Oud Vanilla Masculino Deo Parfum 100 Ml*\n\nDe ~R$189~\nPor *R$140* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2y8pUkW",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616824-MLB48080747395_102021-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_616824-MLB48080747395_102021-P.webp",
+  "conferido": "2026-12-19T16:34:01.018886"
  },
  "shopee:22195224961": {
   "quando": "2026-12-19T11:01:00.333519",
@@ -28817,7 +28766,8 @@
    "120363411869793766@newsletter": "PsrmbyPqhFsnzNE-1ygBq53iqHP95g-CPw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Coala Laundry 1 Lava Roupas 5L + 2 Amaciantes de 1L cada - Chá Branco*\n\nDe ~R$120~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiEZQQBGj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml2gsdt5zshub5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml2gsdt5zshub5",
+  "conferido": "2026-12-19T16:33:48.969164"
  },
  "3339849": {
   "quando": "2026-12-19T13:33:37.982766",
@@ -29034,5 +28984,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pulseira Feminina Zircônia Riviera Ouro 18k Garantia*\n\nDe ~R$74~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CgkDHK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_834062-MLB120584093040_112026-P.webp"
+ },
+ "shopee:58217584464": {
+  "quando": "2026-12-19T16:31:31.546463",
+  "titulo": "Kit Jogo De Lençol Liso Fronha Estampada 100% Algodão 200 Fios Toque Macio Com Elástico",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8poFhZQz2L",
+  "publico": null,
+  "produto": "shopee:58217584464",
+  "preco": 39.9,
+  "shopee": [
+   1541359592,
+   58217584464
+  ],
+  "msg": "PspHJbPjzCaZYZc-wiIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspHJbPjzCaZYZc-wiIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrYVhcoiqBqaMI-19cBq53iqHP95g-CQg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Lençol Liso Fronha Estampada 100% Algodão 200 Fios Toque Macio Com Elástico*\n\nDe ~R$55~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8poFhZQz2L",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-msq7detd301y18"
+ },
+ "3340406": {
+  "quando": "2026-12-19T16:32:41.189534",
+  "titulo": "Aparador de Pelos Philco Multigroom 8 Em 1 Pap16 Cor Chumbo",
+  "link": "https://meli.la/2X71zWK",
+  "publico": null,
+  "produto": "MLB38714294",
+  "preco": 123.64,
+  "cupom": null,
+  "msg": "PsojrPyNN3L.Wrk-wjUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsojrPyNN3L.Wrk-wjUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoY3GGMXExqVQ8-164Bq53iqHP95g-CQk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aparador de Pelos Philco Multigroom 8 Em 1 Pap16 Cor Chumbo*\n\nDe ~R$169~\nPor *R$124* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2X71zWK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_667743-MLA84558143696_052025-P.webp"
  }
 }
