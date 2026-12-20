@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T10:30:51.253197",
+  "quando": "2026-12-20T11:00:33.610139",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72332": {
-  "quando": "2026-11-20T11:00:30.484487",
-  "titulo": "Economize R$ 80 em seus pedidos aplicando cupom Mercado Livre",
-  "id": "72332",
-  "publicado": "2026-11-19T14:56:53-03:00",
-  "ate": "2026-12-16T23:59:59-0300"
- },
- "3235138": {
-  "quando": "2026-11-20T11:01:35.490741",
-  "titulo": "Grade De Cama Com Tela De Segurança Para Bebês",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/LowxT4c3g",
-  "publico": null,
-  "produto": "shopee:58202648155",
-  "preco": 58.9,
-  "shopee": [
-   1315857028,
-   58202648155
-  ],
-  "cupom": {
-   "codigo": "PR4BL4CKFR1D4Y",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3235173": {
-  "quando": "2026-11-20T11:02:45.006583",
-  "titulo": "Versace Eros Flame Original Edp 200ml Para Masculino",
-  "link": "https://meli.la/2tCHTzU",
-  "publico": "masculino",
-  "produto": "MLB17892343",
-  "preco": 512.0,
-  "cupom": {
-   "codigo": "SITETODO2011",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-21T14:59:55.533018"
  },
  "3235283": {
   "quando": "2026-11-20T11:30:32.678656",
@@ -25732,15 +25691,7 @@
   "publico": "masculino",
   "produto": "MLB5387463700",
   "preco": 78.69,
-  "cupom": null,
-  "msg": "PsqlcCNR5uFFkbg-woEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqlcCNR5uFFkbg-woEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspzrtTisYujYbA-10UBq53iqHP95g-CIQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Cuecas Reebok Masculino Boxer Box Microfibra Adulto*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mFMWy3\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.webp",
-  "conferido": "2026-12-19T10:33:18.127281"
+  "cupom": null
  },
  "3335237": {
   "quando": "2026-12-17T11:01:55.544156",
@@ -25749,15 +25700,7 @@
   "publico": null,
   "produto": "MLB7217867616",
   "preco": 72.65,
-  "cupom": null,
-  "msg": "PspGA8Xq1nOxzUo-wlUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspGA8Xq1nOxzUo-wlUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrrgyCkDecbRLY-18oBq53iqHP95g-CIU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Pele De Porcelana Completo Kokeshi 4 Produtos Facial*\n\nDe ~R$98~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1E2ynDj\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645094-MLB119253471132_112026-P.webp",
-  "conferido": "2026-12-19T10:33:20.881712"
+  "cupom": null
  },
  "3335451": {
   "quando": "2026-12-17T11:30:33.434376",
@@ -27162,7 +27105,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Canetinhas Touch 60 Cores Colorir Desenho Bobbie Goods Colorido*\n\nDe ~R$40~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19x9F92",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_993506-MLB112358960834_062026-P.webp",
-  "conferido": "2026-12-19T22:30:53.696464"
+  "conferido": "2026-12-20T11:03:17.163795"
  },
  "shopee:21299238183": {
   "quando": "2026-12-18T14:01:06.506776",
@@ -27205,7 +27148,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Tapetes Banheiro Antiderrapantes Eficazes E Mágicos*\n\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pLQN96",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850858-MLB110004900341_042026-P.webp",
-  "conferido": "2026-12-19T22:53:44.897592"
+  "conferido": "2026-12-20T11:03:25.078817"
  },
  "shopee:58208026413": {
   "quando": "2026-12-18T14:30:58.146747",
@@ -27243,7 +27186,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Benetton We Are Tribe Edt 90ml*\n\nDe ~R$239~\nPor *R$112* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eBcFRs\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_994300-MLA80306497877_102024-P.webp",
-  "conferido": "2026-12-19T22:53:50.575018"
+  "conferido": "2026-12-20T11:03:27.592102"
  },
  "shopee:10170714204": {
   "quando": "2026-12-18T15:01:20.451663",
@@ -27665,7 +27608,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort Sortidos 39-43*\n\nDe ~R$109~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2p4n1Yt\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_910476-MLB113033587620_072026-P.webp",
-  "conferido": "2026-12-19T22:30:50.788449"
+  "conferido": "2026-12-20T11:03:14.577568"
  },
  "shopee:45700264946": {
   "quando": "2026-12-18T20:00:59.353227",
@@ -27708,7 +27651,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Devotion Dolce & Gabbana Edp - Perfume Feminino 50ml Volume da unidade 50 mL*\n\nDe ~R$887~\nPor *R$430* 🔥\n\n🎟️ Cupom: *VSUIKEN*\n💸 Com o cupom: *R$365*\n\n👉 *Pegar promoção:* https://meli.la/1EC1VUW\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750952-MLA84840628987_052025-P.webp",
-  "conferido": "2026-12-19T22:30:56.653270"
+  "conferido": "2026-12-20T11:03:19.678334"
  },
  "shopee:22292953138": {
   "quando": "2026-12-19T08:00:58.133016",
@@ -27907,7 +27850,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Conjunto Potes Vidro Marmita Hermético 370ml Fitiness Transparente*\n\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26BVi5W",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_834978-MLA105669115370_012026-P.webp",
-  "conferido": "2026-12-19T22:53:25.176437"
+  "conferido": "2026-12-20T11:03:22.298459"
  },
  "shopee:58270631893": {
   "quando": "2026-12-19T10:30:56.392591",
@@ -28733,7 +28676,8 @@
    "120363411869793766@newsletter": "PsqaZrXY7xhX_m8-1.EBq53iqHP95g-CRg"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Principia Kit Duo c/ 2 Protetores Solares Faciais - PS-01 FPS 60*\n\nDe ~R$107~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LamzTInel",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1wtgtq87408a"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1wtgtq87408a",
+  "conferido": "2026-12-20T11:03:14.123057"
  },
  "3338799": {
   "quando": "2026-12-20T08:03:20.090859",
@@ -28950,5 +28894,45 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Alicate Aplicador Com 100 Botões De Metal Pressão Para Costura Roupa*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8poGtncEzD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrw341ty46itbf"
+ },
+ "shopee:22693482091": {
+  "quando": "2026-12-20T11:00:57.950919",
+  "titulo": "KIT 12 Peças de Utensílios Para Cozinha em Silicone e Bambu",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1CnfaN3Q1",
+  "publico": null,
+  "produto": "shopee:22693482091",
+  "preco": 33.99,
+  "shopee": [
+   415175805,
+   22693482091
+  ],
+  "msg": "PsoL1Au6I1pq3Ro-wr8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoL1Au6I1pq3Ro-wr8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspQytZ5UikQhzE-1zsBq53iqHP95g-CSU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 12 Peças de Utensílios Para Cozinha em Silicone e Bambu*\n\nA partir de *R$34* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CnfaN3Q1",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-m1egwx31u1x61f"
+ },
+ "shopee:58252076983": {
+  "quando": "2026-12-20T11:02:06.128263",
+  "titulo": "Y10 Motocicleta Sem Fio Bluetooth 5.3 Fone de Ouvido Capacete Kit de Chamadas Mãos Livres À Prova D'Água Interco",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1CnfaRw4x",
+  "publico": null,
+  "produto": "shopee:58252076983",
+  "preco": 37.99,
+  "shopee": [
+   1534000949,
+   58252076983
+  ],
+  "msg": "Pso1ZZfDIuIZvUA-wrkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso1ZZfDIuIZvUA-wrkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrq8TI2Q2uHnHs-1_gBq53iqHP95g-CSY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Y10 Motocicleta Sem Fio Bluetooth 5.3 Fone de Ouvido Capacete Kit de Chamadas Mãos Livres À Prova D'Água Interco*\n\nA partir de *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CnfaRw4x",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-micuj22uwao146"
  }
 }
