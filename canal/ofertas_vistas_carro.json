@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T19:03:17.314471",
+  "quando": "2026-12-20T19:33:21.145508",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -702,17 +702,23 @@
   "encerrada": "2026-12-18T08:05:19.509073"
  },
  "shopee:19499545730": {
-  "quando": "2026-12-17T19:03:48.801102",
+  "quando": "2026-12-20T19:33:43.870551",
   "titulo": "Mini Compressor De Ar Portátil Recarregável Digital USB Calibrador De Pneus Carro Moto Bicicleta Infláveis Automático",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/115KrR1aYq",
+  "link": "https://s.shopee.com.br/3Vml9Al7mh",
   "publico": null,
   "produto": "shopee:19499545730",
   "preco": 69.99,
   "shopee": [
    1127030290,
    19499545730
-  ]
+  ],
+  "msg": "PsoIzuLHSv4RtCE-wh8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoIzuLHSv4RtCE-wh8Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor De Ar Portátil Recarregável Digital USB Calibrador De Pneus Carro Moto Bicicleta Infláveis Automático*\n\nA partir de *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vml9Al7mh",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7r1faf4n6ivbc"
  },
  "3336318": {
   "quando": "2026-12-17T19:33:27.079803",
@@ -722,13 +728,6 @@
   "produto": "MLB4698837225",
   "preco": 839.99,
   "cupom": null,
-  "msg": "Pso.JgAHtzYI2Bs-wuMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso.JgAHtzYI2Bs-wuMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Multimidia 9p Polo Track 2023 24 25 26 Carplay Android Auto Polo Track 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026*\n\nDe ~R$1099~\nPor *R$840* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QcN8Wn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874357-MLB113817546227_062026-P.webp",
-  "conferido": "2026-12-18T08:05:23.968191",
   "encerrada": "2026-12-18T08:05:30.078242"
  },
  "shopee:58200034184": {
@@ -1374,6 +1373,7 @@
    "120363434791668964@g.us": "Psq39VL_qPWjqFc-wjoBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Geladeira Portátil 35 Litros 12V/24V 110v/220v Caminhão Ônibus Van Camping Carro Trailer*\n\nDe ~R$1999~\nPor *R$1500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEP8BF3LZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrueynffbabo58"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrueynffbabo58",
+  "conferido": "2026-12-20T19:34:46.668897"
  }
 }
