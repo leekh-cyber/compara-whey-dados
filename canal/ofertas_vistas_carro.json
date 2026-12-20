@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T12:03:18.699084",
+  "quando": "2026-12-20T12:33:14.641588",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -476,10 +476,10 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp"
  },
  "shopee:22494275045": {
-  "quando": "2026-12-17T12:04:01.885681",
+  "quando": "2026-12-20T12:33:35.164571",
   "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder ",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B2MdFgnnV",
+  "link": "https://s.shopee.com.br/BWIiC7Eww",
   "publico": null,
   "produto": "shopee:22494275045",
   "preco": 42.9,
@@ -487,13 +487,12 @@
    1576328185,
    22494275045
   ],
-  "msg": "PsoSnkKbU.pKr2g-wlEBq53n_rQM5A",
+  "msg": "PsoSQRYnaVuLMjI-wtoBq53n_rQM5A",
   "msgs": {
-   "120363434791668964@g.us": "PsoSnkKbU.pKr2g-wlEBq53n_rQM5A"
+   "120363434791668964@g.us": "PsoSQRYnaVuLMjI-wtoBq53n_rQM5A"
   },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2MdFgnnV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
-  "conferido": "2026-12-19T11:34:50.249938"
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWIiC7Eww",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
  },
  "3334710": {
   "quando": "2026-12-17T12:33:13.253585",
@@ -502,14 +501,7 @@
   "publico": null,
   "produto": "MLB4649175525",
   "preco": 70.0,
-  "cupom": null,
-  "msg": "PsppAFy7OMfVXY4-wikBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsppAFy7OMfVXY4-wikBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Viseira Capacete Turner X11 Cristal Original Escamoteável Transparente*\n\nDe ~R$90~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VjvcKE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp",
-  "conferido": "2026-12-19T09:06:16.925357"
+  "cupom": null
  },
  "shopee:55702430893": {
   "quando": "2026-12-17T13:04:01.214668",
