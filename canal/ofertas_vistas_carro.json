@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T13:33:31.065676",
+  "quando": "2026-12-20T14:03:23.224735",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -510,17 +510,23 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp"
  },
  "shopee:55702430893": {
-  "quando": "2026-12-17T13:04:01.214668",
+  "quando": "2026-12-20T14:03:45.506591",
   "titulo": "Revitalizador de farol remove amarelado e aspecto fosco",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/3qPWEdmXYb",
+  "link": "https://s.shopee.com.br/60U5l6fzNK",
   "publico": null,
   "produto": "shopee:55702430893",
   "preco": 16.0,
   "shopee": [
    739065041,
    55702430893
-  ]
+  ],
+  "msg": "PsoojLfkqyQ1S7g-wgEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoojLfkqyQ1S7g-wgEBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U5l6fzNK",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
  },
  "3335372": {
   "quando": "2026-12-17T13:34:37.604130",
@@ -543,13 +549,6 @@
    1827668023,
    58214180851
   ],
-  "msg": "PsodhPB0EcZaKXM-wmcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsodhPB0EcZaKXM-wmcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit*\n\nDe ~R$1143~\nPor *R$503* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL1oUPy0e",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw74ua5fo7pe57",
-  "conferido": "2026-12-18T15:05:42.099317",
   "encerrada": "2026-12-18T15:05:48.561077"
  },
  "3335915": {
