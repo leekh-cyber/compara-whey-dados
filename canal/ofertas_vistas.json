@@ -1,30 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T12:30:32.237300",
+  "quando": "2026-12-20T13:00:32.741270",
   "titulo": "ultima rodada da nuvem"
- },
- "3235422": {
-  "quando": "2026-11-20T13:00:44.109333",
-  "titulo": "Piscina Infantil Inflável Redonda 3 Anéis 40 Litros 60cm",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80EODjhoMa",
-  "publico": null,
-  "produto": "shopee:21399596929",
-  "preco": 29.99,
-  "shopee": [
-   430136280,
-   21399596929
-  ],
-  "cupom": null
- },
- "3234741": {
-  "quando": "2026-11-20T13:01:51.510997",
-  "titulo": "Kit 5 Un Overgrip Raquete Beach Furado Wilson - Env Imediato",
-  "link": "https://meli.la/19iwYZf",
-  "publico": null,
-  "produto": "MLB5091301850",
-  "preco": 36.98,
-  "cupom": null
  },
  "3235487": {
   "quando": "2026-11-20T13:30:36.168057",
@@ -25707,14 +25684,7 @@
   "shopee": [
    427471230,
    58216012662
-  ],
-  "msg": "PsoaRXXRcVepvLw-18oBq53iqHP95g-CIw",
-  "msgs": {
-   "120363411869793766@newsletter": "PsoaRXXRcVepvLw-18oBq53iqHP95g-CIw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisas Masculinas 100% Algodão Premium Camiseta Moda Casual Paris Moda Verão Saida de fabrica*\n\nDe ~R$109~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A009fTIpO7",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mrrzhou4ak1zbd",
-  "conferido": "2026-12-19T12:03:18.147851"
+  ]
  },
  "3335650": {
   "quando": "2026-12-17T13:02:25.761307",
@@ -25728,15 +25698,7 @@
   "publico": null,
   "produto": "MLB52053574",
   "preco": 937.8,
-  "cupom": null,
-  "msg": "PsqX1mN1_KFPyhA-wqsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqX1mN1_KFPyhA-wqsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp.PIYci9tUgIk-16sBq53iqHP95g-CI0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi*\n\nPor *R$938* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2vxKX6e\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.webp",
-  "conferido": "2026-12-19T11:33:13.099999"
+  "cupom": null
  },
  "shopee:23092654743": {
   "quando": "2026-12-17T13:31:15.899753",
@@ -28692,7 +28654,8 @@
    "120363411869793766@newsletter": "Psq5emzLJAeJmCA-1wUBq53iqHP95g-CSE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xs3FyK7G",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
+  "conferido": "2026-12-20T13:03:25.287168"
  },
  "shopee:22394343234": {
   "quando": "2026-12-20T10:02:08.099891",
@@ -28712,7 +28675,8 @@
    "120363411869793766@newsletter": "PsqUIcESfKdooN8-12YBq53iqHP95g-CSI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro*\n\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2RJ91m5b",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39",
+  "conferido": "2026-12-20T13:03:25.699190"
  },
  "shopee:21499499348": {
   "quando": "2026-12-20T10:31:15.875432",
@@ -28913,5 +28877,45 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 In 1 Kit Ferramentas Eletrica Parafusadeira Martelete Esmerilhadeira Lixadeira Furadeira Chave Impacto*\n\nPor *R$609* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frFGCJvZy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8"
+ },
+ "shopee:54960312916": {
+  "quando": "2026-12-20T13:01:08.932914",
+  "titulo": "Caixa De Som Speaker Philco Extreme 180W PBS60 Bivolt",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/qlzXJNv0G",
+  "publico": null,
+  "produto": "shopee:54960312916",
+  "preco": 239.0,
+  "shopee": [
+   1509845472,
+   54960312916
+  ],
+  "msg": "PsqiQmPTwDfP.yU-wl8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqiQmPTwDfP.yU-wl8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspS.fynMbzdry0-12IBq53iqHP95g-CS0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa De Som Speaker Philco Extreme 180W PBS60 Bivolt*\n\nDe ~R$398~\nPor *R$239* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qlzXJNv0G",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mok06ksquvb944"
+ },
+ "shopee:22093716644": {
+  "quando": "2026-12-20T13:02:17.502641",
+  "titulo": "Kit de Conjunto Facas Coloridas/Pretos Tesoura Descascador Cozinha Gourmet 6 Peças",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/70McsitXbW",
+  "publico": null,
+  "produto": "shopee:22093716644",
+  "preco": 15.9,
+  "shopee": [
+   1210545163,
+   22093716644
+  ],
+  "msg": "PsrZwE.f_KS2ntI-wrwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrZwE.f_KS2ntI-wrwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrOfV7YPuJrirM-1yQBq53iqHP95g-CS4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit de Conjunto Facas Coloridas/Pretos Tesoura Descascador Cozinha Gourmet 6 Peças*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70McsitXbW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcel-m65hf8tzwkwu8a"
  }
 }
