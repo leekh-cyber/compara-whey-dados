@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T17:34:06.421441",
+  "quando": "2026-12-20T18:03:14.820133",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -623,13 +623,19 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
  },
  "3336410": {
-  "quando": "2026-12-17T16:33:26.813197",
+  "quando": "2026-12-20T18:03:38.906676",
   "titulo": "Lavagem Automotiva Kit Acessórios Para Limpeza Completa",
   "link": "https://meli.la/1aU77RQ",
   "publico": null,
   "produto": "MLB2125451728",
   "preco": 29.99,
-  "cupom": null
+  "cupom": null,
+  "msg": "PsrIpTXxQqqwJTI-wsoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrIpTXxQqqwJTI-wsoBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavagem Automotiva Kit Acessórios Para Limpeza Completa*\n\nDe ~R$38~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aU77RQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959271-MLB119778141511_102026-P.webp"
  },
  "shopee:58263968484": {
   "quando": "2026-12-20T17:34:28.495074",
@@ -670,14 +676,7 @@
   "shopee": [
    832036467,
    22892833180
-  ],
-  "msg": "PsqdWjX0il5JJv8-wp0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqdWjX0il5JJv8-wp0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR2aRNhOl",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-  "conferido": "2026-12-19T15:05:00.069005"
+  ]
  },
  "3336839": {
   "quando": "2026-12-17T18:33:23.721771",
