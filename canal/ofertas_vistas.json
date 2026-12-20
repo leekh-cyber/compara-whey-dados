@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T13:00:32.741270",
+  "quando": "2026-12-20T13:30:32.745865",
   "titulo": "ultima rodada da nuvem"
- },
- "3235487": {
-  "quando": "2026-11-20T13:30:36.168057",
-  "titulo": "Extrator de leite materno elétrico portátil recarregável",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7puy3Tt5Ht",
-  "publico": null,
-  "produto": "shopee:58256991721",
-  "preco": 48.99,
-  "shopee": [
-   1721810104,
-   58256991721
-  ],
-  "cupom": null
- },
- "3234751": {
-  "quando": "2026-11-20T13:31:42.929035",
-  "titulo": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-  "link": "https://meli.la/1saNY3W",
-  "publico": null,
-  "produto": "MLB19444510",
-  "preco": 527.7,
-  "cupom": {
-   "codigo": "INOVATECHML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-21T15:32:50.703453"
  },
  "3235386": {
   "quando": "2026-11-20T14:00:40.590539",
@@ -25711,14 +25682,7 @@
   "shopee": [
    980333477,
    23092654743
-  ],
-  "msg": "PsrOdvadW3UtZVI-12ABq53iqHP95g-CI4",
-  "msgs": {
-   "120363411869793766@newsletter": "PsrOdvadW3UtZVI-12ABq53iqHP95g-CI4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Shorts de Tactel Com Elastano Masculino Básico Liso Moda Praia do P ao G1*\n\nDe ~R$107~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g662Jj2eO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg6k1iw63bpceb",
-  "conferido": "2026-12-19T12:03:19.087314"
+  ]
  },
  "3335760": {
   "quando": "2026-12-17T13:33:26.497308",
@@ -25727,15 +25691,7 @@
   "publico": "masculino",
   "produto": "MLB7646151328",
   "preco": 55.23,
-  "cupom": null,
-  "msg": "Psoogez8Z2LcH.0-wjsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psoogez8Z2LcH.0-wjsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqnsScM8SCFBk8-11sBq53iqHP95g-CI8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Masculina 100% Algodão Verão Casual Premium*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jsVKTJ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_914268-MLB117709934141_092026-P.webp",
-  "conferido": "2026-12-19T08:03:45.531743"
+  "cupom": null
  },
  "shopee:22293667458": {
   "quando": "2026-12-17T14:00:59.554831",
@@ -28696,7 +28652,8 @@
    "120363411869793766@newsletter": "PsphnI9UflMY5kM-17IBq53iqHP95g-CSM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Válvula (4 produtos)*\n\nPor *R$329* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A009ZxYCQH",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx0-m15pe0s36kro6c"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx0-m15pe0s36kro6c",
+  "conferido": "2026-12-20T13:33:30.384999"
  },
  "shopee:58216265762": {
   "quando": "2026-12-20T10:32:24.296980",
@@ -28716,7 +28673,8 @@
    "120363411869793766@newsletter": "Psp4o68Onv_4v_A-1.8Bq53iqHP95g-CSQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Alicate Aplicador Com 100 Botões De Metal Pressão Para Costura Roupa*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8poGtncEzD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrw341ty46itbf"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrw341ty46itbf",
+  "conferido": "2026-12-20T13:33:30.766321"
  },
  "shopee:22693482091": {
   "quando": "2026-12-20T11:00:57.950919",
@@ -28917,5 +28875,45 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit de Conjunto Facas Coloridas/Pretos Tesoura Descascador Cozinha Gourmet 6 Peças*\n\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70McsitXbW",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcel-m65hf8tzwkwu8a"
+ },
+ "shopee:49414487094": {
+  "quando": "2026-12-20T13:30:57.627093",
+  "titulo": "Kit 2 Camisetas Masculinas Caneladas Slim Fit Estilo Americana Ribana Justa ao Corpo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/LpiyRMutw",
+  "publico": "masculino",
+  "produto": "shopee:49414487094",
+  "preco": 26.59,
+  "shopee": [
+   1293439067,
+   49414487094
+  ],
+  "msg": "Psq8z1qVy5kQC14-wrgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq8z1qVy5kQC14-wrgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psox_KN1BzWY2AM-11IBq53iqHP95g-CS8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisetas Masculinas Caneladas Slim Fit Estilo Americana Ribana Justa ao Corpo*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpiyRMutw",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms0bxpblqm8533"
+ },
+ "shopee:47956792417": {
+  "quando": "2026-12-20T13:32:06.184921",
+  "titulo": "Boneca móvel com articulação de aranha verde, boneca de ação, presente de aniversário",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/20xwxaA9Ux",
+  "publico": null,
+  "produto": "shopee:47956792417",
+  "preco": 78.99,
+  "shopee": [
+   1727222351,
+   47956792417
+  ],
+  "msg": "PsroOjutBifWCes-wrQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsroOjutBifWCes-wrQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoiQbPUEuwWVUk-14gBq53iqHP95g-CTA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Boneca móvel com articulação de aranha verde, boneca de ação, presente de aniversário*\n\nDe ~R$138~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xwxaA9Ux",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mlg0sognyux03a"
  }
 }

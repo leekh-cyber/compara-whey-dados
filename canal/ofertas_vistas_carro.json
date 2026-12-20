@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T13:03:26.022279",
+  "quando": "2026-12-20T13:33:31.065676",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -529,14 +529,7 @@
   "publico": null,
   "produto": "MLB3847140843",
   "preco": 78.98,
-  "cupom": null,
-  "msg": "Psr372Aj3V0R9eA-wusBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psr372Aj3V0R9eA-wusBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo Vela Bosch Corsa Wind 1.0 8v 94 95 96 97 98 99 2000 01*\n\nDe ~R$92~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Konrby",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960452-MLB78927321180_092024-P.webp",
-  "conferido": "2026-12-19T09:06:22.742302"
+  "cupom": null
  },
  "shopee:58214180851": {
   "quando": "2026-12-17T14:04:01.641499",
@@ -1342,5 +1335,24 @@
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEOZFjFyM",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln1p17ganl50e7",
   "conferido": "2026-12-20T11:34:56.397781"
+ },
+ "shopee:58222398324": {
+  "quando": "2026-12-20T13:33:52.101634",
+  "titulo": "Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6AnVvMQWSL",
+  "publico": null,
+  "produto": "shopee:58222398324",
+  "preco": 109.99,
+  "shopee": [
+   1898472593,
+   58222398324
+  ],
+  "msg": "PspGlvj1yZnPtEY-wrEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspGlvj1yZnPtEY-wrEBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnVvMQWSL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca"
  }
 }
