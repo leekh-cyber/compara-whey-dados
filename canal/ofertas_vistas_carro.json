@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T16:33:21.610041",
+  "quando": "2026-12-20T17:03:27.638522",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -527,7 +527,8 @@
    "120363434791668964@g.us": "PsoojLfkqyQ1S7g-wgEBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U5l6fzNK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2",
+  "conferido": "2026-12-20T17:04:54.423633"
  },
  "3335372": {
   "quando": "2026-12-20T14:33:52.119635",
@@ -602,17 +603,23 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980959-MLA120942714015_112026-P.webp"
  },
  "shopee:20898029183": {
-  "quando": "2026-12-17T16:04:13.720908",
+  "quando": "2026-12-20T17:03:49.667321",
   "titulo": "Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/1BOlLpEdXw",
+  "link": "https://s.shopee.com.br/2BHNOQb8V7",
   "publico": null,
   "produto": "shopee:20898029183",
   "preco": 99.98,
   "shopee": [
    1064041485,
    20898029183
-  ]
+  ],
+  "msg": "PsqUvfLaIEVp.0k-wgABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqUvfLaIEVp.0k-wgABq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHNOQb8V7",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
  },
  "3336410": {
   "quando": "2026-12-17T16:33:26.813197",
@@ -634,14 +641,7 @@
   "shopee": [
    1520796626,
    58263968484
-  ],
-  "msg": "Psqel6rWRXmBquU-wscBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqel6rWRXmBquU-wscBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmgCDd3pA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6",
-  "conferido": "2026-12-19T15:04:59.856071"
+  ]
  },
  "3336321": {
   "quando": "2026-12-17T17:33:46.633636",
