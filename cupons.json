@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19T11:59-03:00",
+  "atualizado": "2026-12-20T16:21-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
@@ -13,18 +13,6 @@
       "automatico": false,
       "ate": "2027-05-31T23:59:59-03:00",
       "publicado": "2026-12-19T10:26-03:00"
-    },
-    {
-      "codigo": "MELIGARANTEHOJE",
-      "pct": 10,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 100.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": "2026-12-19T23:59:59-03:00",
-      "publicado": "2026-12-19T09:06-03:00"
     }
   ]
 }
