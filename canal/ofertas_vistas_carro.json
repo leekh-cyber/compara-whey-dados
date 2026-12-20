@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T16:03:50.416921",
+  "quando": "2026-12-20T16:33:21.610041",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -621,14 +621,7 @@
   "publico": null,
   "produto": "MLB2125451728",
   "preco": 29.99,
-  "cupom": null,
-  "msg": "PspqvmGBAOeyjYA-wucBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspqvmGBAOeyjYA-wucBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavagem Automotiva Kit Acessórios Para Limpeza Completa*\n\nDe ~R$38~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aU77RQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959271-MLB119778141511_102026-P.webp",
-  "conferido": "2026-12-19T15:05:17.828972"
+  "cupom": null
  },
  "shopee:58263968484": {
   "quando": "2026-12-17T17:04:00.252123",
@@ -1343,7 +1336,8 @@
    "120363434791668964@g.us": "PspGlvj1yZnPtEY-wrEBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnVvMQWSL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
+  "conferido": "2026-12-20T16:34:47.991990"
  },
  "shopee:22194549076": {
   "quando": "2026-12-20T15:34:11.213133",
@@ -1363,5 +1357,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte de Celular Veicular Automotivo para Carro Painel Para-brisa 360° Universal Ajustável*\n\nDe ~R$53~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX45UumDR",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-mwkn51hvmwat66"
+ },
+ "shopee:23917500284": {
+  "quando": "2026-12-20T16:33:43.818847",
+  "titulo": "Mini Geladeira Portátil 35 Litros 12V/24V 110v/220v Caminhão Ônibus Van Camping Carro Trailer",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LEP8BF3LZ",
+  "publico": null,
+  "produto": "shopee:23917500284",
+  "preco": 1499.9,
+  "shopee": [
+   339973519,
+   23917500284
+  ],
+  "msg": "Psq39VL_qPWjqFc-wjoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq39VL_qPWjqFc-wjoBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Geladeira Portátil 35 Litros 12V/24V 110v/220v Caminhão Ônibus Van Camping Carro Trailer*\n\nDe ~R$1999~\nPor *R$1500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEP8BF3LZ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrueynffbabo58"
  }
 }
