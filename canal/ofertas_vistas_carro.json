@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T17:03:27.638522",
+  "quando": "2026-12-20T17:34:06.421441",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -473,7 +473,8 @@
    "120363434791668964@g.us": "Psqq7COyG8Ef6_I-wrEBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt*\n\nDe ~R$1499~\nPor *R$880* 🔥\n\n👉 *Pegar promoção:* https://meli.la/264YRnK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp",
+  "conferido": "2026-12-20T17:35:33.166866"
  },
  "shopee:22494275045": {
   "quando": "2026-12-20T12:33:35.164571",
@@ -631,17 +632,23 @@
   "cupom": null
  },
  "shopee:58263968484": {
-  "quando": "2026-12-17T17:04:00.252123",
+  "quando": "2026-12-20T17:34:28.495074",
   "titulo": "Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/3VmgCDd3pA",
+  "link": "https://s.shopee.com.br/W99RTCUf5",
   "publico": null,
   "produto": "shopee:58263968484",
   "preco": 39.9,
   "shopee": [
    1520796626,
    58263968484
-  ]
+  ],
+  "msg": "PspskaFXlM3qYBA-wpABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspskaFXlM3qYBA-wpABq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W99RTCUf5",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6"
  },
  "3336321": {
   "quando": "2026-12-17T17:33:46.633636",
@@ -650,14 +657,7 @@
   "publico": null,
   "produto": "MLB25255024",
   "preco": 44.99,
-  "cupom": null,
-  "msg": "PsqnUHGz5XsjCYY-wi8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqnUHGz5XsjCYY-wi8Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716924-MLA120321913025_102026-P.webp",
-  "conferido": "2026-12-19T15:05:20.357547"
+  "cupom": null
  },
  "shopee:22892833180": {
   "quando": "2026-12-17T18:03:57.878014",
