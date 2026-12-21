@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T11:35:22.149490",
+  "quando": "2026-12-21T12:04:19.232397",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -892,13 +892,6 @@
    1505522904,
    22695005585
   ],
-  "msg": "PsrWg1qmpKPBwoQ-wngBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrWg1qmpKPBwoQ-wngBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 4 PNEUS 195/65R15 WESTLAKE ZUPERECO Z-108 91V ARO 15*\n\nDe ~R$1916~\nPor *R$1303* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U2R6ZSLI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtz8glr5pngh89",
-  "conferido": "2026-12-18T15:05:50.173956",
   "encerrada": "2026-12-18T15:05:55.952994"
  },
  "shopee:58206133021": {
@@ -1424,5 +1417,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Escapamento Cg Titan 150 Ks Kse 2004 A 2008 Modelo Original*\n\nDe ~R$197~\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/325XqcQ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981628-MLB118732960844_102026-P.webp"
+ },
+ "3345286": {
+  "quando": "2026-12-21T12:04:20.045349",
+  "titulo": "Inversor Veicular 12V para 200W 110V com Display portas 3 USB, 1 USB-C, 2 Tomada",
+  "link": "https://meli.la/2c2ZTTG",
+  "publico": null,
+  "produto": "MLB2053703802",
+  "preco": 80.0,
+  "cupom": null,
+  "msg": "Pspd_MCd0YUi0.E-wnABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pspd_MCd0YUi0.E-wnABq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inversor 12v Para 110v 200w Tensão 1 Usb C 3 Usb 2 Tomada*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2c2ZTTG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817563-MLA103487071960_012026-P.webp"
  }
 }
