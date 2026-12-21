@@ -446,23 +446,6 @@
   "cupom": null
  },
  {
-  "id": "3346236",
-  "quando": "2026-12-21T15:30:13.688941",
-  "titulo": "Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário",
-  "texto": "*Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário*\n\nDe ~R$229~\nPor *R$172* 🔥\n\n🎟️ Cupom: *DHIEBAK*\n💸 Com o cupom: *R$150*\n\n👉 *Pegar promoção:* https://meli.la/1NH8i1s\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682397-MLU75559572232_042024-P.webp",
-  "link": "https://meli.la/1NH8i1s",
-  "produto": "MLB28535043",
-  "publico": "feminino",
-  "preco": 171.9,
-  "cupom": {
-   "codigo": "DHIEBAK",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3346283",
   "quando": "2026-12-21T15:31:05.090649",
   "titulo": "Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash",
@@ -542,6 +525,18 @@
   "produto": "MLB27981568",
   "publico": null,
   "preco": 34.9,
+  "cupom": null
+ },
+ {
+  "id": "3347094",
+  "quando": "2026-12-21T19:35:13.687905",
+  "titulo": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
+  "texto": "*Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43*\n\nDe ~R$60~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tydqYD\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.webp",
+  "link": "https://meli.la/2tydqYD",
+  "produto": "MLB4013864997",
+  "publico": "masculino",
+  "preco": 32.87,
   "cupom": null
  }
 ]
