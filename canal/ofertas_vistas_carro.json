@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T14:05:18.963454",
+  "quando": "2026-12-21T14:33:29.467495",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -511,7 +511,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Viseira Capacete Turner X11 Cristal Original Escamoteável Transparente*\n\nDe ~R$90~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VjvcKE",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp",
-  "conferido": "2026-12-21T08:06:23.245982"
+  "conferido": "2026-12-21T14:35:00.089352"
  },
  "shopee:55702430893": {
   "quando": "2026-12-20T14:03:45.506591",
@@ -547,7 +547,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo Vela Bosch Corsa Wind 1.0 8v 94 95 96 97 98 99 2000 01*\n\nDe ~R$92~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Konrby",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960452-MLB78927321180_092024-P.webp",
-  "conferido": "2026-12-21T08:06:28.520567"
+  "conferido": "2026-12-21T14:35:04.915759"
  },
  "shopee:58214180851": {
   "quando": "2026-12-17T14:04:01.641499",
@@ -642,7 +642,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavagem Automotiva Kit Acessórios Para Limpeza Completa*\n\nDe ~R$38~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aU77RQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959271-MLB119778141511_102026-P.webp",
-  "conferido": "2026-12-21T08:06:18.013334"
+  "conferido": "2026-12-21T14:34:55.013811"
  },
  "shopee:58263968484": {
   "quando": "2026-12-20T17:34:28.495074",
@@ -678,7 +678,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716924-MLA120321913025_102026-P.webp",
-  "conferido": "2026-12-21T08:06:20.663218"
+  "conferido": "2026-12-21T14:34:57.497352"
  },
  "shopee:22892833180": {
   "quando": "2026-12-20T18:34:07.263976",
@@ -714,7 +714,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal*\n\nDe ~R$157~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/277rGwZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_691881-MLB110762131192_052026-P.webp",
-  "conferido": "2026-12-21T08:06:25.813479"
+  "conferido": "2026-12-21T14:35:02.544667"
  },
  "shopee:19499545730": {
   "quando": "2026-12-20T19:33:43.870551",
@@ -937,14 +937,7 @@
   "shopee": [
    1171273264,
    22497569926
-  ],
-  "msg": "PsqwU8AqDZfJ50A-wl4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqwU8AqDZfJ50A-wl4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador De Pó Usb Portátil Completo Linha Premium Carro E Casa 2000mAh*\n\nDe ~R$59~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX0pZaB2h",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4b-lvsywtugxlksf9",
-  "conferido": "2026-12-20T11:34:56.953857"
+  ]
  },
  "3338361": {
   "quando": "2026-12-18T16:03:56.844510",
@@ -1446,5 +1439,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M e G Sumo*\n\nDe ~R$99~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1MYa8fn\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742926-MLA116270602221_082026-P.webp"
+ },
+ "3345956": {
+  "quando": "2026-12-21T14:33:51.917697",
+  "titulo": "Mangueira 20cm Bomba De Ar Portátil Pneu Carro Bike Rosca M6 Prateado",
+  "link": "https://meli.la/1KLCxmG",
+  "publico": null,
+  "produto": "MLB7252995556",
+  "preco": 23.19,
+  "cupom": null,
+  "msg": "Psp8wCEq3U9lJDc-wn8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psp8wCEq3U9lJDc-wn8Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mangueira 20cm Bomba De Ar Portátil Pneu Carro Bike Rosca M6 Prateado*\n\nDe ~R$49~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KLCxmG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_872457-MLB115133680391_072026-P.webp"
  }
 }

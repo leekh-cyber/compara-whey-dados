@@ -1,31 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T14:00:59.412204",
+  "quando": "2026-12-21T14:30:34.091253",
   "titulo": "ultima rodada da nuvem"
- },
- "3238220": {
-  "quando": "2026-11-21T14:30:30.059266",
-  "titulo": "Kit 2 Pacotes Fraldas Descartáveis Cremer Magic Care Hiper XG",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1W0wAqXQ6Q",
-  "publico": null,
-  "produto": "shopee:22498964537",
-  "preco": 94.99,
-  "shopee": [
-   683941545,
-   22498964537
-  ],
-  "cupom": null
- },
- "3238090": {
-  "quando": "2026-11-21T14:31:37.108857",
-  "titulo": "Kit 5 Camisetas Básica Hering Algodão Masculina Original",
-  "link": "https://meli.la/15L11uA",
-  "publico": "masculino",
-  "produto": "MLB6448442404",
-  "preco": 123.99,
-  "cupom": null,
-  "encerrada": "2026-11-23T09:04:07.865862"
  },
  "3238259": {
   "quando": "2026-11-21T14:57:34.176545",
@@ -25907,15 +25883,7 @@
   "shopee": [
    1240652277,
    58208026413
-  ],
-  "msg": "PspkhvHpr7Ns8J4-wigBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspkhvHpr7Ns8J4-wigBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrq5.3u7clTIxw-16MBq53iqHP95g-CM0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*ROMANTIC CROWN Kit 2 Copo Térmico Inox 1200ml/600ml Garrafa Térmica Inoxidável com Tampa e Canudo*\n\nDe ~R$159~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40iyDWF48W",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mrpp0yfxkemc2e",
-  "conferido": "2026-12-20T12:03:16.503289"
+  ]
  },
  "3335138": {
   "quando": "2026-12-18T14:32:10.884407",
@@ -25924,15 +25892,7 @@
   "publico": null,
   "produto": "MLB1022112696",
   "preco": 112.03,
-  "cupom": null,
-  "msg": "Psqb9OtejyN5UgI-wokBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqb9OtejyN5UgI-wokBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrHU2ybjT5Tbj0-1.UBq53iqHP95g-CM4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Benetton We Are Tribe Edt 90ml*\n\nDe ~R$239~\nPor *R$112* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1eBcFRs\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_994300-MLA80306497877_102024-P.webp",
-  "conferido": "2026-12-20T11:03:27.592102"
+  "cupom": null
  },
  "shopee:10170714204": {
   "quando": "2026-12-18T15:01:20.451663",
@@ -28774,7 +28734,8 @@
    "120363411869793766@newsletter": "PspllehVTbdAz_8-17gBq53iqHP95g-CVs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Porta Controle Videogame Gamer Para Ps4 Xbox Ps5*\n\nDe ~R$49~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDfDSC5F3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mqz526mtnlzb5f"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mqz526mtnlzb5f",
+  "conferido": "2026-12-21T14:33:27.106262"
  },
  "3345230": {
   "quando": "2026-12-21T11:34:09.207830",
@@ -28976,5 +28937,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Cuecas Nautica Boxer Microfibra Masculino Preta Liso M*\n\nDe ~R$89~\nPor *R$54* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2FxXZtj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_622234-MLB111045821641_042026-P.webp"
+ },
+ "shopee:23499422626": {
+  "quando": "2026-12-21T14:31:09.291909",
+  "titulo": "Kit Churrasco 9 peças Personalizado Estojo Tábua Faca Garfo Nome Time Logo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKd6XqI85b",
+  "publico": null,
+  "produto": "shopee:23499422626",
+  "preco": 187.43,
+  "shopee": [
+   863590407,
+   23499422626
+  ],
+  "msg": "Psqp.P0uDBTHjos-wuMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqp.P0uDBTHjos-wuMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoX_paoi5cZrAA-18UBq53iqHP95g-CWc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Churrasco 9 peças Personalizado Estojo Tábua Faca Garfo Nome Time Logo*\n\nDe ~R$249~\nA partir de *R$187* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKd6XqI85b",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mppfnenpi60y4d"
+ },
+ "3345668": {
+  "quando": "2026-12-21T14:32:17.569822",
+  "titulo": "Perfume Boticário Floratta Red Blossom 75ml Feminino",
+  "fora": "R$125.00 -> R$131.90"
+ },
+ "3345970": {
+  "quando": "2026-12-21T14:32:20.037591",
+  "titulo": "Kit Body Splash Masculino Adventus E Enigma 200ml",
+  "link": "https://meli.la/1EsZ5CV",
+  "publico": "masculino",
+  "produto": "MLB6297550136",
+  "preco": 77.9,
+  "cupom": null,
+  "msg": "Pspr42WN_y1j_E8-wqABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspr42WN_y1j_E8-wqABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspmY.N0nvsxZLY-1ygBq53iqHP95g-CWg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp"
  }
 }
