@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T19:04:35.178371",
+  "quando": "2026-12-21T19:34:21.951159",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1016,14 +1016,7 @@
   "publico": null,
   "produto": "MLB3806619197",
   "preco": 154.99,
-  "cupom": null,
-  "msg": "PspUQ1D5yQkNXSA-wr4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspUQ1D5yQkNXSA-wr4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Polia Roda Livre Alternador Para Toro Compass Renegade 5708*\n\nDe ~R$229~\nPor *R$155* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EtKSqo\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_877278-MLB104769859589_012026-P.webp",
-  "conferido": "2026-12-20T15:04:53.332963"
+  "cupom": null
  },
  "3338287": {
   "quando": "2026-12-18T20:30:55.865822",
@@ -1426,7 +1419,8 @@
    "120363434791668964@g.us": "Pso8xfyTcARxnWY-wqIBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M e G Sumo*\n\nDe ~R$99~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1MYa8fn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742926-MLA116270602221_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742926-MLA116270602221_082026-P.webp",
+  "conferido": "2026-12-21T19:35:49.357927"
  },
  "3345956": {
   "quando": "2026-12-21T14:33:51.917697",
@@ -1472,5 +1466,25 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Revisão Óleo Honda Cg150 2004-2008 Filtro Vela Ngk Mobil*\n\nDe ~R$135~\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFWnLS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948989-MLA117813335763_092026-P.webp"
+ },
+ "3347047": {
+  "quando": "2026-12-21T19:34:45.461143",
+  "titulo": "Luva Para Moto Verão Respirável Proteção Solar Leve Antiderrapante Malha Fresca Luva Protetora Para Motociclista Tátil Uso Diário Trajeto Urbano",
+  "link": "https://meli.la/28tiDTj",
+  "publico": null,
+  "produto": "MLB64827400",
+  "preco": 24.99,
+  "cupom": {
+   "codigo": "BOAESCOLHAMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psq4DjYMNCembqw-wh0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq4DjYMNCembqw-wh0Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Luva para moto verão respirável proteção solar leve antiderrapante malha fresca luva protetora para motociclista tátil uso diário trajeto urbano*\n\nDe ~R$39~\nPor *R$25* 🔥\n\n🎟️ Cupom: *BOAESCOLHAMELI*\n💸 Com o cupom: *R$17*\n\n👉 *Pegar promoção:* https://meli.la/28tiDTj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939773-MLA117728312705_092026-P.webp"
  }
 }
