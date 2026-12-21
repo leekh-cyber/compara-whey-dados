@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T18:33:35.472155",
+  "quando": "2026-12-21T19:04:35.178371",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -923,7 +923,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR93l8VFi",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b",
-  "conferido": "2026-12-21T16:05:05.413410"
+  "conferido": "2026-12-21T19:06:02.268463"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1007,13 +1007,6 @@
   "produto": "MLB75675441",
   "preco": 35.9,
   "cupom": null,
-  "msg": "Pso9B05G7bX.3Z0-wt0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso9B05G7bX.3Z0-wt0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Pulverizador Manual Borrifador Espuma 2 Litros Alta Pressao Profissional Com 2 Bicos Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Sensacional*\n\nDe ~R$77~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iCgJnx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732403-MLA120818686743_112026-P.webp",
-  "conferido": "2026-12-19T14:35:09.175202",
   "encerrada": "2026-12-19T14:35:15.094155"
  },
  "3338854": {
@@ -1464,5 +1457,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa De Chuva Motoqueiro Impermeável Reforçada Moto Motoboy Preto G*\n\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2t7voah",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930619-MLB121011865001_112026-P.webp"
+ },
+ "3346924": {
+  "quando": "2026-12-21T19:04:59.139848",
+  "titulo": "Kit Revisão Óleo Honda Cg150 2004-2008 Filtro Vela Ngk Mobil",
+  "link": "https://meli.la/2WFWnLS",
+  "publico": null,
+  "produto": "MLB7169363788",
+  "preco": 107.12,
+  "cupom": null,
+  "msg": "Psoaf29dJeu1vfE-wq4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psoaf29dJeu1vfE-wq4Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Revisão Óleo Honda Cg150 2004-2008 Filtro Vela Ngk Mobil*\n\nDe ~R$135~\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFWnLS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948989-MLA117813335763_092026-P.webp"
  }
 }
