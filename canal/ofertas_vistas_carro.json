@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T20:03:36.332978",
+  "quando": "2026-12-21T20:31:17.731133",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1025,14 +1025,7 @@
   "publico": null,
   "produto": "MLB2081359577",
   "preco": 137.0,
-  "cupom": null,
-  "msg": "PsqpIRyy5ToB8k4-wmABq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqpIRyy5ToB8k4-wmABq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Amortecedor Nmax 160 2017 2018 2019 Original Gp7*\n\nDe ~R$189~\nPor *R$137* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Wmrp5X",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925120-MLB74998483141_032024-P.webp",
-  "conferido": "2026-12-20T15:05:01.339435"
+  "cupom": null
  },
  "3340249": {
   "quando": "2026-12-18T21:01:58.902036",
@@ -1486,5 +1479,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Luva para moto verão respirável proteção solar leve antiderrapante malha fresca luva protetora para motociclista tátil uso diário trajeto urbano*\n\nDe ~R$39~\nPor *R$25* 🔥\n\n🎟️ Cupom: *BOAESCOLHAMELI*\n💸 Com o cupom: *R$17*\n\n👉 *Pegar promoção:* https://meli.la/28tiDTj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939773-MLA117728312705_092026-P.webp"
+ },
+ "3347007": {
+  "quando": "2026-12-21T20:31:41.491941",
+  "titulo": "Bomba De Combustível Da Cg Start 160 Ano - 2016 Á 2024",
+  "link": "https://meli.la/1jR2yUG",
+  "publico": null,
+  "produto": "MLB4728770583",
+  "preco": 391.28,
+  "cupom": null,
+  "msg": "PsrZrtZffstSQDo-wiMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrZrtZffstSQDo-wiMBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba De Combustível Da Cg Start 160 Ano - 2016 Á 2024*\n\nDe ~R$584~\nPor *R$391* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jR2yUG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_803582-MLB112851081811_062026-P.webp"
  }
 }
