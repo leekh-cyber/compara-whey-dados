@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T17:33:19.662271",
+  "quando": "2026-12-21T18:03:25.054363",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -952,13 +952,19 @@
   ]
  },
  "3338361": {
-  "quando": "2026-12-18T16:03:56.844510",
+  "quando": "2026-12-21T18:03:56.621913",
   "titulo": "Kit Lampada Super Led Farol Alto Baixo 6500k Gm Celta Todos H4 Branco Branco-neutro",
   "link": "https://meli.la/2ACeQXS",
   "publico": null,
   "produto": "MLB1877971282",
-  "preco": 57.49,
-  "cupom": null
+  "preco": 55.67,
+  "cupom": null,
+  "msg": "PsqkvzCjOa09YjY-wqsBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqkvzCjOa09YjY-wqsBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lampada Super Led Farol Alto Baixo 6500k Gm Celta Todos H4 Branco Branco-neutro*\n\nDe ~R$78~\nPor *R$56* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ACeQXS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621968-MLB122586131029_112026-P.webp"
  },
  "3338458": {
   "quando": "2026-12-18T16:34:03.223872",
@@ -991,13 +997,6 @@
   "produto": "MLB6949496762",
   "preco": 55.19,
   "cupom": null,
-  "msg": "Psobum5OcmXdLWg-wpMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psobum5OcmXdLWg-wpMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Manta Térmica Escapamento Basalto Titânio 10m + 12 Zip Titânio / Bege Metálico*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/197xDh5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_854959-MLB111982714528_062026-P.webp",
-  "conferido": "2026-12-19T08:05:31.615733",
   "encerrada": "2026-12-19T08:05:37.934844"
  },
  "3340148": {
@@ -1418,7 +1417,8 @@
    "120363434791668964@g.us": "Pspd_MCd0YUi0.E-wnABq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inversor 12v Para 110v 200w Tensão 1 Usb C 3 Usb 2 Tomada*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2c2ZTTG",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817563-MLA103487071960_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817563-MLA103487071960_012026-P.webp",
+  "conferido": "2026-12-21T18:04:59.228506"
  },
  "3344582": {
   "quando": "2026-12-21T13:34:25.559632",

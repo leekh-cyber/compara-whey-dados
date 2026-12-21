@@ -1,45 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T17:30:34.425536",
+  "quando": "2026-12-21T18:00:34.943528",
   "titulo": "ultima rodada da nuvem"
- },
- "3238840": {
-  "quando": "2026-11-21T18:00:32.811780",
-  "titulo": "Redutor Assento Sanitário Infantil (2 Cores)",
-  "loja": "shopee"
- },
- "3238462": {
-  "quando": "2026-11-21T18:00:34.216334",
-  "titulo": "Kit 2 Pacotes Fraldas Descartáveis Cremer Magic Care Hiper XG",
-  "loja": "shopee"
- },
- "3238671": {
-  "quando": "2026-11-21T18:00:35.326403",
-  "titulo": "Kit Shampoo + Condicionador SOS Bomba Original Salon Line 200ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7VI9YIegEi",
-  "publico": null,
-  "produto": "shopee:14494160625",
-  "preco": 19.95,
-  "shopee": [
-   616222685,
-   14494160625
-  ],
-  "cupom": null
- },
- "3238760": {
-  "quando": "2026-11-21T18:01:41.286586",
-  "titulo": "Tênis Ramarim 25-88206 Branco Liso 36 Br",
-  "link": "https://meli.la/2rJtiij",
-  "publico": "feminino",
-  "produto": "MLB6258649412",
-  "preco": 136.0,
-  "cupom": {
-   "codigo": "LIQUIDA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3238987": {
   "quando": "2026-11-21T18:30:28.926931",
@@ -25899,15 +25861,7 @@
   "shopee": [
    1929669048,
    58268733702
-  ],
-  "msg": "PsrSUxS6hJrLau0-wgoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrSUxS6hJrLau0-wgoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqFHE5Vfvst24I-1xYBq53iqHP95g-CNs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit6 Recipientes para separar e conservar frutas e verduras, próprios para geladeira e micro-ondas*\n\nDe ~R$58~\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CpgbBrzp",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtff4bhsxg5e29",
-  "conferido": "2026-12-20T15:33:29.454460"
+  ]
  },
  "3339980": {
   "quando": "2026-12-18T18:02:14.570423",
@@ -25921,15 +25875,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqbxJrgO.S.Yy0-woIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqbxJrgO.S.Yy0-woIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspXpOKcZc2_8_g-134Bq53iqHP95g-CNw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Body Splash Feminino Árabe Ayra 100ml By Primacial Perfume Floral*\n\nDe ~R$39~\nPor *R$25* 🔥 no pix\n\n🎟️ Cupom: *MELICOMPRAAI*\n💸 Com o cupom: *R$18*\n\n👉 *Pegar promoção:* https://meli.la/2Q7niXK\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641898-MLA122850732911_122026-P.webp",
-  "conferido": "2026-12-20T17:03:16.006710"
+  }
  },
  "shopee:27189338384": {
   "quando": "2026-12-18T18:30:57.180796",
@@ -28477,7 +28423,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Porta Controle Videogame Gamer Para Ps4 Xbox Ps5*\n\nDe ~R$49~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDfDSC5F3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mqz526mtnlzb5f",
-  "conferido": "2026-12-21T14:33:27.106262"
+  "conferido": "2026-12-21T18:03:16.838414"
  },
  "3345230": {
   "quando": "2026-12-21T11:34:09.207830",
@@ -28493,7 +28439,8 @@
    "120363411869793766@newsletter": "Psoom0jsHCR4JEY-17sBq53iqHP95g-CVw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Feminino+ Colar Pingente Brincos Folheado A Ouro 18k Rosê Branco*\n\nDe ~R$79~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2JVAHqE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_728038-MLB95473967067_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_728038-MLB95473967067_102025-P.webp",
+  "conferido": "2026-12-21T18:03:17.627464"
  },
  "shopee:23694394818": {
   "quando": "2026-12-21T12:01:00.173977",
@@ -28530,7 +28477,8 @@
    "120363411869793766@newsletter": "PspDiAaKLNcsLpg-1.sBq53iqHP95g-CV4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp",
+  "conferido": "2026-12-21T18:03:21.128974"
  },
  "shopee:42060933352": {
   "quando": "2026-12-21T12:31:33.993400",
@@ -28746,7 +28694,8 @@
    "120363411869793766@newsletter": "PsqlR2sAEELfN4o-18cBq53iqHP95g-CWk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cafeteira Expresso Portátil Elétrica – Compatível com Cápsulas e Café*\n\nDe ~R$397~\nPor *R$159* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR9BmESVn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mqt73ew3b7yb42"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mqt73ew3b7yb42",
+  "conferido": "2026-12-21T18:03:17.390082"
  },
  "3346081": {
   "quando": "2026-12-21T15:02:34.506145",
@@ -28979,5 +28928,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Cueca Samba Canção Short Masculino Pijama Conforto Variadas Gg*\n\nDe ~R$69~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/29Nc7jZ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_838802-MLB118635829190_102026-P.webp"
+ },
+ "shopee:58266166128": {
+  "quando": "2026-12-21T18:00:59.791400",
+  "titulo": "Buffet Aparador 70cm Industrial com 2 Portas Prateleira Multiuso para Cantinho do Café Sala Cozinha",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AAJgZwjLsW",
+  "publico": null,
+  "produto": "shopee:58266166128",
+  "preco": 184.9,
+  "shopee": [
+   1633658056,
+   58266166128
+  ],
+  "msg": "PsqGnqys9TzgI6Q-wqsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqGnqys9TzgI6Q-wqsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso8.BBkdyyDSE4-19YBq53iqHP95g-CXc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Buffet Aparador 70cm Industrial com 2 Portas Prateleira Multiuso para Cantinho do Café Sala Cozinha*\n\nDe ~R$401~\nA partir de *R$185* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJgZwjLsW",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mrum2biy42km93"
+ },
+ "3346400": {
+  "quando": "2026-12-21T18:02:10.142104",
+  "titulo": "Kit 3 Blusas Feminina Ribana Canelado Básica Casual",
+  "link": "https://meli.la/28Zentn",
+  "publico": "feminino",
+  "produto": "MLB5353962799",
+  "preco": 49.99,
+  "cupom": null,
+  "msg": "PspNDMHF2TT_Vsg-wj4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspNDMHF2TT_Vsg-wj4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJr87cFJYbAh0-1z0Bq53iqHP95g-CXg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Blusas Feminina Ribana Canelado Básica Casual Preto, Bordô E Verde M/g (36/42)*\n\nDe ~R$88~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28Zentn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637472-MLB118978305701_102026-P.webp"
  }
 }
