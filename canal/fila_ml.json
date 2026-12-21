@@ -203,18 +203,6 @@
   }
  },
  {
-  "id": "3345374",
-  "quando": "2026-12-21T11:25:14.778366",
-  "titulo": "Kit com 4 Cuecas Boxer Microfibra Mash",
-  "texto": "*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp",
-  "link": "https://meli.la/1VKkMx9",
-  "produto": "MLB5186467460",
-  "publico": "masculino",
-  "preco": 64.72,
-  "cupom": null
- },
- {
   "id": "3345337",
   "quando": "2026-12-21T11:25:30.753405",
   "titulo": "Kit Tratamento Completo Reparação Molecular Com Ácido Cítrico Reconstrói Ligações Devolve Força Aos Cabelos Danificados (pré-shampoo + Shampo",
@@ -261,18 +249,6 @@
   }
  },
  {
-  "id": "3345520",
-  "quando": "2026-12-21T12:00:22.242206",
-  "titulo": "Perfume Árabe Sabah Al ward Sugar Feminino 100ML",
-  "texto": "*Perfume Árabe Sabah Al ward Sugar Feminino 100ML*\n\nDe ~R$259~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Eqe3fh\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668593-MLA119018590799_102026-P.webp",
-  "link": "https://meli.la/2Eqe3fh",
-  "produto": "MLB80322864",
-  "publico": "feminino",
-  "preco": 149.9,
-  "cupom": null
- },
- {
   "id": "3345490",
   "quando": "2026-12-21T12:00:35.735756",
   "titulo": "Kit 70 Figurinhas Do Álbum Copa Do Mundo 2026 Pronta Entrega",
@@ -307,5 +283,68 @@
   "publico": "masculino",
   "preco": 56.29,
   "cupom": null
+ },
+ {
+  "id": "3345668",
+  "quando": "2026-12-21T12:35:13.953077",
+  "titulo": "Perfume Boticário Floratta Red Blossom 75ml Feminino",
+  "texto": "*Perfume feminino Floratta Red Blossom Colônia 75ml - O Boticário*\n\nPor *R$125* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$98*\n\n👉 *Pegar promoção:* https://meli.la/2MWLhKi",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652533-MLA92280055950_092025-P.webp",
+  "link": "https://meli.la/2MWLhKi",
+  "produto": "MLB45729099",
+  "publico": "feminino",
+  "preco": 125.0,
+  "cupom": {
+   "codigo": "HSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3345656",
+  "quando": "2026-12-21T12:35:21.118215",
+  "titulo": "Coffee Woman Unique 100ml Perfume Feminino O Boticário Fragrância Intensa Elegante Moderna Floral Oriental Sofisticada",
+  "texto": "*Coffee Woman Unique 100ml perfume feminino O Boticário fragrância intensa elegante moderna floral oriental sofisticada*\n\nPor *R$172* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$134*\n\n👉 *Pegar promoção:* https://meli.la/1f7bdnK",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680912-MLA96055125258_102025-P.webp",
+  "link": "https://meli.la/1f7bdnK",
+  "produto": "MLB61320795",
+  "publico": "feminino",
+  "preco": 172.0,
+  "cupom": {
+   "codigo": "HSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3344910",
+  "quando": "2026-12-21T12:35:25.666156",
+  "titulo": "Kemei Maquina Km 2299 Profissional Cor Black",
+  "texto": "*Kemei Maquina Km 2299 Profissional Cor Black*\n\nDe ~R$184~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2zt3qzE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_606470-MLA122184951246_122026-P.webp",
+  "link": "https://meli.la/2zt3qzE",
+  "produto": "MLB57473901",
+  "publico": null,
+  "preco": 78.99,
+  "cupom": null
+ },
+ {
+  "id": "3345704",
+  "quando": "2026-12-21T12:36:09.030727",
+  "titulo": "Kit Presente Cuide-se Bem Deleite O Boticario 4 Itens",
+  "texto": "*Kit Presente Cuide-se Bem Deleite O Boticário 4 Itens*\n\nDe ~R$184~\nPor *R$140* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/2hB7tEU\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841571-MLB119844249009_102026-P.webp",
+  "link": "https://meli.la/2hB7tEU",
+  "produto": "MLB5336750647",
+  "publico": null,
+  "preco": 139.9,
+  "cupom": {
+   "codigo": "HSMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
