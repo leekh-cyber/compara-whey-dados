@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T15:36:10.566404",
+  "quando": "2026-12-21T16:03:44.272614",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -771,13 +771,19 @@
   "fora": "R$20.19 -> R$26.60"
  },
  "3336391": {
-  "quando": "2026-12-17T21:03:32.636069",
+  "quando": "2026-12-21T16:04:02.977617",
   "titulo": "2 Aditivo Fluido 2016 Á 2025 Hb20 Fiat Vw Gm Fiat Pronto Uso Rosa",
   "link": "https://meli.la/2qp8XZR",
   "publico": null,
   "produto": "MLB7038645766",
-  "preco": 31.39,
-  "cupom": null
+  "preco": 32.2,
+  "cupom": null,
+  "msg": "PsrBPUzMZ7WRZyw-wscBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrBPUzMZ7WRZyw-wscBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*2 Aditivo Fluido 2016 Á 2025 Hb20 Fiat Vw Gm Fiat Pronto Uso Rosa*\n\nDe ~R$46~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qp8XZR",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_890076-MLA113772182701_062026-P.webp"
  },
  "shopee:22698547403": {
   "quando": "2026-12-21T08:05:02.513899",
@@ -905,7 +911,8 @@
    "120363434791668964@g.us": "PsoXh17kt6DwVb0-wh0Bq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR93l8VFi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b",
+  "conferido": "2026-12-21T16:05:05.413410"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -940,14 +947,7 @@
   "publico": null,
   "produto": "MLB1877971282",
   "preco": 57.49,
-  "cupom": null,
-  "msg": "PsoyATLK5Kb6_K0-wrsBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoyATLK5Kb6_K0-wrsBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lampada Super Led Farol Alto Baixo 6500k Gm Celta Todos H4 Branco Branco-neutro*\n\nDe ~R$78~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ACeQXS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621968-MLB122586131029_112026-P.webp",
-  "conferido": "2026-12-20T15:35:21.991904"
+  "cupom": null
  },
  "3338458": {
   "quando": "2026-12-18T16:34:03.223872",
