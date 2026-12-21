@@ -268,23 +268,6 @@
   "cupom": null
  },
  {
-  "id": "3345668",
-  "quando": "2026-12-21T12:35:13.953077",
-  "titulo": "Perfume Boticário Floratta Red Blossom 75ml Feminino",
-  "texto": "*Perfume feminino Floratta Red Blossom Colônia 75ml - O Boticário*\n\nPor *R$125* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$98*\n\n👉 *Pegar promoção:* https://meli.la/2MWLhKi",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652533-MLA92280055950_092025-P.webp",
-  "link": "https://meli.la/2MWLhKi",
-  "produto": "MLB45729099",
-  "publico": "feminino",
-  "preco": 125.0,
-  "cupom": {
-   "codigo": "HSMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3344910",
   "quando": "2026-12-21T12:35:25.666156",
   "titulo": "Kemei Maquina Km 2299 Profissional Cor Black",
@@ -398,18 +381,6 @@
   "cupom": null
  },
  {
-  "id": "3345970",
-  "quando": "2026-12-21T14:20:14.445033",
-  "titulo": "Kit Body Splash Masculino Adventus E Enigma 200ml",
-  "texto": "*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp",
-  "link": "https://meli.la/1EsZ5CV",
-  "produto": "MLB6297550136",
-  "publico": "masculino",
-  "preco": 77.9,
-  "cupom": null
- },
- {
   "id": "3345984",
   "quando": "2026-12-21T14:20:28.221530",
   "titulo": "Body Splash Masculino Vidrado Elegante Dia E Noite Seduction",
@@ -443,6 +414,59 @@
   "produto": "MLB19540098",
   "publico": null,
   "preco": 53.9,
+  "cupom": null
+ },
+ {
+  "id": "3346117",
+  "quando": "2026-12-21T14:55:28.977157",
+  "titulo": "Kit 3 Regata Dry-fit Lisa Sandrini",
+  "texto": "*Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino*\n\nDe ~R$128~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HwFXNv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.webp",
+  "link": "https://meli.la/1HwFXNv",
+  "produto": "MLB5933730066",
+  "publico": "masculino",
+  "preco": 69.99,
+  "cupom": null
+ },
+ {
+  "id": "3346081",
+  "quando": "2026-12-21T14:55:34.388200",
+  "titulo": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
+  "texto": "*Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada*\n\nDe ~R$238~\nPor *R$135* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dt4ioF",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-P.webp",
+  "link": "https://meli.la/2dt4ioF",
+  "produto": "MLB51189130",
+  "publico": "masculino",
+  "preco": 135.0,
+  "cupom": null
+ },
+ {
+  "id": "3346102",
+  "quando": "2026-12-21T14:55:42.562677",
+  "titulo": "Carregador Turbo Universal 35W Gan 2 Portas USB-C Geonav Cor Branco",
+  "texto": "*Carregador Turbo Universal 35w Gan 2 Portas Usb-c Geonav Cor Branco*\n\nDe ~R$129~\nPor *R$100* 🔥\n\n🎟️ Cupom: *LIQUIDA*\n💸 Com o cupom: *R$79*\n\n👉 *Pegar promoção:* https://meli.la/1gMrwpi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603805-MLA109504354296_042026-P.webp",
+  "link": "https://meli.la/1gMrwpi",
+  "produto": "MLB21993307",
+  "publico": null,
+  "preco": 99.9,
+  "cupom": {
+   "codigo": "LIQUIDA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346099",
+  "quando": "2026-12-21T14:55:55.343986",
+  "titulo": "Tenis Everlast Forceknit 6 Academia Luta Cross Treino Casual",
+  "texto": "*Tenis Everlast Forceknit 6 Academia Luta Cross Treino Casual Preto/dourado 37 Br*\n\nDe ~R$376~\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ctbfXz",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_896520-MLB109939783640_042026-P.webp",
+  "link": "https://meli.la/2ctbfXz",
+  "produto": "MLB6666049624",
+  "publico": "masculino",
+  "preco": 175.99,
   "cupom": null
  }
 ]
