@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T17:04:25.203953",
+  "quando": "2026-12-21T17:33:19.662271",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -857,14 +857,19 @@
   ]
  },
  "3334578": {
-  "quando": "2026-12-18T10:33:44.116880",
+  "quando": "2026-12-21T17:33:45.587521",
   "titulo": "Radiador Tubular F1000 92 - 94 Mwm Turbo Bocal Torto",
   "link": "https://meli.la/11sAkEN",
   "publico": null,
   "produto": "MLB4513539494",
   "preco": 1377.0,
   "cupom": null,
-  "encerrada": "2026-12-19T14:35:04.717999"
+  "msg": "Pso_IPTjNVCLhnQ-wjgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso_IPTjNVCLhnQ-wjgBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Radiador Tubular F1000 92 - 94 Mwm Turbo Bocal Torto*\n\nDe ~R$2399~\nPor *R$1377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11sAkEN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699242-MLB106683533864_022026-P.webp"
  },
  "shopee:22794290449": {
   "quando": "2026-12-21T11:35:44.167347",
@@ -976,14 +981,7 @@
   "publico": null,
   "produto": "MLB3964628739",
   "preco": 41.5,
-  "cupom": null,
-  "msg": "PsrZvi7TEJY2IxU-wnMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrZvi7TEJY2IxU-wnMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Polimento Automotivo 5 Pol. 11pçs Boinas P/ Furadeira*\n\nDe ~R$48~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2mHHjAz\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653865-MLB81915017916_012025-P.webp",
-  "conferido": "2026-12-20T14:35:09.327607"
+  "cupom": null
  },
  "3339963": {
   "quando": "2026-12-18T18:03:45.613438",
