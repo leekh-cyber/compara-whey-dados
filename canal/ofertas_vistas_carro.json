@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T10:04:46.155510",
+  "quando": "2026-12-21T10:33:13.637075",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -858,13 +858,6 @@
   "produto": "MLB4513539494",
   "preco": 1377.0,
   "cupom": null,
-  "msg": "PsrYMs47gInP0QE-wtIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrYMs47gInP0QE-wtIBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Radiador Tubular F1000 92 - 94 Mwm Turbo Bocal Torto*\n\nDe ~R$2399~\nPor *R$1377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11sAkEN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699242-MLB106683533864_022026-P.webp",
-  "conferido": "2026-12-19T14:34:58.908753",
   "encerrada": "2026-12-19T14:35:04.717999"
  },
  "shopee:22794290449": {
@@ -1416,5 +1409,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva*\n\nDe ~R$39~\nPor *R$28* 🔥\n\n🎟️ Cupom: *POUPAMAIS*\n💸 Com o cupom: *R$20*\n\n👉 *Pegar promoção:* https://meli.la/2r4BRvf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641143-MLB121224794475_112026-P.webp"
+ },
+ "3345018": {
+  "quando": "2026-12-21T10:33:35.683231",
+  "titulo": "Escapamento Cg Titan 150 Ks Kse 2004 A 2008 Modelo Original",
+  "link": "https://meli.la/325XqcQ",
+  "publico": null,
+  "produto": "MLB7905846736",
+  "preco": 159.9,
+  "cupom": null,
+  "msg": "PsoSk1DRqaJNorI-ws4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoSk1DRqaJNorI-ws4Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Escapamento Cg Titan 150 Ks Kse 2004 A 2008 Modelo Original*\n\nDe ~R$197~\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/325XqcQ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_981628-MLB118732960844_102026-P.webp"
  }
 }
