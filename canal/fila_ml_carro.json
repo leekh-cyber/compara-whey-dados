@@ -1,22 +1,5 @@
 [
  {
-  "id": "3343763",
-  "quando": "2026-12-21T08:24:47.159954",
-  "titulo": "Capa De Chuva Sapato Tênis Impermeável Protetor Calçado Moto Preto",
-  "texto": "*Capa De Chuva Sapato Tênis Impermeável Protetor Calçado Moto Preto 46/47*\n\nDe ~R$78~\nPor *R$37* 🔥\n\n🎟️ Cupom: *DESCONTOJUSTO*\n💸 Com o cupom: *R$27*\n\n👉 *Pegar promoção:* https://meli.la/2zZkwao",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_887147-MLB109679203098_042026-P.webp",
-  "link": "https://meli.la/2zZkwao",
-  "produto": "MLB4619078001",
-  "publico": null,
-  "preco": 36.9,
-  "cupom": {
-   "codigo": "DESCONTOJUSTO",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3344582",
   "quando": "2026-12-21T08:31:16.500005",
   "titulo": "Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M E G Su",
@@ -39,5 +22,22 @@
   "publico": null,
   "preco": 203.42,
   "cupom": null
+ },
+ {
+  "id": "3344830",
+  "quando": "2026-12-21T09:05:56.453629",
+  "titulo": "Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva",
+  "texto": "*Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva*\n\nDe ~R$39~\nPor *R$28* 🔥\n\n🎟️ Cupom: *POUPAMAIS*\n💸 Com o cupom: *R$20*\n\n👉 *Pegar promoção:* https://meli.la/2r4BRvf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641143-MLB121224794475_112026-P.webp",
+  "link": "https://meli.la/2r4BRvf",
+  "produto": "MLB7035802492",
+  "publico": null,
+  "preco": 27.99,
+  "cupom": {
+   "codigo": "POUPAMAIS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
