@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-20T21:01:13.855537",
+  "quando": "2026-12-20T22:01:06.561038",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -36,7 +36,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Rastreador Gps Veicular Android Inteligente*\n\nDe ~R$184~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vou7TN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_644148-MLB116890408214_092026-P.webp",
-  "conferido": "2026-12-20T15:04:58.883697"
+  "conferido": "2026-12-20T22:02:42.477467"
  },
  "3306060": {
   "quando": "2026-12-19T16:03:59.362727",
@@ -52,7 +52,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*3 Câmera Automotiva Veicular Carro Hd Noturna 1080p*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Xo2sD6",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985060-MLB118222114722_102026-P.webp",
-  "conferido": "2026-12-20T15:35:16.111799"
+  "conferido": "2026-12-20T22:02:47.866524"
  },
  "3311646": {
   "quando": "2026-12-10T13:33:00.691440",
@@ -264,7 +264,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Adaptador NOHARA CarPlay e Android Auto Sem Fio p/ USB e USB-C*\n\nDe ~R$139~\nPor *R$91* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2sUhfo4\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686925-MLA117764075555_092026-P.webp",
-  "conferido": "2026-12-20T15:04:56.050338"
+  "conferido": "2026-12-20T22:02:39.312573"
  },
  "3323914": {
   "quando": "2026-12-13T18:32:55.736296",
@@ -575,7 +575,8 @@
    "120363434791668964@g.us": "PspG8HGRNrxjqOg-wnsBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Cavalete Automotivo 3000kg Apoio Para Carro Veículos*\n\nDe ~R$189~\nPor *R$142* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2az1f9P",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_773966-MLB120697159323_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_773966-MLB120697159323_112026-P.webp",
+  "conferido": "2026-12-20T22:02:36.415924"
  },
  "shopee:58200560185": {
   "quando": "2026-12-17T15:03:44.269762",
@@ -692,7 +693,8 @@
    "120363434791668964@g.us": "Psovt8LemOhzfbc-wiwBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYadehpSm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+  "conferido": "2026-12-20T22:02:35.477270"
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -729,14 +731,19 @@
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7r1faf4n6ivbc"
  },
  "3336318": {
-  "quando": "2026-12-17T19:33:27.079803",
+  "quando": "2026-12-20T22:01:32.352207",
   "titulo": "Multimidia 9p Polo Track 2023 24 25 26 Carplay Android Auto Polo Track 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
   "link": "https://meli.la/2QcN8Wn",
   "publico": null,
   "produto": "MLB4698837225",
-  "preco": 839.99,
+  "preco": 906.86,
   "cupom": null,
-  "encerrada": "2026-12-18T08:05:30.078242"
+  "msg": "PspQi9MKrUe2mg0-wjwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspQi9MKrUe2mg0-wjwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Multimidia 9p Polo Track 2023 24 25 26 Carplay Android Auto Polo Track 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026*\n\nDe ~R$1099~\nPor *R$907* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QcN8Wn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874357-MLB113817546227_062026-P.webp"
  },
  "shopee:58200034184": {
   "quando": "2026-12-20T21:01:37.129828",
@@ -769,14 +776,7 @@
   "publico": null,
   "produto": "MLB7038645766",
   "preco": 31.39,
-  "cupom": null,
-  "msg": "Psp3bHC0GovJZZg-wggBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psp3bHC0GovJZZg-wggBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*2 Aditivo Fluido 2016 Á 2025 Hb20 Fiat Vw Gm Fiat Pronto Uso Rosa*\n\nDe ~R$46~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qp8XZR",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_890076-MLA113772182701_062026-P.webp",
-  "conferido": "2026-12-19T15:33:39.195558"
+  "cupom": null
  },
  "shopee:22698547403": {
   "quando": "2026-12-17T22:03:36.935055",
@@ -1181,7 +1181,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Polidora elétrica de mão Holtter Ferramentas Lixadeira Politriz 600W Cor Azul*\n\nDe ~R$119~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2zwnMYX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_626405-MLA99475875498_112025-P.webp",
-  "conferido": "2026-12-20T15:05:06.260847"
+  "conferido": "2026-12-20T22:02:45.069878"
  },
  "3340667": {
   "quando": "2026-12-19T10:04:01.154610",
@@ -1197,7 +1197,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Pneus Dianteiro + Traseiro Cg Titan Fan 125 150 160*\n\nDe ~R$287~\nPor *R$205* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1MKud1h",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_726848-MLB117089673299_092026-P.webp",
-  "conferido": "2026-12-20T15:35:24.751832"
+  "conferido": "2026-12-20T22:02:50.432129"
  },
  "3340666": {
   "quando": "2026-12-19T10:33:53.557357",
@@ -1281,7 +1281,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Pulverizador Manual Borrifador Alta Pressão 2 Litros Espuma Automotivo Lavagem Carro Moto*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/80F96kW9LZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mvc33eku9fcz29",
-  "conferido": "2026-12-20T18:35:10.125455"
+  "conferido": "2026-12-20T22:02:35.949474"
  },
  "shopee:23893383792": {
   "quando": "2026-12-19T22:54:16.491029",
@@ -1301,7 +1301,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Compressor de Ar Portátil Digital Recarregável Inflador Pneu Carro Moto Bike USB LED*\n\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDcmWUOeZ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261q-mlzi4p05fv2ne1",
-  "conferido": "2026-12-20T18:35:10.371654"
+  "conferido": "2026-12-20T22:02:36.108746"
  },
  "shopee:22297079943": {
   "quando": "2026-12-20T08:05:07.122493",
@@ -1321,7 +1321,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEOZFjFyM",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln1p17ganl50e7",
-  "conferido": "2026-12-20T18:35:09.835432"
+  "conferido": "2026-12-20T22:02:35.817729"
  },
  "shopee:58222398324": {
   "quando": "2026-12-20T13:33:52.101634",
@@ -1361,7 +1361,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte de Celular Veicular Automotivo para Carro Painel Para-brisa 360° Universal Ajustável*\n\nDe ~R$53~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX45UumDR",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257t-mwkn51hvmwat66",
-  "conferido": "2026-12-20T18:35:10.744160"
+  "conferido": "2026-12-20T22:02:36.243461"
  },
  "shopee:23917500284": {
   "quando": "2026-12-20T16:33:43.818847",
