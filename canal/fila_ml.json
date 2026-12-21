@@ -463,23 +463,6 @@
   }
  },
  {
-  "id": "3346292",
-  "quando": "2026-12-21T15:31:09.345431",
-  "titulo": "Presente Natura Essencial Masculino Com Nécessaire",
-  "texto": "*Presente Natura Essencial Masculino Com Nécessaire*\n\nDe ~R$424~\nPor *R$289* 🔥\n\n🎟️ Cupom: *ICMELI*\n💸 Com o cupom: *R$221*\n\n👉 *Pegar promoção:* https://meli.la/2uEkbVh\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867488-MLB122578077377_112026-P.webp",
-  "link": "https://meli.la/2uEkbVh",
-  "produto": "MLB8065286526",
-  "publico": "masculino",
-  "preco": 288.79,
-  "cupom": {
-   "codigo": "ICMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3346379",
   "quando": "2026-12-21T16:05:41.545690",
   "titulo": "Pó Facial Solto Nouf 18g Cor 01",
@@ -528,15 +511,32 @@
   "cupom": null
  },
  {
-  "id": "3347094",
-  "quando": "2026-12-21T19:35:13.687905",
-  "titulo": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
-  "texto": "*Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43*\n\nDe ~R$60~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tydqYD\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.webp",
-  "link": "https://meli.la/2tydqYD",
-  "produto": "MLB4013864997",
-  "publico": "masculino",
-  "preco": 32.87,
+  "id": "3347131",
+  "quando": "2026-12-21T20:10:14.307753",
+  "titulo": "Carregador Super Rápido 168W Tipo C",
+  "texto": "*Carregador Turbo Usb-c 168w P/ Moto G15 G35 G55 G54 G85 G25 Preto*\n\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1sBF6W6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_871783-MLB121464573533_112026-P.webp",
+  "link": "https://meli.la/1sBF6W6",
+  "produto": "MLB7990313064",
+  "publico": null,
+  "preco": 33.02,
   "cupom": null
+ },
+ {
+  "id": "3347009",
+  "quando": "2026-12-21T20:10:28.075222",
+  "titulo": "Kit C2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
+  "texto": "*Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70*\n\nDe ~R$109~\nPor *R$64* 🔥\n\n🎟️ Cupom: *SUPERPROMO35*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/247HnAb\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-P.webp",
+  "link": "https://meli.la/247HnAb",
+  "produto": "MLB62705555",
+  "publico": null,
+  "preco": 63.99,
+  "cupom": {
+   "codigo": "SUPERPROMO35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
