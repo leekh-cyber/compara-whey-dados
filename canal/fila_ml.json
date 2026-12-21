@@ -429,18 +429,6 @@
   "cupom": null
  },
  {
-  "id": "3346081",
-  "quando": "2026-12-21T14:55:34.388200",
-  "titulo": "Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada",
-  "texto": "*Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada*\n\nDe ~R$238~\nPor *R$135* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dt4ioF",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-P.webp",
-  "link": "https://meli.la/2dt4ioF",
-  "produto": "MLB51189130",
-  "publico": "masculino",
-  "preco": 135.0,
-  "cupom": null
- },
- {
   "id": "3346102",
   "quando": "2026-12-21T14:55:42.562677",
   "titulo": "Carregador Turbo Universal 35W Gan 2 Portas USB-C Geonav Cor Branco",
@@ -468,5 +456,73 @@
   "publico": "masculino",
   "preco": 175.99,
   "cupom": null
+ },
+ {
+  "id": "3346236",
+  "quando": "2026-12-21T15:30:13.688941",
+  "titulo": "Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário",
+  "texto": "*Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário*\n\nDe ~R$229~\nPor *R$172* 🔥\n\n🎟️ Cupom: *DHIEBAK*\n💸 Com o cupom: *R$150*\n\n👉 *Pegar promoção:* https://meli.la/1NH8i1s\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682397-MLU75559572232_042024-P.webp",
+  "link": "https://meli.la/1NH8i1s",
+  "produto": "MLB28535043",
+  "publico": "feminino",
+  "preco": 171.9,
+  "cupom": {
+   "codigo": "DHIEBAK",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346288",
+  "quando": "2026-12-21T15:30:23.124313",
+  "titulo": "Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml",
+  "texto": "*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$177*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
+  "link": "https://meli.la/2xg3ymT",
+  "produto": "MLB4078840033",
+  "publico": "feminino",
+  "preco": 196.9,
+  "cupom": {
+   "codigo": "MELITD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346283",
+  "quando": "2026-12-21T15:31:05.090649",
+  "titulo": "Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash",
+  "texto": "*Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash*\n\nDe ~R$330~\nPor *R$145* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/1FTctBF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841912-MLB79136618978_092024-P.webp",
+  "link": "https://meli.la/1FTctBF",
+  "produto": "MLB1931982151",
+  "publico": "masculino",
+  "preco": 145.45,
+  "cupom": {
+   "codigo": "MELITD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346292",
+  "quando": "2026-12-21T15:31:09.345431",
+  "titulo": "Presente Natura Essencial Masculino Com Nécessaire",
+  "texto": "*Presente Natura Essencial Masculino Com Nécessaire*\n\nDe ~R$424~\nPor *R$289* 🔥\n\n🎟️ Cupom: *ICMELI*\n💸 Com o cupom: *R$221*\n\n👉 *Pegar promoção:* https://meli.la/2uEkbVh\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867488-MLB122578077377_112026-P.webp",
+  "link": "https://meli.la/2uEkbVh",
+  "produto": "MLB8065286526",
+  "publico": "masculino",
+  "preco": 288.79,
+  "cupom": {
+   "codigo": "ICMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
