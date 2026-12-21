@@ -1,22 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T10:30:34.086545",
+  "quando": "2026-12-21T11:00:37.829171",
   "titulo": "ultima rodada da nuvem"
- },
- "3237815": {
-  "quando": "2026-11-21T11:00:31.523901",
-  "titulo": "QIAODAN LEILI 2.0 GT masc.",
-  "loja": "shopee"
- },
- "3237828": {
-  "quando": "2026-11-21T11:00:33.086735",
-  "titulo": "Tênis QIAODAN LEILI 2.0 masc.",
-  "loja": "shopee"
- },
- "3237806": {
-  "quando": "2026-11-21T11:00:34.120952",
-  "titulo": "Monitor Gamer TCL 25G64 25\" Full HD Preto",
-  "loja": "shopee"
  },
  "3237933": {
   "quando": "2026-11-21T12:00:31.735064",
@@ -25802,15 +25787,7 @@
   "shopee": [
    908282350,
    58270080538
-  ],
-  "msg": "PsplbU0hGkbFlpY-woMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsplbU0hGkbFlpY-woMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqVMoARzXxyrZU-1zEBq53iqHP95g-CL8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 KIT CAPAS DE ALMOFADAS NATALINAS LUXO DECORATIVAS 45X45 CM – ESTAMPADAS – SEM ENCHIMENTO*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyemKCoNS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu2dpu2n4f0gce",
-  "conferido": "2026-12-20T08:33:17.221841"
+  ]
  },
  "3335889": {
   "quando": "2026-12-18T11:02:10.096238",
@@ -25824,15 +25801,7 @@
   "publico": null,
   "produto": "MLB67410385",
   "preco": 59.99,
-  "cupom": null,
-  "msg": "PsoKZ3g4_qf6iHI-wj8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoKZ3g4_qf6iHI-wj8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso7tPh.pmOcAsU-13YBq53iqHP95g-CMA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido Esportivo Hancdon Q16S In-Ear Sem Fio Bluetooth 5.3 Preto*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1mMZj5E",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778775-MLA108967815668_032026-P.webp",
-  "conferido": "2026-12-20T10:03:21.119144"
+  "cupom": null
  },
  "shopee:23694031516": {
   "quando": "2026-12-18T11:31:09.920910",
@@ -28651,7 +28620,8 @@
    "120363411869793766@newsletter": "PsqphjlR8m6tJK4-12gBq53iqHP95g-CUs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Potes Hermético 1,1 Litro Armazenar Alimento Organizar*\n\nDe ~R$109~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag4LEA2fm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mpv5gjc93gn77d"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mpv5gjc93gn77d",
+  "conferido": "2026-12-21T11:03:15.389981"
  },
  "shopee:58202483323": {
   "quando": "2026-12-21T08:02:09.429233",
@@ -28670,7 +28640,8 @@
    "120363413729895221@g.us": "PspYZvamAmj9ztQ-wtYBq53jF1LjNQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia*\n\nDe ~R$66~\nA partir de *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOrCHZGPL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwx090l5xxc38b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mwx090l5xxc38b",
+  "conferido": "2026-12-21T11:03:15.830945"
  },
  "shopee:22598557664": {
   "quando": "2026-12-21T08:30:58.206781",
@@ -28870,5 +28841,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml*\n\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1RYXrjC",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_801273-MLA107397065331_022026-P.webp"
+ },
+ "shopee:19599371681": {
+  "quando": "2026-12-21T11:01:01.690767",
+  "titulo": "Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4B2Sy4xcK8",
+  "publico": null,
+  "produto": "shopee:19599371681",
+  "preco": 989.0,
+  "shopee": [
+   1316514850,
+   19599371681
+  ],
+  "msg": "PsqqU.b.eNmfs2g-wgEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqqU.b.eNmfs2g-wgEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoPNIFoxAmtQ6Y-15YBq53iqHP95g-CVg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway*\n\nDe ~R$2300~\nPor *R$989* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2Sy4xcK8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-muj8b9q7hreq23"
+ },
+ "3345204": {
+  "quando": "2026-12-21T11:02:09.757760",
+  "titulo": "Perfume Polo Wear Robert 100ml Masculino",
+  "link": "https://meli.la/111z4Ae",
+  "publico": "masculino",
+  "produto": "MLB21679343",
+  "preco": 99.99,
+  "cupom": null,
+  "msg": "PsrVwqfe1KppgZU-wlMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrVwqfe1KppgZU-wlMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso9Tt7gDhJ5COU-1zkBq53iqHP95g-CVk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Polo Wear Robert 100ml Masculino*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/111z4Ae\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790539-MLA83383972691_032025-P.webp"
  }
 }
