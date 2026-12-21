@@ -174,18 +174,6 @@
   "cupom": null
  },
  {
-  "id": "3345204",
-  "quando": "2026-12-21T10:50:13.779479",
-  "titulo": "Perfume Polo Wear Robert 100ml Masculino",
-  "texto": "*Perfume Polo Wear Robert 100ml Masculino*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/111z4Ae\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790539-MLA83383972691_032025-P.webp",
-  "link": "https://meli.la/111z4Ae",
-  "produto": "MLB21679343",
-  "publico": "masculino",
-  "preco": 99.99,
-  "cupom": null
- },
- {
   "id": "3345230",
   "quando": "2026-12-21T10:50:22.842084",
   "titulo": "Relógio Feminino+ Colar Pingente Brincos Folheado A Ouro 18k",
@@ -221,6 +209,64 @@
   "preco": 78.99,
   "cupom": {
    "codigo": "SUPERPROMO15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3345374",
+  "quando": "2026-12-21T11:25:14.778366",
+  "titulo": "Kit com 4 Cuecas Boxer Microfibra Mash",
+  "texto": "*Kit 4 Cuecas Boxer Mash Poliamida Sem Costura Box Original*\n\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VKkMx9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_740481-MLB121578983686_122026-P.webp",
+  "link": "https://meli.la/1VKkMx9",
+  "produto": "MLB5186467460",
+  "publico": "masculino",
+  "preco": 64.72,
+  "cupom": null
+ },
+ {
+  "id": "3345337",
+  "quando": "2026-12-21T11:25:30.753405",
+  "titulo": "Kit Tratamento Completo Reparação Molecular Com Ácido Cítrico Reconstrói Ligações Devolve Força Aos Cabelos Danificados (pré-shampoo + Shampo",
+  "texto": "*Kit Tratamento Completo Reparação Molecular com Ácido Cítrico Reconstrói Ligações Devolve Força aos Cabelos Danificados (Pré-Shampoo + Shampoo + Condicionador) Elseve Bond Repair L'Oréal Paris*\n\nDe ~R$162~\nPor *R$96* 🔥\n\n🎟️ Cupom: *MELIELSEVE*\n💸 Com o cupom: *R$81*\n\n👉 *Pegar promoção:* https://meli.la/11nymuz\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_802003-MLA85927904820_062025-P.webp",
+  "link": "https://meli.la/11nymuz",
+  "produto": "MLB51326099",
+  "publico": null,
+  "preco": 95.55,
+  "cupom": {
+   "codigo": "MELIELSEVE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3345362",
+  "quando": "2026-12-21T11:25:41.497148",
+  "titulo": "Carregador Portátil 20000mah Bahrein Power Bank Universal Power Bank Carga Rápida Com Display Bahrein Compatível Com Todos Smartphonees Iphone Andr",
+  "texto": "*Carregador Portátil 20000mAh Bahrein Power Bank Universal Power Bank Carga Rápida Com Display Bahrein Compatível Com Todos Celulares Iphone Android IOS apple xiaomi Samsung Motorola*\n\nDe ~R$108~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZiWUMG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653528-MLA105019441520_012026-P.webp",
+  "link": "https://meli.la/2ZiWUMG",
+  "produto": "MLB24099360",
+  "publico": null,
+  "preco": 76.9,
+  "cupom": null
+ },
+ {
+  "id": "3345382",
+  "quando": "2026-12-21T11:25:54.694645",
+  "titulo": "Presente Natal Uomini (2 Itens) O Boticário",
+  "texto": "*Presente Natal Uomini (2 Itens) O Boticário*\n\nDe ~R$262~\nPor *R$186* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$185*\n\n👉 *Pegar promoção:* https://meli.la/1NPYFdR",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_833067-MLA113584803145_062026-P.webp",
+  "link": "https://meli.la/1NPYFdR",
+  "produto": "MLB74287860",
+  "publico": null,
+  "preco": 185.69,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
    "id": null,
    "publicado": null,
    "ate": null
