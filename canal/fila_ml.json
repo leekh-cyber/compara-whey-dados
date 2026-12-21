@@ -1,17 +1,5 @@
 [
  {
-  "id": "3343689",
-  "quando": "2026-12-21T08:30:23.943576",
-  "titulo": "Perfume Al Wataniah Durrat Al Aroos Love EDP 85ml Feminino",
-  "texto": "*Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml*\n\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1RYXrjC",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_801273-MLA107397065331_022026-P.webp",
-  "link": "https://meli.la/1RYXrjC",
-  "produto": "MLB65747348",
-  "publico": "feminino",
-  "preco": 160.0,
-  "cupom": null
- },
- {
   "id": "3344719",
   "quando": "2026-12-21T08:30:49.833722",
   "titulo": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
@@ -184,5 +172,58 @@
   "publico": null,
   "preco": 28.33,
   "cupom": null
+ },
+ {
+  "id": "3345204",
+  "quando": "2026-12-21T10:50:13.779479",
+  "titulo": "Perfume Polo Wear Robert 100ml Masculino",
+  "texto": "*Perfume Polo Wear Robert 100ml Masculino*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/111z4Ae\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790539-MLA83383972691_032025-P.webp",
+  "link": "https://meli.la/111z4Ae",
+  "produto": "MLB21679343",
+  "publico": "masculino",
+  "preco": 99.99,
+  "cupom": null
+ },
+ {
+  "id": "3345230",
+  "quando": "2026-12-21T10:50:22.842084",
+  "titulo": "Relógio Feminino+ Colar Pingente Brincos Folheado A Ouro 18k",
+  "texto": "*Relógio Feminino+ Colar Pingente Brincos Folheado A Ouro 18k Rosê Branco*\n\nDe ~R$79~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2JVAHqE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_728038-MLB95473967067_102025-P.webp",
+  "link": "https://meli.la/2JVAHqE",
+  "produto": "MLB6474811230",
+  "publico": "feminino",
+  "preco": 47.9,
+  "cupom": null
+ },
+ {
+  "id": "3345257",
+  "quando": "2026-12-21T10:50:41.590743",
+  "titulo": "Biografia Classico Masc Des Col 25ml",
+  "texto": "*Biografia Classico Masc Des Col 25ml*\n\nDe ~R$67~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13WogDy\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684031-MLA84555791780_052025-P.webp",
+  "link": "https://meli.la/13WogDy",
+  "produto": "MLB24841055",
+  "publico": null,
+  "preco": 40.2,
+  "cupom": null
+ },
+ {
+  "id": "3345208",
+  "quando": "2026-12-21T10:50:50.409455",
+  "titulo": "Tênis Sneaker Sandrini Spryte Masculino Urbano Casual",
+  "texto": "*Tênis Sneaker Sandrini Spryte Masculino Urbano Casual*\n\nDe ~R$189~\nPor *R$79* 🔥\n\n🎟️ Cupom: *SUPERPROMO15*\n💸 Com o cupom: *R$67*\n\n👉 *Pegar promoção:* https://meli.la/2LwePvC\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602859-MLB108178015973_032026-P.webp",
+  "link": "https://meli.la/2LwePvC",
+  "produto": "MLB5792527808",
+  "publico": "masculino",
+  "preco": 78.99,
+  "cupom": {
+   "codigo": "SUPERPROMO15",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
