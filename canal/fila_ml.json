@@ -417,18 +417,6 @@
   "cupom": null
  },
  {
-  "id": "3346117",
-  "quando": "2026-12-21T14:55:28.977157",
-  "titulo": "Kit 3 Regata Dry-fit Lisa Sandrini",
-  "texto": "*Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino*\n\nDe ~R$128~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HwFXNv\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.webp",
-  "link": "https://meli.la/1HwFXNv",
-  "produto": "MLB5933730066",
-  "publico": "masculino",
-  "preco": 69.99,
-  "cupom": null
- },
- {
   "id": "3346102",
   "quando": "2026-12-21T14:55:42.562677",
   "titulo": "Carregador Turbo Universal 35W Gan 2 Portas USB-C Geonav Cor Branco",
@@ -475,23 +463,6 @@
   }
  },
  {
-  "id": "3346288",
-  "quando": "2026-12-21T15:30:23.124313",
-  "titulo": "Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml",
-  "texto": "*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$177*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
-  "link": "https://meli.la/2xg3ymT",
-  "produto": "MLB4078840033",
-  "publico": "feminino",
-  "preco": 196.9,
-  "cupom": {
-   "codigo": "MELITD",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3346283",
   "quando": "2026-12-21T15:31:05.090649",
   "titulo": "Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash",
@@ -524,5 +495,63 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3346376",
+  "quando": "2026-12-21T16:05:13.624088",
+  "titulo": "Perfume Hugo Boss Bottled Night Masculino Eau De Toilette 100Ml",
+  "texto": "*Perfume Hugo Boss Bottled Night Masculino Eau De Toilette 100Ml*\n\nDe ~R$599~\nPor *R$324* 🔥 no pix\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$292*\n\n👉 *Pegar promoção:* https://meli.la/2tCCKdd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_836103-MLA84833570173_052025-P.webp",
+  "link": "https://meli.la/2tCCKdd",
+  "produto": "MLB6093027",
+  "publico": "masculino",
+  "preco": 323.91,
+  "cupom": {
+   "codigo": "MELITD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346318",
+  "quando": "2026-12-21T16:05:22.910363",
+  "titulo": "Kit Kaiak Classico Natura Tradicional Masculino",
+  "texto": "*Presente Kit Kaiak Clássico Natura Tradicional Masculino Original*\n\nDe ~R$199~\nPor *R$145* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/13V5GsQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_655715-MLB119660392599_102026-P.webp",
+  "link": "https://meli.la/13V5GsQ",
+  "produto": "MLB4835552146",
+  "publico": "masculino",
+  "preco": 145.4,
+  "cupom": {
+   "codigo": "MELITD",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3346400",
+  "quando": "2026-12-21T16:05:33.489941",
+  "titulo": "Kit 3 Blusas Feminina Ribana Canelado Básica Casual",
+  "texto": "*Kit 3 Blusas Feminina Ribana Canelado Básica Casual Preto, Bordô E Verde M/g (36/42)*\n\nDe ~R$88~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28Zentn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637472-MLB118978305701_102026-P.webp",
+  "link": "https://meli.la/28Zentn",
+  "produto": "MLB5353962799",
+  "publico": "feminino",
+  "preco": 49.99,
+  "cupom": null
+ },
+ {
+  "id": "3346379",
+  "quando": "2026-12-21T16:05:41.545690",
+  "titulo": "Pó Facial Solto Nouf 18g Cor 01",
+  "texto": "*Pó Facial Solto Nouf 18g Cor 01*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2S5sT8f\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_897965-MLA114071521058_072026-P.webp",
+  "link": "https://meli.la/2S5sT8f",
+  "produto": "MLB38275998",
+  "publico": null,
+  "preco": 39.9,
+  "cupom": null
  }
 ]
