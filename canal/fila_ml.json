@@ -133,23 +133,6 @@
   "cupom": null
  },
  {
-  "id": "3345055",
-  "quando": "2026-12-21T10:15:19.823349",
-  "titulo": "Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL",
-  "texto": "*Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL*\n\nDe ~R$848~\nPor *R$628* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$593*\n\n👉 *Pegar promoção:* https://meli.la/1KVyYUH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_884886-MLA82640498551_022025-P.webp",
-  "link": "https://meli.la/1KVyYUH",
-  "produto": "MLB46303844",
-  "publico": "masculino",
-  "preco": 628.14,
-  "cupom": {
-   "codigo": "KITSDEPRESENTE",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3345080",
   "quando": "2026-12-21T10:15:30.704558",
   "titulo": "Fone de ouvido sem fio TWS Philips TAT1109WT00",
@@ -346,5 +329,53 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3345763",
+  "quando": "2026-12-21T13:10:22.912833",
+  "titulo": "Kit Giorgio Armani Eau De Toilette 100 Ml Masculino Adgh Limited Edition",
+  "texto": "*Kit Giorgio Armani Eau De Toilette 100 Ml Masculino Adgh Limited Edition*\n\nDe ~R$1019~\nPor *R$574* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1sBnMo2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_860171-MLB121463131731_112026-P.webp",
+  "link": "https://meli.la/1sBnMo2",
+  "produto": "MLB8003903498",
+  "publico": "masculino",
+  "preco": 573.66,
+  "cupom": null
+ },
+ {
+  "id": "3345791",
+  "quando": "2026-12-21T13:10:36.437976",
+  "titulo": "Perfume Night Caviar Paris Elysees Masculino Intense 100ml",
+  "texto": "*Perfume Night Caviar Paris Elysees Masculino Intense 100ml*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HR1GeK",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_910650-MLA121793602750_122026-P.webp",
+  "link": "https://meli.la/1HR1GeK",
+  "produto": "MLB49270475",
+  "publico": "masculino",
+  "preco": 78.9,
+  "cupom": null
+ },
+ {
+  "id": "3345785",
+  "quando": "2026-12-21T13:10:41.913271",
+  "titulo": "Caixa de Som JYX Boombox Partybox com 2 Microfones",
+  "texto": "*JYX Caixa De Som Boombox, Caixa Subwoofer De Som Bluetooth Rgb Partybox Com 2 Microfones Para Festas, Karaoke Partybox Profissional com Luzes de Disco, Subwoofers, TWS, RGB, USB/TF/AUX*\n\nDe ~R$1812~\nPor *R$791* 🔥\n\n👉 *Pegar promoção:* https://meli.la/29z1Vwc",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_708492-MLA122544820699_112026-P.webp",
+  "link": "https://meli.la/29z1Vwc",
+  "produto": "MLB51528124",
+  "publico": null,
+  "preco": 791.31,
+  "cupom": null
+ },
+ {
+  "id": "3345739",
+  "quando": "2026-12-21T13:10:49.770393",
+  "titulo": "Perfume Lab 8 Niche Effervescent 100ml",
+  "texto": "*Perfume Compartilhável Effervescent 100 ml - LAB 8 Niche*\n\nDe ~R$399~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dUFA5P\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_610754-MLA118135764432_102026-P.webp",
+  "link": "https://meli.la/2dUFA5P",
+  "produto": "MLB79265463",
+  "publico": null,
+  "preco": 180.0,
+  "cupom": null
  }
 ]
