@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T12:35:01.157096",
+  "quando": "2026-12-21T13:04:18.970624",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -895,17 +895,23 @@
   "encerrada": "2026-12-18T15:05:55.952994"
  },
  "shopee:58206133021": {
-  "quando": "2026-12-18T13:03:39.907823",
+  "quando": "2026-12-21T13:04:40.403353",
   "titulo": "Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/W94GW3Ys3",
+  "link": "https://s.shopee.com.br/9AR93l8VFi",
   "publico": null,
   "produto": "shopee:58206133021",
-  "preco": 91.99,
+  "preco": 91.97,
   "shopee": [
    1241281618,
    58206133021
-  ]
+  ],
+  "msg": "PsoXh17kt6DwVb0-wh0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoXh17kt6DwVb0-wh0Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR93l8VFi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
