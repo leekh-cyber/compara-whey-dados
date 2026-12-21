@@ -514,23 +514,6 @@
   }
  },
  {
-  "id": "3346318",
-  "quando": "2026-12-21T16:05:22.910363",
-  "titulo": "Kit Kaiak Classico Natura Tradicional Masculino",
-  "texto": "*Presente Kit Kaiak Clássico Natura Tradicional Masculino Original*\n\nDe ~R$199~\nPor *R$145* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/13V5GsQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_655715-MLB119660392599_102026-P.webp",
-  "link": "https://meli.la/13V5GsQ",
-  "produto": "MLB4835552146",
-  "publico": "masculino",
-  "preco": 145.4,
-  "cupom": {
-   "codigo": "MELITD",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3346400",
   "quando": "2026-12-21T16:05:33.489941",
   "titulo": "Kit 3 Blusas Feminina Ribana Canelado Básica Casual",
@@ -552,6 +535,18 @@
   "produto": "MLB38275998",
   "publico": null,
   "preco": 39.9,
+  "cupom": null
+ },
+ {
+  "id": "3346558",
+  "quando": "2026-12-21T16:40:13.962161",
+  "titulo": "Perfume Feminino Natura Luna Absoluta Deo Colônia 75ml",
+  "texto": "*Perfume Feminino Natura Luna Absoluta Deo Colônia 75ml*\n\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Qmj53e\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772739-MLA111237178333_052026-P.webp",
+  "link": "https://meli.la/2Qmj53e",
+  "produto": "MLB20950017",
+  "publico": "feminino",
+  "preco": 68.79,
   "cupom": null
  }
 ]
