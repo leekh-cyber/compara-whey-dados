@@ -497,35 +497,6 @@
   }
  },
  {
-  "id": "3346376",
-  "quando": "2026-12-21T16:05:13.624088",
-  "titulo": "Perfume Hugo Boss Bottled Night Masculino Eau De Toilette 100Ml",
-  "texto": "*Perfume Hugo Boss Bottled Night Masculino Eau De Toilette 100Ml*\n\nDe ~R$599~\nPor *R$324* 🔥 no pix\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$292*\n\n👉 *Pegar promoção:* https://meli.la/2tCCKdd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_836103-MLA84833570173_052025-P.webp",
-  "link": "https://meli.la/2tCCKdd",
-  "produto": "MLB6093027",
-  "publico": "masculino",
-  "preco": 323.91,
-  "cupom": {
-   "codigo": "MELITD",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3346400",
-  "quando": "2026-12-21T16:05:33.489941",
-  "titulo": "Kit 3 Blusas Feminina Ribana Canelado Básica Casual",
-  "texto": "*Kit 3 Blusas Feminina Ribana Canelado Básica Casual Preto, Bordô E Verde M/g (36/42)*\n\nDe ~R$88~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28Zentn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_637472-MLB118978305701_102026-P.webp",
-  "link": "https://meli.la/28Zentn",
-  "produto": "MLB5353962799",
-  "publico": "feminino",
-  "preco": 49.99,
-  "cupom": null
- },
- {
   "id": "3346379",
   "quando": "2026-12-21T16:05:41.545690",
   "titulo": "Pó Facial Solto Nouf 18g Cor 01",
@@ -547,6 +518,30 @@
   "produto": "MLB736369381",
   "publico": null,
   "preco": 111.99,
+  "cupom": null
+ },
+ {
+  "id": "3346974",
+  "quando": "2026-12-21T18:40:15.124325",
+  "titulo": "Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000mah Bivolt Kit Chave Completo Com Maleta Brocas Chaves Carregador",
+  "texto": "*Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000mAh Bivolt Kit Chave Completo Com Maleta brocas chaves carregador*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xbsy3B\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_811925-MLA107404790312_032026-P.webp",
+  "link": "https://meli.la/2xbsy3B",
+  "produto": "MLB59330343",
+  "publico": null,
+  "preco": 129.97,
+  "cupom": null
+ },
+ {
+  "id": "3346792",
+  "quando": "2026-12-21T18:40:22.652653",
+  "titulo": "Kit 3 Cestos Organizador De Bambu Multiuso Com Forro",
+  "texto": "*Kit 3 Cestos Organizador De Bambu Multiuso Com Forro*\n\nDe ~R$78~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2n2dgX9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_755893-MLA123987229161_122026-P.webp",
+  "link": "https://meli.la/2n2dgX9",
+  "produto": "MLB27981568",
+  "publico": null,
+  "preco": 34.9,
   "cupom": null
  }
 ]
