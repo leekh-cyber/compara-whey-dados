@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-21T13:04:18.970624",
+  "quando": "2026-12-21T13:34:24.853500",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -924,14 +924,7 @@
   "shopee": [
    1068759438,
    58217292873
-  ],
-  "msg": "Psprg62BeqYumvI-wj4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psprg62BeqYumvI-wj4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cera Carnaúba Automotiva Renovador Polimento Queimado Tira Riscos Repele Água 120G Cera Carro Moto Repelência à Água*\n\nDe ~R$49~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00BIbXVuy",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259u-msk8ww3s3gu973",
-  "conferido": "2026-12-20T11:34:56.775473"
+  ]
  },
  "shopee:22497569926": {
   "quando": "2026-12-18T14:33:51.065198",
@@ -1438,5 +1431,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inversor 12v Para 110v 200w Tensão 1 Usb C 3 Usb 2 Tomada*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2c2ZTTG",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817563-MLA103487071960_012026-P.webp"
+ },
+ "3344582": {
+  "quando": "2026-12-21T13:34:25.559632",
+  "titulo": "Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M E G Su",
+  "link": "https://meli.la/1MYa8fn",
+  "publico": null,
+  "produto": "MLB64690346",
+  "preco": 58.9,
+  "cupom": null,
+  "msg": "Pso8xfyTcARxnWY-wqIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso8xfyTcARxnWY-wqIBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M e G Sumo*\n\nDe ~R$99~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1MYa8fn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742926-MLA116270602221_082026-P.webp"
  }
 }
