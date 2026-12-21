@@ -12,23 +12,6 @@
   "cupom": null
  },
  {
-  "id": "3344724",
-  "quando": "2026-12-21T08:30:33.048516",
-  "titulo": "Perfume Rabanne Lady Million 80ml Feminino Original Adipec",
-  "texto": "*Perfume Rabanne Lady Million 80ml Feminino Original Adipec*\n\nDe ~R$869~\nPor *R$552* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$527*\n\n👉 *Pegar promoção:* https://meli.la/2dzUN7j\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621385-MLB104278439643_012026-P.webp",
-  "link": "https://meli.la/2dzUN7j",
-  "produto": "MLB1817949108",
-  "publico": "feminino",
-  "preco": 552.41,
-  "cupom": {
-   "codigo": "BOASFESTAS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3344719",
   "quando": "2026-12-21T08:30:49.833722",
   "titulo": "Short Saia Academia Feminino Cintura Alta Legging Fitness",
@@ -148,5 +131,58 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3345111",
+  "quando": "2026-12-21T10:15:13.624332",
+  "titulo": "Kit 3 Cuecas Samba Canção Short Malha Fria Pijama Dormir",
+  "texto": "*Kit 3 Cuecas Samba Canção Short Malha Fria Pijama Dormir Variadas Gg*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1RzbBmm",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_651070-MLA118575303596_102026-P.webp",
+  "link": "https://meli.la/1RzbBmm",
+  "produto": "MLB7890279676",
+  "publico": "masculino",
+  "preco": 27.95,
+  "cupom": null
+ },
+ {
+  "id": "3345055",
+  "quando": "2026-12-21T10:15:19.823349",
+  "titulo": "Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL",
+  "texto": "*Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL*\n\nDe ~R$848~\nPor *R$628* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$593*\n\n👉 *Pegar promoção:* https://meli.la/1KVyYUH\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_884886-MLA82640498551_022025-P.webp",
+  "link": "https://meli.la/1KVyYUH",
+  "produto": "MLB46303844",
+  "publico": "masculino",
+  "preco": 628.14,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3345080",
+  "quando": "2026-12-21T10:15:30.704558",
+  "titulo": "Fone de ouvido sem fio TWS Philips TAT1109WT00",
+  "texto": "*Fone de ouvido sem fio TWS Philips TAT1109WT/00 na cor branca, com bluetooth, microfone, tecnologia IPX4*\n\nDe ~R$199~\nPor *R$101* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/21sxYTA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_918148-MLA99934729459_112025-P.webp",
+  "link": "https://meli.la/21sxYTA",
+  "produto": "MLB46051336",
+  "publico": null,
+  "preco": 100.88,
+  "cupom": null
+ },
+ {
+  "id": "3345102",
+  "quando": "2026-12-21T10:15:41.401174",
+  "titulo": "Kit 2 Saco Para Lavar Sapatos Na Máquina De Lavar Prático Kit 2",
+  "texto": "*Kit 2 Saco Para Lavar Sapatos Na Máquina De Lavar Prático Kit 2 Aleatoria*\n\nDe ~R$47~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YUE4dU",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.webp",
+  "link": "https://meli.la/2YUE4dU",
+  "produto": "MLB6544298816",
+  "publico": null,
+  "preco": 28.33,
+  "cupom": null
  }
 ]
