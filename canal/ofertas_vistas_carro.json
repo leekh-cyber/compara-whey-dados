@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T19:03:19.246436",
+  "quando": "2026-12-22T19:33:23.240690",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1586,7 +1586,8 @@
    "120363434791668964@g.us": "PsoaJ_PXUQV2XbQ-wnMBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneus 23 Remendo Macarrão Moto Carro Sem Câmara*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1WE7jVE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904487-MLB105697271093_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904487-MLB105697271093_012026-P.webp",
+  "conferido": "2026-12-22T19:34:48.933171"
  },
  "3349047": {
   "quando": "2026-12-22T14:33:48.951039",
@@ -1692,5 +1693,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Toalha Pano Microfibra Limpeza Automotiva 400gsm 40x40 Amarelo*\n\nDe ~R$53~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1SktDwA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938775-MLA113150949032_072026-P.webp"
+ },
+ "3350240": {
+  "quando": "2026-12-22T19:33:46.101557",
+  "titulo": "Capacete Kyt Tt Course Ricardo Ross Esportivo Moto Masculino",
+  "link": "https://meli.la/2FHU8no",
+  "publico": "masculino",
+  "produto": "MLB5028135058",
+  "preco": 599.0,
+  "cupom": null,
+  "msg": "Pspg7jeU.s4yM4M-wucBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pspg7jeU.s4yM4M-wucBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capacete Kyt Tt Course Ricardo Ross Esportivo Moto Masculino*\n\nDe ~R$807~\nPor *R$599* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2FHU8no\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_786563-MLB89505621786_082025-P.webp"
  }
 }
