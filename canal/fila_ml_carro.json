@@ -264,18 +264,6 @@
   "cupom": null
  },
  {
-  "id": "3349699",
-  "quando": "2026-12-22T16:10:22.128382",
-  "titulo": "Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara",
-  "texto": "*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp",
-  "link": "https://meli.la/13wc3ZA",
-  "produto": "MLB3946528893",
-  "publico": null,
-  "preco": 26.99,
-  "cupom": null
- },
- {
   "id": "3349730",
   "quando": "2026-12-22T16:10:31.045700",
   "titulo": "Cavalete Lateral Descanso Regulável Reforçado Titan 150 160",
@@ -286,5 +274,34 @@
   "publico": null,
   "preco": 34.9,
   "cupom": null
+ },
+ {
+  "id": "3349859",
+  "quando": "2026-12-22T16:45:17.628630",
+  "titulo": "Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Ofici",
+  "texto": "*Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Oficina Profissional ajustes e reparos diversos montagens*\n\nDe ~R$54~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1b5jGMq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636676-MLA116721406480_092026-P.webp",
+  "link": "https://meli.la/1b5jGMq",
+  "produto": "MLB79915624",
+  "publico": null,
+  "preco": 32.99,
+  "cupom": null
+ },
+ {
+  "id": "3349762",
+  "quando": "2026-12-22T16:45:24.395308",
+  "titulo": "Alforge Bolsa De Tanque Da Moto Forrado Imã Universal Preto Preto",
+  "texto": "*Alforge Bolsa De Tanque Da Moto Forrado Imã Universal Preto Preto*\n\nDe ~R$157~\nPor *R$79* 🔥\n\n🎟️ Cupom: *DESCONTOJUSTO*\n💸 Com o cupom: *R$59*\n\n👉 *Pegar promoção:* https://meli.la/2vjH4cU",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621536-MLB108503491126_032026-P.webp",
+  "link": "https://meli.la/2vjH4cU",
+  "produto": "MLB4544837069",
+  "publico": null,
+  "preco": 78.98,
+  "cupom": {
+   "codigo": "DESCONTOJUSTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
