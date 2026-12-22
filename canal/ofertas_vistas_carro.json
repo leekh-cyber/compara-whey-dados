@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T10:03:20.632728",
+  "quando": "2026-12-22T10:33:41.057987",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1094,14 +1094,7 @@
   "publico": null,
   "produto": "MLB68044017",
   "preco": 118.78,
-  "cupom": null,
-  "msg": "PspaywA0_1rKEfo-wngBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspaywA0_1rKEfo-wngBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pneu Traseiro 90/90 Aro 18 Titan Fan Cg Start 125 150 160*\n\nDe ~R$185~\nPor *R$119* 🔥\n\n👉 *Pegar promoção:* https://meli.la/21AuSHQ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_707449-MLA109598470516_042026-P.webp",
-  "conferido": "2026-12-21T09:07:44.784388"
+  "cupom": null
  },
  "3340570": {
   "quando": "2026-12-19T11:33:44.690368",
@@ -1557,5 +1550,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Amortecedor Dianteiro Hg Nakata Gol Voyage G5 G6 G7*\n\nDe ~R$606~\nPor *R$478* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2aDPHRP",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898510-MLB107313163854_032026-P.webp"
+ },
+ "3348019": {
+  "quando": "2026-12-22T10:34:04.748948",
+  "titulo": "Capa Pra Cobrir Carro Automotiva 100% Impermeável Com  Forro",
+  "link": "https://meli.la/2yvuRfn",
+  "publico": null,
+  "produto": "MLB1854662025",
+  "preco": 45.52,
+  "cupom": null,
+  "msg": "PsrMCf5LePDLhCk-wkoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrMCf5LePDLhCk-wkoBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Pra Cobrir Carro Automotiva 100% Impermeável Com  Forro*\n\nDe ~R$56~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yvuRfn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_929713-MLB117949809810_102026-P.webp"
  }
 }
