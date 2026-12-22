@@ -506,27 +506,32 @@
   "cupom": null
  },
  {
-  "id": "3349343",
-  "quando": "2026-12-22T15:00:04.811911",
-  "titulo": "Kit 6 Pares Meias Zhamaro Algodão Sapatilha 100% Invisível",
-  "texto": "*Kit 6 Pares Meias Zhamaro Algodão Sapatilha 100% Invisível*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17mt7Ra\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602497-MLB105495309780_012026-P.webp",
-  "link": "https://meli.la/17mt7Ra",
-  "produto": "MLB5455230008",
-  "publico": "masculino",
-  "preco": 39.99,
+  "id": "3349712",
+  "quando": "2026-12-22T16:10:04.415484",
+  "titulo": "Perfume Árabe Lattafa Yara Elixir EDP 100ml Feminino",
+  "texto": "*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp",
+  "link": "https://meli.la/2Ck44Fa",
+  "produto": "MLB5687536021",
+  "publico": "feminino",
+  "preco": 163.93,
   "cupom": null
  },
  {
-  "id": "3349579",
-  "quando": "2026-12-22T15:35:43.835092",
-  "titulo": "Kit Com 10 Cuecas Box Microfibra + 6 Pares Meia Cano Alto",
-  "texto": "*Kit Com 10 Cuecas Box Microfibra + 6 Pares Meia Cano Alto*\n\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KDtaft",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_836784-MLB83330633252_042025-P.webp",
-  "link": "https://meli.la/1KDtaft",
-  "produto": "MLB4026170709",
-  "publico": "masculino",
-  "preco": 44.99,
-  "cupom": null
+  "id": "3349716",
+  "quando": "2026-12-22T16:10:10.795909",
+  "titulo": "Perfume Carolina Herrera Good Girl Blush Eau De Parfum 30ml Feminino",
+  "texto": "*Perfume Carolina Herrera Good Girl Blush Eau De Parfum 30ml Feminino*\n\nDe ~R$566~\nPor *R$420* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n💸 Com o cupom: *R$357*\n\n👉 *Pegar promoção:* https://meli.la/2HUs7WC\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_896315-MLA93508207112_102025-P.webp",
+  "link": "https://meli.la/2HUs7WC",
+  "produto": "MLB23038262",
+  "publico": "feminino",
+  "preco": 419.9,
+  "cupom": {
+   "codigo": "MELHORNATAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
