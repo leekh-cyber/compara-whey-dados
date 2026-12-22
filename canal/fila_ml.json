@@ -446,23 +446,6 @@
   "cupom": null
  },
  {
-  "id": "3346283",
-  "quando": "2026-12-21T15:31:05.090649",
-  "titulo": "Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash",
-  "texto": "*Kit Com 10 Cuecas Boxer Algodão Cotton Masculina Adulto Mash*\n\nDe ~R$330~\nPor *R$145* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/1FTctBF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841912-MLB79136618978_092024-P.webp",
-  "link": "https://meli.la/1FTctBF",
-  "produto": "MLB1931982151",
-  "publico": "masculino",
-  "preco": 145.45,
-  "cupom": {
-   "codigo": "MELITD",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3346379",
   "quando": "2026-12-21T16:05:41.545690",
   "titulo": "Pó Facial Solto Nouf 18g Cor 01",
@@ -538,5 +521,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3347985",
+  "quando": "2026-12-22T08:35:04.791248",
+  "titulo": "Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral",
+  "texto": "*Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral*\n\nDe ~R$78~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2EJFHXr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695125-MLB93835907614_102025-P.webp",
+  "link": "https://meli.la/2EJFHXr",
+  "produto": "MLB5770058076",
+  "publico": "feminino",
+  "preco": 44.9,
+  "cupom": null
  }
 ]
