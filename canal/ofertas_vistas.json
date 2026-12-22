@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T17:30:33.483325",
+  "quando": "2026-12-22T18:00:34.947383",
   "titulo": "ultima rodada da nuvem"
- },
- "3240982": {
-  "quando": "2026-11-22T18:00:34.234191",
-  "titulo": "Kit 4 Sacos Lixo Perfumados Lavanda 10L",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/qlHCwDmP4",
-  "publico": null,
-  "produto": "shopee:23698851333",
-  "preco": 25.99,
-  "shopee": [
-   1515953162,
-   23698851333
-  ],
-  "cupom": null
- },
- "3241064": {
-  "quando": "2026-11-22T18:01:45.189185",
-  "titulo": "Churrasqueira Espetinho Profissional 1m 2 Grelhas",
-  "loja": "shopee"
- },
- "3241063": {
-  "quando": "2026-11-22T18:01:47.312489",
-  "titulo": "Rastreador AirTag GPS para Mala, Auto, Pet, Criança",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6L6Dl83spM",
-  "publico": null,
-  "produto": "shopee:58214166986",
-  "preco": 16.99,
-  "shopee": [
-   1288270424,
-   58214166986
-  ],
-  "cupom": null
  },
  "3241129": {
   "quando": "2026-11-22T18:30:35.623629",
@@ -26075,15 +26042,7 @@
   "shopee": [
    1520238103,
    52860576113
-  ],
-  "msg": "PsrXo0Dd_o3WGnY-wpIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrXo0Dd_o3WGnY-wpIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsopvzW5yDytoQQ-1zUBq53iqHP95g-CQ4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Marmitas Potes 800ml Travas Laterais hermeticas - Livres de BPA Alimentos organiza congelador - KAZIVA*\n\nDe ~R$44~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AuxQySJJh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-moa4eh3e81kza4",
-  "conferido": "2026-12-21T16:03:33.051828"
+  ]
  },
  "3340422": {
   "quando": "2026-12-19T18:02:06.538936",
@@ -26092,15 +26051,7 @@
   "publico": null,
   "produto": "MLB49152378",
   "preco": 63.61,
-  "cupom": null,
-  "msg": "Psr_nKuhmV_3rz4-wgMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr_nKuhmV_3rz4-wgMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoZ33lhRzLi7Jo-16sBq53iqHP95g-CQ8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Braé Essential Hair Repair Fluído Reparador Capilar 260ml*\n\nDe ~R$99~\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qdgVNu",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_990793-MLA117958496153_092026-P.webp",
-  "conferido": "2026-12-21T15:35:53.588353"
+  "cupom": null
  },
  "shopee:23392028661": {
   "quando": "2026-12-19T18:30:54.701547",
@@ -28739,7 +28690,8 @@
    "120363411869793766@newsletter": "Pspc7nXIxDhnywE-13ABq53iqHP95g-CZQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70*\n\nDe ~R$109~\nPor *R$64* 🔥\n\n🎟️ Cupom: *SUPERPROMO35*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/247HnAb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-P.webp",
+  "conferido": "2026-12-22T18:03:15.460277"
  },
  "shopee:22094228471": {
   "quando": "2026-12-22T12:31:39.535990",
@@ -28949,7 +28901,8 @@
    "120363411869793766@newsletter": "PsrDfho78yV7QKQ-18oBq53iqHP95g-CZ8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Teto LED 120W 6 pás 3 cores Branco quente frio e Neutro Bivolt Silencioso com Luminária Design Moderno*\n\nDe ~R$79~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIBcSt7bt",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mvc2vjqb0q9w8a"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mvc2vjqb0q9w8a",
+  "conferido": "2026-12-22T18:03:15.114369"
  },
  "3349327": {
   "quando": "2026-12-22T14:59:05.487464",
@@ -29151,5 +29104,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp"
+ },
+ "shopee:23793169776": {
+  "quando": "2026-12-22T18:00:59.402520",
+  "titulo": "Bicicleta Infantil Aro 12 Freio Tambor 1 Marcha Cestinha Nathor C/ Rodinha Menina de 90cm a 1m",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5VXscGEH48",
+  "publico": null,
+  "produto": "shopee:23793169776",
+  "preco": 174.9,
+  "shopee": [
+   504754787,
+   23793169776
+  ],
+  "msg": "PspPI9N1nh9CSn0-whkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspPI9N1nh9CSn0-whkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq9IO1RsXMYeE8-1yoBq53iqHP95g-Cas"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Infantil Aro 12 Freio Tambor 1 Marcha Cestinha Nathor C/ Rodinha Menina de 90cm a 1m*\n\nDe ~R$312~\nA partir de *R$175* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXscGEH48",
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e"
+ },
+ "3350062": {
+  "quando": "2026-12-22T18:02:08.335608",
+  "titulo": "Kit 5 Samba Cancao",
+  "link": "https://meli.la/2DVkD1t",
+  "publico": "masculino",
+  "produto": "MLB3250794241",
+  "preco": 58.9,
+  "cupom": null,
+  "msg": "PspOa6aC6XBKfvc-wggBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspOa6aC6XBKfvc-wggBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrcvRHouy2.mng-1y8Bq53iqHP95g-Caw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp"
  }
 }
