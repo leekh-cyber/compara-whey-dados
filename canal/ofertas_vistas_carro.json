@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T11:33:13.607582",
+  "quando": "2026-12-22T12:03:32.681952",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1112,14 +1112,7 @@
   "publico": null,
   "produto": "MLB4517432247",
   "preco": 34.59,
-  "cupom": null,
-  "msg": "PspxWb.J2j8xa0M-wtwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspxWb.J2j8xa0M-wtwBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Veicular Usb 12v Para Carro Automotivo*\n\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yiMkMS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620853-MLB118413404891_092026-P.webp",
-  "conferido": "2026-12-21T08:37:42.024980"
+  "cupom": null
  },
  "3338386": {
   "quando": "2026-12-19T12:56:46.198095",
@@ -1573,5 +1566,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Pisca Led Seta Sequencial Cb250 Twister Titan 160*\n\nDe ~R$79~\nPor *R$41* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZW2eC2",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713868-MLB109038526720_032026-P.webp"
+ },
+ "3348650": {
+  "quando": "2026-12-22T12:03:56.264927",
+  "titulo": "Kit Reparo Pneu Sem Câmara + Maleta 20 Remendos Moto E Carro Gurumania",
+  "link": "https://meli.la/245MS18",
+  "publico": null,
+  "produto": "MLB66447308",
+  "preco": 41.87,
+  "cupom": null,
+  "msg": "Psq5twg230SUkGg-wt8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq5twg230SUkGg-wt8Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneu Sem Câmara + Maleta 20 Remendos Moto E Carro Gurumania*\n\nDe ~R$62~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/245MS18\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_962693-MLA112221567966_062026-P.webp"
  }
 }
