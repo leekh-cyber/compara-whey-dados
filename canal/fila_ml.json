@@ -121,18 +121,6 @@
   }
  },
  {
-  "id": "3345111",
-  "quando": "2026-12-21T10:15:13.624332",
-  "titulo": "Kit 3 Cuecas Samba Canção Short Malha Fria Pijama Dormir",
-  "texto": "*Kit 3 Cuecas Samba Canção Short Malha Fria Pijama Dormir Variadas Gg*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1RzbBmm",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_651070-MLA118575303596_102026-P.webp",
-  "link": "https://meli.la/1RzbBmm",
-  "produto": "MLB7890279676",
-  "publico": "masculino",
-  "preco": 27.95,
-  "cupom": null
- },
- {
   "id": "3345080",
   "quando": "2026-12-21T10:15:30.704558",
   "titulo": "Fone de ouvido sem fio TWS Philips TAT1109WT00",
@@ -482,23 +470,6 @@
   "cupom": null
  },
  {
-  "id": "3347009",
-  "quando": "2026-12-21T20:10:28.075222",
-  "titulo": "Kit C2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70",
-  "texto": "*Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70*\n\nDe ~R$109~\nPor *R$64* 🔥\n\n🎟️ Cupom: *SUPERPROMO35*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/247HnAb\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-P.webp",
-  "link": "https://meli.la/247HnAb",
-  "produto": "MLB62705555",
-  "publico": null,
-  "preco": 63.99,
-  "cupom": {
-   "codigo": "SUPERPROMO35",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3348084",
   "quando": "2026-12-22T09:10:21.586057",
   "titulo": "Suporte De Smartphone Veicular Ventilação Firme Sem Trepidação Preto",
@@ -523,15 +494,39 @@
   "cupom": null
  },
  {
-  "id": "3348713",
-  "quando": "2026-12-22T11:30:04.637431",
-  "titulo": "Kit com 6 Pares Meias Soquete Invisível Lupo",
-  "texto": "*Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex*\n\nDe ~R$82~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFKiQQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_633001-MLB79675473627_092024-P.webp",
-  "link": "https://meli.la/2WFKiQQ",
-  "produto": "MLB966130534",
+  "id": "3348839",
+  "quando": "2026-12-22T12:05:04.798451",
+  "titulo": "Kit com 10 Pares Meias Zhamaro Algodão Sapatilha",
+  "texto": "*Kit 10 Pares Meias Zhamaro Algodão Sapatilha Invisível*\n\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LFohqn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_638847-MLB115059720532_082026-P.webp",
+  "link": "https://meli.la/1LFohqn",
+  "produto": "MLB4104507061",
   "publico": "masculino",
-  "preco": 48.98,
+  "preco": 58.98,
+  "cupom": null
+ },
+ {
+  "id": "3348872",
+  "quando": "2026-12-22T12:05:30.191093",
+  "titulo": "Braé Essential Kit Fluido 260ml + Óleo Revival 60ml",
+  "texto": "*Braé Essential Kit Fluido 260ml + Óleo Revival 60ml*\n\nDe ~R$290~\nPor *R$122* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1cQnTip\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_859514-MLA99925683349_112025-P.webp",
+  "link": "https://meli.la/1cQnTip",
+  "produto": "MLB29543047",
+  "publico": null,
+  "preco": 121.54,
+  "cupom": null
+ },
+ {
+  "id": "3348853",
+  "quando": "2026-12-22T12:05:40.507121",
+  "titulo": "Creme Anti-idade Ycz Para Olhos E Pescoço Com Massageador Vibratório 50g",
+  "texto": "*Creme Anti-idade Ycz para Olhos e Pescoço com Massageador Vibratório 50g*\n\nDe ~R$118~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NByp9K",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_678849-MLA113010466682_072026-P.webp",
+  "link": "https://meli.la/1NByp9K",
+  "produto": "MLB66104747",
+  "publico": null,
+  "preco": 52.99,
   "cupom": null
  }
 ]
