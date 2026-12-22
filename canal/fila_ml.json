@@ -506,27 +506,37 @@
   "cupom": null
  },
  {
-  "id": "3349940",
-  "quando": "2026-12-22T17:20:04.702460",
-  "titulo": "Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo",
-  "texto": "*Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo*\n\nDe ~R$72~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TzrQns\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.webp",
-  "link": "https://meli.la/2TzrQns",
-  "produto": "MLB5003197912",
+  "id": "3350166",
+  "quando": "2026-12-22T19:05:04.357614",
+  "titulo": "Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino",
+  "texto": "*Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino*\n\nDe ~R$1048~\nPor *R$649* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n💸 Com o cupom: *R$586*\n\n👉 *Pegar promoção:* https://meli.la/2iyBnXZ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_957388-MLA45187812752_032021-P.webp",
+  "link": "https://meli.la/2iyBnXZ",
+  "produto": "MLB6152741",
   "publico": "masculino",
-  "preco": 32.38,
-  "cupom": null
+  "preco": 648.99,
+  "cupom": {
+   "codigo": "MELHORNATAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  },
  {
-  "id": "3350114",
-  "quando": "2026-12-22T18:30:04.994288",
-  "titulo": "Perfume Benetton United Colors Rose Intenso Eau de Parfum 80 ml Feminino",
-  "texto": "*Perfume Benetton United Colors Rose Intenso Eau de Parfum 80 ml Feminino*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1T99WFM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680837-MLA87775008834_072025-P.webp",
-  "link": "https://meli.la/1T99WFM",
-  "produto": "MLB52613183",
-  "publico": "feminino",
-  "preco": 120.89,
-  "cupom": null
+  "id": "3350163",
+  "quando": "2026-12-22T19:05:10.978168",
+  "titulo": "Carolina Herrera 212 Sexy Masculino 100ml",
+  "texto": "*Carolina Herrera 212 Sexy Masculino 100ml*\n\nDe ~R$688~\nPor *R$544* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n💸 Com o cupom: *R$481*\n\n👉 *Pegar promoção:* https://meli.la/2HWRbWF\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_815876-MLB117818929223_092026-P.webp",
+  "link": "https://meli.la/2HWRbWF",
+  "produto": "MLB4597530675",
+  "publico": "masculino",
+  "preco": 544.19,
+  "cupom": {
+   "codigo": "MELHORNATAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
