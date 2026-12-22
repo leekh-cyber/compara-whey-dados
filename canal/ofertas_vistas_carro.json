@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T09:33:35.067113",
+  "quando": "2026-12-22T10:03:20.632728",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1085,14 +1085,7 @@
   "publico": null,
   "produto": "MLB5179612251",
   "preco": 205.11,
-  "cupom": null,
-  "msg": "PsqhIFoKwkTPrfg-wj8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqhIFoKwkTPrfg-wj8Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Pneus Dianteiro + Traseiro Cg Titan Fan 125 150 160*\n\nDe ~R$287~\nPor *R$205* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1MKud1h",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_726848-MLB117089673299_092026-P.webp",
-  "conferido": "2026-12-21T09:07:42.334929"
+  "cupom": null
  },
  "3340666": {
   "quando": "2026-12-19T10:33:53.557357",
@@ -1549,5 +1542,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Pincéis Detalhamento Automotivo Limpeza Carro*\n\nDe ~R$32~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yctptY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777945-MLB119834984062_112026-P.webp"
+ },
+ "3347588": {
+  "quando": "2026-12-22T10:03:43.384365",
+  "titulo": "Par Amortecedor Dianteiro Hg Nakata Gol Voyage G5 G6 G7",
+  "link": "https://meli.la/2aDPHRP",
+  "publico": null,
+  "produto": "MLB6398785966",
+  "preco": 477.69,
+  "cupom": null,
+  "msg": "PspV28hlSvnS.S0-wuwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspV28hlSvnS.S0-wuwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Amortecedor Dianteiro Hg Nakata Gol Voyage G5 G6 G7*\n\nDe ~R$606~\nPor *R$478* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2aDPHRP",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898510-MLB107313163854_032026-P.webp"
  }
 }
