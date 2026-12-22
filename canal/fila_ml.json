@@ -506,23 +506,6 @@
   "cupom": null
  },
  {
-  "id": "3350166",
-  "quando": "2026-12-22T19:05:04.357614",
-  "titulo": "Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino",
-  "texto": "*Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino*\n\nDe ~R$1048~\nPor *R$649* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n💸 Com o cupom: *R$586*\n\n👉 *Pegar promoção:* https://meli.la/2iyBnXZ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_957388-MLA45187812752_032021-P.webp",
-  "link": "https://meli.la/2iyBnXZ",
-  "produto": "MLB6152741",
-  "publico": "masculino",
-  "preco": 648.99,
-  "cupom": {
-   "codigo": "MELHORNATAL",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3350163",
   "quando": "2026-12-22T19:05:10.978168",
   "titulo": "Carolina Herrera 212 Sexy Masculino 100ml",
@@ -538,5 +521,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3350280",
+  "quando": "2026-12-22T19:40:04.505544",
+  "titulo": "Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798",
+  "texto": "*Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Rf5NM9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_835733-MLA113735996296_072026-P.webp",
+  "link": "https://meli.la/2Rf5NM9",
+  "produto": "MLB61091109",
+  "publico": null,
+  "preco": 99.99,
+  "cupom": null
  }
 ]
