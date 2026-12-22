@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T17:03:23.729722",
+  "quando": "2026-12-22T17:33:31.738945",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1538,7 +1538,8 @@
    "120363434791668964@g.us": "PsrDgHlBdCUaZ.o-wosBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Pisca Led Seta Sequencial Cb250 Twister Titan 160*\n\nDe ~R$79~\nPor *R$41* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ZW2eC2",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_713868-MLB109038526720_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_713868-MLB109038526720_032026-P.webp",
+  "conferido": "2026-12-22T17:34:56.015502"
  },
  "3348650": {
   "quando": "2026-12-22T12:03:56.264927",
@@ -1644,5 +1645,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp"
+ },
+ "3349859": {
+  "quando": "2026-12-22T17:33:52.932566",
+  "titulo": "Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Ofici",
+  "link": "https://meli.la/1b5jGMq",
+  "publico": null,
+  "produto": "MLB79915624",
+  "preco": 32.99,
+  "cupom": null,
+  "msg": "Psrce4ZyZ8mO7VA-wjwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psrce4ZyZ8mO7VA-wjwBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ferramentas 46 Peças Jogo Chaves Catraca Soquetes Allen Torx Fenda Phillips Quicko Maleta Completa Manual Mecânico Manutenção Casa Carro Oficina Profissional ajustes e reparos diversos montagens*\n\nDe ~R$54~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1b5jGMq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636676-MLA116721406480_092026-P.webp"
  }
 }
