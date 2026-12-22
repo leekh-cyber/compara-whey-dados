@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-22T12:34:12.195705",
+  "quando": "2026-12-22T13:03:26.819885",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1121,14 +1121,7 @@
   "publico": null,
   "produto": "MLB57490795",
   "preco": 61.99,
-  "cupom": null,
-  "msg": "Psog7tgWViDdGL4-wqkBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psog7tgWViDdGL4-wqkBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor Digital Portátil Bomba De Encher Pneus Bola Inflável Para Carro Moto Bicicleta Com Calibrador De Ar Preto*\n\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1viFgvv",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.webp",
-  "conferido": "2026-12-21T08:37:45.140258"
+  "cupom": null
  },
  "shopee:23098130556": {
   "quando": "2026-12-19T22:31:20.432163",
@@ -1581,5 +1574,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneu Sem Câmara + Maleta 20 Remendos Moto E Carro Gurumania*\n\nDe ~R$62~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/245MS18\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962693-MLA112221567966_062026-P.webp"
+ },
+ "3348914": {
+  "quando": "2026-12-22T13:03:49.676926",
+  "titulo": "Luva Motociclista Meio Dedo Moto Motoqueiro Motoboy Proteção",
+  "link": "https://meli.la/1NbPFbt",
+  "publico": null,
+  "produto": "MLB4187398549",
+  "preco": 31.29,
+  "cupom": null,
+  "msg": "PsoJkXiK7Vo.Tio-wgIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoJkXiK7Vo.Tio-wgIBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Luva Motociclista Meio Dedo Moto Motoqueiro Motoboy Proteção Bege Único*\n\nDe ~R$47~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NbPFbt",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_808732-MLB115361372217_072026-P.webp"
  }
 }
