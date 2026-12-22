@@ -309,18 +309,6 @@
   "cupom": null
  },
  {
-  "id": "3345791",
-  "quando": "2026-12-21T13:10:36.437976",
-  "titulo": "Perfume Night Caviar Paris Elysees Masculino Intense 100ml",
-  "texto": "*Perfume Night Caviar Paris Elysees Masculino Intense 100ml*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HR1GeK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_910650-MLA121793602750_122026-P.webp",
-  "link": "https://meli.la/1HR1GeK",
-  "produto": "MLB49270475",
-  "publico": "masculino",
-  "preco": 78.9,
-  "cupom": null
- },
- {
   "id": "3345785",
   "quando": "2026-12-21T13:10:41.913271",
   "titulo": "Caixa de Som JYX Boombox Partybox com 2 Microfones",
@@ -523,15 +511,27 @@
   }
  },
  {
-  "id": "3347985",
-  "quando": "2026-12-22T08:35:04.791248",
-  "titulo": "Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral",
-  "texto": "*Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral*\n\nDe ~R$78~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2EJFHXr\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695125-MLB93835907614_102025-P.webp",
-  "link": "https://meli.la/2EJFHXr",
-  "produto": "MLB5770058076",
-  "publico": "feminino",
-  "preco": 44.9,
+  "id": "3348101",
+  "quando": "2026-12-22T09:10:04.458910",
+  "titulo": "Kit 2 Calça Academia Poliamida Elastano Jogger Masculina",
+  "texto": "*Kit 2 Calça Academia Poliamida Elastano Jogger Masculina Cinza - Verde P*\n\nDe ~R$149~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Ejwt4X",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_929306-MLB117816974389_092026-P.webp",
+  "link": "https://meli.la/1Ejwt4X",
+  "produto": "MLB7833952204",
+  "publico": "masculino",
+  "preco": 77.99,
+  "cupom": null
+ },
+ {
+  "id": "3348084",
+  "quando": "2026-12-22T09:10:21.586057",
+  "titulo": "Suporte De Smartphone Veicular Ventilação Firme Sem Trepidação Preto",
+  "texto": "*Suporte De Celular Veicular Ventilação Firme Sem Trepidação Preto*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16hBVzi",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_624744-MLB121057406505_112026-P.webp",
+  "link": "https://meli.la/16hBVzi",
+  "produto": "MLB4479711751",
+  "publico": null,
+  "preco": 29.99,
   "cupom": null
  }
 ]
