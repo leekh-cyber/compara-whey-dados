@@ -476,5 +476,22 @@
   "publico": null,
   "preco": 174.9,
   "cupom": null
+ },
+ {
+  "id": "3352240",
+  "quando": "2026-12-23T12:56:44.405603",
+  "titulo": "Kit Cera Automotiva Shampoo Apc Limpachuva Acida Pretinho",
+  "texto": "*Kit Cera Automotiva Shampoo Apc Limpachuva Acida Pretinho*\n\nDe ~R$78~\nPor *R$72* 🔥\n\n🎟️ Cupom: *TUDONOMELHOR*\n💸 Com o cupom: *R$54*\n\n👉 *Pegar promoção:* https://meli.la/18sFqY3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853319-MLB118499380997_092026-P.webp",
+  "link": "https://meli.la/18sFqY3",
+  "produto": "MLB4715169655",
+  "publico": null,
+  "preco": 72.0,
+  "cupom": {
+   "codigo": "TUDONOMELHOR",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
