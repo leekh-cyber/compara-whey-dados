@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T17:33:20.822966",
+  "quando": "2026-12-23T18:03:37.694044",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -474,7 +474,8 @@
    "120363434791668964@g.us": "Psp7fw82XNMll5g-wigBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907m9ScT45",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2",
+  "conferido": "2026-12-23T18:04:40.483543"
  },
  "3335372": {
   "quando": "2026-12-20T14:33:52.119635",
@@ -550,14 +551,7 @@
   "publico": null,
   "produto": "MLB2125451728",
   "preco": 29.99,
-  "cupom": null,
-  "msg": "PsrIpTXxQqqwJTI-wsoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrIpTXxQqqwJTI-wsoBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavagem Automotiva Kit Acessórios Para Limpeza Completa*\n\nDe ~R$38~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aU77RQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959271-MLB119778141511_102026-P.webp",
-  "conferido": "2026-12-22T15:35:18.558083"
+  "cupom": null
  },
  "shopee:58263968484": {
   "quando": "2026-12-20T17:34:28.495074",
@@ -1793,7 +1787,8 @@
    "120363434791668964@g.us": "PsoWmkcp3bb0tF4-wq8Bq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Colônia Disney Carros Relâmpago Mcqueen 25ml - Jequiti*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1nKPke5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_912250-MLU74462425172_022024-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_912250-MLU74462425172_022024-P.webp",
+  "conferido": "2026-12-23T18:04:40.849440"
  },
  "3352240": {
   "quando": "2026-12-23T13:33:18.833716",
@@ -1863,5 +1858,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caneta Paint Original Reparadora Pintura Automotiva Permanente Não Sai Na Água Tira Riscos Carro Moto Retoque de Placa Tênis Pneus para Ferro Metal Madeira Plástico Gesso Vidro Couro Tecido Cores Preto Branco Prata (Cinza) Dourado Azul Vermelha*\n\nDe ~R$41~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lpo1mbj0N",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e"
+ },
+ "3352761": {
+  "quando": "2026-12-23T18:03:38.212821",
+  "titulo": "Testador Circuito Automotivo 6-36v Digital Multifuncional",
+  "link": "https://meli.la/2xnPnFW",
+  "publico": null,
+  "produto": "MLB5473492855",
+  "preco": 86.99,
+  "cupom": null,
+  "msg": "Psowd_U6VYEpcTo-woUBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psowd_U6VYEpcTo-woUBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Testador Circuito Automotivo 6-36v Digital Multifuncional Azul*\n\nDe ~R$199~\nPor *R$87* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xnPnFW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_692144-MLB118408398626_102026-P.webp"
  }
 }
