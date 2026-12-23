@@ -1,18 +1,66 @@
 {
-  "atualizado": "2026-12-22T13:48-03:00",
+  "atualizado": "2026-12-23T19:58-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
-      "codigo": "",
-      "pct": null,
-      "fixo": 100.0,
-      "minimo": 1000.0,
-      "teto": null,
+      "codigo": "PRECOSPECIALML30",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
       "categoria": "Selecionados",
       "suplementos": false,
-      "automatico": true,
-      "ate": "2027-01-01T23:59:59-03:00",
-      "publicado": "2026-12-21T15:04-03:00"
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-23T00:00-03:00"
+    },
+    {
+      "codigo": "ECONOMIZAMAIS30",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-23T00:00-03:00"
+    },
+    {
+      "codigo": "ECONOMIZAMAIS25",
+      "pct": 25,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-23T00:00-03:00"
+    },
+    {
+      "codigo": "ECONOMIACOMMELI25",
+      "pct": 25,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-23T00:00-03:00"
+    },
+    {
+      "codigo": "AQUITEMCUPOM22",
+      "pct": 22,
+      "fixo": null,
+      "minimo": 1.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-23T00:00-03:00"
     }
   ]
 }
