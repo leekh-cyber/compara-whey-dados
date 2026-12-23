@@ -1,34 +1,5 @@
 [
  {
-  "id": "3344910",
-  "quando": "2026-12-21T12:35:25.666156",
-  "titulo": "Kemei Maquina Km 2299 Profissional Cor Black",
-  "texto": "*Kemei Maquina Km 2299 Profissional Cor Black*\n\nDe ~R$184~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2zt3qzE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_606470-MLA122184951246_122026-P.webp",
-  "link": "https://meli.la/2zt3qzE",
-  "produto": "MLB57473901",
-  "publico": null,
-  "preco": 78.99,
-  "cupom": null
- },
- {
-  "id": "3345704",
-  "quando": "2026-12-21T12:36:09.030727",
-  "titulo": "Kit Presente Cuide-se Bem Deleite O Boticario 4 Itens",
-  "texto": "*Kit Presente Cuide-se Bem Deleite O Boticário 4 Itens*\n\nDe ~R$184~\nPor *R$140* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/2hB7tEU\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_841571-MLB119844249009_102026-P.webp",
-  "link": "https://meli.la/2hB7tEU",
-  "produto": "MLB5336750647",
-  "publico": null,
-  "preco": 139.9,
-  "cupom": {
-   "codigo": "HSMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3345785",
   "quando": "2026-12-21T13:10:41.913271",
   "titulo": "Caixa de Som JYX Boombox Partybox com 2 Microfones",
@@ -441,18 +412,6 @@
   "cupom": null
  },
  {
-  "id": "3352075",
-  "quando": "2026-12-23T12:21:10.543857",
-  "titulo": "Perfume Masculino Boss Bottled Beyond Eau De Parfum Vidro Com 100ml Hugo Boss",
-  "texto": "*Perfume Masculino Boss Bottled Beyond Eau De Parfum Vidro Com 100ml Hugo Boss*\n\nPor *R$550* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CNYDfw",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_940642-MLA89879109409_082025-P.webp",
-  "link": "https://meli.la/1CNYDfw",
-  "produto": "MLB53767540",
-  "publico": "masculino",
-  "preco": 549.99,
-  "cupom": null
- },
- {
   "id": "3352104",
   "quando": "2026-12-23T12:21:56.473977",
   "titulo": "Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est Bell",
@@ -486,6 +445,54 @@
   "produto": "MLB5312278655",
   "publico": "feminino",
   "preco": 76.9,
+  "cupom": null
+ },
+ {
+  "id": "3352225",
+  "quando": "2026-12-23T12:56:09.433708",
+  "titulo": "Kit 4 Camisetas Dry-fit Sandrini",
+  "texto": "*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
+  "link": "https://meli.la/2pae6io",
+  "produto": "MLB4592320910",
+  "publico": "masculino",
+  "preco": 69.99,
+  "cupom": null
+ },
+ {
+  "id": "3352227",
+  "quando": "2026-12-23T12:56:16.931893",
+  "titulo": "Fone Open Ear Dapon Dpf25 Bluetooth 6.0 Sem Fio Com Microfone Enc 6h Tempo De Espera De Até 200 Horas Cor Cinza",
+  "texto": "*Fone Open Ear Dapon DPF25 Bluetooth 6.0 Sem Fio Com Microfone ENC 6H Tempo de espera de até 200 horas Cor Cinza*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WAUfAr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741498-MLA119223876370_112026-P.webp",
+  "link": "https://meli.la/2WAUfAr",
+  "produto": "MLB63267709",
+  "publico": null,
+  "preco": 69.99,
+  "cupom": null
+ },
+ {
+  "id": "3352124",
+  "quando": "2026-12-23T12:56:22.685132",
+  "titulo": "Fone Dapon Open Ear Bluetooth",
+  "texto": "*Fone Open Ear Dapon Dpf25 Bluetooth 6.0 Sem Fio Azul*\n\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tS65zv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636817-MLA120927839007_112026-P.webp",
+  "link": "https://meli.la/2tS65zv",
+  "produto": "MLB77083873",
+  "publico": null,
+  "preco": 78.9,
+  "cupom": null
+ },
+ {
+  "id": "3352217",
+  "quando": "2026-12-23T12:56:30.615194",
+  "titulo": "Celular Samsung Galaxy S26 5G 256GB 12GB RAM Galaxy AI Câmera Tripla de 50+12+10 Tela de 6.3\" Preto",
+  "texto": "*Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Galaxy AI, Câmera Tripla de 50+12+10, Tela de 6.3\" Preto*\n\nDe ~R$7799~\nPor *R$4077* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/12ydRWZ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972064-MLA121310166532_122026-P.webp",
+  "link": "https://meli.la/12ydRWZ",
+  "produto": "MLB65560106",
+  "publico": null,
+  "preco": 4077.0,
   "cupom": null
  }
 ]
