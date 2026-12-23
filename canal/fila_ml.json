@@ -501,23 +501,6 @@
   "cupom": null
  },
  {
-  "id": "3353060",
-  "quando": "2026-12-23T17:36:17.656527",
-  "titulo": "Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 Ml",
-  "texto": "*Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 ml*\n\nDe ~R$899~\nPor *R$572* 🔥\n\n🎟️ Cupom: *MELI3E*\n💸 Com o cupom: *R$487*\n\n👉 *Pegar promoção:* https://meli.la/1bPQuq5\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_678035-MLA96867963426_112025-P.webp",
-  "link": "https://meli.la/1bPQuq5",
-  "produto": "MLB50307035",
-  "publico": "masculino",
-  "preco": 571.89,
-  "cupom": {
-   "codigo": "MELI3E",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3353203",
   "quando": "2026-12-23T18:46:17.459446",
   "titulo": "Carolina Herrera 212 Nyc Men Edt Para Masculino",
@@ -533,5 +516,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3353261",
+  "quando": "2026-12-23T19:21:52.328957",
+  "titulo": "Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte",
+  "texto": "*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
+  "link": "https://meli.la/2BRcEjN",
+  "produto": "MLB5088745905",
+  "publico": null,
+  "preco": 42.9,
+  "cupom": null
  }
 ]
