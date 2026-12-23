@@ -1,57 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T10:00:38.474546",
+  "quando": "2026-12-23T10:30:49.947808",
   "titulo": "ultima rodada da nuvem"
- },
- "3242459": {
-  "quando": "2026-11-23T10:30:29.862814",
-  "titulo": "Jogo De Copos Em Vidro Kit 6 Peças Cozinha Água Suco",
-  "loja": "shopee"
- },
- "3242264": {
-  "quando": "2026-11-23T10:30:31.647487",
-  "titulo": "Placa de Vídeo Biostar AMD Radeon RX 580 2048SP 8GB GDDR5 256 Bit VA5815RQ82",
-  "loja": "shopee"
- },
- "3242355": {
-  "quando": "2026-11-23T10:30:32.777452",
-  "titulo": "Ar-condicionado Split 9000 Btuh Prime Air 9qc Quente E Frio 220v",
-  "loja": "shopee"
- },
- "3242357": {
-  "quando": "2026-11-23T10:30:34.129568",
-  "titulo": "Water Cooler TGT Spartel V2 Rainbow 240mm Preto TGT-SPLV240-BK01",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4qHR4HK7aK",
-  "publico": null,
-  "produto": "shopee:22298745618",
-  "preco": 178.99,
-  "shopee": [
-   627750190,
-   22298745618
-  ],
-  "cupom": {
-   "codigo": "S3M4N4BL4CKSH0P33",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-24T11:04:06.561412"
- },
- "3242589": {
-  "quando": "2026-11-23T10:31:42.734149",
-  "titulo": "Tênis Fila Racer Speedzone Feminino",
-  "link": "https://meli.la/2wutvcc",
-  "publico": "feminino",
-  "produto": "MLB5019580016",
-  "preco": 309.3,
-  "cupom": {
-   "codigo": "OFERTAML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-24T16:03:01.183247"
  },
  "3242840": {
   "quando": "2026-11-23T11:00:38.286392",
@@ -25898,15 +25848,7 @@
   "shopee": [
    322434863,
    21499499348
-  ],
-  "msg": "PsqjeEIQ9gWRIkc-wk0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqjeEIQ9gWRIkc-wk0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsphnI9UflMY5kM-17IBq53iqHP95g-CSM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Válvula (4 produtos)*\n\nPor *R$329* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A009ZxYCQH",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx0-m15pe0s36kro6c",
-  "conferido": "2026-12-22T10:03:17.414194"
+  ]
  },
  "shopee:58216265762": {
   "quando": "2026-12-20T10:32:24.296980",
@@ -25919,15 +25861,7 @@
   "shopee": [
    409164022,
    58216265762
-  ],
-  "msg": "PsrCmYbbgxJptQc-whQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrCmYbbgxJptQc-whQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp4o68Onv_4v_A-1.8Bq53iqHP95g-CSQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Alicate Aplicador Com 100 Botões De Metal Pressão Para Costura Roupa*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8poGtncEzD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mrw341ty46itbf",
-  "conferido": "2026-12-22T10:03:17.715482"
+  ]
  },
  "shopee:22693482091": {
   "quando": "2026-12-20T11:00:57.950919",
@@ -27316,7 +27250,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp",
-  "conferido": "2026-12-22T22:00:55.381632"
+  "conferido": "2026-12-23T10:33:30.765786"
  },
  "shopee:45614259743": {
   "quando": "2026-12-21T15:01:25.343169",
@@ -27354,7 +27288,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Lattafa Asad Eau de Parfum 100ml Masculino versão Importada*\n\nDe ~R$238~\nPor *R$135* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dt4ioF",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-P.webp",
-  "conferido": "2026-12-22T22:00:57.989312"
+  "conferido": "2026-12-23T10:33:33.139189"
  },
  "cupom:73779": {
   "quando": "2026-12-21T15:30:34.233616",
@@ -27405,7 +27339,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Regata Dry-fit Lisa Masculina Sandrini Academia Treino*\n\nDe ~R$128~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1HwFXNv\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.webp",
-  "conferido": "2026-12-22T22:30:58.846309"
+  "conferido": "2026-12-23T10:33:37.930296"
  },
  "shopee:18931705150": {
   "quando": "2026-12-21T16:01:13.463336",
@@ -27448,7 +27382,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Feminino Yara Lattafa Eau De Parfum 100 Ml*\n\nDe ~R$249~\nPor *R$197* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$177*\n\n👉 *Pegar promoção:* https://meli.la/2xg3ymT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_904984-MLB89160280950_082025-P.webp",
-  "conferido": "2026-12-22T22:31:04.290880"
+  "conferido": "2026-12-23T10:33:40.280992"
  },
  "shopee:58219196530": {
   "quando": "2026-12-21T16:31:21.654081",
@@ -27969,7 +27903,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Calça Academia Poliamida Elastano Jogger Masculina Cinza - Verde P*\n\nDe ~R$149~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Ejwt4X",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929306-MLB117816974389_092026-P.webp",
-  "conferido": "2026-12-22T22:30:38.739609"
+  "conferido": "2026-12-23T10:33:35.576528"
  },
  "shopee:21598138440": {
   "quando": "2026-12-22T10:01:02.068790",
@@ -29021,5 +28955,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp"
+ },
+ "shopee:21499491641": {
+  "quando": "2026-12-23T10:31:16.588468",
+  "titulo": "Mop C/ cabo de 140 cm + 2 Refis - Rodinhas e Cesto Em Inox - Balde Centrífuga - CH",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/30qYjfnq2V",
+  "publico": null,
+  "produto": "shopee:21499491641",
+  "preco": 59.9,
+  "shopee": [
+   1367299138,
+   21499491641
+  ],
+  "msg": "PsoVY713C3iQ3UQ-wnUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoVY713C3iQ3UQ-wnUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsraLa7GtA1fkaQ-13gBq53iqHP95g-CcI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop C/ cabo de 140 cm + 2 Refis - Rodinhas e Cesto Em Inox - Balde Centrífuga - CH*\n\nDe ~R$119~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qYjfnq2V",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqm69hmdu3uo02"
+ },
+ "3351502": {
+  "quando": "2026-12-23T10:32:24.211573",
+  "titulo": "Thrustmaster Simtask Kit De Direção Preto",
+  "link": "https://meli.la/2zKtSFQ",
+  "publico": null,
+  "produto": "MLB42138534",
+  "preco": 244.5,
+  "cupom": null,
+  "msg": "PsriT5JWmKjIEMc-wt8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsriT5JWmKjIEMc-wt8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspKm1ZsPB9k084-1.MBq53iqHP95g-CcM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Thrustmaster Simtask Kit De Direção Preto*\n\nPor *R$244* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zKtSFQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842820-MLA100007270573_122025-P.webp"
  }
 }
