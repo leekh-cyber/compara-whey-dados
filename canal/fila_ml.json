@@ -501,18 +501,6 @@
   "cupom": null
  },
  {
-  "id": "3353030",
-  "quando": "2026-12-23T17:36:09.688339",
-  "titulo": "Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas",
-  "texto": "*Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas*\n\nDe ~R$399~\nPor *R$178* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ra5zrL",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_798707-MLB114255405084_082026-P.webp",
-  "link": "https://meli.la/1ra5zrL",
-  "produto": "MLB4243521186",
-  "publico": "feminino",
-  "preco": 178.15,
-  "cupom": null
- },
- {
   "id": "3353060",
   "quando": "2026-12-23T17:36:17.656527",
   "titulo": "Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 Ml",
@@ -528,5 +516,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3353105",
+  "quando": "2026-12-23T18:11:09.572658",
+  "titulo": "Kit 6 Pares Meias Mash Cano Curto Esportiva Unissex Algodão",
+  "texto": "*Kit 6 Pares Meias Mash Cano Curto Esportiva Unissex Algodão*\n\nPor *R$35* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/15qVduf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_714011-MLB123400583587_122026-P.webp",
+  "link": "https://meli.la/15qVduf",
+  "produto": "MLB1621556748",
+  "publico": "masculino",
+  "preco": 35.08,
+  "cupom": null
  }
 ]
