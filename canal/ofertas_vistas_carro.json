@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T13:03:25.629853",
+  "quando": "2026-12-23T13:33:18.307994",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1123,14 +1123,7 @@
   "shopee": [
    1898472593,
    58222398324
-  ],
-  "msg": "PspGlvj1yZnPtEY-wrEBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspGlvj1yZnPtEY-wrEBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnVvMQWSL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
-  "conferido": "2026-12-22T11:34:39.668412"
+  ]
  },
  "shopee:22194549076": {
   "quando": "2026-12-20T15:34:11.213133",
@@ -1837,5 +1830,25 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Colônia Disney Carros Relâmpago Mcqueen 25ml - Jequiti*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1nKPke5",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_912250-MLU74462425172_022024-P.webp"
+ },
+ "3352240": {
+  "quando": "2026-12-23T13:33:18.833716",
+  "titulo": "Kit Cera Automotiva Shampoo Apc Limpachuva Acida Pretinho",
+  "link": "https://meli.la/18sFqY3",
+  "publico": null,
+  "produto": "MLB4715169655",
+  "preco": 72.0,
+  "cupom": {
+   "codigo": "TUDONOMELHOR",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoLp_WGufao6KA-wo0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoLp_WGufao6KA-wo0Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Cera Automotiva Shampoo Apc Limpachuva Acida Pretinho*\n\nDe ~R$78~\nPor *R$72* 🔥\n\n🎟️ Cupom: *TUDONOMELHOR*\n💸 Com o cupom: *R$54*\n\n👉 *Pegar promoção:* https://meli.la/18sFqY3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853319-MLB118499380997_092026-P.webp"
  }
 }

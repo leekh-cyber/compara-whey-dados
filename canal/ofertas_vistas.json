@@ -1,48 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T13:00:43.486933",
+  "quando": "2026-12-23T13:30:36.260296",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFFPRATECH": {
-  "quando": "2026-11-23T13:30:32.580386",
-  "titulo": "Mercado Livre: cupom de R$ 250 OFF em Eletrônicos",
-  "id": "72463",
-  "publicado": "2026-11-23T13:16:21-03:00",
-  "ate": "2026-11-23T23:59:59-0300",
-  "encerrada": "2026-11-24T08:02:58.091138"
- },
- "3243602": {
-  "quando": "2026-11-23T13:31:37.985451",
-  "titulo": "Cafeteira 2 em 1 Coffee To Go Oster 600ml",
-  "loja": "shopee"
- },
- "3243617": {
-  "quando": "2026-11-23T13:31:39.887212",
-  "titulo": "Tênis QIAODAN TG 1.0 unissex",
-  "loja": "shopee"
- },
- "3241676": {
-  "quando": "2026-11-23T13:31:41.748126",
-  "titulo": "Monitor Gamer Aoc Agon G4s 25\" 310Hz 0.3ms Hdr400 Ips Base Ajustável 25G4sP",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/60TOerH1rL",
-  "publico": null,
-  "produto": "shopee:50700751643",
-  "preco": 1049.0,
-  "shopee": [
-   564780452,
-   50700751643
-  ],
-  "cupom": null
- },
- "3242006": {
-  "quando": "2026-11-23T13:32:47.993236",
-  "titulo": "Cronograma Capilar Braé Repair Reparação 3x13ml",
-  "link": "https://meli.la/2UUHjKC",
-  "publico": null,
-  "produto": "MLB19540098",
-  "preco": 50.31,
-  "cupom": null
  },
  "3241916": {
   "quando": "2026-11-23T14:00:36.417061",
@@ -25836,14 +25795,6 @@
    1293439067,
    49414487094
   ],
-  "msg": "Psq8z1qVy5kQC14-wrgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq8z1qVy5kQC14-wrgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psox_KN1BzWY2AM-11IBq53iqHP95g-CS8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisetas Masculinas Caneladas Slim Fit Estilo Americana Ribana Justa ao Corpo*\n\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpiyRMutw",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-ms0bxpblqm8533",
-  "conferido": "2026-12-21T08:35:10.209709",
   "encerrada": "2026-12-21T08:36:17.013028"
  },
  "shopee:47956792417": {
@@ -25857,15 +25808,7 @@
   "shopee": [
    1727222351,
    47956792417
-  ],
-  "msg": "PsroOjutBifWCes-wrQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsroOjutBifWCes-wrQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoiQbPUEuwWVUk-14gBq53iqHP95g-CTA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Boneca móvel com articulação de aranha verde, boneca de ação, presente de aniversário*\n\nDe ~R$138~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xwxaA9Ux",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260g-mlg0sognyux03a",
-  "conferido": "2026-12-22T13:03:22.459405"
+  ]
  },
  "shopee:20697746685": {
   "quando": "2026-12-20T14:01:02.731820",
@@ -28729,7 +28672,8 @@
    "120363411869793766@newsletter": "PsraLa7GtA1fkaQ-13gBq53iqHP95g-CcI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop C/ cabo de 140 cm + 2 Refis - Rodinhas e Cesto Em Inox - Balde Centrífuga - CH*\n\nDe ~R$119~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qYjfnq2V",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqm69hmdu3uo02"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqm69hmdu3uo02",
+  "conferido": "2026-12-23T13:33:15.296775"
  },
  "3351502": {
   "quando": "2026-12-23T10:32:24.211573",
@@ -28964,5 +28908,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Conjunto Feminino Fitness Top Nadador + Legging + Short Preto G*\n\nDe ~R$144~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HGJEMG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913333-MLB116906171910_092026-P.webp"
+ },
+ "shopee:42659958661": {
+  "quando": "2026-12-23T13:31:01.764644",
+  "titulo": "Bicicleta Spinning Profissional 15kg Roda Inércia - Suporta 150kg  | Display Digital | Silenciosa | Altura Ajustável",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Ag7tftPtq",
+  "publico": null,
+  "produto": "shopee:42659958661",
+  "preco": 807.92,
+  "shopee": [
+   1379077822,
+   42659958661
+  ],
+  "msg": "PsrKXgGocCz25Do-wgcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrKXgGocCz25Do-wgcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspDE4mFehosIGg-1xgBq53iqHP95g-CdA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Spinning Profissional 15kg Roda Inércia - Suporta 150kg  | Display Digital | Silenciosa | Altura Ajustável*\n\nDe ~R$2019~\nPor *R$808* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag7tftPtq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mphds6guhla9e5"
+ },
+ "3352225": {
+  "quando": "2026-12-23T13:32:09.271129",
+  "titulo": "Kit 4 Camisetas Dry-fit Sandrini",
+  "link": "https://meli.la/2pae6io",
+  "publico": "masculino",
+  "produto": "MLB4592320910",
+  "preco": 69.99,
+  "cupom": null,
+  "msg": "PsqKrVoSnSsNG.E-wtQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqKrVoSnSsNG.E-wtQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsriYK5FrXH2eek-170Bq53iqHP95g-CdE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp"
  }
 }
