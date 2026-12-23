@@ -1,29 +1,5 @@
 [
  {
-  "id": "3345984",
-  "quando": "2026-12-21T14:20:28.221530",
-  "titulo": "Body Splash Masculino Vidrado Elegante Dia E Noite Seduction",
-  "texto": "*Body Splash Masculino Vidrado Elegante Dia E Noite Seduction*\n\nDe ~R$50~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yJhsn6\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_957491-MLB117649857442_102026-P.webp",
-  "link": "https://meli.la/1yJhsn6",
-  "produto": "MLB7803212760",
-  "publico": "masculino",
-  "preco": 29.89,
-  "cupom": null
- },
- {
-  "id": "3346005",
-  "quando": "2026-12-21T14:20:41.342370",
-  "titulo": "Cronograma Capilar Braé Repair 3 Ampolas de 13ml",
-  "texto": "*CRONOGRAMA CAPILAR BRAÉ REPAIR 3 AMPOLAS DE 13ML – TRATAMENTO COMPLETO*\n\nDe ~R$127~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2UUHjKC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_908536-MLA123208489645_122026-P.webp",
-  "link": "https://meli.la/2UUHjKC",
-  "produto": "MLB19540098",
-  "publico": null,
-  "preco": 53.9,
-  "cupom": null
- },
- {
   "id": "3346102",
   "quando": "2026-12-21T14:55:42.562677",
   "titulo": "Carregador Turbo Universal 35W Gan 2 Portas USB-C Geonav Cor Branco",
@@ -412,18 +388,6 @@
   "cupom": null
  },
  {
-  "id": "3352313",
-  "quando": "2026-12-23T13:31:10.083977",
-  "titulo": "Kit com 12 Pares de Meias Mash Cano Médio",
-  "texto": "*Kit 12 Meias Mash Esportiva Cano Médio Algodão Preto / Branco / Cinza Liso 39-44*\n\nDe ~R$148~\nPor *R$60* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2RSJRrd",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703599-MLB80044731864_102024-P.webp",
-  "link": "https://meli.la/2RSJRrd",
-  "produto": "MLB4470378523",
-  "publico": "masculino",
-  "preco": 59.92,
-  "cupom": null
- },
- {
   "id": "3352311",
   "quando": "2026-12-23T13:31:22.095268",
   "titulo": "Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor Iphone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro",
@@ -505,6 +469,59 @@
   "produto": "MLB4034443441",
   "publico": "masculino",
   "preco": 226.22,
+  "cupom": null
+ },
+ {
+  "id": "3352524",
+  "quando": "2026-12-23T14:41:09.344873",
+  "titulo": "Relogio Masculino Preto Aco Quartzo A Prova D'agua 8105 Preto",
+  "texto": "*Opk Relógio Masculino Preto Aço Quartzo À Prova D'água 8105 Preto*\n\nDe ~R$128~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Zn6PZF",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695652-MLB82779385371_022025-P.webp",
+  "link": "https://meli.la/2Zn6PZF",
+  "produto": "MLB5293717262",
+  "publico": "masculino",
+  "preco": 89.97,
+  "cupom": null
+ },
+ {
+  "id": "3352514",
+  "quando": "2026-12-23T14:41:17.266945",
+  "titulo": "Kit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde",
+  "texto": "*Kit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde*\n\nDe ~R$164~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CLIENTETOP*\n💸 Com o cupom: *R$88*\n\n👉 *Pegar promoção:* https://meli.la/1Qg2J4g\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675725-MLB79035256950_092024-P.webp",
+  "link": "https://meli.la/1Qg2J4g",
+  "produto": "MLB1099320327",
+  "publico": null,
+  "preco": 119.99,
+  "cupom": {
+   "codigo": "CLIENTETOP",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3352526",
+  "quando": "2026-12-23T14:41:22.106640",
+  "titulo": "Iluminação Interior Neon Carro Kit 09 Leds Rgb",
+  "texto": "*Iluminação Interior Neon Carro Kit 09 Leds Rgb*\n\nDe ~R$49~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1D4LqFA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp",
+  "link": "https://meli.la/1D4LqFA",
+  "produto": "MLB5665986460",
+  "publico": null,
+  "preco": 31.59,
+  "cupom": null
+ },
+ {
+  "id": "3352549",
+  "quando": "2026-12-23T14:41:31.154299",
+  "titulo": "Perfume Árabe Afnan 9pm EDP 100ml",
+  "texto": "*Perfume Árabe 9pm Afnan Masculino 100ML*\n\nDe ~R$324~\nPor *R$213* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NhXhDn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_883855-MLA113719306613_062026-P.webp",
+  "link": "https://meli.la/1NhXhDn",
+  "produto": "MLB74490704",
+  "publico": null,
+  "preco": 213.0,
   "cupom": null
  }
 ]
