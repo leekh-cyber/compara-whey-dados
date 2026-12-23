@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T11:04:25.572977",
+  "quando": "2026-12-23T11:33:18.923028",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -426,13 +426,6 @@
   "produto": "MLB7609333840",
   "preco": 880.0,
   "cupom": null,
-  "msg": "Psqq7COyG8Ef6_I-wrEBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqq7COyG8Ef6_I-wrEBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador Ev Tipo 2 7kw 32a Bivolt Cabo 5m Proteções Múltip Preto Bivolt*\n\nDe ~R$1499~\nPor *R$880* 🔥\n\n👉 *Pegar promoção:* https://meli.la/264YRnK",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894450-MLB123946676219_122026-P.webp",
-  "conferido": "2026-12-21T08:06:09.529762",
   "encerrada": "2026-12-21T08:06:16.013201"
  },
  "shopee:22494275045": {
@@ -857,7 +850,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgpksR8cm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-23T08:06:45.877463"
+  "conferido": "2026-12-23T11:34:44.466258"
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -891,7 +884,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR93l8VFi",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b",
-  "conferido": "2026-12-23T08:06:46.335284"
+  "conferido": "2026-12-23T11:34:45.192033"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1822,5 +1815,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa De Volante Direção Universal Silicone  Antiderrapante Preto*\n\nDe ~R$45~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2o8xM9Y\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638260-MLB112536633581_052026-P.webp"
+ },
+ "3351675": {
+  "quando": "2026-12-23T11:33:41.268686",
+  "titulo": "Trava Anti Furto Moto Manete - Acessório De Motociclet Freio",
+  "link": "https://meli.la/2AVY8T4",
+  "publico": null,
+  "produto": "MLB7315794718",
+  "preco": 35.05,
+  "cupom": null,
+  "msg": "PsoYnCci9rqzEDk-wnMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoYnCci9rqzEDk-wnMBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Trava Anti Furto Moto Manete - Acessório De Motociclet Freio*\n\nDe ~R$59~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AVY8T4",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_952436-MLB115487395611_082026-P.webp"
  }
 }
