@@ -1,75 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T12:00:41.015503",
+  "quando": "2026-12-23T12:30:33.642042",
   "titulo": "ultima rodada da nuvem"
- },
- "3243172": {
-  "quando": "2026-11-23T12:30:30.475035",
-  "titulo": "Tênis QIAODAN LEILI 2.0 masculino",
-  "loja": "shopee"
- },
- "3243327": {
-  "quando": "2026-11-23T12:30:31.861897",
-  "titulo": "MONITOR GAMER DUEX PRO 27 QHD 180HZ 05MS 2HDMI 2DP PRETO",
-  "loja": "shopee"
- },
- "3243246": {
-  "quando": "2026-11-23T12:30:33.046414",
-  "titulo": "Gabinete Gamer Pichau Osiris Mini-Tower Lateral de Vidro Preto PG-OSI-BK",
-  "loja": "shopee"
- },
- "3243402": {
-  "quando": "2026-11-23T12:30:34.919189",
-  "titulo": "Placa Mãe Maxsun Terminator B650M WiFi6 Chipset B650 AMD AM5 mATX DDR5",
-  "loja": "shopee"
- },
- "3243389": {
-  "quando": "2026-11-23T12:30:36.297416",
-  "titulo": "HP Smart Tank 584 multifuncional",
-  "loja": "shopee"
- },
- "3242724": {
-  "quando": "2026-11-23T12:30:37.169916",
-  "titulo": "Cama Box Casal Bipartida com Colchão Prime Espuma D45 – Cinza",
-  "loja": "shopee"
- },
- "3242891": {
-  "quando": "2026-11-23T12:30:38.308688",
-  "titulo": "Caixa De Som Grande Potente Imenso 500W IMS-X69A Bluetooth 45000mAh À Prova D'Água IPX6 + 2 Microfones LANÇAMENTO",
-  "loja": "shopee"
- },
- "3243005": {
-  "quando": "2026-11-23T12:30:40.203990",
-  "titulo": "Console Nintendo Switch Lite - Turquesa",
-  "loja": "shopee"
- },
- "3242419": {
-  "quando": "2026-11-23T12:30:41.495776",
-  "titulo": "Assento Massageador Relaxmedic Shiatsu Energy 3D com Compressão",
-  "loja": "shopee"
- },
- "3243190": {
-  "quando": "2026-11-23T12:30:42.666153",
-  "titulo": "Kit Morango com Shampoo + Condicionador e Creme de Pentear Kids",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/Lp1qFy6QE",
-  "publico": null,
-  "produto": "shopee:23094801639",
-  "preco": 58.8,
-  "shopee": [
-   616222685,
-   23094801639
-  ],
-  "cupom": null
- },
- "3241585": {
-  "quando": "2026-11-23T12:31:49.002806",
-  "titulo": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
-  "link": "https://meli.la/2tydqYD",
-  "publico": "masculino",
-  "produto": "MLB4013864997",
-  "preco": 30.5,
-  "cupom": null
  },
  "3243502": {
   "quando": "2026-11-23T13:00:42.496157",
@@ -25874,15 +25806,7 @@
   "shopee": [
    1660170092,
    58203263616
-  ],
-  "msg": "PsqrgGb0g1EH7h4-wkkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqrgGb0g1EH7h4-wkkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsphvFiX9fjbAgM-13wBq53iqHP95g-CSs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Headset Gamer 7.1 Surround Rgb Delta-f7140 Com Microfone Para Pc E Console*\n\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSZIvoGMv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-moa3sgm6molj9c",
-  "conferido": "2026-12-22T12:03:28.872048"
+  ]
  },
  "shopee:58268909323": {
   "quando": "2026-12-20T12:32:04.043054",
@@ -25895,15 +25819,7 @@
   "shopee": [
    1871725488,
    58268909323
-  ],
-  "msg": "PsryayFBRzpFaB0-wkkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsryayFBRzpFaB0-wkkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoJo2ViebrPScg-1y4Bq53iqHP95g-CSw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*4 In 1 Kit Ferramentas Eletrica Parafusadeira Martelete Esmerilhadeira Lixadeira Furadeira Chave Impacto*\n\nPor *R$609* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frFGCJvZy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtia13qcn01vb8",
-  "conferido": "2026-12-22T12:03:29.305655"
+  ]
  },
  "shopee:54960312916": {
   "quando": "2026-12-20T13:01:08.932914",
@@ -27020,7 +26936,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável Usb Cozinha*\n\nDe ~R$139~\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPcjl5dFa",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-msgkvfvn2sju02",
-  "conferido": "2026-12-23T09:04:53.454719"
+  "conferido": "2026-12-23T12:34:26.836656"
  },
  "3345656": {
   "quando": "2026-12-21T13:33:00.717489",
@@ -27332,7 +27248,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*BLOCO DE MONTAR 140 PEÇAS MENINA MENINO DIDÁTICO CRIANÇA*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJgVu0fQN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvklz3ilod8va1",
-  "conferido": "2026-12-23T09:04:53.713477"
+  "conferido": "2026-12-23T12:34:27.063846"
  },
  "3346558": {
   "quando": "2026-12-21T17:03:14.876866",
@@ -27677,7 +27593,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas Indução Kit 10 Peças Revestimento Cerâmico Style Cook Marmol - Mimo Style Premium*\n\nDe ~R$631~\nA partir de *R$442* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00HLOVaIV",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wd3k5ex586a",
-  "conferido": "2026-12-23T09:04:38.616070"
+  "conferido": "2026-12-23T12:34:25.839105"
  },
  "3345791": {
   "quando": "2026-12-22T08:32:15.941733",
@@ -27999,7 +27915,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guarda Chuva Dupla Face Reforçado Contra Raios UV Dobrável Compacto Manual Portátil Secagem Rápida*\n\nDe ~R$45~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcMpcrb7g",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcthhzzdi8zlef",
-  "conferido": "2026-12-23T09:04:54.210278"
+  "conferido": "2026-12-23T12:34:27.513096"
  },
  "3348839": {
   "quando": "2026-12-22T12:32:48.902527",
@@ -28195,7 +28111,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Teto LED 120W 6 pás 3 cores Branco quente frio e Neutro Bivolt Silencioso com Luminária Design Moderno*\n\nDe ~R$79~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIBcSt7bt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mvc2vjqb0q9w8a",
-  "conferido": "2026-12-23T09:04:39.094752"
+  "conferido": "2026-12-23T12:34:26.163594"
  },
  "3349327": {
   "quando": "2026-12-22T14:59:05.487464",
@@ -28233,7 +28149,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Porta Celular Moto Bike Á Prova Dágua 360° Articulado 6.5 POLEGADAS*\n\nDe ~R$69~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTNryd0L8",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-m1ioorbbsm3532",
-  "conferido": "2026-12-23T09:04:39.672637"
+  "conferido": "2026-12-23T12:34:26.598821"
  },
  "3349343": {
   "quando": "2026-12-22T15:32:06.383788",
@@ -28271,7 +28187,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv400*\n\nDe ~R$151~\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V41FNuHmC",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
-  "conferido": "2026-12-23T09:04:54.430570"
+  "conferido": "2026-12-23T12:34:27.737085"
  },
  "3349579": {
   "quando": "2026-12-22T16:02:19.069294",
@@ -28469,7 +28385,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Desengordurante Spray Espuma Zip Clean Limpeza Pesada Cozinha 300ml Limpa Fogão Panelas Alumínios Remove Gordura*\n\nDe ~R$38~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARB13t5Zk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mt6rrfbphn2fa3",
-  "conferido": "2026-12-23T09:04:39.308932"
+  "conferido": "2026-12-23T12:34:26.368423"
  },
  "3350114": {
   "quando": "2026-12-22T18:32:12.666114",
@@ -28507,7 +28423,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creatina Monohidratada Pura 300g Dark Lab - 100% Pura*\n\nDe ~R$75~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTO6P33CG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
-  "conferido": "2026-12-23T09:04:53.922765"
+  "conferido": "2026-12-23T12:34:27.310189"
  },
  "3349940": {
   "quando": "2026-12-22T19:02:08.844789",
@@ -28768,7 +28684,8 @@
    "120363411869793766@newsletter": "PsoEK53CBUTLuXs-18ABq53iqHP95g-Cb4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 2 Carteiras Fibra De Carbono Porta-Cartões Masculina Marca Preta Mágica Tripla De Couro Promoção*\n\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8Ks51PU8Xv",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvfgx7mz7bbe2c"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvfgx7mz7bbe2c",
+  "conferido": "2026-12-23T12:34:28.003272"
  },
  "3351461": {
   "quando": "2026-12-23T09:33:13.613098",
@@ -28999,5 +28916,55 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Refil Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est Belle Lancôme, Frasco Com 100ml*\n\nDe ~R$999~\nPor *R$525* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$472*\n\n👉 *Pegar promoção:* https://meli.la/1XB9Wk1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902784-MLA122890304981_122026-P.webp"
+ },
+ "cupom:ECONOMIACOMMELI25": {
+  "quando": "2026-12-23T12:30:46.579144",
+  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73857",
+  "publicado": "2026-12-23T00:00:04-03:00",
+  "ate": null,
+  "msg": "PsqoneSnC2ZTj24-wpMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqoneSnC2ZTj24-wpMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp65dCeVDRay14-1ygBq53iqHP95g-Ccs"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *ECONOMIACOMMELI25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "shopee:58200866202": {
+  "quando": "2026-12-23T12:32:12.810011",
+  "titulo": "Organizador de Pia 3 em 1 em Aço Inox com Dispensador de Detergente e Suporte para Esponja",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4VfMejctbN",
+  "publico": null,
+  "produto": "shopee:58200866202",
+  "preco": 38.88,
+  "shopee": [
+   1501927241,
+   58200866202
+  ],
+  "msg": "PsrFmnsh_NWdbGw-wgIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrFmnsh_NWdbGw-wgIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspBnaGIgRoZbkQ-1x0Bq53iqHP95g-Ccw"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Organizador de Pia 3 em 1 em Aço Inox com Dispensador de Detergente e Suporte para Esponja*\n\nDe ~R$90~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfMejctbN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mogwgauyccg0df"
+ },
+ "3352075": {
+  "quando": "2026-12-23T12:33:20.245495",
+  "titulo": "Perfume Masculino Boss Bottled Beyond Eau De Parfum Vidro Com 100ml Hugo Boss",
+  "link": "https://meli.la/1CNYDfw",
+  "publico": "masculino",
+  "produto": "MLB53767540",
+  "preco": 545.24,
+  "cupom": null,
+  "msg": "PsptoO.v51njq0E-wugBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsptoO.v51njq0E-wugBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoL35SKUNUbXDY-1wMBq53iqHP95g-Cc0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Boss Bottled Beyond Eau De Parfum Vidro Com 100ml Hugo Boss*\n\nPor *R$545* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CNYDfw",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_940642-MLA89879109409_082025-P.webp"
  }
 }
