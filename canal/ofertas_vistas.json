@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T19:00:35.887058",
+  "quando": "2026-12-23T19:30:35.339543",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72467": {
-  "quando": "2026-11-23T19:30:28.681133",
-  "titulo": "Use o cupom Mercado Livre e ganhe R$ 100 OFF em TV",
-  "id": "72467",
-  "publicado": "2026-11-23T14:16:03-03:00",
-  "ate": "2026-11-30T23:59:59-0300"
- },
- "3245024": {
-  "quando": "2026-11-23T19:31:33.983101",
-  "titulo": "Lovito Regata Moda Contrastante Basica Elegante Moda Feminina TKNS38BX002",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1qdq5uq4Vs",
-  "publico": "feminino",
-  "produto": "shopee:49756027080",
-  "preco": 16.9,
-  "shopee": [
-   1632995122,
-   49756027080
-  ],
-  "cupom": null
- },
- "3244129": {
-  "quando": "2026-11-23T19:32:40.889646",
-  "titulo": "Armani Beauty Perfume Masculino Stronger With You Intensely Eau De Parfum 100ml",
-  "link": "https://meli.la/1ErG8rS",
-  "publico": "masculino",
-  "produto": "MLB19312692",
-  "preco": 470.0,
-  "cupom": {
-   "codigo": "OFERTAPARAVOCE",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-24T10:02:57.459037"
  },
  "3245003": {
   "quando": "2026-11-23T20:00:35.314195",
@@ -25782,15 +25746,7 @@
   "shopee": [
    1579353989,
    58256293907
-  ],
-  "msg": "PsrhMwVOMNw4PKI-wtQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrhMwVOMNw4PKI-wtQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqpVUqylA2Mi48-18UBq53iqHP95g-CUc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Orgânico 120x50 e 80x40 Com Moldura EM COURO Corpo Inteiro Moderno Luxo*\n\nDe ~R$232~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L6wWC56OK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mvyy79nzz20z74",
-  "conferido": "2026-12-22T16:03:28.300828"
+  ]
  },
  "shopee:55702430893": {
   "quando": "2026-12-20T19:32:09.338869",
@@ -25803,15 +25759,7 @@
   "shopee": [
    739065041,
    55702430893
-  ],
-  "msg": "PsphfDGOGDV3ewg-wvQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsphfDGOGDV3ewg-wvQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoLPmyc9tESf.o-168Bq53iqHP95g-CUg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60U5l6fzNK",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2",
-  "conferido": "2026-12-22T16:03:28.621909"
+  ]
  },
  "shopee:23694347564": {
   "quando": "2026-12-20T20:01:24.550762",
@@ -26993,7 +26941,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas Indução Kit 10 Peças Revestimento Cerâmico Style Cook Marmol - Mimo Style Premium*\n\nDe ~R$631~\nA partir de *R$442* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00HLOVaIV",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m76wd3k5ex586a",
-  "conferido": "2026-12-23T16:03:29.045946"
+  "conferido": "2026-12-23T19:33:33.781029"
  },
  "3345791": {
   "quando": "2026-12-22T08:32:15.941733",
@@ -27316,7 +27264,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Guarda Chuva Dupla Face Reforçado Contra Raios UV Dobrável Compacto Manual Portátil Secagem Rápida*\n\nDe ~R$45~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcMpcrb7g",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcthhzzdi8zlef",
-  "conferido": "2026-12-23T16:03:29.944805"
+  "conferido": "2026-12-23T19:33:35.170127"
  },
  "3348839": {
   "quando": "2026-12-22T12:32:48.902527",
@@ -27512,7 +27460,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador de Teto LED 120W 6 pás 3 cores Branco quente frio e Neutro Bivolt Silencioso com Luminária Design Moderno*\n\nDe ~R$79~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIBcSt7bt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258c-mvc2vjqb0q9w8a",
-  "conferido": "2026-12-23T16:03:29.180837"
+  "conferido": "2026-12-23T19:33:34.029859"
  },
  "3349327": {
   "quando": "2026-12-22T14:59:05.487464",
@@ -27550,7 +27498,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Suporte Porta Celular Moto Bike Á Prova Dágua 360° Articulado 6.5 POLEGADAS*\n\nDe ~R$69~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTNryd0L8",
   "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-m1ioorbbsm3532",
-  "conferido": "2026-12-23T16:03:29.453384"
+  "conferido": "2026-12-23T19:33:34.471230"
  },
  "3349343": {
   "quando": "2026-12-22T15:32:06.383788",
@@ -27588,7 +27536,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Óculos de Sol Race Esportivo Feminino Baixa Pace Premium Bike Corrida Running uv400*\n\nDe ~R$151~\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V41FNuHmC",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-ms600pp5twqu4a",
-  "conferido": "2026-12-23T16:03:30.226763"
+  "conferido": "2026-12-23T19:33:35.385062"
  },
  "3349579": {
   "quando": "2026-12-22T16:02:19.069294",
@@ -27787,7 +27735,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Desengordurante Spray Espuma Zip Clean Limpeza Pesada Cozinha 300ml Limpa Fogão Panelas Alumínios Remove Gordura*\n\nDe ~R$38~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARB13t5Zk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mt6rrfbphn2fa3",
-  "conferido": "2026-12-23T16:03:29.292975"
+  "conferido": "2026-12-23T19:33:34.255833"
  },
  "3350114": {
   "quando": "2026-12-22T18:32:12.666114",
@@ -27825,7 +27773,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Creatina Monohidratada Pura 300g Dark Lab - 100% Pura*\n\nDe ~R$75~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTO6P33CG",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
-  "conferido": "2026-12-23T16:03:29.755573"
+  "conferido": "2026-12-23T19:33:34.797788"
  },
  "3349940": {
   "quando": "2026-12-22T19:02:08.844789",
@@ -28092,7 +28040,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 2 Carteiras Fibra De Carbono Porta-Cartões Masculina Marca Preta Mágica Tripla De Couro Promoção*\n\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8Ks51PU8Xv",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvfgx7mz7bbe2c",
-  "conferido": "2026-12-23T16:03:30.358237"
+  "conferido": "2026-12-23T19:33:35.625159"
  },
  "3351461": {
   "quando": "2026-12-23T09:33:13.613098",
@@ -28135,7 +28083,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Óculos de Sol Capri Feminino Quadrado Grande Premium Clássico Blogueira Com Case uv400*\n\nDe ~R$99~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag7fFyAVQ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmao57yunfgg0d",
-  "conferido": "2026-12-23T16:03:30.715809"
+  "conferido": "2026-12-23T19:33:36.182638"
  },
  "3351472": {
   "quando": "2026-12-23T10:02:13.683002",
@@ -28178,7 +28126,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop C/ cabo de 140 cm + 2 Refis - Rodinhas e Cesto Em Inox - Balde Centrífuga - CH*\n\nDe ~R$119~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qYjfnq2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqm69hmdu3uo02",
-  "conferido": "2026-12-23T16:33:24.127078"
+  "conferido": "2026-12-23T19:33:36.881879"
  },
  "3351502": {
   "quando": "2026-12-23T10:32:24.211573",
@@ -28368,7 +28316,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Organizador de Pia 3 em 1 em Aço Inox com Dispensador de Detergente e Suporte para Esponja*\n\nDe ~R$90~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfMejctbN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mogwgauyccg0df",
-  "conferido": "2026-12-23T16:03:28.708704"
+  "conferido": "2026-12-23T19:33:33.516417"
  },
  "3352075": {
   "quando": "2026-12-23T12:33:20.245495",
@@ -28406,7 +28354,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*bluehome_USB Luz De Cortina Inteligente , Lâmpada De Corda LED RGB Com Controle Remoto Por Aplicativo , Fada Suspensa Na*\n\nDe ~R$473~\nA partir de *R$213* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q3HT0fzU4",
   "imagem": "https://cf.shopee.com.br/file/sg-11134275-8259w-mu8n01ne1ypu3a",
-  "conferido": "2026-12-23T16:03:30.600967"
+  "conferido": "2026-12-23T19:33:35.950220"
  },
  "3352092": {
   "quando": "2026-12-23T13:02:16.653066",
@@ -28444,7 +28392,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Spinning Profissional 15kg Roda Inércia - Suporta 150kg  | Display Digital | Silenciosa | Altura Ajustável*\n\nDe ~R$2019~\nPor *R$808* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag7tftPtq",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mphds6guhla9e5",
-  "conferido": "2026-12-23T16:33:23.776632"
+  "conferido": "2026-12-23T19:33:36.637014"
  },
  "3352225": {
   "quando": "2026-12-23T13:32:09.271129",
@@ -28460,7 +28408,8 @@
    "120363411869793766@newsletter": "PsriYK5FrXH2eek-170Bq53iqHP95g-CdE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
+  "conferido": "2026-12-23T19:33:37.078752"
  },
  "shopee:52858085838": {
   "quando": "2026-12-23T14:01:38.757171",
@@ -28684,7 +28633,8 @@
    "120363411869793766@newsletter": "PsrGAsYRj4w0sDA-1_4Bq53iqHP95g-Cd0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Mirano Lisboa 100x40cm Lapidado Grande Corpo Inteiro*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qZ8O2tT6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms8qwf0klrt01c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms8qwf0klrt01c",
+  "conferido": "2026-12-23T19:33:36.403041"
  },
  "3351953": {
   "quando": "2026-12-23T16:32:17.426040",
@@ -28891,5 +28841,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 ml*\n\nDe ~R$899~\nPor *R$572* 🔥\n\n🎟️ Cupom: *MELI3E*\n💸 Com o cupom: *R$487*\n\n👉 *Pegar promoção:* https://meli.la/1bPQuq5\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_678035-MLA96867963426_112025-P.webp"
+ },
+ "shopee:19599212641": {
+  "quando": "2026-12-23T19:31:19.178579",
+  "titulo": "Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1LiLLhKeub",
+  "publico": null,
+  "produto": "shopee:19599212641",
+  "preco": 57.99,
+  "shopee": [
+   961638733,
+   19599212641
+  ],
+  "msg": "Pspn4_pMOwL6DXw-wpoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspn4_pMOwL6DXw-wpoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso4W.uGV95c6xY-15gBq53iqHP95g-Cek"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular*\n\nDe ~R$99~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiLLhKeub",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16"
+ },
+ "3351624": {
+  "quando": "2026-12-23T19:32:26.723790",
+  "titulo": "Armani Beauty Perfume Masculino Stronger With You Parfum 100ml",
+  "link": "https://meli.la/2fQFMmx",
+  "publico": "masculino",
+  "produto": "MLB46401428",
+  "preco": 564.23,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqEwSR.LgVrqX0-wpMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqEwSR.LgVrqX0-wpMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrt_v57XQ2OQ4c-1_ABq53iqHP95g-Ceo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Armani Beauty Perfume Masculino Stronger With You Parfum 100ml*\n\nDe ~R$1019~\nPor *R$564* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$508*\n\n👉 *Pegar promoção:* https://meli.la/2fQFMmx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_630405-MLA90655514750_082025-P.webp"
  }
 }
