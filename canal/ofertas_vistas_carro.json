@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T15:33:44.205652",
+  "quando": "2026-12-23T16:03:48.224118",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -445,7 +445,8 @@
    "120363434791668964@g.us": "PspGP68t4zKXXXg-wvcBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9DvYPZhg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
+  "conferido": "2026-12-23T16:05:14.906448"
  },
  "3334710": {
   "quando": "2026-12-20T13:03:51.620005",
@@ -527,14 +528,7 @@
   "publico": null,
   "produto": "MLB81600900",
   "preco": 37.89,
-  "cupom": null,
-  "msg": "PsqYb22esWdm9pQ-wj0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqYb22esWdm9pQ-wj0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador de Bateria 12V 6A Inteligente Bivolt com Display LCD, Reparo por Pulso e Mantenedor Automotivo para Carro, Moto, AGM, GEL, WET e MF Chumbo-Ácido de 2 a 100Ah, com Garras e Modos Automáticos*\n\nDe ~R$78~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33tsZVZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_980959-MLA120942714015_112026-P.webp",
-  "conferido": "2026-12-22T09:33:45.176096"
+  "cupom": null
  },
  "shopee:20898029183": {
   "quando": "2026-12-20T17:03:49.667321",
@@ -903,7 +897,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Lampada Super Led Farol Alto Baixo 6500k Gm Celta Todos H4 Branco Branco-neutro*\n\nDe ~R$78~\nPor *R$56* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ACeQXS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_621968-MLB122586131029_112026-P.webp",
-  "conferido": "2026-12-23T09:06:53.192822"
+  "conferido": "2026-12-23T16:05:15.230441"
  },
  "3338458": {
   "quando": "2026-12-18T16:34:03.223872",
@@ -1098,17 +1092,23 @@
   ]
  },
  "shopee:58222398324": {
-  "quando": "2026-12-20T13:33:52.101634",
+  "quando": "2026-12-23T16:04:08.877366",
   "titulo": "Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/6AnVvMQWSL",
+  "link": "https://s.shopee.com.br/BWNjKG8dA",
   "publico": null,
   "produto": "shopee:58222398324",
   "preco": 109.99,
   "shopee": [
    1898472593,
    58222398324
-  ]
+  ],
+  "msg": "Psogr_ROvt9L16c-wgIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psogr_ROvt9L16c-wgIBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWNjKG8dA",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca"
  },
  "shopee:22194549076": {
   "quando": "2026-12-20T15:34:11.213133",
@@ -1297,7 +1297,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Revisão Óleo Honda Cg150 2004-2008 Filtro Vela Ngk Mobil*\n\nDe ~R$135~\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFWnLS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948989-MLA117813335763_092026-P.webp",
-  "conferido": "2026-12-23T09:34:39.387829"
+  "conferido": "2026-12-23T16:05:20.478535"
  },
  "3347047": {
   "quando": "2026-12-21T19:34:45.461143",
@@ -1318,7 +1318,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Luva para moto verão respirável proteção solar leve antiderrapante malha fresca luva protetora para motociclista tátil uso diário trajeto urbano*\n\nDe ~R$39~\nPor *R$25* 🔥\n\n🎟️ Cupom: *BOAESCOLHAMELI*\n💸 Com o cupom: *R$17*\n\n👉 *Pegar promoção:* https://meli.la/28tiDTj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939773-MLA117728312705_092026-P.webp",
-  "conferido": "2026-12-23T09:34:41.998580"
+  "conferido": "2026-12-23T16:05:23.220240"
  },
  "3347007": {
   "quando": "2026-12-21T20:31:41.491941",
@@ -1334,7 +1334,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba De Combustível Da Cg Start 160 Ano - 2016 Á 2024*\n\nDe ~R$584~\nPor *R$391* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jR2yUG",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803582-MLB112851081811_062026-P.webp",
-  "conferido": "2026-12-23T09:34:47.372078"
+  "conferido": "2026-12-23T16:05:35.413781"
  },
  "3347014": {
   "quando": "2026-12-21T21:01:58.690977",
@@ -1403,7 +1403,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Bomba Combustível Universal Gasolina Para Sistema Bosch*\n\nDe ~R$99~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13zibCy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992523-MLB111722912788_062026-P.webp",
-  "conferido": "2026-12-23T09:34:36.792767"
+  "conferido": "2026-12-23T16:05:17.871855"
  },
  "3347427": {
   "quando": "2026-12-22T09:06:33.528534",
@@ -1698,7 +1698,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Rastreador Veicular Carro Moto Localizador Gps Android Preto/branco*\n\nDe ~R$97~\nPor *R$62* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/1jpDDjN",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_647369-MLB114866884108_082026-P.webp",
-  "conferido": "2026-12-23T09:34:50.011213"
+  "conferido": "2026-12-23T16:05:37.995331"
  },
  "3350538": {
   "quando": "2026-12-23T08:05:43.173477",
