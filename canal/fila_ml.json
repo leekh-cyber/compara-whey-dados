@@ -1,17 +1,5 @@
 [
  {
-  "id": "3346379",
-  "quando": "2026-12-21T16:05:41.545690",
-  "titulo": "Pó Facial Solto Nouf 18g Cor 01",
-  "texto": "*Pó Facial Solto Nouf 18g Cor 01*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2S5sT8f\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_897965-MLA114071521058_072026-P.webp",
-  "link": "https://meli.la/2S5sT8f",
-  "produto": "MLB38275998",
-  "publico": null,
-  "preco": 39.9,
-  "cupom": null
- },
- {
   "id": "3347131",
   "quando": "2026-12-21T20:10:14.307753",
   "titulo": "Carregador Super Rápido 168W Tipo C",
@@ -472,23 +460,6 @@
   "cupom": null
  },
  {
-  "id": "3352657",
-  "quando": "2026-12-23T15:16:10.355650",
-  "titulo": "Perfume Bidaya Aisha Princess EDP 100ml Feminino",
-  "texto": "*Perfume Bidaya Parfums Aisha Princess Edp 100ml Feminino*\n\nDe ~R$387~\nPor *R$231* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$207*\n\n👉 *Pegar promoção:* https://meli.la/29gMDQk\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675598-MLB121215104213_112026-P.webp",
-  "link": "https://meli.la/29gMDQk",
-  "produto": "MLB7973668814",
-  "publico": "feminino",
-  "preco": 230.57,
-  "cupom": {
-   "codigo": "IDMELI356",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3352656",
   "quando": "2026-12-23T15:16:25.287201",
   "titulo": "Perfume Lattafa Bade e Al Oud For Glory EDP 100ml",
@@ -532,6 +503,30 @@
   "produto": "MLB81505282",
   "publico": null,
   "preco": 27.99,
+  "cupom": null
+ },
+ {
+  "id": "3352839",
+  "quando": "2026-12-23T16:26:27.485197",
+  "titulo": "Prancha Alisadora By Juliette Mondial Bivolt",
+  "texto": "*Prancha Alisadora By Juliette Mondial Verde Oliva Bivolt P-JU-02*\n\nDe ~R$252~\nPor *R$145* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/21iT83c\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_794701-MLA95637816574_102025-P.webp",
+  "link": "https://meli.la/21iT83c",
+  "produto": "MLB22890004",
+  "publico": null,
+  "preco": 144.7,
+  "cupom": null
+ },
+ {
+  "id": "3352858",
+  "quando": "2026-12-23T16:26:38.700408",
+  "titulo": "Caixa de Som AIWA SP-01 20W Bluetooth",
+  "texto": "*Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS*\n\nDe ~R$236~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XhKETP",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_905075-MLA123043939217_122026-P.webp",
+  "link": "https://meli.la/2XhKETP",
+  "produto": "MLB26826554",
+  "publico": null,
+  "preco": 188.9,
   "cupom": null
  }
 ]
