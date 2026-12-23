@@ -176,23 +176,6 @@
   }
  },
  {
-  "id": "3351645",
-  "quando": "2026-12-23T10:36:15.811021",
-  "titulo": "Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera Eau de Parfum 80ml - Floral Frutado - Edição Limitada",
-  "texto": "*Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera Eau de Parfum 80ml - Floral Frutado - Edição Limitada*\n\nDe ~R$839~\nPor *R$546* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$506*\n\n👉 *Pegar promoção:* https://meli.la/1gfWSxj\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681220-MLA106493119635_022026-P.webp",
-  "link": "https://meli.la/1gfWSxj",
-  "produto": "MLB51484092",
-  "publico": "feminino",
-  "preco": 545.9,
-  "cupom": {
-   "codigo": "MELILI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3351624",
   "quando": "2026-12-23T10:37:02.209236",
   "titulo": "Armani Beauty Perfume Masculino Stronger With You Parfum 100ml",
@@ -518,15 +501,32 @@
   "cupom": null
  },
  {
-  "id": "3352925",
-  "quando": "2026-12-23T17:01:09.227221",
-  "titulo": "Kit 2 Regata Masculina Canelada Slim",
-  "texto": "*Kit 2 Regata Masculina Verão Treino Canelada Americana Slim*\n\nDe ~R$78~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pS7pWE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_736445-MLB105233260645_012026-P.webp",
-  "link": "https://meli.la/1pS7pWE",
-  "produto": "MLB6181289350",
-  "publico": "masculino",
-  "preco": 35.99,
+  "id": "3353030",
+  "quando": "2026-12-23T17:36:09.688339",
+  "titulo": "Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas",
+  "texto": "*Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas*\n\nDe ~R$399~\nPor *R$178* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ra5zrL",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_798707-MLB114255405084_082026-P.webp",
+  "link": "https://meli.la/1ra5zrL",
+  "produto": "MLB4243521186",
+  "publico": "feminino",
+  "preco": 178.15,
   "cupom": null
+ },
+ {
+  "id": "3353060",
+  "quando": "2026-12-23T17:36:17.656527",
+  "titulo": "Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 Ml",
+  "texto": "*Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 ml*\n\nDe ~R$899~\nPor *R$572* 🔥\n\n🎟️ Cupom: *MELI3E*\n💸 Com o cupom: *R$487*\n\n👉 *Pegar promoção:* https://meli.la/1bPQuq5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_678035-MLA96867963426_112025-P.webp",
+  "link": "https://meli.la/1bPQuq5",
+  "produto": "MLB50307035",
+  "publico": "masculino",
+  "preco": 571.89,
+  "cupom": {
+   "codigo": "MELI3E",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
