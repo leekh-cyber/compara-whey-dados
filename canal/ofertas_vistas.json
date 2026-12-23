@@ -1,42 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T16:00:36.703079",
+  "quando": "2026-12-23T16:30:34.266092",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72465": {
-  "quando": "2026-11-23T16:30:27.343823",
-  "titulo": "Garanta R$ 200 OFF em Samsung TV com cupom Mercado Livre",
-  "id": "72465",
-  "publicado": "2026-11-23T14:14:56-03:00",
-  "ate": "2026-11-30T23:59:59-0300"
- },
- "3244396": {
-  "quando": "2026-11-23T16:31:32.513131",
-  "titulo": "Kit Até 6 Peças Vestido Infantil (Tam. 1 a 10 anos)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1qdptYQdUV",
-  "publico": "feminino",
-  "produto": "shopee:58259217352",
-  "preco": 56.89,
-  "shopee": [
-   1577914664,
-   58259217352
-  ],
-  "cupom": null
- },
- "3244216": {
-  "quando": "2026-11-23T16:32:40.908553",
-  "titulo": "Tênis Lite Racer 4.0 adidas",
-  "link": "https://meli.la/2TgdoMT",
-  "publico": "masculino",
-  "produto": "MLB5321753604",
-  "preco": 208.99,
-  "cupom": {
-   "codigo": "SITETODO2311",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3244452": {
   "quando": "2026-11-23T17:00:34.417484",
@@ -25818,15 +25783,7 @@
   "shopee": [
    1552474989,
    22694175155
-  ],
-  "msg": "Psqju5yJNYUxQEQ-wgYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqju5yJNYUxQEQ-wgYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspxw3FqjtsKZW8-16oBq53iqHP95g-CTs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Relógio Masculino Aço Inox Resistente a Água Com Corrente Cruz e Pulseira Presente Dia Dos Pais*\n\nDe ~R$79~\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL6lFXW14",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra1g-mbegptrb839scc",
-  "conferido": "2026-12-22T13:03:21.507358"
+  ]
  },
  "shopee:23798857789": {
   "quando": "2026-12-20T16:32:05.634468",
@@ -25839,15 +25796,7 @@
   "shopee": [
    534023108,
    23798857789
-  ],
-  "msg": "PsqNFFI.FRre6T4-ws4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqNFFI.FRre6T4-ws4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq5zEwcScfhOHQ-12gBq53iqHP95g-CTw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Lava Roupas Liquido Baby Soft Max Performance Azul - 3L*\n\nDe ~R$98~\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTKkOPUhg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me5uz8yynbia24",
-  "conferido": "2026-12-22T13:03:21.759545"
+  ]
  },
  "shopee:58212447764": {
   "quando": "2026-12-20T17:00:57.356762",
@@ -27219,7 +27168,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43*\n\nDe ~R$60~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tydqYD\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.webp",
-  "conferido": "2026-12-23T10:03:34.058676"
+  "conferido": "2026-12-23T16:33:31.989209"
  },
  "shopee:20452224775": {
   "quando": "2026-12-22T08:01:02.923333",
@@ -27343,7 +27292,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral*\n\nDe ~R$78~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2EJFHXr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_695125-MLB93835907614_102025-P.webp",
-  "conferido": "2026-12-23T10:03:28.548216"
+  "conferido": "2026-12-23T16:33:29.423936"
  },
  "shopee:58218522864": {
   "quando": "2026-12-22T09:31:06.219049",
@@ -27857,7 +27806,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Zhamaro Algodão Sapatilha 100% Invisível*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17mt7Ra\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602497-MLB105495309780_012026-P.webp",
-  "conferido": "2026-12-23T10:03:25.935905"
+  "conferido": "2026-12-23T16:33:26.969402"
  },
  "shopee:23193689334": {
   "quando": "2026-12-22T16:01:11.028540",
@@ -28444,7 +28393,8 @@
    "120363411869793766@newsletter": "Psp__ErjFUeB618-16EBq53iqHP95g-CcE"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
+  "conferido": "2026-12-23T16:33:24.333446"
  },
  "shopee:21499491641": {
   "quando": "2026-12-23T10:31:16.588468",
@@ -28465,7 +28415,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mop C/ cabo de 140 cm + 2 Refis - Rodinhas e Cesto Em Inox - Balde Centrífuga - CH*\n\nDe ~R$119~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qYjfnq2V",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mqm69hmdu3uo02",
-  "conferido": "2026-12-23T13:33:15.296775"
+  "conferido": "2026-12-23T16:33:24.127078"
  },
  "3351502": {
   "quando": "2026-12-23T10:32:24.211573",
@@ -28481,7 +28431,8 @@
    "120363411869793766@newsletter": "PspKm1ZsPB9k084-1.MBq53iqHP95g-CcM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Thrustmaster Simtask Kit De Direção Preto*\n\nPor *R$244* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zKtSFQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842820-MLA100007270573_122025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842820-MLA100007270573_122025-P.webp",
+  "conferido": "2026-12-23T16:33:34.469057"
  },
  "cupom:ECONOMIZAMAIS25": {
   "quando": "2026-12-23T11:00:38.546542",
@@ -28724,7 +28675,8 @@
    "120363411869793766@newsletter": "PspDE4mFehosIGg-1xgBq53iqHP95g-CdA"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Spinning Profissional 15kg Roda Inércia - Suporta 150kg  | Display Digital | Silenciosa | Altura Ajustável*\n\nDe ~R$2019~\nPor *R$808* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag7tftPtq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mphds6guhla9e5"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mphds6guhla9e5",
+  "conferido": "2026-12-23T16:33:23.776632"
  },
  "3352225": {
   "quando": "2026-12-23T13:32:09.271129",
@@ -28940,5 +28892,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Bidaya Parfums Aisha Princess Edp 100ml Feminino*\n\nDe ~R$387~\nPor *R$231* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$207*\n\n👉 *Pegar promoção:* https://meli.la/29gMDQk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_675598-MLB121215104213_112026-P.webp"
+ },
+ "shopee:58259054290": {
+  "quando": "2026-12-23T16:31:08.483575",
+  "titulo": "Espelho Mirano Lisboa 100x40cm Lapidado Grande Corpo Inteiro",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/30qZ8O2tT6",
+  "publico": null,
+  "produto": "shopee:58259054290",
+  "preco": 99.9,
+  "shopee": [
+   1788224334,
+   58259054290
+  ],
+  "msg": "PsrT.528hh4eZrI-wlABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrT.528hh4eZrI-wlABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrGAsYRj4w0sDA-1_4Bq53iqHP95g-Cd0"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Mirano Lisboa 100x40cm Lapidado Grande Corpo Inteiro*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qZ8O2tT6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-ms8qwf0klrt01c"
+ },
+ "3351953": {
+  "quando": "2026-12-23T16:32:17.426040",
+  "titulo": "Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho",
+  "link": "https://meli.la/1TMaqUQ",
+  "publico": "masculino",
+  "produto": "MLB4000191921",
+  "preco": 161.94,
+  "cupom": null,
+  "msg": "Psqdnd4nhV5cTOM-wiMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqdnd4nhV5cTOM-wiMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqT_9TkDoNt1y8-1y0Bq53iqHP95g-Cd4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho*\n\nDe ~R$385~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TMaqUQ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960041-MLB120008859937_102026-P.webp"
  }
 }
