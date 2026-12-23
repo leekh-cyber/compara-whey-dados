@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T09:30:35.226675",
+  "quando": "2026-12-23T10:00:38.474546",
   "titulo": "ultima rodada da nuvem"
- },
- "3242494": {
-  "quando": "2026-11-23T10:00:35.847057",
-  "titulo": "Cafeteira 2 em 1 Coffee To Go Oster 600ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/50arEWZzif",
-  "publico": null,
-  "produto": "shopee:23398795315",
-  "preco": 49.9,
-  "shopee": [
-   1573223607,
-   23398795315
-  ],
-  "cupom": null
- },
- "3242369": {
-  "quando": "2026-11-23T10:01:42.547783",
-  "titulo": "Tênis Kappa Zenit (4 cores)",
-  "link": "https://meli.la/2nVUtBx",
-  "publico": "masculino",
-  "produto": "MLB5408593708",
-  "preco": 89.99,
-  "cupom": {
-   "codigo": "OFICIAIS2311",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3242459": {
   "quando": "2026-11-23T10:30:29.862814",
@@ -25900,15 +25872,7 @@
   "shopee": [
    1265597786,
    22698377160
-  ],
-  "msg": "PsofTe1KNGi_gG0-wo0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsofTe1KNGi_gG0-wo0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq5emzLJAeJmCA-1wUBq53iqHP95g-CSE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20xs3FyK7G",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
-  "conferido": "2026-12-22T09:33:22.612131"
+  ]
  },
  "shopee:22394343234": {
   "quando": "2026-12-20T10:02:08.099891",
@@ -25921,15 +25885,7 @@
   "shopee": [
    625559139,
    22394343234
-  ],
-  "msg": "Pso5FJvfkbPQFeg-wnYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso5FJvfkbPQFeg-wnYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqUIcESfKdooN8-12YBq53iqHP95g-CSI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Rolos de Sacos de Lixo 10L – 160 Unidades | Neutraliza Odores | Ideal para Pia e Banheiro*\n\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2RJ91m5b",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh5k70jhwveo39",
-  "conferido": "2026-12-22T09:33:22.893329"
+  ]
  },
  "shopee:21499499348": {
   "quando": "2026-12-20T10:31:15.875432",
@@ -27194,7 +27150,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Sabah Al ward Sugar Feminino 100ML*\n\nDe ~R$259~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Eqe3fh\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668593-MLA119018590799_102026-P.webp",
-  "conferido": "2026-12-22T21:30:49.919780"
+  "conferido": "2026-12-23T10:03:20.260013"
  },
  "shopee:20899761631": {
   "quando": "2026-12-21T13:00:58.626707",
@@ -27237,7 +27193,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL*\n\nDe ~R$848~\nPor *R$628* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$593*\n\n👉 *Pegar promoção:* https://meli.la/1KVyYUH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_884886-MLA82640498551_022025-P.webp",
-  "conferido": "2026-12-22T21:30:52.595519"
+  "conferido": "2026-12-23T10:03:23.137899"
  },
  "shopee:23497309877": {
   "quando": "2026-12-21T13:30:53.825406",
@@ -27279,7 +27235,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Coffee Woman Unique 100ml perfume feminino O Boticário fragrância intensa elegante moderna floral oriental sofisticada*\n\nPor *R$172* 🔥\n\n🎟️ Cupom: *HSMELI*\n💸 Com o cupom: *R$134*\n\n👉 *Pegar promoção:* https://meli.la/1f7bdnK",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680912-MLA96055125258_102025-P.webp",
-  "conferido": "2026-12-22T22:00:49.865136"
+  "conferido": "2026-12-23T10:03:31.291322"
  },
  "shopee:23998894588": {
   "quando": "2026-12-21T14:01:45.746003",
@@ -27850,7 +27806,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43*\n\nDe ~R$60~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tydqYD\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.webp",
-  "conferido": "2026-12-22T22:00:52.652798"
+  "conferido": "2026-12-23T10:03:34.058676"
  },
  "shopee:20452224775": {
   "quando": "2026-12-22T08:01:02.923333",
@@ -27974,7 +27930,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Shorts Bermuda Feminina Fitness Academia Bolso Lateral*\n\nDe ~R$78~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2EJFHXr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_695125-MLB93835907614_102025-P.webp",
-  "conferido": "2026-12-22T22:00:47.074527"
+  "conferido": "2026-12-23T10:03:28.548216"
  },
  "shopee:58218522864": {
   "quando": "2026-12-22T09:31:06.219049",
@@ -28487,7 +28443,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Zhamaro Algodão Sapatilha 100% Invisível*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17mt7Ra\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602497-MLB105495309780_012026-P.webp",
-  "conferido": "2026-12-22T22:00:44.332657"
+  "conferido": "2026-12-23T10:03:25.935905"
  },
  "shopee:23193689334": {
   "quando": "2026-12-22T16:01:11.028540",
@@ -29024,5 +28980,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml*\n\nDe ~R$1439~\nPor *R$636* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$572*\n\n👉 *Pegar promoção:* https://meli.la/1tSi5dt\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748879-MLA121089437956_122026-P.webp"
+ },
+ "shopee:21399546341": {
+  "quando": "2026-12-23T10:01:04.305299",
+  "titulo": "Óculos de Sol Capri Feminino Quadrado Grande Premium Clássico Blogueira Com Case uv400",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Ag7fFyAVQ",
+  "publico": "feminino",
+  "produto": "shopee:21399546341",
+  "preco": 59.99,
+  "shopee": [
+   1386775107,
+   21399546341
+  ],
+  "msg": "Psr9xdZXtcfYzuY-wn0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr9xdZXtcfYzuY-wn0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pspe8LFqiffjxpg-1zcBq53iqHP95g-CcA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Óculos de Sol Capri Feminino Quadrado Grande Premium Clássico Blogueira Com Case uv400*\n\nDe ~R$99~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag7fFyAVQ",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmao57yunfgg0d"
+ },
+ "3351472": {
+  "quando": "2026-12-23T10:02:13.683002",
+  "titulo": "Kit 3 Camisetas Esportivas Basicas Polo Wear",
+  "link": "https://meli.la/1fNFDXQ",
+  "publico": "masculino",
+  "produto": "MLB7891243132",
+  "preco": 99.99,
+  "cupom": {
+   "codigo": "MELILI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Pso43PNJ_mw42r8-wrABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso43PNJ_mw42r8-wrABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp__ErjFUeB618-16EBq53iqHP95g-CcE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp"
  }
 }
