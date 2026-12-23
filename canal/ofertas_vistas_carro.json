@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T12:34:30.722221",
+  "quando": "2026-12-23T13:03:25.629853",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -429,17 +429,23 @@
   "encerrada": "2026-12-21T08:06:16.013201"
  },
  "shopee:22494275045": {
-  "quando": "2026-12-20T12:33:35.164571",
+  "quando": "2026-12-23T13:03:48.287566",
   "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder ",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/BWIiC7Eww",
+  "link": "https://s.shopee.com.br/W9DvYPZhg",
   "publico": null,
   "produto": "shopee:22494275045",
   "preco": 42.9,
   "shopee": [
    1576328185,
    22494275045
-  ]
+  ],
+  "msg": "PspGP68t4zKXXXg-wvcBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspGP68t4zKXXXg-wvcBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9DvYPZhg",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
  },
  "3334710": {
   "quando": "2026-12-20T13:03:51.620005",
@@ -448,14 +454,7 @@
   "publico": null,
   "produto": "MLB4649175525",
   "preco": 70.0,
-  "cupom": null,
-  "msg": "Psoi.spZdXNIi98-wokBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psoi.spZdXNIi98-wokBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Viseira Capacete Turner X11 Cristal Original Escamoteável Transparente*\n\nDe ~R$90~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1VjvcKE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845901-MLB96387719878_102025-P.webp",
-  "conferido": "2026-12-22T09:07:42.134723"
+  "cupom": null
  },
  "shopee:55702430893": {
   "quando": "2026-12-20T14:03:45.506591",
