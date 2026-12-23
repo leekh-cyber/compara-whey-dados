@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T19:55:22.080238",
+  "quando": "2026-12-23T20:30:59.750792",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -560,17 +560,23 @@
   "cupom": null
  },
  "shopee:58263968484": {
-  "quando": "2026-12-20T17:34:28.495074",
+  "quando": "2026-12-23T20:31:22.277367",
   "titulo": "Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/W99RTCUf5",
+  "link": "https://s.shopee.com.br/gSecb3Rxb",
   "publico": null,
   "produto": "shopee:58263968484",
   "preco": 39.9,
   "shopee": [
    1520796626,
    58263968484
-  ]
+  ],
+  "msg": "PsrlLsgQF7LUnno-wvABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrlLsgQF7LUnno-wvABq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSecb3Rxb",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6"
  },
  "3336321": {
   "quando": "2026-12-20T19:03:43.003225",
@@ -601,14 +607,7 @@
   "publico": null,
   "produto": "MLB7585971452",
   "preco": 78.99,
-  "cupom": null,
-  "msg": "PsryW6T_HAu8ddo-wmcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsryW6T_HAu8ddo-wmcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pista Carrinhos Dinossauro Lançador Engole Carros Maleta Azul Kit Básico 4carrinhos Metal*\n\nDe ~R$157~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/277rGwZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_691881-MLB110762131192_052026-P.webp",
-  "conferido": "2026-12-22T15:35:23.809421"
+  "cupom": null
  },
  "shopee:19499545730": {
   "quando": "2026-12-20T19:33:43.870551",
