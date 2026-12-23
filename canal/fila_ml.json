@@ -1,34 +1,5 @@
 [
  {
-  "id": "3346102",
-  "quando": "2026-12-21T14:55:42.562677",
-  "titulo": "Carregador Turbo Universal 35W Gan 2 Portas USB-C Geonav Cor Branco",
-  "texto": "*Carregador Turbo Universal 35w Gan 2 Portas Usb-c Geonav Cor Branco*\n\nDe ~R$129~\nPor *R$100* 🔥\n\n🎟️ Cupom: *LIQUIDA*\n💸 Com o cupom: *R$79*\n\n👉 *Pegar promoção:* https://meli.la/1gMrwpi\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603805-MLA109504354296_042026-P.webp",
-  "link": "https://meli.la/1gMrwpi",
-  "produto": "MLB21993307",
-  "publico": null,
-  "preco": 99.9,
-  "cupom": {
-   "codigo": "LIQUIDA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3346099",
-  "quando": "2026-12-21T14:55:55.343986",
-  "titulo": "Tenis Everlast Forceknit 6 Academia Luta Cross Treino Casual",
-  "texto": "*Tenis Everlast Forceknit 6 Academia Luta Cross Treino Casual Preto/dourado 37 Br*\n\nDe ~R$376~\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ctbfXz",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_896520-MLB109939783640_042026-P.webp",
-  "link": "https://meli.la/2ctbfXz",
-  "produto": "MLB6666049624",
-  "publico": "masculino",
-  "preco": 175.99,
-  "cupom": null
- },
- {
   "id": "3346379",
   "quando": "2026-12-21T16:05:41.545690",
   "titulo": "Pó Facial Solto Nouf 18g Cor 01",
@@ -340,18 +311,6 @@
   "cupom": null
  },
  {
-  "id": "3352104",
-  "quando": "2026-12-23T12:21:56.473977",
-  "titulo": "Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est Bell",
-  "texto": "*Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml*\n\nDe ~R$599~\nPor *R$299* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1BV9ke9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-P.webp",
-  "link": "https://meli.la/1BV9ke9",
-  "produto": "MLB5360656",
-  "publico": "feminino",
-  "preco": 298.83,
-  "cupom": null
- },
- {
   "id": "3352227",
   "quando": "2026-12-23T12:56:16.931893",
   "titulo": "Fone Open Ear Dapon Dpf25 Bluetooth 6.0 Sem Fio Com Microfone Enc 6h Tempo De Espera De Até 200 Horas Cor Cinza",
@@ -523,5 +482,56 @@
   "publico": null,
   "preco": 213.0,
   "cupom": null
+ },
+ {
+  "id": "3352657",
+  "quando": "2026-12-23T15:16:10.355650",
+  "titulo": "Perfume Bidaya Aisha Princess EDP 100ml Feminino",
+  "texto": "*Perfume Bidaya Parfums Aisha Princess Edp 100ml Feminino*\n\nDe ~R$387~\nPor *R$231* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$207*\n\n👉 *Pegar promoção:* https://meli.la/29gMDQk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675598-MLB121215104213_112026-P.webp",
+  "link": "https://meli.la/29gMDQk",
+  "produto": "MLB7973668814",
+  "publico": "feminino",
+  "preco": 230.57,
+  "cupom": {
+   "codigo": "IDMELI356",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3352656",
+  "quando": "2026-12-23T15:16:25.287201",
+  "titulo": "Perfume Lattafa Bade e Al Oud For Glory EDP 100ml",
+  "texto": "*Perfume Bade'e Al Oud Oud For Glory Original 100Ml*\n\nDe ~R$308~\nPor *R$172* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$154*\n\n👉 *Pegar promoção:* https://meli.la/2ogeg9W\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724800-MLU72753843962_112023-P.webp",
+  "link": "https://meli.la/2ogeg9W",
+  "produto": "MLB19671423",
+  "publico": null,
+  "preco": 172.0,
+  "cupom": {
+   "codigo": "IDMELI356",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3352641",
+  "quando": "2026-12-23T15:16:30.357047",
+  "titulo": "Perfume Lattafa Fakhar Black EDP 100ml",
+  "texto": "*Perfume Árabe Masculino Fakhar Black Lattafa Edp 100ml*\n\nDe ~R$309~\nPor *R$192* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$172*\n\n👉 *Pegar promoção:* https://meli.la/2gRbtb9\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948431-MLB113906318145_062026-P.webp",
+  "link": "https://meli.la/2gRbtb9",
+  "produto": "MLB8122132448",
+  "publico": null,
+  "preco": 192.13,
+  "cupom": {
+   "codigo": "IDMELI356",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
