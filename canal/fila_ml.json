@@ -263,18 +263,6 @@
   "cupom": null
  },
  {
-  "id": "3351953",
-  "quando": "2026-12-23T11:46:17.701643",
-  "titulo": "Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho",
-  "texto": "*Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho*\n\nDe ~R$385~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TMaqUQ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960041-MLB120008859937_102026-P.webp",
-  "link": "https://meli.la/1TMaqUQ",
-  "produto": "MLB4000191921",
-  "publico": "masculino",
-  "preco": 161.94,
-  "cupom": null
- },
- {
   "id": "3351958",
   "quando": "2026-12-23T11:46:29.753514",
   "titulo": "Máscara Keune Care Vital Nutrition 50ml",
@@ -527,6 +515,18 @@
   "produto": "MLB26826554",
   "publico": null,
   "preco": 188.9,
+  "cupom": null
+ },
+ {
+  "id": "3352925",
+  "quando": "2026-12-23T17:01:09.227221",
+  "titulo": "Kit 2 Regata Masculina Canelada Slim",
+  "texto": "*Kit 2 Regata Masculina Verão Treino Canelada Americana Slim*\n\nDe ~R$78~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pS7pWE",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_736445-MLB105233260645_012026-P.webp",
+  "link": "https://meli.la/1pS7pWE",
+  "produto": "MLB6181289350",
+  "publico": "masculino",
+  "preco": 35.99,
   "cupom": null
  }
 ]
