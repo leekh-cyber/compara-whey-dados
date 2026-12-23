@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T18:33:21.897131",
+  "quando": "2026-12-23T19:03:34.304320",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -532,17 +532,23 @@
   "cupom": null
  },
  "shopee:20898029183": {
-  "quando": "2026-12-20T17:03:49.667321",
+  "quando": "2026-12-23T19:03:55.949200",
   "titulo": "Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/2BHNOQb8V7",
+  "link": "https://s.shopee.com.br/gSeWahzbP",
   "publico": null,
   "produto": "shopee:20898029183",
   "preco": 99.98,
   "shopee": [
    1064041485,
    20898029183
-  ]
+  ],
+  "msg": "PsrsYrwWdWWMy7k-wnUBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrsYrwWdWWMy7k-wnUBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSeWahzbP",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
  },
  "3336410": {
   "quando": "2026-12-20T18:03:38.906676",
@@ -573,14 +579,7 @@
   "publico": null,
   "produto": "MLB25255024",
   "preco": 44.99,
-  "cupom": null,
-  "msg": "PsqS1SHyFCNSU.0-wiUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqS1SHyFCNSU.0-wiUBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716924-MLA120321913025_102026-P.webp",
-  "conferido": "2026-12-22T15:35:21.108108"
+  "cupom": null
  },
  "shopee:22892833180": {
   "quando": "2026-12-20T18:34:07.263976",
@@ -593,14 +592,7 @@
   "shopee": [
    832036467,
    22892833180
-  ],
-  "msg": "Psovt8LemOhzfbc-wiwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psovt8LemOhzfbc-wiwBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYadehpSm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-  "conferido": "2026-12-22T18:04:46.806799"
+  ]
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -1088,7 +1080,8 @@
    "120363434791668964@g.us": "Psogr_ROvt9L16c-wgIBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWNjKG8dA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
+  "conferido": "2026-12-23T19:04:58.870922"
  },
  "shopee:22194549076": {
   "quando": "2026-12-20T15:34:11.213133",
