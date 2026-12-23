@@ -1,34 +1,5 @@
 [
  {
-  "id": "3345257",
-  "quando": "2026-12-21T10:50:41.590743",
-  "titulo": "Biografia Classico Masc Des Col 25ml",
-  "texto": "*Biografia Classico Masc Des Col 25ml*\n\nDe ~R$67~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13WogDy\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684031-MLA84555791780_052025-P.webp",
-  "link": "https://meli.la/13WogDy",
-  "produto": "MLB24841055",
-  "publico": null,
-  "preco": 40.2,
-  "cupom": null
- },
- {
-  "id": "3345208",
-  "quando": "2026-12-21T10:50:50.409455",
-  "titulo": "Tênis Sneaker Sandrini Spryte Masculino Urbano Casual",
-  "texto": "*Tênis Sneaker Sandrini Spryte Masculino Urbano Casual*\n\nDe ~R$189~\nPor *R$79* 🔥\n\n🎟️ Cupom: *SUPERPROMO15*\n💸 Com o cupom: *R$67*\n\n👉 *Pegar promoção:* https://meli.la/2LwePvC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602859-MLB108178015973_032026-P.webp",
-  "link": "https://meli.la/2LwePvC",
-  "produto": "MLB5792527808",
-  "publico": "masculino",
-  "preco": 78.99,
-  "cupom": {
-   "codigo": "SUPERPROMO15",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3345337",
   "quando": "2026-12-21T11:25:30.753405",
   "titulo": "Kit Tratamento Completo Reparação Molecular Com Ácido Cítrico Reconstrói Ligações Devolve Força Aos Cabelos Danificados (pré-shampoo + Shampo",
@@ -446,23 +417,6 @@
   }
  },
  {
-  "id": "3351724",
-  "quando": "2026-12-23T10:36:56.312447",
-  "titulo": "Kit Presente Feminino Perfume Egeo Dolce (2 itens) O Boticário",
-  "texto": "*Kit Presente Feminino Perfume Egeo Dolce (2 itens) O Boticário*\n\nPor *R$153* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$136*\n\n👉 *Pegar promoção:* https://meli.la/2Bvfv9X",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776595-MLA117671963562_102026-P.webp",
-  "link": "https://meli.la/2Bvfv9X",
-  "produto": "MLB80531163",
-  "publico": "feminino",
-  "preco": 153.0,
-  "cupom": {
-   "codigo": "KITSDEPRESENTE",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3351624",
   "quando": "2026-12-23T10:37:02.209236",
   "titulo": "Armani Beauty Perfume Masculino Stronger With You Parfum 100ml",
@@ -489,6 +443,59 @@
   "produto": "MLB1886834300",
   "publico": "masculino",
   "preco": 76.9,
+  "cupom": null
+ },
+ {
+  "id": "3351785",
+  "quando": "2026-12-23T11:11:10.155552",
+  "titulo": "Relógio Aço À Prova D'água Opk 6010",
+  "texto": "*Relógio Masculino Original Prata À Prova D'água 6010 Prateado Branco*\n\nDe ~R$129~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pN2evs\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_610914-MLB103997469403_012026-P.webp",
+  "link": "https://meli.la/2pN2evs",
+  "produto": "MLB6143220944",
+  "publico": null,
+  "preco": 69.99,
+  "cupom": null
+ },
+ {
+  "id": "3351778",
+  "quando": "2026-12-23T11:11:17.609589",
+  "titulo": "Fone De Ouvido Inova Bluetooth Sem Fio Esportivo Gancho Flex, Led, Resistente À Água, Longa Duração, Corrida E",
+  "texto": "*Fone de Ouvido Inova Bluetooth Sem Fio Esportivo Gancho Flex, LED, Resistente à Água, Longa Duração, Corrida e Trabalho,Predo*\n\nDe ~R$129~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Fkfrz2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_731843-MLA122540137100_122026-P.webp",
+  "link": "https://meli.la/1Fkfrz2",
+  "produto": "MLB83797583",
+  "publico": null,
+  "preco": 69.66,
+  "cupom": null
+ },
+ {
+  "id": "3351795",
+  "quando": "2026-12-23T11:11:22.504817",
+  "titulo": "Kit Presente Egeo Choc (2 Itens) - O Boticário",
+  "texto": "*Kit Presente Egeo Choc (2 Itens) - O Boticário*\n\nPor *R$170* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$120*\n\n👉 *Pegar promoção:* https://meli.la/21vFG2u",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850976-MLA108475130698_032026-P.webp",
+  "link": "https://meli.la/21vFG2u",
+  "produto": "MLB66992769",
+  "publico": null,
+  "preco": 169.9,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3351824",
+  "quando": "2026-12-23T11:11:30.645092",
+  "titulo": "Escova Secadora De Cabelos Soft Beauty Cherry Philco Pec13 1300w 4 Em 1 Seca, Alisa, Modela E Dá Volume",
+  "texto": "*Escova Secadora de Cabelos Soft Beauty Cherry Philco Pec13 1300w 4 em 1 seca, alisa, modela e dá volume*\n\nDe ~R$124~\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1J9sS9R\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653169-MLA99851166997_112025-P.webp",
+  "link": "https://meli.la/1J9sS9R",
+  "produto": "MLB19750535",
+  "publico": null,
+  "preco": 96.37,
   "cupom": null
  }
 ]
