@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T19:30:35.339543",
+  "quando": "2026-12-23T19:52:37.447157",
   "titulo": "ultima rodada da nuvem"
  },
  "3245003": {
@@ -28882,5 +28882,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Armani Beauty Perfume Masculino Stronger With You Parfum 100ml*\n\nDe ~R$1019~\nPor *R$564* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$508*\n\n👉 *Pegar promoção:* https://meli.la/2fQFMmx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_630405-MLA90655514750_082025-P.webp"
+ },
+ "shopee:58253567352": {
+  "quando": "2026-12-23T19:53:02.392660",
+  "titulo": "Faca Cutelo e Camping Artesanal, Aço Inox Afiado com Bainha de Couro Legítimo, Ideal para Desossar Carne e Aventura",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Ag8JuRDRG",
+  "publico": null,
+  "produto": "shopee:58253567352",
+  "preco": 15.99,
+  "shopee": [
+   1412103756,
+   58253567352
+  ],
+  "msg": "Psq5WirJlJYZI0c-wugBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq5WirJlJYZI0c-wugBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspItPrruBhnvqs-1_EBq53iqHP95g-Ces"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Faca Cutelo e Camping Artesanal, Aço Inox Afiado com Bainha de Couro Legítimo, Ideal para Desossar Carne e Aventura*\n\nDe ~R$32~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag8JuRDRG",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260n-mjnui2ml5rls51"
+ },
+ "3353261": {
+  "quando": "2026-12-23T19:54:11.398890",
+  "titulo": "Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte",
+  "link": "https://meli.la/2BRcEjN",
+  "publico": null,
+  "produto": "MLB5088745905",
+  "preco": 42.9,
+  "cupom": null,
+  "msg": "PspckXj0FWPeDq4-wsUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspckXj0FWPeDq4-wsUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrxyvXIErngH2A-1.wBq53iqHP95g-Cew"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp"
  }
 }
