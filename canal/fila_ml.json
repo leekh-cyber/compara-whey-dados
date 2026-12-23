@@ -176,23 +176,6 @@
   }
  },
  {
-  "id": "3351624",
-  "quando": "2026-12-23T10:37:02.209236",
-  "titulo": "Armani Beauty Perfume Masculino Stronger With You Parfum 100ml",
-  "texto": "*Armani Beauty Perfume Masculino Stronger With You Parfum 100ml*\n\nDe ~R$1019~\nPor *R$564* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$508*\n\n👉 *Pegar promoção:* https://meli.la/2fQFMmx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_630405-MLA90655514750_082025-P.webp",
-  "link": "https://meli.la/2fQFMmx",
-  "produto": "MLB46401428",
-  "publico": "masculino",
-  "preco": 564.23,
-  "cupom": {
-   "codigo": "BOASFESTAS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3351785",
   "quando": "2026-12-23T11:11:10.155552",
   "titulo": "Relógio Aço À Prova D'água Opk 6010",
@@ -518,15 +501,32 @@
   }
  },
  {
-  "id": "3353261",
-  "quando": "2026-12-23T19:21:52.328957",
-  "titulo": "Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte",
-  "texto": "*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
-  "link": "https://meli.la/2BRcEjN",
-  "produto": "MLB5088745905",
+  "id": "3353367",
+  "quando": "2026-12-23T19:56:42.024107",
+  "titulo": "Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino",
+  "texto": "*Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino*\n\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GLBhy8",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp",
+  "link": "https://meli.la/2GLBhy8",
+  "produto": "MLB80318360",
   "publico": null,
-  "preco": 42.9,
+  "preco": 58.0,
   "cupom": null
+ },
+ {
+  "id": "3353431",
+  "quando": "2026-12-23T19:56:49.890836",
+  "titulo": "Carregador 35w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte Usb C Carregamento Rápido Cor Branco Premium Hitech",
+  "texto": "*Carregador Turbo UTILIBROX 35W USB-C com Cabo para iPhone 8 a 14, Branco*\n\nDe ~R$89~\nPor *R$40* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/1HBy157\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_943766-MLA113081839970_072026-P.webp",
+  "link": "https://meli.la/1HBy157",
+  "produto": "MLB67289874",
+  "publico": null,
+  "preco": 39.9,
+  "cupom": {
+   "codigo": "MAISOFERTAS35",
+   "id": "73445",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  }
  }
 ]
