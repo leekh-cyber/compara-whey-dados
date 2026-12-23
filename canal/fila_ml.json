@@ -1,29 +1,5 @@
 [
  {
-  "id": "3345785",
-  "quando": "2026-12-21T13:10:41.913271",
-  "titulo": "Caixa de Som JYX Boombox Partybox com 2 Microfones",
-  "texto": "*JYX Caixa De Som Boombox, Caixa Subwoofer De Som Bluetooth Rgb Partybox Com 2 Microfones Para Festas, Karaoke Partybox Profissional com Luzes de Disco, Subwoofers, TWS, RGB, USB/TF/AUX*\n\nDe ~R$1812~\nPor *R$791* 🔥\n\n👉 *Pegar promoção:* https://meli.la/29z1Vwc",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_708492-MLA122544820699_112026-P.webp",
-  "link": "https://meli.la/29z1Vwc",
-  "produto": "MLB51528124",
-  "publico": null,
-  "preco": 791.31,
-  "cupom": null
- },
- {
-  "id": "3345739",
-  "quando": "2026-12-21T13:10:49.770393",
-  "titulo": "Perfume Lab 8 Niche Effervescent 100ml",
-  "texto": "*Perfume Compartilhável Effervescent 100 ml - LAB 8 Niche*\n\nDe ~R$399~\nPor *R$180* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dUFA5P\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_610754-MLA118135764432_102026-P.webp",
-  "link": "https://meli.la/2dUFA5P",
-  "produto": "MLB79265463",
-  "publico": null,
-  "preco": 180.0,
-  "cupom": null
- },
- {
   "id": "3345893",
   "quando": "2026-12-21T13:45:20.031766",
   "titulo": "Relógio Inteligente Smartwatch Gps Autônomo Novante Masculino Feminino Chamadas Bluetooth Preto Esportivo Tática À Prova",
@@ -436,18 +412,6 @@
   "cupom": null
  },
  {
-  "id": "3352092",
-  "quando": "2026-12-23T12:22:08.499622",
-  "titulo": "Kit Conjunto Feminino Fitness (Top Nadador, Legging, Short)",
-  "texto": "*Kit Conjunto Feminino Fitness Top Nadador + Legging + Short Preto G*\n\nDe ~R$144~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HGJEMG\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_913333-MLB116906171910_092026-P.webp",
-  "link": "https://meli.la/2HGJEMG",
-  "produto": "MLB5312278655",
-  "publico": "feminino",
-  "preco": 76.9,
-  "cupom": null
- },
- {
   "id": "3352225",
   "quando": "2026-12-23T12:56:09.433708",
   "titulo": "Kit 4 Camisetas Dry-fit Sandrini",
@@ -493,6 +457,54 @@
   "produto": "MLB65560106",
   "publico": null,
   "preco": 4077.0,
+  "cupom": null
+ },
+ {
+  "id": "3352313",
+  "quando": "2026-12-23T13:31:10.083977",
+  "titulo": "Kit com 12 Pares de Meias Mash Cano Médio",
+  "texto": "*Kit 12 Meias Mash Esportiva Cano Médio Algodão Preto / Branco / Cinza Liso 39-44*\n\nDe ~R$148~\nPor *R$60* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2RSJRrd",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703599-MLB80044731864_102024-P.webp",
+  "link": "https://meli.la/2RSJRrd",
+  "produto": "MLB4470378523",
+  "publico": "masculino",
+  "preco": 59.92,
+  "cupom": null
+ },
+ {
+  "id": "3352311",
+  "quando": "2026-12-23T13:31:22.095268",
+  "titulo": "Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor Iphone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro",
+  "texto": "*Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor iPhone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro*\n\nDe ~R$59~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yW1Vzh\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_897773-MLA119582656788_112026-P.webp",
+  "link": "https://meli.la/1yW1Vzh",
+  "produto": "MLB53212950",
+  "publico": null,
+  "preco": 31.9,
+  "cupom": null
+ },
+ {
+  "id": "3352267",
+  "quando": "2026-12-23T13:31:32.324040",
+  "titulo": "Kit Cobre Leito Colcha Boutis Cama Queen Dulpa Face 3 Peças Porta Travesseiro",
+  "texto": "*Kit Cobre Leito Colcha Boutis Cama Queen Dulpa Face 3 Peças Porta Travesseiro*\n\nDe ~R$119~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fD1osP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611572-MLA117744714719_092026-P.webp",
+  "link": "https://meli.la/1fD1osP",
+  "produto": "MLB78784430",
+  "publico": null,
+  "preco": 69.99,
+  "cupom": null
+ },
+ {
+  "id": "3352307",
+  "quando": "2026-12-23T13:31:38.597800",
+  "titulo": "Kit com 7 Potes Herméticos com Colher Medidora e Etiquetas",
+  "texto": "*Kit 7 Potes Herméticos De Plástico Colher Medidora Etiquetas Transparente*\n\nDe ~R$78~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/259RNsS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_761385-MLB115349156767_072026-P.webp",
+  "link": "https://meli.la/259RNsS",
+  "produto": "MLB4971502863",
+  "publico": null,
+  "preco": 49.9,
   "cupom": null
  }
 ]
