@@ -1,60 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T19:30:34.367690",
+  "quando": "2026-12-24T20:00:39.044777",
   "titulo": "ultima rodada da nuvem"
- },
- "3249971": {
-  "quando": "2026-11-24T20:00:34.613321",
-  "titulo": "Soundbar Subwoofer 180w Bluetooth 3.1 Canais Tomate MTS-2037",
-  "loja": "shopee"
- },
- "3250016": {
-  "quando": "2026-11-24T20:00:36.997743",
-  "titulo": "Celular Samsung Galaxy S25 Ultra 5G, 512GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\"",
-  "loja": "shopee"
- },
- "3249533": {
-  "quando": "2026-11-24T20:00:38.410886",
-  "titulo": "Fralda Descartável Babysec Galinha Pintadinha Premium Mega P - 34 Unidades",
-  "loja": "shopee"
- },
- "3249302": {
-  "quando": "2026-11-24T20:00:39.914823",
-  "titulo": "Water Cooler GStorm HX700 ARGB 360mm 320W Intel AMD",
-  "loja": "shopee"
- },
- "3249989": {
-  "quando": "2026-11-24T20:00:42.174254",
-  "titulo": "Smartphone Realme C100i NFC, Versão Global, Original",
-  "loja": "shopee"
- },
- "3249831": {
-  "quando": "2026-11-24T20:00:44.120837",
-  "titulo": "Kit 5 Toalhas Umedecidas Turminha da Bagunça 600 Folhas (5 pacotes com 120 folhas cada)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5fqaHr51T3",
-  "publico": null,
-  "produto": "shopee:16610445000",
-  "preco": 34.65,
-  "shopee": [
-   604069672,
-   16610445000
-  ],
-  "cupom": null
- },
- "3249981": {
-  "quando": "2026-11-24T20:01:52.118890",
-  "titulo": "Kit 2 Calças Legging Flare Bailarina Boca De Sino Cós Alto",
-  "link": "https://meli.la/234iYxs",
-  "publico": "feminino",
-  "produto": "MLB6303817418",
-  "preco": 48.0,
-  "cupom": {
-   "codigo": "SEMPREML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3251169": {
   "quando": "2026-11-25T08:00:34.849341",
@@ -25556,14 +25503,6 @@
    1240652277,
    58251519281
   ],
-  "msg": "PsrZu5.mwxxdRSo-wpMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrZu5.mwxxdRSo-wpMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsovbpR_r7Ih_QQ-13ABq53iqHP95g-CYA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável*\n\nDe ~R$69~\nA partir de *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9wNKwd4f",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi59t0ifxfk25c",
-  "conferido": "2026-12-23T09:04:23.848354",
   "encerrada": "2026-12-23T09:04:38.616042"
  },
  "3347094": {
@@ -25573,15 +25512,7 @@
   "publico": "masculino",
   "produto": "MLB4013864997",
   "preco": 32.87,
-  "cupom": null,
-  "msg": "PsopBXexKVB4VWo-wvkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsopBXexKVB4VWo-wvkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqf8dtIszFMrGA-1_MBq53iqHP95g-CYE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43*\n\nDe ~R$60~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2tydqYD\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.webp",
-  "conferido": "2026-12-23T16:33:31.989209"
+  "cupom": null
  },
  "shopee:20452224775": {
   "quando": "2026-12-22T08:01:02.923333",
@@ -27689,7 +27620,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino*\n\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GLBhy8",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp",
-  "conferido": "2026-12-24T14:03:17.497701"
+  "conferido": "2026-12-24T20:03:42.553275"
  },
  "shopee:22999372705": {
   "quando": "2026-12-24T08:30:59.155644",
@@ -27876,7 +27807,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga*\n\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHTL0aFr1",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mrn0vckep4at4e",
-  "conferido": "2026-12-24T17:03:19.902526"
+  "conferido": "2026-12-24T20:03:39.332280"
  },
  "3354387": {
   "quando": "2026-12-24T10:32:04.670155",
@@ -27919,7 +27850,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador De Ar Portátil Para Escritório Umidificador Com Led e Reservatório De Água*\n\nDe ~R$52~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiMNXw7Kn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu44eeyq94aqe6",
-  "conferido": "2026-12-24T17:03:20.826698"
+  "conferido": "2026-12-24T20:03:39.748976"
  },
  "3354561": {
   "quando": "2026-12-24T11:02:12.757824",
@@ -28158,7 +28089,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pasta De Amendoim Integral Vários Sabores Maniforce*\n\nDe ~R$27~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLy9QA446",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554",
-  "conferido": "2026-12-24T17:03:20.563021"
+  "conferido": "2026-12-24T20:03:39.564596"
  },
  "3354936": {
   "quando": "2026-12-24T14:02:10.927224",
@@ -28174,7 +28105,8 @@
    "120363411869793766@newsletter": "PspEpI.XQC61swg-18YBq53iqHP95g-Cgc"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
+  "conferido": "2026-12-24T20:03:39.984661"
  },
  "shopee:20898029183": {
   "quando": "2026-12-24T14:30:58.761303",
@@ -28389,7 +28321,8 @@
    "120363411869793766@newsletter": "PsoIx.nX.NCFIwo-12cBq53iqHP95g-ChI"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa*\n\nDe ~R$57~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEVXce50v",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
+  "conferido": "2026-12-24T20:03:39.005361"
  },
  "3355298": {
   "quando": "2026-12-24T17:02:14.376126",
@@ -28601,5 +28534,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe 9pm Afnan Masculino 100ML*\n\nDe ~R$324~\nPor *R$213* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NhXhDn\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_883855-MLA113719306613_062026-P.webp"
+ },
+ "shopee:18297687418": {
+  "quando": "2026-12-24T20:01:22.829921",
+  "titulo": "Projetor 4K HD 150 Polegadas Celular, Xbox, PS, Pc, Wifi HY300 Pro Magcubic Envio Imediato",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7pvqib5pdq",
+  "publico": null,
+  "produto": "shopee:18297687418",
+  "preco": 220.0,
+  "shopee": [
+   1066052934,
+   18297687418
+  ],
+  "msg": "PspOKgwk7sp9FgA-wuEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspOKgwk7sp9FgA-wuEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspIxzbTsPgWMD8-1wMBq53iqHP95g-Ch4"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Projetor 4K HD 150 Polegadas Celular, Xbox, PS, Pc, Wifi HY300 Pro Magcubic Envio Imediato*\n\nDe ~R$500~\nPor *R$220* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvqib5pdq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meph30jn0vszaa"
+ },
+ "3352526": {
+  "quando": "2026-12-24T20:02:32.543319",
+  "titulo": "Iluminação Interior Neon Carro Kit 09 Leds Rgb",
+  "link": "https://meli.la/1D4LqFA",
+  "publico": null,
+  "produto": "MLB5665986460",
+  "preco": 31.59,
+  "cupom": null,
+  "msg": "PsrlIZ7e7lPPyeE-wrQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrlIZ7e7lPPyeE-wrQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoKEKLvHd3nMLo-1zQBq53iqHP95g-Ch8"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Iluminação Interior Neon Carro Kit 09 Leds Rgb*\n\nDe ~R$49~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1D4LqFA",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp"
  }
 }
