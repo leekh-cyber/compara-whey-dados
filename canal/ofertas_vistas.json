@@ -1,45 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T13:30:32.566305",
+  "quando": "2026-12-24T14:00:38.563566",
   "titulo": "ultima rodada da nuvem"
- },
- "3248386": {
-  "quando": "2026-11-24T14:00:35.077475",
-  "titulo": "Atualizado Projetor Smart HY 320 HY300 Android Full HD 1080x720 Bluetooth Wi-fi ATLAS",
-  "loja": "shopee"
- },
- "3248364": {
-  "quando": "2026-11-24T14:00:40.564594",
-  "titulo": "Whey Blend Protein Concentrado e Isolado 900g Soldiers Nutrition Suplemento Proteína Muscular Recuperação",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/40iLu40yj5",
-  "publico": null,
-  "produto": "shopee:22736025276",
-  "preco": 78.9,
-  "shopee": [
-   347988064,
-   22736025276
-  ],
-  "cupom": null
- },
- "3248321": {
-  "quando": "2026-11-24T14:00:38.257916",
-  "titulo": "Cadeira Escritório Ergonômica Malha Respirável Zurich Apoio De Pés Retrátil Apoio De Cabeça Suporte Lombar Reclinável",
-  "loja": "shopee"
- },
- "3248317": {
-  "quando": "2026-11-24T14:01:50.646038",
-  "titulo": "Tênis Nike Downshifter 14 Feminino Rosa 36 Br",
-  "link": "https://meli.la/14xvJo2",
-  "publico": "feminino",
-  "produto": "MLB7917514534",
-  "preco": 315.78,
-  "cupom": {
-   "codigo": "VOCEDEZ",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3248461": {
   "quando": "2026-11-24T14:30:32.382930",
@@ -25623,14 +25585,7 @@
   "shopee": [
    1540426526,
    23998894588
-  ],
-  "msg": "PspZw.rEazdpwZY-1x4Bq53iqHP95g-CWU",
-  "msgs": {
-   "120363411869793766@newsletter": "PspZw.rEazdpwZY-1x4Bq53iqHP95g-CWU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sanduicheira Elétrica e Grill Família 2 em 1 - Inox antiaderente - 750W Oliver Home*\n\nDe ~R$150~\nA partir de *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5Av0MKQLu6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-muv4jw2jgwle86",
-  "conferido": "2026-12-23T11:04:22.316767"
+  ]
  },
  "3345920": {
   "quando": "2026-12-21T14:03:53.414995",
@@ -28287,7 +28242,8 @@
    "120363411869793766@newsletter": "Pso67Z8CMhzOn8M-10MBq53iqHP95g-Ce4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino*\n\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GLBhy8",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp",
+  "conferido": "2026-12-24T14:03:17.497701"
  },
  "shopee:22999372705": {
   "quando": "2026-12-24T08:30:59.155644",
@@ -28511,7 +28467,8 @@
    "120363411869793766@newsletter": "PsoBIfFBy7vaRhE-15gBq53iqHP95g-Cfo"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador De Ar Portátil Para Escritório Umidificador Com Led e Reservatório De Água*\n\nDe ~R$52~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiMNXw7Kn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu44eeyq94aqe6"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu44eeyq94aqe6",
+  "conferido": "2026-12-24T14:03:17.123603"
  },
  "3354561": {
   "quando": "2026-12-24T11:02:12.757824",
@@ -28718,5 +28675,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camiseta Blusa Feliz Ano Novo Reveillon Unissex 01 Unid*\n\nDe ~R$58~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RMQtJ3",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_741172-MLB120418523413_102026-P.webp"
+ },
+ "shopee:8337843814": {
+  "quando": "2026-12-24T14:01:03.864899",
+  "titulo": "Pasta De Amendoim Integral Vários Sabores Maniforce",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4LLy9QA446",
+  "publico": null,
+  "produto": "shopee:8337843814",
+  "preco": 16.9,
+  "shopee": [
+   409969707,
+   8337843814
+  ],
+  "msg": "PsqYbL8RvlNNgwY-wvUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqYbL8RvlNNgwY-wvUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrsTSZEprnJ2Kg-18QBq53iqHP95g-CgY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pasta De Amendoim Integral Vários Sabores Maniforce*\n\nDe ~R$27~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLy9QA446",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554"
+ },
+ "3354936": {
+  "quando": "2026-12-24T14:02:10.927224",
+  "titulo": "Kit 3 Bermudas Lisas Voker",
+  "link": "https://meli.la/28quE5a",
+  "publico": "masculino",
+  "produto": "MLB3443829616",
+  "preco": 71.67,
+  "cupom": null,
+  "msg": "PsrlKquVRuBIAlc-woMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrlKquVRuBIAlc-woMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspEpI.XQC61swg-18YBq53iqHP95g-Cgc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp"
  }
 }
