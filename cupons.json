@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-12-23T19:58-03:00",
+  "atualizado": "2026-12-24T13:31-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
-      "codigo": "PRECOSPECIALML30",
+      "codigo": "ECONOMIZAMAIS30",
       "pct": 30,
       "fixo": null,
       "minimo": 1.0,
@@ -15,7 +15,7 @@
       "publicado": "2026-12-23T00:00-03:00"
     },
     {
-      "codigo": "ECONOMIZAMAIS30",
+      "codigo": "PRECOSPECIALML30",
       "pct": 30,
       "fixo": null,
       "minimo": 1.0,
