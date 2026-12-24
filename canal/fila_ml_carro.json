@@ -1,17 +1,5 @@
 [
  {
-  "id": "3348605",
-  "quando": "2026-12-22T11:30:24.358944",
-  "titulo": "Capa De Chuva Motoqueiro Impermeável Com Faixa Refletiva",
-  "texto": "*Capa De Chuva Motoqueiro Impermeável Com Faixa Refletiva*\n\nDe ~R$69~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uNhwg8\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_868777-MLB118739014392_102026-P.webp",
-  "link": "https://meli.la/2uNhwg8",
-  "produto": "MLB5445729725",
-  "publico": null,
-  "preco": 38.7,
-  "cupom": null
- },
- {
   "id": "3348818",
   "quando": "2026-12-22T12:05:53.823968",
   "titulo": "Tapete Borracha Para Hb20 2018 A 2026 3 Peças Bordado Preto 2018 2019 2020 2021 2022 2023 2024 2025 2026",
@@ -486,5 +474,34 @@
   "publico": null,
   "preco": 29.95,
   "cupom": null
+ },
+ {
+  "id": "3354754",
+  "quando": "2026-12-24T11:58:58.946228",
+  "titulo": "Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido Cor Preto",
+  "texto": "*Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido Cor Preto*\n\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LN2YLS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846452-MLA116322235919_082026-P.webp",
+  "link": "https://meli.la/2LN2YLS",
+  "produto": "MLB75662195",
+  "publico": null,
+  "preco": 110.0,
+  "cupom": null
+ },
+ {
+  "id": "3354284",
+  "quando": "2026-12-24T11:59:05.361511",
+  "titulo": "Compressor Calibrador De Ar Digital Mini Portátil - #anúncio",
+  "texto": "*Mini Compressor De Ar Digital Portátil Para Pneus Recarregável Com Lanterna Carro Moto Bolas*\n\nDe ~R$99~\nPor *R$67* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$53*\n\n👉 *Pegar promoção:* https://meli.la/28iMbEj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_943711-MLA109790901713_032026-P.webp",
+  "link": "https://meli.la/28iMbEj",
+  "produto": "MLB67409469",
+  "publico": null,
+  "preco": 66.59,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
