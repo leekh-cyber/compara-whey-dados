@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T18:30:32.085893",
+  "quando": "2026-12-24T19:00:37.900515",
   "titulo": "ultima rodada da nuvem"
- },
- "3249769": {
-  "quando": "2026-11-24T19:00:37.023956",
-  "titulo": "Kit 6 Peças Conjunto Infantil Feminino Tam. 1 a 7 anos",
-  "loja": "shopee"
- },
- "3249828": {
-  "quando": "2026-11-24T19:00:37.810596",
-  "titulo": "Churrasqueira a Carvão Grande Profissional, Defumador Portátil com Rodas e Termômetro",
-  "loja": "shopee"
- },
- "3249286": {
-  "quando": "2026-11-24T19:00:38.515020",
-  "titulo": "Tinta Acrílica Fosco Coral 16L Diversas Cores",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6fj7PZ3Qvc",
-  "publico": null,
-  "produto": "shopee:16492030091",
-  "preco": 307.99,
-  "shopee": [
-   717380864,
-   16492030091
-  ],
-  "cupom": {
-   "codigo": "ESPETACULO50",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-25T09:04:11.520577"
- },
- "3249711": {
-  "quando": "2026-11-24T19:01:44.437000",
-  "titulo": "Blusa Feminina Manga Evasê Em Viscose Creponada Hering",
-  "link": "https://meli.la/13kAA5T",
-  "publico": "feminino",
-  "produto": "MLB3660963707",
-  "preco": 80.99,
-  "cupom": null
  },
  "3249934": {
   "quando": "2026-11-24T19:30:30.275722",
@@ -25569,14 +25530,7 @@
   "titulo": "Cupom Mercado Livre: R$ 100 OFF acima de R$ 1.000",
   "id": "73780",
   "publicado": "2026-12-21T15:04:42-03:00",
-  "ate": "2027-01-01T23:59:59-0300",
-  "msg": "Psr.Ht0u9bxlFHw-wpQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr.Ht0u9bxlFHw-wpQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso8xO6q0bJCUqc-1ygBq53iqHP95g-CXs"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*R$100 OFF acima de R$1000*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2027-01-01T23:59:59-0300"
  },
  "shopee:3175146832": {
   "quando": "2026-12-21T19:02:07.859028",
@@ -25589,15 +25543,7 @@
   "shopee": [
    346235717,
    3175146832
-  ],
-  "msg": "PspDutQl0gKJGrU-wt4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspDutQl0gKJGrU-wt4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsodQ2gjGNdV1ts-1wwBq53iqHP95g-CXw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Tapete Sala 2,00x1,50 Peludo 4 Cm De Altura Shaggy Promoção*\n\nDe ~R$119~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXr5ZJDOF",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mly2l74vy39cce",
-  "conferido": "2026-12-23T18:03:33.890676"
+  ]
  },
  "3346236": {
   "quando": "2026-12-21T19:03:16.172285",
@@ -25612,14 +25558,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "Psr_BFqQJXgZRC8-woMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr_BFqQJXgZRC8-woMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp2Z_J3rqkYUKA-1wABq53iqHP95g-CX0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino L'eau De Lily Soleil 75ml De O Boticário*\n\nDe ~R$229~\nPor *R$160* 🔥\n\n🎟️ Cupom: *DHIEBAK*\n\n👉 *Pegar promoção:* https://meli.la/1NH8i1s\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682397-MLU75559572232_042024-P.webp",
-  "conferido": "2026-12-22T08:34:01.406595",
   "encerrada": "2026-12-22T08:34:14.855207"
  },
  "shopee:22795171502": {
@@ -27087,7 +27025,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Extratora e Higienizadora Portatil WAP SpotCleaner W3 1450W*\n\nDe ~R$1195~\nPor *R$598* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX8dXJIRS",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g6-mpdlazjzzaq5f5",
-  "conferido": "2026-12-24T16:03:16.723033"
+  "conferido": "2026-12-24T19:03:20.585483"
  },
  "3351986": {
   "quando": "2026-12-23T12:02:13.565266",
@@ -27426,7 +27364,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Lâmpada Ventilador de Teto 52CM E27 120W 6 Hélices Controle Remoto Luz Branca LED Silencioso*\n\nDe ~R$119~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9zIdW6Sw",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82590-mwev4lctm51ea4",
-  "conferido": "2026-12-24T16:03:17.729351"
+  "conferido": "2026-12-24T19:03:20.981106"
  },
  "3352657": {
   "quando": "2026-12-23T16:02:20.952847",
@@ -27665,7 +27603,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg  Pfoa Free Vanila Premium*\n\nDe ~R$653~\nA partir de *R$353* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTPhI7tDU",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
-  "conferido": "2026-12-24T16:03:16.914311"
+  "conferido": "2026-12-24T19:03:20.788219"
  },
  "3353060": {
   "quando": "2026-12-23T19:02:07.063853",
@@ -27874,7 +27812,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*NESCAFÉ DOLCE GUSTO Mochaccino Lajotinha Kopenhagen - 10 CÁPSULAS*\n\nDe ~R$29~\nPor *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115VqlZLJm",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g1-mgscbeusswlo8c",
-  "conferido": "2026-12-24T16:03:16.139484"
+  "conferido": "2026-12-24T19:03:20.326547"
  },
  "3352792": {
   "quando": "2026-12-24T09:03:15.281049",
@@ -27912,7 +27850,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 15 unid Sachê Friskies Alimento Úmido Gatos Carne Frango Atum Peixe Branco Cordeiro Salmão Peru*\n\nDe ~R$57~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907nPSgqvP",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mut4i4hfcjczb9",
-  "conferido": "2026-12-24T16:03:17.954317"
+  "conferido": "2026-12-24T19:03:21.198622"
  },
  "3354193": {
   "quando": "2026-12-24T09:32:16.598013",
@@ -28204,7 +28142,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Patinete Infantil Dobrável com Assento e LED Brilhantes Menina e Menino*\n\nDe ~R$404~\nPor *R$186* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3J1GI7v",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mr2w4756dhja7b",
-  "conferido": "2026-12-24T16:03:18.295723"
+  "conferido": "2026-12-24T19:03:21.395590"
  },
  "3354862": {
   "quando": "2026-12-24T13:02:19.517005",
@@ -28220,7 +28158,8 @@
    "120363411869793766@newsletter": "Psp9AqAxurXCKzQ-18EBq53iqHP95g-CgM"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Opk Relógio De Pulso Masculino Nautilus Replica Homage 6055 Prateado Azul*\n\nDe ~R$212~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1o7EU8y",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_657630-MLB112737284871_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_657630-MLB112737284871_062026-P.webp",
+  "conferido": "2026-12-24T19:03:21.632395"
  },
  "shopee:22999395063": {
   "quando": "2026-12-24T13:31:18.249547",
@@ -28430,7 +28369,8 @@
    "120363411869793766@newsletter": "Psq3x0RzrMK3IZ4-1xEBq53iqHP95g-Cg4"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100*\n\nDe ~R$150~\nPor *R$95* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJlENfMGs",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-muw81gu2o9hf5b"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-muw81gu2o9hf5b",
+  "conferido": "2026-12-24T19:03:19.929943"
  },
  "3355010": {
   "quando": "2026-12-24T16:02:09.272196",
@@ -28642,5 +28582,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de som bluetooth 5.4 sabala 200w 36H Portátil app eq ipx6 tws Potente DR-909 39000mAh Hifi EQ Estéreo 35hz - 20khz cor preto*\n\nDe ~R$1995~\nPor *R$1051* 🔥 no pix\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$1014*\n\n👉 *Pegar promoção:* https://meli.la/2QaVohJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_677836-MLA121982996719_112026-P.webp"
+ },
+ "shopee:58269277355": {
+  "quando": "2026-12-24T19:01:02.352356",
+  "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Ag9lFKXqt",
+  "publico": null,
+  "produto": "shopee:58269277355",
+  "preco": 21.99,
+  "shopee": [
+   1921399168,
+   58269277355
+  ],
+  "msg": "PsolYbbGzLtz5Ac-wtcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsolYbbGzLtz5Ac-wtcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqwT03tf7DpTj8-18cBq53iqHP95g-Cho"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag9lFKXqt",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1"
+ },
+ "3352656": {
+  "quando": "2026-12-24T19:02:13.232048",
+  "titulo": "Perfume Lattafa Bade e Al Oud For Glory EDP 100ml",
+  "link": "https://meli.la/2ogeg9W",
+  "publico": null,
+  "produto": "MLB19671423",
+  "preco": 172.0,
+  "cupom": {
+   "codigo": "IDMELI356",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqRUL8H6cqko_w-wnIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqRUL8H6cqko_w-wnIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoJWaCAhjaWyVY-1.gBq53iqHP95g-Chs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Bade'e Al Oud Oud For Glory Original 100Ml*\n\nDe ~R$308~\nPor *R$172* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$154*\n\n👉 *Pegar promoção:* https://meli.la/2ogeg9W\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_724800-MLU72753843962_112023-P.webp"
  }
 }
