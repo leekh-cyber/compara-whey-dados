@@ -1,53 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T10:30:32.083609",
+  "quando": "2026-12-24T11:00:36.276263",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:BEMESTAR": {
-  "quando": "2026-11-24T11:00:35.103284",
-  "titulo": "15% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72484",
-  "publicado": "2026-11-24T09:07:20-03:00",
-  "ate": "2026-11-24T23:59:59-0300",
-  "encerrada": "2026-11-25T08:03:04.611481"
- },
- "3247353": {
-  "quando": "2026-11-24T11:01:44.468001",
-  "titulo": "Ventilador de Mesa Prime Air Maxx Force 6 Pás 60W",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVd8jObyq",
-  "publico": null,
-  "produto": "shopee:22197514607",
-  "preco": 100.0,
-  "shopee": [
-   811879342,
-   22197514607
-  ],
-  "cupom": null
- },
- "3247233": {
-  "quando": "2026-11-24T11:01:42.000948",
-  "titulo": "Tinta Acrílica Fosco Coral 16L Diversas Cores",
-  "loja": "shopee"
- },
- "3247300": {
-  "quando": "2026-11-24T11:01:43.143578",
-  "titulo": "Fritadeira Air Fryer Britânia 4,2L Dura Mais 1500W",
-  "loja": "shopee"
- },
- "3247287": {
-  "quando": "2026-11-24T11:02:50.715706",
-  "titulo": "Tênis Lacoste Backcourt",
-  "link": "https://meli.la/1WH6TRV",
-  "publico": "masculino",
-  "produto": "MLB4286618047",
-  "preco": 179.55,
-  "cupom": {
-   "codigo": "OFICIAIS2411",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3247107": {
   "quando": "2026-11-24T11:30:32.766956",
@@ -25707,14 +25661,6 @@
    1316514850,
    19599371681
   ],
-  "msg": "PsqqU.b.eNmfs2g-wgEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqqU.b.eNmfs2g-wgEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoPNIFoxAmtQ6Y-15YBq53iqHP95g-CVg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Piscina Estrutural 4678L Circular Deluxe + Filtro 110V ou 220V + Capa + Forro Bestway*\n\nDe ~R$2300~\nPor *R$989* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2Sy4xcK8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-muj8b9q7hreq23",
-  "conferido": "2026-12-22T09:04:57.688367",
   "encerrada": "2026-12-22T09:05:12.069872"
  },
  "3345204": {
@@ -25724,15 +25670,7 @@
   "publico": "masculino",
   "produto": "MLB21679343",
   "preco": 99.99,
-  "cupom": null,
-  "msg": "PsrVwqfe1KppgZU-wlMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrVwqfe1KppgZU-wlMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso9Tt7gDhJ5COU-1zkBq53iqHP95g-CVk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Polo Wear Robert 100ml Masculino*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/111z4Ae\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_790539-MLA83383972691_032025-P.webp",
-  "conferido": "2026-12-23T09:34:22.543993"
+  "cupom": null
  },
  "cupom:73767": {
   "quando": "2026-12-21T11:30:36.579848",
@@ -26996,7 +26934,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisas Agro Camiseta Térmica Proteção Uv Pecuária*\n\nDe ~R$107~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1C3SnbH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_626153-MLB80141515467_102024-P.webp",
-  "conferido": "2026-12-23T22:01:03.431328"
+  "conferido": "2026-12-24T11:03:22.822913"
  },
  "shopee:23393173375": {
   "quando": "2026-12-22T14:01:22.235805",
@@ -27039,7 +26977,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000mAh Bivolt Kit Chave Completo Com Maleta brocas chaves carregador*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xbsy3B\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_811925-MLA107404790312_032026-P.webp",
-  "conferido": "2026-12-23T22:31:11.040886"
+  "conferido": "2026-12-24T11:03:28.559033"
  },
  "shopee:23694359005": {
   "quando": "2026-12-22T14:30:59.780322",
@@ -27471,7 +27409,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino*\n\nDe ~R$1048~\nPor *R$650* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n\n👉 *Pegar promoção:* https://meli.la/2iyBnXZ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957388-MLA45187812752_032021-P.webp",
-  "conferido": "2026-12-23T22:01:00.894101"
+  "conferido": "2026-12-24T11:03:19.753763"
  },
  "shopee:58207656202": {
   "quando": "2026-12-22T20:01:03.814049",
@@ -27509,7 +27447,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Dora Aventureira - Pelúcia Interativa - Macaco Botas - 4798*\n\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Rf5NM9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_835733-MLA113735996296_072026-P.webp",
-  "conferido": "2026-12-23T22:01:06.077180"
+  "conferido": "2026-12-24T11:03:25.643349"
  },
  "cupom:PRECOSPECIALML30": {
   "quando": "2026-12-23T08:00:39.251438",
@@ -27700,7 +27638,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml*\n\nDe ~R$1439~\nPor *R$636* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$572*\n\n👉 *Pegar promoção:* https://meli.la/1tSi5dt\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748879-MLA121089437956_122026-P.webp",
-  "conferido": "2026-12-23T22:31:19.774115"
+  "conferido": "2026-12-24T11:03:35.315403"
  },
  "shopee:21399546341": {
   "quando": "2026-12-23T10:01:04.305299",
@@ -28258,7 +28196,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Bidaya Parfums Aisha Princess Edp 100ml Feminino*\n\nDe ~R$387~\nPor *R$231* 🔥\n\n🎟️ Cupom: *IDMELI356*\n💸 Com o cupom: *R$207*\n\n👉 *Pegar promoção:* https://meli.la/29gMDQk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_675598-MLB121215104213_112026-P.webp",
-  "conferido": "2026-12-23T22:31:16.892885"
+  "conferido": "2026-12-24T11:03:32.498436"
  },
  "shopee:58259054290": {
   "quando": "2026-12-23T16:31:08.483575",
@@ -28598,7 +28536,8 @@
    "120363411869793766@newsletter": "Psr9tvN7fZK.5WQ-1ycBq53iqHP95g-Ce0"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo de Glitter Sandália Com Brilhantes Feminina - Envio Imediato*\n\nDe ~R$44~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjsX1gqme",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrp8mout97no42"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrp8mout97no42",
+  "conferido": "2026-12-24T11:03:19.246277"
  },
  "3353485": {
   "quando": "2026-12-24T08:02:47.466003",
@@ -28819,5 +28758,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino*\n\nDe ~R$869~\nPor *R$539* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$480*\n\n👉 *Pegar promoção:* https://meli.la/1LQ7BqH\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp"
+ },
+ "shopee:58253866047": {
+  "quando": "2026-12-24T11:01:03.049449",
+  "titulo": "Ventilador De Ar Portátil Para Escritório Umidificador Com Led e Reservatório De Água",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1LiMNXw7Kn",
+  "publico": null,
+  "produto": "shopee:58253866047",
+  "preco": 21.48,
+  "shopee": [
+   1278493331,
+   58253866047
+  ],
+  "msg": "Pso_GQnqe7XGboQ-wrIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso_GQnqe7XGboQ-wrIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoBIfFBy7vaRhE-15gBq53iqHP95g-Cfo"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador De Ar Portátil Para Escritório Umidificador Com Led e Reservatório De Água*\n\nDe ~R$52~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiMNXw7Kn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu44eeyq94aqe6"
+ },
+ "3354561": {
+  "quando": "2026-12-24T11:02:12.757824",
+  "titulo": "Kit 9 Pares de Meias Kappa Invisíveis",
+  "link": "https://meli.la/27bwa39",
+  "publico": "masculino",
+  "produto": "MLB4969918141",
+  "preco": 56.99,
+  "cupom": null,
+  "msg": "PsoyyhUCJoYgi2k-wpABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoyyhUCJoYgi2k-wpABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqID5qOSxx6Tic-18YBq53iqHP95g-Cfs"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp"
  }
 }
