@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T13:03:31.288168",
+  "quando": "2026-12-24T13:33:35.873528",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1152,14 +1152,7 @@
   "publico": null,
   "produto": "MLB64690346",
   "preco": 58.9,
-  "cupom": null,
-  "msg": "Pso8xfyTcARxnWY-wqIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso8xfyTcARxnWY-wqIBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Para Carro Forrada Impermeável 100% Proteção Anti Raios Uv, Sol, Poeira, Riscos, Chuva Diversos Tamanhos P M e G Sumo*\n\nDe ~R$99~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1MYa8fn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742926-MLA116270602221_082026-P.webp",
-  "conferido": "2026-12-23T09:34:44.713835"
+  "cupom": null
  },
  "3345956": {
   "quando": "2026-12-21T14:33:51.917697",
@@ -1953,5 +1946,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Remendo Metal Reparo Macarrão Pneu Carro Moto C/ Maleta*\n\nDe ~R$55~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Urupnx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_614899-MLB111668050633_052026-P.webp"
+ },
+ "3354312": {
+  "quando": "2026-12-24T13:33:36.828781",
+  "titulo": "Kit 4 Piscas Seta Âmbar Cg Titan Fan 125 150 20002012 Kit 4 Piscas",
+  "link": "https://meli.la/228Q1QK",
+  "publico": null,
+  "produto": "MLB8078298578",
+  "preco": 39.99,
+  "cupom": null,
+  "msg": "PsrnakKifTRH3L8-wngBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrnakKifTRH3L8-wngBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Piscas Seta Âmbar Cg Titan Fan 125 150 2000/2012 Kit 4 Piscas*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/228Q1QK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644729-MLB121012953950_112026-P.webp"
  }
 }
