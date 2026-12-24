@@ -1,29 +1,5 @@
 [
  {
-  "id": "3347956",
-  "quando": "2026-12-22T08:35:18.169531",
-  "titulo": "Macaco Para Carro Idraulico 1.5t Com Chave Para Carro",
-  "texto": "*Macaco Para Carro Idraulico 1.5t Com Chave Para Carro*\n\nDe ~R$135~\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2N9iy2W",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_832642-MLB123385842607_122026-P.webp",
-  "link": "https://meli.la/2N9iy2W",
-  "produto": "MLB4968154573",
-  "publico": null,
-  "preco": 63.99,
-  "cupom": null
- },
- {
-  "id": "3347894",
-  "quando": "2026-12-22T08:35:34.256882",
-  "titulo": "Reservatório Agua Toro Renegade Compass 1.8 2.0 Flex Diesel",
-  "texto": "*Reservatório Agua Toro Renegade Compass 1.8 2.0 Flex Diesel*\n\nDe ~R$149~\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1U8Ln4g",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_764064-MLB99895631948_122025-P.webp",
-  "link": "https://meli.la/1U8Ln4g",
-  "produto": "MLB5406463790",
-  "publico": null,
-  "preco": 72.69,
-  "cupom": null
- },
- {
   "id": "3348084",
   "quando": "2026-12-22T09:10:38.328423",
   "titulo": "Suporte De Smartphone Veicular Ventilação Firme Sem Trepidação Preto",
@@ -454,18 +430,6 @@
   "cupom": null
  },
  {
-  "id": "3353485",
-  "quando": "2026-12-23T20:31:29.533531",
-  "titulo": "Kit 5 Pincel Para Lavação Detalhamento Automotivos Motos",
-  "texto": "*Kit 5 Pincel Para Lavação Detalhamento Automotivos Motos*\n\nDe ~R$36~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PY3MJ1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_871397-MLB115284635227_072026-P.webp",
-  "link": "https://meli.la/1PY3MJ1",
-  "produto": "MLB2043291057",
-  "publico": null,
-  "preco": 15.9,
-  "cupom": null
- },
- {
   "id": "3353571",
   "quando": "2026-12-23T21:41:11.742986",
   "titulo": "Compressor De Ar Portátil Quantacore Com Power Bank Usb-c Para Carro E Moto Preto",
@@ -478,15 +442,32 @@
   "cupom": null
  },
  {
-  "id": "3353699",
-  "quando": "2026-12-23T22:51:11.679955",
-  "titulo": "Capacete Moto Fechado Mormaii M1 Integral Preto Fosco Esportivo Viseira Transparente Selo Inmetro",
-  "texto": "*Capacete Moto Fechado Mormaii M1 Integral Preto Fosco Esportivo Viseira Transparente Selo Inmetro*\n\nDe ~R$779~\nPor *R$484* 🔥\n\n👉 *Pegar promoção:* https://meli.la/192jdSi\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_807895-MLB120301683961_102026-P.webp",
-  "link": "https://meli.la/192jdSi",
-  "produto": "MLB3826328615",
+  "id": "3354163",
+  "quando": "2026-12-24T09:04:12.805696",
+  "titulo": "Kit 3 Em 1 Motociclista Luva Respirável Moto Touch Screen, Balaclava Respirável E Manga Protetora De Braço Uv, Acessório",
+  "texto": "*Kit 3 Em 1 Motociclista Luva Respirável Moto Touch Screen, Balaclava Respirável E Manga Protetora De Braço Uv, Acessórios Versáteis, Ideal Para Motocicleta E Motocross*\n\nDe ~R$56~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13SJQ8S",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_707642-MLA123517054807_122026-P.webp",
+  "link": "https://meli.la/13SJQ8S",
+  "produto": "MLB86844598",
   "publico": null,
-  "preco": 484.03,
+  "preco": 39.32,
   "cupom": null
+ },
+ {
+  "id": "3354189",
+  "quando": "2026-12-24T09:04:19.795238",
+  "titulo": "Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Pretobranco Global",
+  "texto": "*Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Preto/branco Global*\n\nPor *R$30* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/31HR3xh",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_654404-MLB109102836250_042026-P.webp",
+  "link": "https://meli.la/31HR3xh",
+  "produto": "MLB4578117445",
+  "publico": null,
+  "preco": 29.99,
+  "cupom": {
+   "codigo": "LEVEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
