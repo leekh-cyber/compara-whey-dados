@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T14:00:38.563566",
+  "quando": "2026-12-24T14:30:35.516610",
   "titulo": "ultima rodada da nuvem"
- },
- "3248461": {
-  "quando": "2026-11-24T14:30:32.382930",
-  "titulo": "Suporte Articulado de Mesa para Monitor Compativel Com Telas de Até 32 Polegadas Fitter",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3Vm5LCHzNI",
-  "publico": null,
-  "produto": "shopee:23893740469",
-  "preco": 112.9,
-  "shopee": [
-   1051446617,
-   23893740469
-  ],
-  "cupom": null
- },
- "3248496": {
-  "quando": "2026-11-24T14:30:31.333839",
-  "titulo": "Placa Mãe ASRock B650M-HM.2+ Chipset B650 AMD AM5 mATX DDR5",
-  "loja": "shopee"
- },
- "3248453": {
-  "quando": "2026-11-24T14:31:39.735606",
-  "titulo": "Kit 10 Cuecas Masculinas Boxer Microfibra Polo Wear Sortido",
-  "link": "https://meli.la/2eP7DpG",
-  "publico": "masculino",
-  "produto": "MLB4161657131",
-  "preco": 91.75,
-  "cupom": {
-   "codigo": "VOCEDEZ",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3248635": {
   "quando": "2026-11-24T15:00:38.516059",
@@ -25595,14 +25562,6 @@
   "produto": "MLB4654200365",
   "preco": 53.91,
   "cupom": null,
-  "msg": "PsqWzuAZ0BtrZ2I-wv0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqWzuAZ0BtrZ2I-wv0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq9PgiV2NJjt1E-19kBq53iqHP95g-CWY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Cuecas Nautica Boxer Microfibra Masculino Preta Liso M*\n\nDe ~R$89~\nPor *R$54* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2FxXZtj\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_622234-MLB111045821641_042026-P.webp",
-  "conferido": "2026-12-22T09:05:49.331251",
   "encerrada": "2026-12-22T09:06:03.881383"
  },
  "shopee:23499422626": {
@@ -25616,15 +25575,7 @@
   "shopee": [
    863590407,
    23499422626
-  ],
-  "msg": "Psqp.P0uDBTHjos-wuMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqp.P0uDBTHjos-wuMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoX_paoi5cZrAA-18UBq53iqHP95g-CWc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Churrasco 9 peças Personalizado Estojo Tábua Faca Garfo Nome Time Logo*\n\nDe ~R$249~\nA partir de *R$187* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKd6XqI85b",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mppfnenpi60y4d",
-  "conferido": "2026-12-23T11:04:22.803660"
+  ]
  },
  "3345668": {
   "quando": "2026-12-21T14:32:17.569822",
@@ -25638,15 +25589,7 @@
   "publico": "masculino",
   "produto": "MLB6297550136",
   "preco": 77.9,
-  "cupom": null,
-  "msg": "Pspr42WN_y1j_E8-wqABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspr42WN_y1j_E8-wqABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspmY.N0nvsxZLY-1ygBq53iqHP95g-CWg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp",
-  "conferido": "2026-12-23T10:33:30.765786"
+  "cupom": null
  },
  "shopee:45614259743": {
   "quando": "2026-12-21T15:01:25.343169",
@@ -26736,7 +26679,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Sedutor Árabe Sabah 100ml Original Feminino*\n\nDe ~R$199~\nPor *R$148* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HVqvg8\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616706-MLB95602323080_102025-P.webp",
-  "conferido": "2026-12-24T08:04:07.138855"
+  "conferido": "2026-12-24T14:33:15.158989"
  },
  "shopee:22497982173": {
   "quando": "2026-12-22T15:30:58.267549",
@@ -26774,7 +26717,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Zhamaro Algodão Sapatilha 100% Invisível*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17mt7Ra\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602497-MLB105495309780_012026-P.webp",
-  "conferido": "2026-12-24T08:04:15.981311"
+  "conferido": "2026-12-24T14:33:22.925694"
  },
  "shopee:23193689334": {
   "quando": "2026-12-22T16:01:11.028540",
@@ -27364,7 +27307,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Esportivas Basicas Polo Wear Varias M*\n\nDe ~R$179~\nPor *R$100* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$89*\n\n👉 *Pegar promoção:* https://meli.la/1fNFDXQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.webp",
-  "conferido": "2026-12-24T08:04:12.843068"
+  "conferido": "2026-12-24T14:33:20.256793"
  },
  "shopee:21499491641": {
   "quando": "2026-12-23T10:31:16.588468",
@@ -27402,7 +27345,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Thrustmaster Simtask Kit De Direção Preto*\n\nPor *R$244* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zKtSFQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_842820-MLA100007270573_122025-P.webp",
-  "conferido": "2026-12-24T08:04:21.586608"
+  "conferido": "2026-12-24T14:33:25.354726"
  },
  "cupom:ECONOMIZAMAIS25": {
   "quando": "2026-12-23T11:00:38.546542",
@@ -27918,7 +27861,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho*\n\nDe ~R$385~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TMaqUQ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960041-MLB120008859937_102026-P.webp",
-  "conferido": "2026-12-24T08:04:09.949236"
+  "conferido": "2026-12-24T14:33:17.760438"
  },
  "shopee:58262596606": {
   "quando": "2026-12-23T17:01:01.605867",
@@ -28221,7 +28164,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo de Glitter Sandália Com Brilhantes Feminina - Envio Imediato*\n\nDe ~R$44~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjsX1gqme",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mrp8mout97no42",
-  "conferido": "2026-12-24T11:03:19.246277"
+  "conferido": "2026-12-24T14:33:14.096189"
  },
  "3353485": {
   "quando": "2026-12-24T08:02:47.466003",
@@ -28280,7 +28223,8 @@
    "120363411869793766@newsletter": "Psp3lXjfkeSWMeg-138Bq53iqHP95g-CfA"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS*\n\nDe ~R$236~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XhKETP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_905075-MLA123043939217_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_905075-MLA123043939217_122026-P.webp",
+  "conferido": "2026-12-24T14:33:27.844015"
  },
  "aviso:Natal:2026-12-24": {
   "quando": "2026-12-24T09:00:37.877309",
@@ -28504,7 +28448,8 @@
    "120363411869793766@newsletter": "Psq4OyibfSAp_ds-18kBq53iqHP95g-Cfw"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Garrafa Térmica Zaya Tuut 1L Canelada Design Sofisticado, Mantém Bebidas Quentes E Frias, Ideal Para Café E Chá*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTQnIGPHi",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zub-mmt7jdgek8w21f"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zub-mmt7jdgek8w21f",
+  "conferido": "2026-12-24T14:33:14.957017"
  },
  "3354606": {
   "quando": "2026-12-24T11:32:22.909286",
@@ -28711,5 +28656,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp"
+ },
+ "shopee:20898029183": {
+  "quando": "2026-12-24T14:30:58.761303",
+  "titulo": "Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/20y3PBgRQs",
+  "publico": null,
+  "produto": "shopee:20898029183",
+  "preco": 99.98,
+  "shopee": [
+   1064041485,
+   20898029183
+  ],
+  "msg": "PsohEhPO.3H9BME-wgsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsohEhPO.3H9BME-wgsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr49WmfDqlWgAw-14UBq53iqHP95g-Cgg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3PBgRQs",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
+ },
+ "3355004": {
+  "quando": "2026-12-24T14:32:07.729488",
+  "titulo": "Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia",
+  "link": "https://meli.la/2pZBV33",
+  "publico": "masculino",
+  "produto": "MLB3919297417",
+  "preco": 109.99,
+  "cupom": null,
+  "msg": "PsrdFgt4kw1YW0A-wmwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrdFgt4kw1YW0A-wmwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqEk3iFgoAnYLE-19EBq53iqHP95g-Cgk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia*\n\nDe ~R$249~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pZBV33\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp"
  }
 }
