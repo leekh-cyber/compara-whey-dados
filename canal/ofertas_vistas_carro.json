@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T17:03:48.104596",
+  "quando": "2026-12-24T17:33:32.876954",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -663,7 +663,8 @@
    "120363434791668964@g.us": "PsrX6dGcvl3Lo6I-wuYBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C*\n\nA partir de *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDkCbv7fu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d",
+  "conferido": "2026-12-24T17:34:58.340061"
  },
  "3337099": {
   "quando": "2026-12-17T21:03:29.832867",
@@ -744,14 +745,7 @@
   "publico": null,
   "produto": "MLB4513539494",
   "preco": 1377.0,
-  "cupom": null,
-  "msg": "Pso_IPTjNVCLhnQ-wjgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso_IPTjNVCLhnQ-wjgBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Radiador Tubular F1000 92 - 94 Mwm Turbo Bocal Torto*\n\nDe ~R$2399~\nPor *R$1377* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11sAkEN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699242-MLB106683533864_022026-P.webp",
-  "conferido": "2026-12-23T15:35:01.514378"
+  "cupom": null
  },
  "shopee:22794290449": {
   "quando": "2026-12-24T13:03:53.916050",
@@ -1919,7 +1913,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm*\n\nDe ~R$59~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjslbhGpP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lu3mlgis6hkn5d",
-  "conferido": "2026-12-24T14:34:53.192810"
+  "conferido": "2026-12-24T17:34:58.803322"
  },
  "3354305": {
   "quando": "2026-12-24T12:04:10.214644",
@@ -1980,5 +1974,24 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pulverizador de Espuma Elétrico 2L 7,4V USB-C para Lavagem e Limpeza Automotiva*\n\nDe ~R$118~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qf72uT",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914630-MLA121440454837_112026-P.webp"
+ },
+ "shopee:58269277355": {
+  "quando": "2026-12-24T17:33:55.145222",
+  "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7Ag9lFKXqt",
+  "publico": null,
+  "produto": "shopee:58269277355",
+  "preco": 21.99,
+  "shopee": [
+   1921399168,
+   58269277355
+  ],
+  "msg": "PsrBoWMiTpzY4_E-wmUBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrBoWMiTpzY4_E-wmUBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag9lFKXqt",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1"
  }
 }
