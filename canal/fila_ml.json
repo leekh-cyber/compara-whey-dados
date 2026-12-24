@@ -482,23 +482,6 @@
   "cupom": null
  },
  {
-  "id": "3354387",
-  "quando": "2026-12-24T09:38:46.475313",
-  "titulo": "Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino",
-  "texto": "*Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino*\n\nDe ~R$869~\nPor *R$539* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$480*\n\n👉 *Pegar promoção:* https://meli.la/1LQ7BqH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp",
-  "link": "https://meli.la/1LQ7BqH",
-  "produto": "MLB27075749",
-  "publico": "feminino",
-  "preco": 538.78,
-  "cupom": {
-   "codigo": "MELI8W",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3354376",
   "quando": "2026-12-24T09:38:58.187078",
   "titulo": "Caixa de som bluetooth 5.4 sabala 200w 36H Portátil app eq ipx6 tws Potente DR-909 39000mAh Hifi EQ Estéreo 35hz - 20khz cor preto",
@@ -548,5 +531,17 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3354561",
+  "quando": "2026-12-24T10:48:46.960717",
+  "titulo": "Kit 9 Pares de Meias Kappa Invisíveis",
+  "texto": "*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
+  "link": "https://meli.la/27bwa39",
+  "produto": "MLB4969918141",
+  "publico": "masculino",
+  "preco": 56.99,
+  "cupom": null
  }
 ]
