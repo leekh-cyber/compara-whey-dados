@@ -460,18 +460,6 @@
   "cupom": null
  },
  {
-  "id": "3352858",
-  "quando": "2026-12-23T16:26:38.700408",
-  "titulo": "Caixa de Som AIWA SP-01 20W Bluetooth",
-  "texto": "*Caixa de Som Speaker AIWA SP-01 20W Bluetooth 15H IP65 RGB USB TWS*\n\nDe ~R$236~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XhKETP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_905075-MLA123043939217_122026-P.webp",
-  "link": "https://meli.la/2XhKETP",
-  "produto": "MLB26826554",
-  "publico": null,
-  "preco": 188.9,
-  "cupom": null
- },
- {
   "id": "3353203",
   "quando": "2026-12-23T18:46:17.459446",
   "titulo": "Carolina Herrera 212 Nyc Men Edt Para Masculino",
@@ -487,18 +475,6 @@
    "publicado": null,
    "ate": null
   }
- },
- {
-  "id": "3353367",
-  "quando": "2026-12-23T19:56:42.024107",
-  "titulo": "Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino",
-  "texto": "*Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino*\n\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GLBhy8",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp",
-  "link": "https://meli.la/2GLBhy8",
-  "produto": "MLB80318360",
-  "publico": null,
-  "preco": 58.0,
-  "cupom": null
  },
  {
   "id": "3353431",
@@ -518,15 +494,44 @@
   }
  },
  {
-  "id": "3353485",
-  "quando": "2026-12-23T20:31:10.828278",
-  "titulo": "Kit 5 Pincel Para Lavação Detalhamento Automotivos Motos",
-  "texto": "*Kit 5 Pincel Para Lavação Detalhamento Automotivos Motos*\n\nDe ~R$36~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PY3MJ1\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_871397-MLB115284635227_072026-P.webp",
-  "link": "https://meli.la/1PY3MJ1",
-  "produto": "MLB2043291057",
+  "id": "3354193",
+  "quando": "2026-12-24T09:03:46.267007",
+  "titulo": "Fone De Ouvido In-ear Inova Md-12981 Bluetooth Com Cancelamento De Ruído E Microfone",
+  "texto": "*Fone de Ouvido In-ear Inova MD-12981 Bluetooth com Cancelamento de Ruído e Microfone*\n\nDe ~R$100~\nPor *R$55* 🔥\n\n🎟️ Cupom: *PRECOSPECIALML30* (30% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2gCGnVr",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641142-MLA111218528960_052026-P.webp",
+  "link": "https://meli.la/2gCGnVr",
+  "produto": "MLB70093028",
   "publico": null,
-  "preco": 15.9,
+  "preco": 55.0,
+  "cupom": {
+   "codigo": "PRECOSPECIALML30",
+   "id": "73860",
+   "publicado": "2026-12-23T00:00:05-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3354201",
+  "quando": "2026-12-24T09:03:53.290580",
+  "titulo": "Tênis adidas Duramo Rc2 Caminhada Treino Academia",
+  "texto": "*Tênis adidas Duramo Rc2 Caminhada Treino Academia*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2P4ko6K\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.webp",
+  "link": "https://meli.la/2P4ko6K",
+  "produto": "MLB4268160593",
+  "publico": "masculino",
+  "preco": 199.99,
+  "cupom": null
+ },
+ {
+  "id": "3354211",
+  "quando": "2026-12-24T09:03:59.245186",
+  "titulo": "Tênis Lacoste T-base Lancamento",
+  "texto": "*Tênis Lacoste T-base Lancamento*\n\nDe ~R$489~\nPor *R$223* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ESdE3P\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_618359-MLB120871248993_112026-P.webp",
+  "link": "https://meli.la/1ESdE3P",
+  "produto": "MLB2147554247",
+  "publico": "masculino",
+  "preco": 223.43,
   "cupom": null
  }
 ]
