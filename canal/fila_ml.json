@@ -528,15 +528,20 @@
   "cupom": null
  },
  {
-  "id": "3355075",
-  "quando": "2026-12-24T14:53:46.871125",
-  "titulo": "Kit 5 Cuecas Boxer Cavalera Sem Costura Poliamida",
-  "texto": "*Kit 5 Cuecas Boxer Masculina Cavalera Sem Costura Poliamida Sortimento Liso P*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/181o2MQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_676515-MLB113931828128_072026-P.webp",
-  "link": "https://meli.la/181o2MQ",
-  "produto": "MLB7273245520",
-  "publico": "masculino",
-  "preco": 39.99,
-  "cupom": null
+  "id": "3355178",
+  "quando": "2026-12-24T15:28:47.935076",
+  "titulo": "Perfume Feminino Natura Ilía Ser Deo Parfum 50ml Floral Intenso",
+  "texto": "*Perfume Feminino Natura Ilía Ser Deo Parfum 50ml Floral Intenso*\n\nDe ~R$199~\nPor *R$93* 🔥\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$83*\n\n👉 *Pegar promoção:* https://meli.la/2hnhmMB\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_913389-MLA84537447686_052025-P.webp",
+  "link": "https://meli.la/2hnhmMB",
+  "produto": "MLB19380803",
+  "publico": "feminino",
+  "preco": 92.75,
+  "cupom": {
+   "codigo": "MELIWE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
