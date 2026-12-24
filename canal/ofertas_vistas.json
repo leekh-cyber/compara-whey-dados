@@ -1,31 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T16:00:38.093218",
+  "quando": "2026-12-24T16:30:32.084096",
   "titulo": "ultima rodada da nuvem"
- },
- "3249052": {
-  "quando": "2026-11-24T16:30:28.032745",
-  "titulo": "Sapatinho + calcinha bunda rica + tiara De Bebe 3 a 8 Meses (Diversas cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B1mGexoEh",
-  "publico": "feminino",
-  "produto": "shopee:17842495451",
-  "preco": 16.0,
-  "shopee": [
-   543295357,
-   17842495451
-  ],
-  "cupom": null
- },
- "3249020": {
-  "quando": "2026-11-24T16:31:38.623088",
-  "titulo": "Barbeador E Aparador Elétrico Philips Oneblade Para Rosto & Corpo Sem Fio E À Prova",
-  "link": "https://meli.la/291QApB",
-  "publico": "masculino",
-  "produto": "MLB26000295",
-  "preco": 179.9,
-  "cupom": null,
-  "encerrada": "2026-11-25T09:04:19.135731"
  },
  "3249234": {
   "quando": "2026-11-24T17:00:32.486304",
@@ -25595,14 +25571,7 @@
   "shopee": [
    1931701112,
    58219196530
-  ],
-  "msg": "PspHPI9crNIgLpw-wvMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspHPI9crNIgLpw-wvMBq53jF1LjNQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Jesus Decorativo Trono e Cruz Minimalista Decoração Perfeita de Natal Enfeite para Mesa Aparador e Sala*\n\nDe ~R$42~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSbAKfLvs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mu2kf7yoqmf411",
-  "conferido": "2026-12-23T15:33:26.590943"
+  ]
  },
  "3346318": {
   "quando": "2026-12-21T16:33:26.946835",
@@ -25616,15 +25585,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrsA5FKAVHmqHE-wooBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrsA5FKAVHmqHE-wooBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqcfCjw.FbxDM4-1ywBq53iqHP95g-CXE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Presente Kit Kaiak Clássico Natura Tradicional Masculino Original*\n\nDe ~R$199~\nPor *R$145* 🔥\n\n🎟️ Cupom: *MELITD*\n💸 Com o cupom: *R$125*\n\n👉 *Pegar promoção:* https://meli.la/13V5GsQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_655715-MLB119660392599_102026-P.webp",
-  "conferido": "2026-12-23T16:03:30.921101"
+  }
  },
  "cupom:73778": {
   "quando": "2026-12-21T17:00:41.655669",
@@ -26738,7 +26699,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp",
-  "conferido": "2026-12-24T10:03:21.635162"
+  "conferido": "2026-12-24T16:33:17.026451"
  },
  "shopee:23793169776": {
   "quando": "2026-12-22T18:00:59.402520",
@@ -26777,7 +26738,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp",
-  "conferido": "2026-12-24T10:03:32.583676"
+  "conferido": "2026-12-24T16:33:25.812084"
  },
  "shopee:58258536222": {
   "quando": "2026-12-22T18:31:01.972249",
@@ -26815,7 +26776,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Benetton United Colors Rose Intenso Eau de Parfum 80 ml Feminino*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1T99WFM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680837-MLA87775008834_072025-P.webp",
-  "conferido": "2026-12-24T10:33:14.196725"
+  "conferido": "2026-12-24T16:33:31.513531",
+  "encerrada": "2026-12-24T16:33:46.247147"
  },
  "shopee:18699254225": {
   "quando": "2026-12-22T19:01:02.217681",
@@ -27025,7 +26987,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 46 Peças Jogo Soquetes E Chave Catraca Reversível Cor Preto*\n\nDe ~R$62~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1L59wjx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_884003-MLA114910230297_072026-P.webp",
-  "conferido": "2026-12-24T10:03:27.120199"
+  "conferido": "2026-12-24T16:33:20.103525"
  },
  "aviso:Natal:2026-12-23": {
   "quando": "2026-12-23T09:00:38.775484",
@@ -27602,7 +27564,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml*\n\nDe ~R$599~\nPor *R$299* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1BV9ke9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-P.webp",
-  "conferido": "2026-12-24T10:03:29.800234"
+  "conferido": "2026-12-24T16:33:22.950126"
  },
  "shopee:23299025195": {
   "quando": "2026-12-23T15:30:55.740175",
@@ -28191,7 +28153,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c",
-  "conferido": "2026-12-24T13:03:26.422263"
+  "conferido": "2026-12-24T16:33:16.269109"
  },
  "3354382": {
   "quando": "2026-12-24T10:02:12.350823",
@@ -28255,7 +28217,8 @@
    "120363411869793766@newsletter": "Psq3OoHD8TdWxV0-1z8Bq53iqHP95g-Cfk"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino*\n\nDe ~R$869~\nPor *R$539* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$480*\n\n👉 *Pegar promoção:* https://meli.la/1LQ7BqH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp",
+  "conferido": "2026-12-24T16:33:28.631585"
  },
  "shopee:58253866047": {
   "quando": "2026-12-24T11:01:03.049449",
@@ -28470,7 +28433,8 @@
    "120363411869793766@newsletter": "Pspt7V_bQlB66r4-16QBq53iqHP95g-CgQ"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Máquina de café expresso em aço inoxidável,  prepara 12 xícaras de café aromático100-600 ML*\n\nDe ~R$69~\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvqHoGpY2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mly6z4jt0um8a0"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mly6z4jt0um8a0",
+  "conferido": "2026-12-24T16:33:16.721865"
  },
  "3354919": {
   "quando": "2026-12-24T13:32:26.007123",
@@ -28672,5 +28636,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp"
+ },
+ "shopee:23498464792": {
+  "quando": "2026-12-24T16:30:58.795990",
+  "titulo": "Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/A00L487xIs",
+  "publico": null,
+  "produto": "shopee:23498464792",
+  "preco": 117.86,
+  "shopee": [
+   1242226486,
+   23498464792
+  ],
+  "msg": "PsrlN2wJBHkDKOU-wnEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrlN2wJBHkDKOU-wnEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psok5ukvLybtBY8-11sBq53iqHP95g-ChA"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carrinho Organizador De Aço Multiuso 3 Prateleiras Premium Rodízio 360º Cozinha Sala Banheiro Livros Decoração Moderna*\n\nDe ~R$280~\nPor *R$118* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00L487xIs",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mvz32jhg658gea"
+ },
+ "3354400": {
+  "quando": "2026-12-24T16:32:09.354725",
+  "titulo": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
+  "link": "https://meli.la/28hQMSa",
+  "publico": "masculino",
+  "produto": "MLB17460955",
+  "preco": 438.11,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoNh_Q08vNd0Y4-whoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoNh_Q08vNd0Y4-whoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoyJAfWri5cnE8-1.oBq53iqHP95g-ChE"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Emporio Armani Stronger With You Edt 100ml*\n\nDe ~R$789~\nPor *R$438* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$394*\n\n👉 *Pegar promoção:* https://meli.la/28hQMSa\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_733398-MLA114453273457_072026-P.webp"
  }
 }
