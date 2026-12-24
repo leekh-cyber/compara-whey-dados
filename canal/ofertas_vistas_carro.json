@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T19:03:24.863728",
+  "quando": "2026-12-24T19:33:25.617098",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -773,7 +773,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-24T16:04:57.498923"
+  "conferido": "2026-12-24T19:34:29.029634"
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -1173,14 +1173,7 @@
   "publico": null,
   "produto": "MLB7169363788",
   "preco": 107.12,
-  "cupom": null,
-  "msg": "Psoaf29dJeu1vfE-wq4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psoaf29dJeu1vfE-wq4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Revisão Óleo Honda Cg150 2004-2008 Filtro Vela Ngk Mobil*\n\nDe ~R$135~\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFWnLS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_948989-MLA117813335763_092026-P.webp",
-  "conferido": "2026-12-23T16:05:20.478535"
+  "cupom": null
  },
  "3347047": {
   "quando": "2026-12-21T19:34:45.461143",
@@ -1945,7 +1938,8 @@
    "120363434791668964@g.us": "PsrnakKifTRH3L8-wngBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Piscas Seta Âmbar Cg Titan Fan 125 150 2000/2012 Kit 4 Piscas*\n\nDe ~R$78~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/228Q1QK\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644729-MLB121012953950_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_644729-MLB121012953950_112026-P.webp",
+  "conferido": "2026-12-24T19:34:29.544049"
  },
  "3354163": {
   "quando": "2026-12-24T15:03:44.480784",
@@ -2015,5 +2009,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Trava De Segurança Para Capacete De Moto E Bike Com 2 Chaves*\n\nDe ~R$29~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24tff1R",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_837385-MLB117596189868_102026-P.webp"
+ },
+ "3354539": {
+  "quando": "2026-12-24T19:33:26.476698",
+  "titulo": "V-floc 1,5 Ltr Shampoo Automotivo Vonixx Concentrado Neutro",
+  "link": "https://meli.la/2pFauPu",
+  "publico": null,
+  "produto": "MLB6976335912",
+  "preco": 48.99,
+  "cupom": null,
+  "msg": "PsrkrpjkeVMUwYI-wiQBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrkrpjkeVMUwYI-wiQBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*V-floc 1,5 Ltr Shampoo Automotivo Vonixx Concentrado Neutro*\n\nDe ~R$83~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pFauPu",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_934943-MLB116344207396_092026-P.webp"
  }
 }
