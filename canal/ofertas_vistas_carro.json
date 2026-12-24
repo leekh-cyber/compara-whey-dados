@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T11:33:35.910927",
+  "quando": "2026-12-24T12:04:09.312734",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -766,14 +766,7 @@
   "shopee": [
    874603044,
    22794290449
-  ],
-  "msg": "PsqEwtdwR9rqUYA-wiEBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqEwtdwR9rqUYA-wiEBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgpksR8cm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-23T11:34:44.466258"
+  ]
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -1151,13 +1144,6 @@
   "produto": "MLB2053703802",
   "preco": 80.0,
   "cupom": null,
-  "msg": "Pspd_MCd0YUi0.E-wnABq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pspd_MCd0YUi0.E-wnABq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inversor 12v Para 110v 200w Tensão 1 Usb C 3 Usb 2 Tomada*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2c2ZTTG",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817563-MLA103487071960_012026-P.webp",
-  "conferido": "2026-12-22T15:00:42.154981",
   "encerrada": "2026-12-22T15:00:48.651025"
  },
  "3344582": {
@@ -1952,5 +1938,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm*\n\nDe ~R$59~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjslbhGpP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lu3mlgis6hkn5d"
+ },
+ "3354305": {
+  "quando": "2026-12-24T12:04:10.214644",
+  "titulo": "Kit Remendo Metal Reparo Macarrão Pneu Carro Moto C Maleta",
+  "link": "https://meli.la/2Urupnx",
+  "publico": null,
+  "produto": "MLB5011480586",
+  "preco": 32.99,
+  "cupom": null,
+  "msg": "PsolBZuGBsUJbxU-wqcBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsolBZuGBsUJbxU-wqcBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Remendo Metal Reparo Macarrão Pneu Carro Moto C/ Maleta*\n\nDe ~R$55~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Urupnx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614899-MLB111668050633_052026-P.webp"
  }
 }
