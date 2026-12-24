@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T09:00:37.877309",
+  "quando": "2026-12-24T09:30:46.437300",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:QUEROOFFHOJE": {
-  "quando": "2026-11-24T09:30:29.965010",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72481",
-  "publicado": "2026-11-24T09:07:16-03:00",
-  "ate": "2026-11-24T23:59:59-0300",
-  "encerrada": "2026-11-25T08:02:59.195242"
- },
- "3246671": {
-  "quando": "2026-11-24T09:31:34.800423",
-  "titulo": "SHORTS SAIA VAELA FEMININO ESPORTE PADEL TENIS FITNESS ACADEMIA COM DESCRIÇAO E BELEZA FLEXIBILIDADE",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9071Ym0ydg",
-  "publico": "feminino",
-  "produto": "shopee:58269884787",
-  "preco": 169.99,
-  "shopee": [
-   1409759902,
-   58269884787
-  ],
-  "cupom": null
- },
- "3246241": {
-  "quando": "2026-11-24T09:32:44.662094",
-  "titulo": "Estante Armário De Aço 60cm 6 Bandejas Branca Branco",
-  "link": "https://meli.la/1mUjvMt",
-  "publico": null,
-  "produto": "MLB6670978222",
-  "preco": 179.0,
-  "cupom": {
-   "codigo": "FULL2411",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3246917": {
   "quando": "2026-11-24T10:00:34.601510",
@@ -25746,14 +25710,6 @@
    866139490,
    22193060864
   ],
-  "msg": "Psq13khAu4ur4nQ-wuQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq13khAu4ur4nQ-wuQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsorYuX.3iLrdq8-1zQBq53iqHP95g-CVI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Macaquinho feminino Tercido Alfaiataria Coleção Nova*\n\nDe ~R$143~\nA partir de *R$76* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6q3E2nSX4A",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvn65iy7oja6fb",
-  "conferido": "2026-12-22T08:03:20.691432",
   "encerrada": "2026-12-22T08:03:33.559731"
  },
  "3344824": {
@@ -25768,15 +25724,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsojoegFNotrCjs-wvIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsojoegFNotrCjs-wvIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrR5ncqVSs4qJ4-13wBq53iqHP95g-CVM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Pares Meias Poliamida Zhamaro Cano Alto Corrida Bike 1 Preta 1 Marinho 1 Cinza Lisa M - 34 A 39*\n\nPor *R$40* 🔥\n\n🎟️ Cupom: *PEGUEIJA*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2LHGDfH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_620805-MLB116662423819_082026-P.webp",
-  "conferido": "2026-12-22T22:31:01.579718"
+  }
  },
  "shopee:22793504264": {
   "quando": "2026-12-21T10:01:04.988106",
@@ -26921,7 +26869,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 4 Cuecas Boxer Microfibra Mash Box Sem Costura*\n\nDe ~R$154~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CwzShS\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938137-MLB98191733852_112025-P.webp",
-  "conferido": "2026-12-23T21:00:41.717917"
+  "conferido": "2026-12-24T09:33:47.502324"
  },
  "shopee:50618535435": {
   "quando": "2026-12-22T11:01:14.228879",
@@ -27727,7 +27675,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Kit Legítimas Panelas De Barro Capixaba  Nº 3-2-1. Preto*\n\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KkMneQ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_815653-MLB81650505447_122024-P.webp",
-  "conferido": "2026-12-23T20:30:46.750158"
+  "conferido": "2026-12-24T09:33:29.568156"
  },
  "shopee:22199424144": {
   "quando": "2026-12-23T08:31:00.523361",
@@ -28212,7 +28160,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
-  "conferido": "2026-12-23T19:33:37.078752"
+  "conferido": "2026-12-24T09:33:22.456759"
  },
  "shopee:52858085838": {
   "quando": "2026-12-23T14:01:38.757171",
@@ -28250,7 +28198,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Conjunto Feminino Fitness Top Nadador + Legging + Short Azul-marinho Gg*\n\nDe ~R$144~\nPor *R$75* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zzXq48\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_873056-MLB118468503917_092026-P.webp",
-  "conferido": "2026-12-23T20:30:43.619493"
+  "conferido": "2026-12-24T09:33:27.159770"
  },
  "cupom:AQUITEMCUPOM22": {
   "quando": "2026-12-23T14:30:35.547651",
@@ -28302,7 +28250,8 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 12 Meias Mash Esportiva Cano Médio Algodão Preto / Branco / Cinza Liso 39-44*\n\nDe ~R$148~\nPor *R$60* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2RSJRrd",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703599-MLB80044731864_102024-P.webp",
-  "conferido": "2026-12-23T21:00:38.880223"
+  "conferido": "2026-12-24T09:33:31.929999",
+  "encerrada": "2026-12-24T09:33:45.502149"
  },
  "shopee:22795030307": {
   "quando": "2026-12-23T14:54:15.609854",
@@ -28741,7 +28690,8 @@
    "120363411869793766@newsletter": "PsrxyvXIErngH2A-1.wBq53iqHP95g-Cew"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
+  "conferido": "2026-12-24T09:33:24.803593"
  },
  "shopee:58215809395": {
   "quando": "2026-12-24T08:01:38.635823",
@@ -28859,5 +28809,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*aweshine Kit 2 Luzes De Natal Solares 22m Decoração Externa Festiva Pisca Pisca Led Fio De Fada Cordão Jardim Festas Colorido*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18q3D4J",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_741559-MLA120800443331_112026-P.webp"
+ },
+ "shopee:22893283679": {
+  "quando": "2026-12-24T09:31:09.769186",
+  "titulo": "Kit 15 unid Sachê Friskies Alimento Úmido Gatos Carne Frango Atum Peixe Branco Cordeiro Salmão Peru",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/907nPSgqvP",
+  "publico": null,
+  "produto": "shopee:22893283679",
+  "preco": 38.9,
+  "shopee": [
+   1194006916,
+   22893283679
+  ],
+  "msg": "PspymNoNloYyipA-wjoBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspymNoNloYyipA-wjoBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp6ueV3Z28HJ2M-11UBq53iqHP95g-CfQ"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 15 unid Sachê Friskies Alimento Úmido Gatos Carne Frango Atum Peixe Branco Cordeiro Salmão Peru*\n\nDe ~R$57~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/907nPSgqvP",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mut4i4hfcjczb9"
+ },
+ "3354193": {
+  "quando": "2026-12-24T09:32:16.598013",
+  "titulo": "Fone De Ouvido In-ear Inova Md-12981 Bluetooth Com Cancelamento De Ruído E Microfone",
+  "link": "https://meli.la/2gCGnVr",
+  "publico": null,
+  "produto": "MLB70093028",
+  "preco": 55.0,
+  "cupom": {
+   "codigo": "PRECOSPECIALML30",
+   "id": "73860",
+   "publicado": "2026-12-23T00:00:05-03:00",
+   "ate": null
+  },
+  "msg": "PspxL7Vu3cf9YO4-wrwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspxL7Vu3cf9YO4-wrwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso5gNLm7GRe5js-15kBq53iqHP95g-CfU"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido In-ear Inova MD-12981 Bluetooth com Cancelamento de Ruído e Microfone*\n\nDe ~R$100~\nPor *R$55* 🔥\n\n🎟️ Cupom: *PRECOSPECIALML30* (30% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2gCGnVr",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641142-MLA111218528960_052026-P.webp"
  }
 }
