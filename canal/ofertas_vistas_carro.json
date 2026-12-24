@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-23T21:30:50.844256",
+  "quando": "2026-12-23T22:01:08.638817",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -629,14 +629,7 @@
   "publico": null,
   "produto": "MLB4698837225",
   "preco": 906.86,
-  "cupom": null,
-  "msg": "PspQi9MKrUe2mg0-wjwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspQi9MKrUe2mg0-wjwBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Multimidia 9p Polo Track 2023 24 25 26 Carplay Android Auto Polo Track 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026*\n\nDe ~R$1099~\nPor *R$907* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QcN8Wn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874357-MLB113817546227_062026-P.webp",
-  "conferido": "2026-12-22T16:05:24.945015"
+  "cupom": null
  },
  "shopee:58200034184": {
   "quando": "2026-12-20T21:01:37.129828",
@@ -1082,17 +1075,23 @@
   ]
  },
  "shopee:23917500284": {
-  "quando": "2026-12-20T16:33:43.818847",
+  "quando": "2026-12-23T22:01:30.496298",
   "titulo": "Mini Geladeira Portátil 35 Litros 12V/24V 110v/220v Caminhão Ônibus Van Camping Carro Trailer",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/5LEP8BF3LZ",
+  "link": "https://s.shopee.com.br/3Vmq5zeGn0",
   "publico": null,
   "produto": "shopee:23917500284",
   "preco": 1499.9,
   "shopee": [
    339973519,
    23917500284
-  ]
+  ],
+  "msg": "PsrgML8S6yKosoo-wukBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrgML8S6yKosoo-wukBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Geladeira Portátil 35 Litros 12V/24V 110v/220v Caminhão Ônibus Van Camping Carro Trailer*\n\nDe ~R$1999~\nPor *R$1500* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vmq5zeGn0",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrueynffbabo58"
  },
  "3343763": {
   "quando": "2026-12-21T08:36:36.001675",
@@ -1338,7 +1337,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Adesivos Refletivos Capacete Moto Motociclista Bike Preto*\n\nDe ~R$29~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1w6BrDh",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929583-MLB118292677222_102026-P.webp",
-  "conferido": "2026-12-23T15:34:55.935302"
+  "conferido": "2026-12-23T22:02:49.522425"
  },
  "3347619": {
   "quando": "2026-12-22T08:34:44.550055",
@@ -1483,7 +1482,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Fusível Automotivo Pequeno 120 Peças 10 Amperagens Onn Smart*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2utG9Dw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642821-MLA97545368215_112025-P.webp",
-  "conferido": "2026-12-23T15:34:53.292934"
+  "conferido": "2026-12-23T22:02:47.026346"
  },
  "3349359": {
   "quando": "2026-12-22T15:34:08.190457",
@@ -1628,7 +1627,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Moto Luva Touch Balaclava Manguito Proteção Motoboy Uv50 Preto Unico*\n\nDe ~R$99~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18YJrvG",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_648942-MLB114222316821_072026-P.webp",
-  "conferido": "2026-12-23T15:34:47.839431"
+  "conferido": "2026-12-23T22:02:42.047818"
  },
  "3350560": {
   "quando": "2026-12-22T22:01:23.655080",
@@ -1702,7 +1701,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capacete Mormaii M1 Original + Narigueira Várias Cores Orig*\n\nDe ~R$918~\nPor *R$581* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2N58nF3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_755498-MLB113088583909_062026-P.webp",
-  "conferido": "2026-12-23T15:34:50.693998"
+  "conferido": "2026-12-23T22:02:44.580901"
  },
  "3351324": {
   "quando": "2026-12-23T10:04:01.380166",
@@ -1802,7 +1801,9 @@
    "120363434791668964@g.us": "Psrlpl6uE3kjRXk-wgQBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Pingo T10 Superled Canbus Farolete Efeito Xenon 6500k T10 Prateado Branco Frio 6500k*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1et5oHr",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_816044-MLB112692268281_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_816044-MLB112692268281_062026-P.webp",
+  "conferido": "2026-12-23T22:02:33.351660",
+  "encerrada": "2026-12-23T22:02:40.047602"
  },
  "3352730": {
   "quando": "2026-12-23T16:33:37.332649",
