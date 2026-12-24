@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T20:03:44.860743",
+  "quando": "2026-12-24T20:30:37.946009",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -790,17 +790,23 @@
   "encerrada": "2026-12-18T15:05:55.952994"
  },
  "shopee:58206133021": {
-  "quando": "2026-12-21T13:04:40.403353",
+  "quando": "2026-12-24T20:30:59.236097",
   "titulo": "Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/9AR93l8VFi",
+  "link": "https://s.shopee.com.br/1CzQEfx26",
   "publico": null,
   "produto": "shopee:58206133021",
-  "preco": 91.97,
+  "preco": 89.98,
   "shopee": [
    1241281618,
    58206133021
-  ]
+  ],
+  "msg": "PspDpqoxGzApTlE-wuABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspDpqoxGzApTlE-wuABq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CzQEfx26",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1196,14 +1202,7 @@
   "publico": null,
   "produto": "MLB4728770583",
   "preco": 391.28,
-  "cupom": null,
-  "msg": "PsrZrtZffstSQDo-wiMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrZrtZffstSQDo-wiMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba De Combustível Da Cg Start 160 Ano - 2016 Á 2024*\n\nDe ~R$584~\nPor *R$391* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jR2yUG",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_803582-MLB112851081811_062026-P.webp",
-  "conferido": "2026-12-23T16:05:35.413781"
+  "cupom": null
  },
  "3347014": {
   "quando": "2026-12-21T21:01:58.690977",
