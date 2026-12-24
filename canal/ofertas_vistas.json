@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T16:30:32.084096",
+  "quando": "2026-12-24T17:00:38.051251",
   "titulo": "ultima rodada da nuvem"
- },
- "3249234": {
-  "quando": "2026-11-24T17:00:32.486304",
-  "titulo": "Mesa com Regulagem de Altura Elétrica Estrutura Mesa com regulagem eletrônica e memória",
-  "loja": "shopee"
- },
- "3249055": {
-  "quando": "2026-11-24T17:00:34.205478",
-  "titulo": "Banheira Bebê 20L Adoleta com Válvula e Porta Sabonete (2 Cores)",
-  "loja": "shopee"
- },
- "3248964": {
-  "quando": "2026-11-24T17:00:36.541867",
-  "titulo": "Ar-condicionado Split 9.000 BTUs Gree Inverter Quente e Frio",
-  "loja": "shopee"
- },
- "3249135": {
-  "quando": "2026-11-24T17:00:37.897676",
-  "titulo": "Perfume Feminino Miss Gabriela Gabriela Sabatini Eau De Toilette 30 Ml",
-  "link": "https://meli.la/2HRtKxR",
-  "publico": "feminino",
-  "produto": "MLB32461428",
-  "preco": 54.85,
-  "cupom": null,
-  "encerrada": "2026-11-25T16:02:56.634530"
- },
- "3248857": {
-  "quando": "2026-11-24T17:01:42.277157",
-  "titulo": "Tênis Nike Air Max Nuaxis Masculino",
-  "link": "https://meli.la/2ys1tm7",
-  "publico": "masculino",
-  "produto": "MLB3884158173",
-  "preco": 322.99,
-  "cupom": {
-   "codigo": "M0D4TUHS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-25T16:03:04.106691"
  },
  "3249274": {
   "quando": "2026-11-24T17:30:28.949216",
@@ -25592,14 +25552,7 @@
   "titulo": "Garanta R$ 400 OFF em Informática com cupom Mercado Livre",
   "id": "73778",
   "publicado": "2026-12-21T15:04:10-03:00",
-  "ate": "2027-01-20T23:59:59-0300",
-  "msg": "Pso2AUVfpPJNfq0-wuEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso2AUVfpPJNfq0-wuEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoDCeL0BSd8gvA-19UBq53iqHP95g-CXI"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*R$400 OFF acima de R$2999*\nem Informática com cupom Mercado Livre\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": "2027-01-20T23:59:59-0300"
  },
  "shopee:20197684174": {
   "quando": "2026-12-21T17:02:06.687003",
@@ -25612,15 +25565,7 @@
   "shopee": [
    767498858,
    20197684174
-  ],
-  "msg": "Psqd4TcLvfuCoDk-wjUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqd4TcLvfuCoDk-wjUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspKqzFmHkXFiAg-1z4Bq53iqHP95g-CXM"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*BLOCO DE MONTAR 140 PEÇAS MENINA MENINO DIDÁTICO CRIANÇA*\n\nDe ~R$59~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJgVu0fQN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvklz3ilod8va1",
-  "conferido": "2026-12-23T16:03:29.621906"
+  ]
  },
  "3346558": {
   "quando": "2026-12-21T17:03:14.876866",
@@ -25630,14 +25575,6 @@
   "produto": "MLB20950017",
   "preco": 68.79,
   "cupom": null,
-  "msg": "PsofplZx.FuG6GA-wq4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsofplZx.FuG6GA-wq4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp5z.7p34O7GtU-15IBq53iqHP95g-CXQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Natura Luna Absoluta Deo Colônia 75ml*\n\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Qmj53e\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_772739-MLA111237178333_052026-P.webp",
-  "conferido": "2026-12-22T08:03:39.767293",
   "encerrada": "2026-12-22T08:03:52.468740"
  },
  "shopee:48658044760": {
@@ -26815,7 +26752,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo*\n\nDe ~R$72~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TzrQns\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.webp",
-  "conferido": "2026-12-24T10:33:19.249009"
+  "conferido": "2026-12-24T17:03:21.178754"
  },
  "shopee:22599021469": {
   "quando": "2026-12-22T19:30:59.613467",
@@ -26858,7 +26795,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera CH Men Eau De Toilette 200ml Masculino*\n\nDe ~R$1048~\nPor *R$650* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n\n👉 *Pegar promoção:* https://meli.la/2iyBnXZ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957388-MLA45187812752_032021-P.webp",
-  "conferido": "2026-12-24T11:03:19.753763"
+  "conferido": "2026-12-24T17:03:43.151658"
  },
  "shopee:58207656202": {
   "quando": "2026-12-22T20:01:03.814049",
@@ -27030,7 +26967,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Refletores Super Led 200w Holofote Ip67 Prova D'água Carcaça Preta Luz Branco Frio 6500k Bivolt*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/14KKJkM",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987195-MLA110947461456_052026-P.webp",
-  "conferido": "2026-12-24T10:33:24.209651"
+  "conferido": "2026-12-24T17:03:24.236510"
  },
  "cupom:ECONOMIZAMAIS30": {
   "quando": "2026-12-23T09:30:38.276639",
@@ -28196,7 +28133,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga*\n\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHTL0aFr1",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mrn0vckep4at4e",
-  "conferido": "2026-12-24T13:33:33.560549"
+  "conferido": "2026-12-24T17:03:19.902526"
  },
  "3354387": {
   "quando": "2026-12-24T10:32:04.670155",
@@ -28239,7 +28176,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Ventilador De Ar Portátil Para Escritório Umidificador Com Led e Reservatório De Água*\n\nDe ~R$52~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiMNXw7Kn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mu44eeyq94aqe6",
-  "conferido": "2026-12-24T14:03:17.123603"
+  "conferido": "2026-12-24T17:03:20.826698"
  },
  "3354561": {
   "quando": "2026-12-24T11:02:12.757824",
@@ -28255,7 +28192,9 @@
    "120363411869793766@newsletter": "PsqID5qOSxx6Tic-18YBq53iqHP95g-Cfs"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
+  "conferido": "2026-12-24T17:03:27.042417",
+  "encerrada": "2026-12-24T17:03:41.151512"
  },
  "shopee:40573257922": {
   "quando": "2026-12-24T11:31:14.017671",
@@ -28470,7 +28409,8 @@
    "120363411869793766@newsletter": "PsrsTSZEprnJ2Kg-18QBq53iqHP95g-CgY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pasta De Amendoim Integral Vários Sabores Maniforce*\n\nDe ~R$27~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LLy9QA446",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mswpwjyj75s554",
+  "conferido": "2026-12-24T17:03:20.563021"
  },
  "3354936": {
   "quando": "2026-12-24T14:02:10.927224",
@@ -28677,5 +28617,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Emporio Armani Stronger With You Edt 100ml*\n\nDe ~R$789~\nPor *R$438* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$394*\n\n👉 *Pegar promoção:* https://meli.la/28hQMSa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_733398-MLA114453273457_072026-P.webp"
+ },
+ "shopee:23994387054": {
+  "quando": "2026-12-24T17:01:05.140514",
+  "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LEVXce50v",
+  "publico": null,
+  "produto": "shopee:23994387054",
+  "preco": 34.9,
+  "shopee": [
+   395166866,
+   23994387054
+  ],
+  "msg": "PsoM7G9zV_MlMIc-wg8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoM7G9zV_MlMIc-wg8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoIx.nX.NCFIwo-12cBq53iqHP95g-ChI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa*\n\nDe ~R$57~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEVXce50v",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6"
+ },
+ "3355298": {
+  "quando": "2026-12-24T17:02:14.376126",
+  "titulo": "Kit 6 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
+  "link": "https://meli.la/2RUpruY",
+  "publico": "masculino",
+  "produto": "MLB6807502842",
+  "preco": 59.99,
+  "cupom": null,
+  "msg": "Psp1uVM5NyLq6Ic-wo0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp1uVM5NyLq6Ic-wo0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoCwc5KxVuH_Uk-14IBq53iqHP95g-ChM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Cuecas Boxer Reebok Classic Microfibra Sem Costura*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RUpruY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778486-MLB111945061757_052026-P.webp"
  }
 }
