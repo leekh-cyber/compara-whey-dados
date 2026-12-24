@@ -463,23 +463,6 @@
   }
  },
  {
-  "id": "3354400",
-  "quando": "2026-12-24T10:13:46.197721",
-  "titulo": "Perfume Masculino Emporio Armani Stronger With You Edt 100ml",
-  "texto": "*Perfume Masculino Emporio Armani Stronger With You Edt 100ml*\n\nDe ~R$789~\nPor *R$438* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$394*\n\n👉 *Pegar promoção:* https://meli.la/28hQMSa\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_733398-MLA114453273457_072026-P.webp",
-  "link": "https://meli.la/28hQMSa",
-  "produto": "MLB17460955",
-  "publico": "masculino",
-  "preco": 438.11,
-  "cupom": {
-   "codigo": "BOASFESTAS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3354293",
   "quando": "2026-12-24T12:33:52.383198",
   "titulo": "Galaxy Watch 9 (44 mm)",
@@ -516,18 +499,6 @@
   "cupom": null
  },
  {
-  "id": "3355010",
-  "quando": "2026-12-24T14:18:47.244210",
-  "titulo": "Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43",
-  "texto": "*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp",
-  "link": "https://meli.la/2XdxsjF",
-  "produto": "MLB7894693938",
-  "publico": "masculino",
-  "preco": 61.5,
-  "cupom": null
- },
- {
   "id": "3355227",
   "quando": "2026-12-24T16:03:47.257698",
   "titulo": "Barbeador Elétrico Philips Série 1000",
@@ -537,6 +508,35 @@
   "produto": "MLB61086590",
   "publico": "masculino",
   "preco": 176.64,
+  "cupom": {
+   "codigo": "MELIWE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3355298",
+  "quando": "2026-12-24T16:38:47.533912",
+  "titulo": "Kit 6 Cuecas Boxer Reebok Classic Microfibra Sem Costura",
+  "texto": "*Kit 6 Cuecas Boxer Reebok Classic Microfibra Sem Costura*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RUpruY\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_778486-MLB111945061757_052026-P.webp",
+  "link": "https://meli.la/2RUpruY",
+  "produto": "MLB6807502842",
+  "publico": "masculino",
+  "preco": 59.99,
+  "cupom": null
+ },
+ {
+  "id": "3355230",
+  "quando": "2026-12-24T16:39:00.867706",
+  "titulo": "Furadeira Parafusadeira Bateria 12V Kit WAP BPF 12K3 BLACK",
+  "texto": "*Furadeira Parafusadeira Bateria Kit WAP BPF 12K3 BLACK*\n\nDe ~R$272~\nPor *R$116* 🔥 no pix\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$81*\n\n👉 *Pegar promoção:* https://meli.la/1tNj8Lg\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645093-MLA99955987563_112025-P.webp",
+  "link": "https://meli.la/1tNj8Lg",
+  "produto": "MLB38404757",
+  "publico": null,
+  "preco": 116.1,
   "cupom": {
    "codigo": "MELIWE",
    "id": null,
