@@ -533,15 +533,20 @@
   }
  },
  {
-  "id": "3354561",
-  "quando": "2026-12-24T10:48:46.960717",
-  "titulo": "Kit 9 Pares de Meias Kappa Invisíveis",
-  "texto": "*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original Preto 38-43*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp",
-  "link": "https://meli.la/27bwa39",
-  "produto": "MLB4969918141",
+  "id": "3354606",
+  "quando": "2026-12-24T11:23:46.776490",
+  "titulo": "Perfume Masculino Alta Fixação The Most Wanted Azzaro Parfum 50ml",
+  "texto": "*Perfume Masculino Alta Fixação, The Most Wanted Azzaro Parfum, 50ml*\n\nDe ~R$829~\nPor *R$390* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$350*\n\n👉 *Pegar promoção:* https://meli.la/1CoL91A\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_816580-MLA115651739063_082026-P.webp",
+  "link": "https://meli.la/1CoL91A",
+  "produto": "MLB24547919",
   "publico": "masculino",
-  "preco": 56.99,
-  "cupom": null
+  "preco": 389.89,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
