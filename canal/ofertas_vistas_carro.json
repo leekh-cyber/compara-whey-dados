@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T12:33:32.802146",
+  "quando": "2026-12-24T13:03:31.288168",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -756,17 +756,23 @@
   "conferido": "2026-12-23T15:35:01.514378"
  },
  "shopee:22794290449": {
-  "quando": "2026-12-21T11:35:44.167347",
+  "quando": "2026-12-24T13:03:53.916050",
   "titulo": "Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/9pgpksR8cm",
+  "link": "https://s.shopee.com.br/AKdBEWOBqX",
   "publico": null,
   "produto": "shopee:22794290449",
   "preco": 169.99,
   "shopee": [
    874603044,
    22794290449
-  ]
+  ],
+  "msg": "PsqXo0mLnaNfC1s-wisBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqXo0mLnaNfC1s-wisBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e"
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -793,14 +799,7 @@
   "shopee": [
    1241281618,
    58206133021
-  ],
-  "msg": "PsoXh17kt6DwVb0-wh0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoXh17kt6DwVb0-wh0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9AR93l8VFi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b",
-  "conferido": "2026-12-23T11:34:45.192033"
+  ]
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1903,7 +1902,8 @@
    "120363434791668964@g.us": "PsogZXIeMX0KbJA-wvoBq53n_rQM5A"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c",
+  "conferido": "2026-12-24T13:04:58.505095"
  },
  "3354366": {
   "quando": "2026-12-24T10:33:26.617902",

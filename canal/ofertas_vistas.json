@@ -1,55 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T12:30:32.957225",
+  "quando": "2026-12-24T13:00:41.641846",
   "titulo": "ultima rodada da nuvem"
- },
- "3248027": {
-  "quando": "2026-11-24T13:00:41.809795",
-  "titulo": "Ração Quatree Gourmet Gatos Adultos Sabor Peixe 10.1kg",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gCyFUmLkB",
-  "publico": null,
-  "produto": "shopee:22594910007",
-  "preco": 124.84,
-  "shopee": [
-   1009890604,
-   22594910007
-  ],
-  "cupom": null
- },
- "3248052": {
-  "quando": "2026-11-24T13:00:37.311737",
-  "titulo": "Projetor HY300 Bivolt 4K Wi-fi Bluetooth",
-  "loja": "shopee"
- },
- "3247897": {
-  "quando": "2026-11-24T13:00:38.590006",
-  "titulo": "Toalhas Umedecidas Baby Free Plus (10 Pacotes com 120 folhas em cada)",
-  "loja": "shopee"
- },
- "3247988": {
-  "quando": "2026-11-24T13:00:39.737618",
-  "titulo": "Guarda-roupa Casal 6 Portas 2 Gavetas França CinamomoOff White",
-  "loja": "shopee"
- },
- "3248032": {
-  "quando": "2026-11-24T13:00:40.633522",
-  "titulo": "Memória RAM 8GB DDR5 5600MHZ ADATASk HynixZiliaSamsung para Desktop PC GAMER (1x8GB",
-  "loja": "shopee"
- },
- "3247891": {
-  "quando": "2026-11-24T13:01:48.237282",
-  "titulo": "Tênis Fila Spry Masculino Original Academia Confortável",
-  "link": "https://meli.la/1zncSSs",
-  "publico": "masculino",
-  "produto": "MLB6993897550",
-  "preco": 189.99,
-  "cupom": {
-   "codigo": "TODOSITE2411",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:CUPONOMOVEIS": {
   "quando": "2026-11-24T13:30:28.455885",
@@ -25645,15 +25597,7 @@
   "publico": "feminino",
   "produto": "MLB80322864",
   "preco": 149.9,
-  "cupom": null,
-  "msg": "Psq3JEu7_zmvHlU-wtIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq3JEu7_zmvHlU-wtIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspK9VVfM.Pxk1Y-1yQBq53iqHP95g-CWA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe Sabah Al ward Sugar Feminino 100ML*\n\nDe ~R$259~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Eqe3fh\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668593-MLA119018590799_102026-P.webp",
-  "conferido": "2026-12-23T10:03:20.260013"
+  "cupom": null
  },
  "shopee:20899761631": {
   "quando": "2026-12-21T13:00:58.626707",
@@ -25667,13 +25611,6 @@
    1338454963,
    20899761631
   ],
-  "msg": "Psowmj.EwYRElGo-104Bq53iqHP95g-CWE",
-  "msgs": {
-   "120363411869793766@newsletter": "Psowmj.EwYRElGo-104Bq53iqHP95g-CWE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Inova Bateria Portátil Power Bank 20.000mah/10.000mah Universal carregador 22,5W Com Displaya Visor do nível da bateria*\n\nDe ~R$221~\nA partir de *R$102* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNPeQLRvf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-manzmd5jc0l56b",
-  "conferido": "2026-12-22T21:00:43.905241",
   "encerrada": "2026-12-22T21:00:52.299397"
  },
  "3345055": {
@@ -25688,15 +25625,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqRaEonQDErucw-wuMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqRaEonQDErucw-wuMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqa1q1XSnl.KPM-14IBq53iqHP95g-CWI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera 212 VIP Black Elixir Eau de Parfum Masculino 100 mL*\n\nDe ~R$848~\nPor *R$628* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$593*\n\n👉 *Pegar promoção:* https://meli.la/1KVyYUH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_884886-MLA82640498551_022025-P.webp",
-  "conferido": "2026-12-23T10:03:23.137899"
+  }
  },
  "shopee:23497309877": {
   "quando": "2026-12-21T13:30:53.825406",
@@ -28555,7 +28484,8 @@
    "120363411869793766@newsletter": "PsqpooqIU808Uew-11ABq53iqHP95g-CfY"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c",
+  "conferido": "2026-12-24T13:03:26.422263"
  },
  "3354382": {
   "quando": "2026-12-24T10:02:12.350823",
@@ -28772,5 +28702,41 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Armani Code Eau de Toilette Refilável, 125ml*\n\nDe ~R$1019~\nPor *R$635* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$571*\n\n👉 *Pegar promoção:* https://meli.la/2ZYnWdg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_666002-MLA92296026438_092025-P.webp"
+ },
+ "shopee:58214372994": {
+  "quando": "2026-12-24T13:01:09.567614",
+  "titulo": "Patinete Infantil Dobrável com Assento e LED Brilhantes Menina e Menino",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/20y3J1GI7v",
+  "publico": null,
+  "produto": "shopee:58214372994",
+  "preco": 185.99,
+  "shopee": [
+   1783863681,
+   58214372994
+  ],
+  "msg": "PsqLo.OxM6zsEC4-wukBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqLo.OxM6zsEC4-wukBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqW7PtnqioEGto-13gBq53iqHP95g-CgI"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Patinete Infantil Dobrável com Assento e LED Brilhantes Menina e Menino*\n\nDe ~R$404~\nPor *R$186* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3J1GI7v",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mr2w4756dhja7b"
+ },
+ "3354862": {
+  "quando": "2026-12-24T13:02:19.517005",
+  "titulo": "Opk Relógio De Pulso Masculino Nautilus Replica Homage 6055",
+  "link": "https://meli.la/1o7EU8y",
+  "publico": "masculino",
+  "produto": "MLB4249136513",
+  "preco": 89.99,
+  "cupom": null,
+  "msg": "Psqnj.qTXPqndl4-whcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqnj.qTXPqndl4-whcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp9AqAxurXCKzQ-18EBq53iqHP95g-CgM"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Opk Relógio De Pulso Masculino Nautilus Replica Homage 6055 Prateado Azul*\n\nDe ~R$212~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1o7EU8y",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_657630-MLB112737284871_062026-P.webp"
  }
 }
