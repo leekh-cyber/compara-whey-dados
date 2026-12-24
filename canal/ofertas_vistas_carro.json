@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T10:03:34.931281",
+  "quando": "2026-12-24T10:33:26.057508",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1140,13 +1140,6 @@
   "produto": "MLB7905846736",
   "preco": 159.9,
   "cupom": null,
-  "msg": "PsoSk1DRqaJNorI-ws4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoSk1DRqaJNorI-ws4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Escapamento Cg Titan 150 Ks Kse 2004 A 2008 Modelo Original*\n\nDe ~R$197~\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/325XqcQ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_981628-MLB118732960844_102026-P.webp",
-  "conferido": "2026-12-22T14:35:07.122640",
   "encerrada": "2026-12-22T14:35:17.067393"
  },
  "3345286": {
@@ -1924,5 +1917,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c"
+ },
+ "3354366": {
+  "quando": "2026-12-24T10:33:26.617902",
+  "titulo": "Kit 2 Óleo Para Moto 10w-50 Elf Moto 4 Tech Sintético",
+  "link": "https://meli.la/13ojL8W",
+  "publico": null,
+  "produto": "MLB62004254",
+  "preco": 147.35,
+  "cupom": null,
+  "msg": "Psp.0j.2m1B6VSY-wl0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psp.0j.2m1B6VSY-wl0Bq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Óleo Para Moto 10w-50 Elf Moto 4 Tech Sintético*\n\nDe ~R$206~\nPor *R$147* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13ojL8W\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874424-MLA97863324963_112025-P.webp"
  }
 }

@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T10:00:35.599421",
+  "quando": "2026-12-24T10:30:32.083609",
   "titulo": "ultima rodada da nuvem"
- },
- "3247052": {
-  "quando": "2026-11-24T10:30:31.667359",
-  "titulo": "Water Cooler TGT Spartel V2 Rainbow 240mm Preto TGT-SPLV240-BK01",
-  "loja": "shopee"
- },
- "3247043": {
-  "quando": "2026-11-24T10:30:36.619757",
-  "titulo": "Lava Roupas Líquido UAU Active 3l",
-  "loja": "shopee"
- },
- "3247066": {
-  "quando": "2026-11-24T10:30:38.054550",
-  "titulo": "Water Cooler GStorm HX700 ARGB 360mm 320W Intel AMD",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/qlJtowCRC",
-  "publico": null,
-  "produto": "shopee:58267600044",
-  "preco": 382.5,
-  "shopee": [
-   860712193,
-   58267600044
-  ],
-  "cupom": {
-   "codigo": "M3LH0R4PP",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3247141": {
-  "quando": "2026-11-24T10:31:45.444412",
-  "titulo": "Perfume Nina Ricci Nina Rouge Eau de Toilette 80 ml Feminino",
-  "link": "https://meli.la/1gb9554",
-  "publico": "feminino",
-  "produto": "MLB18205885",
-  "preco": 421.76,
-  "cupom": {
-   "codigo": "OFICIAIS2411",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:BEMESTAR": {
   "quando": "2026-11-24T11:00:35.103284",
@@ -25726,14 +25683,6 @@
    1269591353,
    23694320879
   ],
-  "msg": "Psq9lEJIbReo9Ec-wtMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq9lEJIbReo9Ec-wtMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoWnL6yZeG11LM-1zgBq53iqHP95g-CVY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025*\n\nDe ~R$70~\nA partir de *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50bZvY2Z5t",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhd3gtgx6o322",
-  "conferido": "2026-12-21T13:34:08.945915",
   "encerrada": "2026-12-21T13:34:21.675820"
  },
  "3343689": {
@@ -25744,14 +25693,6 @@
   "produto": "MLB65747348",
   "preco": 160.0,
   "cupom": null,
-  "msg": "PsqiWAvfQAHL7Oc-wokBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqiWAvfQAHL7Oc-wokBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr3vHnNhmJFpuY-12YBq53iqHP95g-CVc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Al Wataniah Durrat Al Aroos Love Eau de Parfum Feminino 85ml*\n\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1RYXrjC",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_801273-MLA107397065331_022026-P.webp",
-  "conferido": "2026-12-22T14:03:48.604978",
   "encerrada": "2026-12-22T14:04:02.100924"
  },
  "shopee:19599371681": {
@@ -26940,7 +26881,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit C/2 Travesseiros Luxo Matelado Fibra Antialérgica 50x70*\n\nDe ~R$109~\nPor *R$64* 🔥\n\n🎟️ Cupom: *SUPERPROMO35*\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/247HnAb\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_628480-MLA118655411158_102026-P.webp",
-  "conferido": "2026-12-23T21:30:41.718650"
+  "conferido": "2026-12-24T10:33:11.488120"
  },
  "shopee:22094228471": {
   "quando": "2026-12-22T12:31:39.535990",
@@ -26978,7 +26919,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Pares Meias Zhamaro Algodão Sapatilha Invisível*\n\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LFohqn\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638847-MLB115059720532_082026-P.webp",
-  "conferido": "2026-12-23T21:30:46.594623"
+  "conferido": "2026-12-24T10:33:16.726501"
  },
  "shopee:22198393127": {
   "quando": "2026-12-22T13:01:04.576294",
@@ -27017,7 +26958,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Braé Essential Kit Fluido 260ml + Óleo Revival 60ml*\n\nDe ~R$290~\nPor *R$122* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1cQnTip\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_859514-MLA99925683349_112025-P.webp",
-  "conferido": "2026-12-23T22:00:39.652332"
+  "conferido": "2026-12-24T10:33:21.653676"
  },
  "shopee:52113781298": {
   "quando": "2026-12-22T13:31:12.830967",
@@ -27449,7 +27390,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Benetton United Colors Rose Intenso Eau de Parfum 80 ml Feminino*\n\nDe ~R$249~\nPor *R$121* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1T99WFM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680837-MLA87775008834_072025-P.webp",
-  "conferido": "2026-12-23T21:30:44.114591"
+  "conferido": "2026-12-24T10:33:14.196725"
  },
  "shopee:18699254225": {
   "quando": "2026-12-22T19:01:02.217681",
@@ -27487,7 +27428,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meia Soquete Mash Sapatilha Cano Baixo*\n\nDe ~R$72~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TzrQns\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.webp",
-  "conferido": "2026-12-23T21:30:48.938121"
+  "conferido": "2026-12-24T10:33:19.249009"
  },
  "shopee:22599021469": {
   "quando": "2026-12-22T19:30:59.613467",
@@ -27702,7 +27643,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Refletores Super Led 200w Holofote Ip67 Prova D'água Carcaça Preta Luz Branco Frio 6500k Bivolt*\n\nDe ~R$239~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/14KKJkM",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987195-MLA110947461456_052026-P.webp",
-  "conferido": "2026-12-23T22:00:58.384641"
+  "conferido": "2026-12-24T10:33:24.209651"
  },
  "cupom:ECONOMIZAMAIS30": {
   "quando": "2026-12-23T09:30:38.276639",
@@ -28837,5 +28778,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Acqua Exclusivo JS25BDW/1A*\n\nDe ~R$1199~\nPor *R$759* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$719*\n\n👉 *Pegar promoção:* https://meli.la/1mJ2Pje\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_814673-MLA117190786403_092026-P.webp"
+ },
+ "shopee:57317827440": {
+  "quando": "2026-12-24T10:30:55.405650",
+  "titulo": "Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BHTL0aFr1",
+  "publico": null,
+  "produto": "shopee:57317827440",
+  "preco": 24.99,
+  "shopee": [
+   826382935,
+   57317827440
+  ],
+  "msg": "PspAfo3Br41XL0k-wsMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspAfo3Br41XL0k-wsMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrPeVbKSRLHDKw-17UBq53iqHP95g-Cfg"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga*\n\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHTL0aFr1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mrn0vckep4at4e"
+ },
+ "3354387": {
+  "quando": "2026-12-24T10:32:04.670155",
+  "titulo": "Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino",
+  "link": "https://meli.la/1LQ7BqH",
+  "publico": "feminino",
+  "produto": "MLB27075749",
+  "preco": 538.78,
+  "cupom": {
+   "codigo": "MELI8W",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrxV95BJLWUETQ-wr8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrxV95BJLWUETQ-wr8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq3OoHD8TdWxV0-1z8Bq53iqHP95g-Cfk"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino*\n\nDe ~R$869~\nPor *R$539* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$480*\n\n👉 *Pegar promoção:* https://meli.la/1LQ7BqH\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp"
  }
 }
