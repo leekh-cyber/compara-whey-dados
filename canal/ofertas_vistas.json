@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T09:30:46.437300",
+  "quando": "2026-12-24T10:00:35.599421",
   "titulo": "ultima rodada da nuvem"
- },
- "3246917": {
-  "quando": "2026-11-24T10:00:34.601510",
-  "titulo": "Whey Core 70% de Proteína Concentrada - 900g - Soldiers Nutrition",
-  "loja": "shopee"
- },
- "3246780": {
-  "quando": "2026-11-24T10:00:36.457540",
-  "titulo": "Kit Shampoo e Condicionador SOS Cachos Kids Super Óleos",
-  "loja": "shopee"
- },
- "3246488": {
-  "quando": "2026-11-24T10:00:37.761330",
-  "titulo": "Kit 20 Cabides Lingerie Acrílico Transparente",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/gRtfSCvg3",
-  "publico": null,
-  "produto": "shopee:57158883840",
-  "preco": 27.72,
-  "shopee": [
-   322216111,
-   57158883840
-  ],
-  "cupom": null
- },
- "3246722": {
-  "quando": "2026-11-24T10:01:45.953190",
-  "titulo": "Kit com 10 Cuecas Boxer Mash Algodão",
-  "link": "https://meli.la/2EXy1BP",
-  "publico": "masculino",
-  "produto": "MLB1920971205",
-  "preco": 142.05,
-  "cupom": {
-   "codigo": "OFICIAIS2411",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-24T17:03:02.061759"
  },
  "3247052": {
   "quando": "2026-11-24T10:30:31.667359",
@@ -25737,14 +25698,7 @@
   "shopee": [
    1386775107,
    22793504264
-  ],
-  "msg": "PsopnTapmiS0QQk-wlsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsopnTapmiS0QQk-wlsBq53jF1LjNQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Óculos de Sol London Gatinho Premium Vintage Clássico Retrô Blogueira uv400 Feminino*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnXHdaDYL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mldwetnx7bpg72",
-  "conferido": "2026-12-23T09:04:53.131671"
+  ]
  },
  "3344724": {
   "quando": "2026-12-21T10:03:10.680227",
@@ -25758,15 +25712,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrQG8ANNXbiumY-wvMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrQG8ANNXbiumY-wvMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp9BCdE_izZnTA-14gBq53iqHP95g-CVU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Lady Million 80ml Feminino Original Adipec*\n\nDe ~R$869~\nPor *R$552* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$527*\n\n👉 *Pegar promoção:* https://meli.la/2dzUN7j\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_621385-MLB104278439643_012026-P.webp",
-  "conferido": "2026-12-22T22:31:07.151896"
+  }
  },
  "shopee:23694320879": {
   "quando": "2026-12-21T10:30:59.425502",
@@ -26907,7 +26853,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Peças Dry Fit 5 Camisetas + 5 Shorts Academia Corrida Sortidos Dry Fit Gg*\n\nDe ~R$258~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2fnhRHV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956043-MLB117060682068_102026-P.webp",
-  "conferido": "2026-12-23T21:00:44.117725"
+  "conferido": "2026-12-24T10:03:18.662448"
  },
  "shopee:23494626157": {
   "quando": "2026-12-22T11:30:55.445086",
@@ -26945,7 +26891,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Soquete Invisível Lupo Algodão Unissex*\n\nDe ~R$82~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFKiQQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633001-MLB79675473627_092024-P.webp",
-  "conferido": "2026-12-23T21:00:48.982333"
+  "conferido": "2026-12-24T10:03:24.387504"
  },
  "shopee:26980788215": {
   "quando": "2026-12-22T12:01:05.114284",
@@ -27426,7 +27372,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp",
-  "conferido": "2026-12-23T21:00:46.538154"
+  "conferido": "2026-12-24T10:03:21.635162"
  },
  "shopee:23793169776": {
   "quando": "2026-12-22T18:00:59.402520",
@@ -27465,7 +27411,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp",
-  "conferido": "2026-12-23T21:30:39.329074"
+  "conferido": "2026-12-24T10:03:32.583676"
  },
  "shopee:58258536222": {
   "quando": "2026-12-22T18:31:01.972249",
@@ -27713,7 +27659,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 46 Peças Jogo Soquetes E Chave Catraca Reversível Cor Preto*\n\nDe ~R$62~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1L59wjx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_884003-MLA114910230297_072026-P.webp",
-  "conferido": "2026-12-23T21:00:51.369981"
+  "conferido": "2026-12-24T10:03:27.120199"
  },
  "aviso:Natal:2026-12-23": {
   "quando": "2026-12-23T09:00:38.775484",
@@ -28289,7 +28235,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml*\n\nDe ~R$599~\nPor *R$299* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1BV9ke9\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-P.webp",
-  "conferido": "2026-12-23T21:30:36.742440"
+  "conferido": "2026-12-24T10:03:29.800234"
  },
  "shopee:23299025195": {
   "quando": "2026-12-23T15:30:55.740175",
@@ -28850,5 +28796,46 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido In-ear Inova MD-12981 Bluetooth com Cancelamento de Ruído e Microfone*\n\nDe ~R$100~\nPor *R$55* 🔥\n\n🎟️ Cupom: *PRECOSPECIALML30* (30% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2gCGnVr",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641142-MLA111218528960_052026-P.webp"
+ },
+ "shopee:22294531585": {
+  "quando": "2026-12-24T10:01:02.453904",
+  "titulo": "Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9Kkdq7uHH3",
+  "publico": null,
+  "produto": "shopee:22294531585",
+  "preco": 15.99,
+  "shopee": [
+   1576335074,
+   22294531585
+  ],
+  "msg": "PspofqkphFcZ3j0-wqsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspofqkphFcZ3j0-wqsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqpooqIU808Uew-11ABq53iqHP95g-CfY"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c"
+ },
+ "3354382": {
+  "quando": "2026-12-24T10:02:12.350823",
+  "titulo": "Relógio Masculino Technos Acqua Exclusivo Js25bdw1a",
+  "link": "https://meli.la/1mJ2Pje",
+  "publico": "masculino",
+  "produto": "MLB78800853",
+  "preco": 759.0,
+  "cupom": {
+   "codigo": "MELI8W",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PspU.BYX026gnqA-wqIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspU.BYX026gnqA-wqIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspN_tH69_pEtgE-1.0Bq53iqHP95g-Cfc"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Acqua Exclusivo JS25BDW/1A*\n\nDe ~R$1199~\nPor *R$759* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$719*\n\n👉 *Pegar promoção:* https://meli.la/1mJ2Pje\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_814673-MLA117190786403_092026-P.webp"
  }
 }
