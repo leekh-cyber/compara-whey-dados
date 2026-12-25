@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T16:00:37.768801",
+  "quando": "2026-12-25T16:30:34.481391",
   "titulo": "ultima rodada da nuvem"
- },
- "3253772": {
-  "quando": "2026-11-25T16:30:29.798473",
-  "titulo": "Camiseta Calvin Klein Flame Front Logo Azul Marinho",
-  "link": "https://meli.la/22RmDj3",
-  "publico": "masculino",
-  "produto": "MLB4608214240",
-  "preco": 119.79,
-  "cupom": {
-   "codigo": "MODA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3251702": {
-  "quando": "2026-11-25T16:31:34.433500",
-  "titulo": "Tênis Mizuno Cool Ride 3 Corrida Caminhada Academia Original",
-  "link": "https://meli.la/1hMFCii",
-  "publico": "masculino",
-  "produto": "MLB4000406803",
-  "preco": 229.9,
-  "cupom": {
-   "codigo": "MELIAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:VIVERML": {
   "quando": "2026-11-25T17:00:37.324245",
@@ -25339,15 +25311,7 @@
   "shopee": [
    1833054169,
    58265348722
-  ],
-  "msg": "PsoLbw.Gu7yvLgk-whQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoLbw.Gu7yvLgk-whQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspZouHX3Snuids-13cBq53iqHP95g-CaU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Patinete Infantil com Luz Som Musical Dobravel e Guidão Ajustável até 60Kg Menino Menina*\n\nDe ~R$404~\nA partir de *R$186* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOtMAD1hd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mrfefbabedqd5c",
-  "conferido": "2026-12-24T15:33:12.550558"
+  ]
  },
  "3349716": {
   "quando": "2026-12-22T16:32:50.459716",
@@ -25362,14 +25326,6 @@
    "publicado": null,
    "ate": null
   },
-  "msg": "PsrpC_OSKW_tWmU-wj4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrpC_OSKW_tWmU-wj4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso89w.Ksr714tU-13UBq53iqHP95g-CaY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Carolina Herrera Good Girl Blush Eau De Parfum 30ml Feminino*\n\nDe ~R$566~\nPor *R$420* 🔥\n\n🎟️ Cupom: *MELHORNATAL*\n💸 Com o cupom: *R$357*\n\n👉 *Pegar promoção:* https://meli.la/2HUs7WC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_896315-MLA93508207112_102025-P.webp",
-  "conferido": "2026-12-23T08:04:50.046597",
   "encerrada": "2026-12-23T08:05:03.449338"
  },
  "shopee:18499853587": {
@@ -26475,7 +26431,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera Eau de Parfum 80ml - Floral Frutado - Edição Limitada*\n\nDe ~R$839~\nPor *R$546* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$506*\n\n👉 *Pegar promoção:* https://meli.la/1gfWSxj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_681220-MLA106493119635_022026-P.webp",
-  "conferido": "2026-12-25T10:03:31.954996"
+  "conferido": "2026-12-25T16:33:29.420118"
  },
  "shopee:23694205612": {
   "quando": "2026-12-23T17:30:59.733653",
@@ -26552,7 +26508,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas*\n\nDe ~R$399~\nPor *R$178* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ra5zrL",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_798707-MLB114255405084_082026-P.webp",
-  "conferido": "2026-12-25T10:03:40.011057"
+  "conferido": "2026-12-25T16:33:32.255925"
  },
  "shopee:58250441118": {
   "quando": "2026-12-23T18:31:00.779947",
@@ -27151,7 +27107,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Patinete Infantil Dobrável com Assento e LED Brilhantes Menina e Menino*\n\nDe ~R$404~\nPor *R$186* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3J1GI7v",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mr2w4756dhja7b",
-  "conferido": "2026-12-25T13:03:41.561259"
+  "conferido": "2026-12-25T16:33:25.676666"
  },
  "3354862": {
   "quando": "2026-12-24T13:02:19.517005",
@@ -27321,7 +27277,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Cuecas Boxer Masculina Cavalera Sem Costura Poliamida Sortimento Liso P*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/181o2MQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676515-MLB113931828128_072026-P.webp",
-  "conferido": "2026-12-25T10:03:29.379609"
+  "conferido": "2026-12-25T16:33:26.650398"
  },
  "shopee:23197974712": {
   "quando": "2026-12-24T15:30:55.485857",
@@ -27922,7 +27878,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-25T13:03:41.945224"
+  "conferido": "2026-12-25T16:33:26.027569"
  },
  "3352124": {
   "quando": "2026-12-25T10:02:15.871135",
@@ -27953,7 +27909,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Ralador Giratório 3 em 1 Fatiador Cortador de Legumes Manual Inox Multiuso 3 Lâminas Queijo Verduras*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjuGClG40",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn10pcv4lc7c7",
-  "conferido": "2026-12-25T13:03:42.140380"
+  "conferido": "2026-12-25T16:33:26.249193"
  },
  "shopee:20797690363": {
   "quando": "2026-12-25T10:31:25.976553",
@@ -27990,7 +27946,8 @@
    "120363411869793766@newsletter": "PspKVFxWgX1Ra9c-18QBq53iqHP95g-Ciw"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Smartwatch Mertto ZL99J Com Chamadas Bluetooth e Tela HD 2.01\" Para Android e iOS*\n\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qpmj3r",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850557-MLA99932608793_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850557-MLA99932608793_112025-P.webp",
+  "conferido": "2026-12-25T16:33:35.047080"
  },
  "shopee:50670971229": {
   "quando": "2026-12-25T11:01:00.106596",
@@ -28205,7 +28162,8 @@
    "120363411869793766@newsletter": "PsoeYLBpi7KN9Fo-10wBq53iqHP95g-Cjc"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Árvore de Natal Grande Decorada Enfeitada Cheia 1,20m 1,50m 1,80m 2,10m 2,40m 2mts Vários Tamanhos*\n\nDe ~R$178~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHV8HqSCi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mv7urdbzptduf6"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mv7urdbzptduf6",
+  "conferido": "2026-12-25T16:33:26.471197"
  },
  "3353203": {
   "quando": "2026-12-25T13:32:32.929921",
@@ -28412,5 +28370,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Conjunto Trikini Kit 3 Peças Biquini Short Moda Praia Lindo*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1QcfwHm",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892426-MLB119573879505_102026-P.webp"
+ },
+ "shopee:58257674342": {
+  "quando": "2026-12-25T16:31:09.798744",
+  "titulo": "Kit2 a 6 Repelente Ultrassônico Eletrônico Bivolt Anti Mosquitos Baratas Ratos Morcegos Fly Sparrow  5–6W",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/gShXshWPL",
+  "publico": null,
+  "produto": "shopee:58257674342",
+  "preco": 41.89,
+  "shopee": [
+   1692669392,
+   58257674342
+  ],
+  "msg": "Psoq3sUaQLEWGYc-whQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoq3sUaQLEWGYc-whQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq6dEChBeEH7LE-11QBq53iqHP95g-CkM"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit2 a 6 Repelente Ultrassônico Eletrônico Bivolt Anti Mosquitos Baratas Ratos Morcegos Fly Sparrow  5–6W*\n\nDe ~R$69~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gShXshWPL",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823q3-mp4t0uit1wjx9f"
+ },
+ "3356308": {
+  "quando": "2026-12-25T16:32:19.129490",
+  "titulo": "Kit 3 Camisa Segunda Pele Proteção Uv",
+  "link": "https://meli.la/1Z9BF44",
+  "publico": "masculino",
+  "produto": "MLB5471819554",
+  "preco": 53.91,
+  "cupom": null,
+  "msg": "Psq99lo43TjcVlc-wrsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq99lo43TjcVlc-wrsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoK86aDnxR0w5U-1x8Bq53iqHP95g-CkQ"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 3 Camisa Proteção Uv  Masculina Segunda Pele Sol*\n\nDe ~R$127~\nPor *R$54* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1Z9BF44",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_991214-MLB118986619036_112026-P.webp"
  }
 }

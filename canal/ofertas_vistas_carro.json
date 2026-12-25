@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T16:03:57.961103",
+  "quando": "2026-12-25T16:33:37.326288",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1352,14 +1352,7 @@
   "publico": null,
   "produto": "MLB3946528893",
   "preco": 26.99,
-  "cupom": null,
-  "msg": "PsqXHsvnTWqWogQ-ws0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqXHsvnTWqWogQ-ws0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp",
-  "conferido": "2026-12-24T15:33:31.403158"
+  "cupom": null
  },
  "3349859": {
   "quando": "2026-12-22T17:33:52.932566",
@@ -2050,7 +2043,8 @@
    "120363434791668964@g.us": "PsrX_BbUSPtsRX0-wmUBq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Par Espelho Retrovisor Honda Lente Azul Cg Titan Fan Start*\n\nDe ~R$69~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15S5zfd",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_794576-MLB119895811242_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_794576-MLB119895811242_112026-P.webp",
+  "conferido": "2026-12-25T16:35:01.472129"
  },
  "3354313": {
   "quando": "2026-12-25T11:34:17.387589",
@@ -2156,5 +2150,20 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 4 Alto Falantes Coaxiais 6 Bomber Montadoras 200w Rms Cor Preto*\n\nDe ~R$159~\nPor *R$124* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1AQ63ca\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612627-MLA99442463656_112025-P.webp"
+ },
+ "3356253": {
+  "quando": "2026-12-25T16:33:58.087540",
+  "titulo": "Kit Par Pneu Pirelli Scorpion Rally Ktm Ibex 450 Africa Twin",
+  "link": "https://meli.la/2So6epg",
+  "publico": null,
+  "produto": "MLB2116892275",
+  "preco": 2514.0,
+  "cupom": null,
+  "msg": "PspXLG2vuXn2HV0-wt4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspXLG2vuXn2HV0-wt4Bq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Par Pneu Pirelli Scorpion Rally Ktm Ibex 450 Africa Twin*\n\nDe ~R$3309~\nPor *R$2514* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2So6epg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960401-MLB121309423476_122026-P.webp"
  }
 }
