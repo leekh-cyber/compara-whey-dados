@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T19:03:24.454274",
+  "quando": "2026-12-25T19:33:18.725180",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1389,14 +1389,7 @@
   "publico": "masculino",
   "produto": "MLB5028135058",
   "preco": 599.0,
-  "cupom": null,
-  "msg": "Pspg7jeU.s4yM4M-wucBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pspg7jeU.s4yM4M-wucBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capacete Kyt Tt Course Ricardo Ross Esportivo Moto Masculino*\n\nDe ~R$807~\nPor *R$599* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2FHU8no\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_786563-MLB89505621786_082025-P.webp",
-  "conferido": "2026-12-24T16:05:05.370725"
+  "cupom": null
  },
  "3350358": {
   "quando": "2026-12-22T20:31:00.361077",
@@ -2007,7 +2000,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-25T16:05:21.580000"
+  "conferido": "2026-12-25T19:34:22.384126"
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -2096,7 +2089,8 @@
    "120363434791668964@g.us": "Psqjgudi5FtW8zc-whwBq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carregador Bateria 12V 6A Inteligente Reparo Carro Moto Bivolt*\n\nDe ~R$119~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uqzhDa",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_921572-MLA112798558889_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_921572-MLA112798558889_062026-P.webp",
+  "conferido": "2026-12-25T19:34:22.584439"
  },
  "3352769": {
   "quando": "2026-12-25T14:33:54.573223",
@@ -2201,5 +2195,25 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 2 Pneus 175/70R14 Goodyear Kelly Edge Touring 2 88T*\n\nDe ~R$1249~\nPor *R$850* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qef6VREJI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcnhtym45nw255"
+ },
+ "3356261": {
+  "quando": "2026-12-25T19:33:19.363333",
+  "titulo": "Carregador De Bateria 12v Até 300amperes Cf5 Sem Juros",
+  "link": "https://meli.la/1EduUwx",
+  "publico": null,
+  "produto": "MLB3124038759",
+  "preco": 78.99,
+  "cupom": {
+   "codigo": "PAGUEMENOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrAVyadG9SFmak-whQBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrAVyadG9SFmak-whQBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Carregador De Bateria 12v Até 300amperes Cf5 Sem Juros*\n\nDe ~R$119~\nPor *R$79* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$64*\n\n👉 *Pegar promoção:* https://meli.la/1EduUwx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_881027-MLB122050372718_122026-P.webp"
  }
 }
