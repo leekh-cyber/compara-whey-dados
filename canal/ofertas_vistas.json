@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T13:00:35.292519",
+  "quando": "2026-12-25T13:30:34.189617",
   "titulo": "ultima rodada da nuvem"
- },
- "3252788": {
-  "quando": "2026-11-25T13:30:32.918112",
-  "titulo": "Smartphone Xiaomi Redmi 17C 4G 8GB RAM 256GB128GB Tela 6,88\" 120Hz Bateria 5160mAh Global Celular",
-  "loja": "shopee"
- },
- "3252777": {
-  "quando": "2026-11-25T13:30:34.327825",
-  "titulo": "Jogo Grand Theft Auto VI (GTA 6) - PS5",
-  "loja": "shopee"
- },
- "3252718": {
-  "quando": "2026-11-25T13:30:36.038477",
-  "titulo": "Perfume Banderas King Of Seduction Absolute Eau De Toilette 200 Ml Masculino",
-  "link": "https://meli.la/2pZM6oT",
-  "publico": "masculino",
-  "produto": "MLB1036279801",
-  "preco": 147.03,
-  "cupom": null
- },
- "3252425": {
-  "quando": "2026-11-25T13:31:40.964450",
-  "titulo": "Relógio Casio G-Shock Masculino Carbon GA-2100-1A1DR Preto!",
-  "link": "https://meli.la/2apNjas",
-  "publico": "masculino",
-  "produto": "MLB17822926",
-  "preco": 389.0,
-  "cupom": {
-   "codigo": "MELIAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:MENOSPRATECH": {
   "quando": "2026-11-25T14:00:34.282719",
@@ -25390,15 +25357,7 @@
   "shopee": [
    386229377,
    52113781298
-  ],
-  "msg": "Psq2oSUYENqNKxc-wncBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq2oSUYENqNKxc-wncBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspK_xz9UxWysFI-10wBq53iqHP95g-CZk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Devocional Mulheres que buscam Deus | 365 para transformar sua vida na presença de Deus | Donaldo Buchweitz*\n\nDe ~R$24~\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70Mg6USKRi",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mqhz5u3cwvlu11",
-  "conferido": "2026-12-24T12:33:17.333764"
+  ]
  },
  "3349143": {
   "quando": "2026-12-22T13:32:21.476234",
@@ -25407,15 +25366,7 @@
   "publico": "masculino",
   "produto": "MLB5133317702",
   "preco": 76.53,
-  "cupom": null,
-  "msg": "PsriYnsMvPs9lt4-wkEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsriYnsMvPs9lt4-wkEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsptBNGlLP1PuY8-19ABq53iqHP95g-CZo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Camisas Agro Camiseta Térmica Proteção Uv Pecuária*\n\nDe ~R$107~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1C3SnbH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_626153-MLB80141515467_102024-P.webp",
-  "conferido": "2026-12-24T11:03:22.822913"
+  "cupom": null
  },
  "shopee:23393173375": {
   "quando": "2026-12-22T14:01:22.235805",
@@ -28255,7 +28206,8 @@
    "120363411869793766@newsletter": "Psr9gK8xvH8XNSk-14gBq53iqHP95g-Cis"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Lenços Huggies Higiene Superior Limpam 2x Mais 4 x 48 Un*\n\nDe ~R$76~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiNwOz3dq",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-mu9o4jj5hjwld4"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-mu9o4jj5hjwld4",
+  "conferido": "2026-12-25T13:33:38.419821"
  },
  "3351997": {
   "quando": "2026-12-25T10:32:41.607008",
@@ -28462,5 +28414,46 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Tênis adidas Duramo Rc2 Caminhada Treino Academia*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2P4ko6K\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.webp"
+ },
+ "shopee:48768855289": {
+  "quando": "2026-12-25T13:31:18.851479",
+  "titulo": "Árvore de Natal Grande Decorada Enfeitada Cheia 1,20m 1,50m 1,80m 2,10m 2,40m 2mts Vários Tamanhos",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BHV8HqSCi",
+  "publico": null,
+  "produto": "shopee:48768855289",
+  "preco": 99.99,
+  "shopee": [
+   1208293187,
+   48768855289
+  ],
+  "msg": "PsqmHqeIu0y015A-wmsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqmHqeIu0y015A-wmsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoeYLBpi7KN9Fo-10wBq53iqHP95g-Cjc"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Árvore de Natal Grande Decorada Enfeitada Cheia 1,20m 1,50m 1,80m 2,10m 2,40m 2mts Vários Tamanhos*\n\nDe ~R$178~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHV8HqSCi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mv7urdbzptduf6"
+ },
+ "3353203": {
+  "quando": "2026-12-25T13:32:32.929921",
+  "titulo": "Carolina Herrera 212 Nyc Men Edt Para Masculino",
+  "link": "https://meli.la/2QeCwAj",
+  "publico": "masculino",
+  "produto": "MLB6317442",
+  "preco": 568.99,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psoa9p_vzRFFgxk-wjEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psoa9p_vzRFFgxk-wjEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspkGLylyZJbRJA-15gBq53iqHP95g-Cjg"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Carolina Herrera 212 Nyc Men Edt Para Masculino*\n\nDe ~R$999~\nPor *R$569* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$505*\n\n👉 *Pegar promoção:* https://meli.la/2QeCwAj\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_709209-MLA74558590879_022024-P.webp"
  }
 }

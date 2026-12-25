@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T13:03:45.038700",
+  "quando": "2026-12-25T13:33:40.681801",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1310,14 +1310,7 @@
   "publico": null,
   "produto": "MLB6194860656",
   "preco": 23.99,
-  "cupom": null,
-  "msg": "PsoaJ_PXUQV2XbQ-wnMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoaJ_PXUQV2XbQ-wnMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneus 23 Remendo Macarrão Moto Carro Sem Câmara*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1WE7jVE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_904487-MLB105697271093_012026-P.webp",
-  "conferido": "2026-12-24T09:33:59.117492"
+  "cupom": null
  },
  "3349047": {
   "quando": "2026-12-22T14:33:48.951039",
@@ -2125,5 +2118,20 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Moto Fechado Peels Icon Preto Masculino Feminino Marsala Ekko Fosco 57/58*\n\nDe ~R$665~\nPor *R$368* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DGYcnV",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_933526-MLB123139361529_122026-P.webp"
+ },
+ "3353428": {
+  "quando": "2026-12-25T13:34:02.665902",
+  "titulo": "Carregador Bateria 12v 6a Inteligente Reparo Carro Moto Bivolt",
+  "link": "https://meli.la/1uqzhDa",
+  "publico": null,
+  "produto": "MLB72602204",
+  "preco": 48.6,
+  "cupom": null,
+  "msg": "Psqjgudi5FtW8zc-whwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psqjgudi5FtW8zc-whwBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Carregador Bateria 12V 6A Inteligente Reparo Carro Moto Bivolt*\n\nDe ~R$119~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uqzhDa",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_921572-MLA112798558889_062026-P.webp"
  }
 }
