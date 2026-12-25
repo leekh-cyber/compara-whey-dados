@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T11:33:56.221326",
+  "quando": "2026-12-25T12:03:30.345904",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1291,14 +1291,7 @@
   "publico": null,
   "produto": "MLB66447308",
   "preco": 41.87,
-  "cupom": null,
-  "msg": "Psq5twg230SUkGg-wt8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq5twg230SUkGg-wt8Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Reparo Pneu Sem Câmara + Maleta 20 Remendos Moto E Carro Gurumania*\n\nDe ~R$62~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/245MS18\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_962693-MLA112221567966_062026-P.webp",
-  "conferido": "2026-12-24T09:06:07.048894"
+  "cupom": null
  },
  "3348914": {
   "quando": "2026-12-22T13:03:49.676926",
@@ -2103,5 +2096,25 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carregador Portátil Carro Elétrico 7 Kw 32a Tipo2 Para Byd Preto 110/220*\n\nDe ~R$1699~\nPor *R$948* 🔥\n\n🎟️ Cupom: *MELICOMPRAAI*\n💸 Com o cupom: *R$711*\n\n👉 *Pegar promoção:* https://meli.la/2wj5vqz",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_797643-MLB122458855177_112026-P.webp"
+ },
+ "3354189": {
+  "quando": "2026-12-25T12:03:51.577095",
+  "titulo": "Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Pretobranco Global",
+  "link": "https://meli.la/31HR3xh",
+  "publico": null,
+  "produto": "MLB4578117445",
+  "preco": 29.99,
+  "cupom": {
+   "codigo": "LEVEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqhkDfpwDUWNu4-wvoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqhkDfpwDUWNu4-wvoBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Preto/branco Global*\n\nPor *R$30* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/31HR3xh",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_654404-MLB109102836250_042026-P.webp"
  }
 }
