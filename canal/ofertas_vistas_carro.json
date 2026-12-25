@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T15:33:42.556989",
+  "quando": "2026-12-25T16:03:57.961103",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1334,14 +1334,7 @@
   "publico": null,
   "produto": "MLB2088858214",
   "preco": 39.99,
-  "cupom": null,
-  "msg": "PsqevnGsSPXCxWA-wkgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqevnGsSPXCxWA-wkgBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Retrovisor Bmw F800 Rebaixado 90° Honda Lente Convexo Azul*\n\nDe ~R$57~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1dyFrb1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_908454-MLB77084644484_062024-P.webp",
-  "conferido": "2026-12-24T14:35:01.138384"
+  "cupom": null
  },
  "3349566": {
   "quando": "2026-12-22T16:04:17.221703",
@@ -1350,14 +1343,7 @@
   "publico": null,
   "produto": "MLB3959082353",
   "preco": 208.99,
-  "cupom": null,
-  "msg": "PspOMvFmjjy3JHg-woQBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspOMvFmjjy3JHg-woQBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Central Multimídia Universal Mp5 1 Din 7 Espelha Dvd+ Cam Kit Multimidia 1 Din*\n\nDe ~R$397~\nPor *R$209* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2acSC6d",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_757088-MLB108558652508_032026-P.webp",
-  "conferido": "2026-12-24T14:35:03.671645"
+  "cupom": null
  },
  "3349699": {
   "quando": "2026-12-22T16:34:36.659867",
@@ -1730,7 +1716,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Kers Cera Aplicador De Espuma Super Pro 06 Unidades*\n\nDe ~R$35~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qemuyf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_943818-MLA117558233511_092026-P.webp",
-  "conferido": "2026-12-25T09:34:11.147137"
+  "conferido": "2026-12-25T16:05:27.601160"
  },
  "3353485": {
   "quando": "2026-12-24T08:04:24.180748",
@@ -1767,7 +1753,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Compressor de Ar Portátil QuantaCore com Power Bank USB-C para Carro e Moto Preto*\n\nDe ~R$157~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1WBqiVC\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_739379-MLA111253014140_052026-P.webp",
-  "conferido": "2026-12-25T09:34:08.528210"
+  "conferido": "2026-12-25T16:05:24.872068"
  },
  "shopee:22294531585": {
   "quando": "2026-12-24T10:03:57.870642",
@@ -1981,7 +1967,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido Cor Preto*\n\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LN2YLS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846452-MLA116322235919_082026-P.webp",
-  "conferido": "2026-12-25T09:34:05.678947"
+  "conferido": "2026-12-25T16:05:22.044652"
  },
  "3354642": {
   "quando": "2026-12-25T08:04:23.241314",
@@ -2049,7 +2035,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-25T13:05:10.213717"
+  "conferido": "2026-12-25T16:05:21.580000"
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -2155,5 +2141,20 @@
   "quando": "2026-12-25T15:04:22.095927",
   "titulo": "Mp3 Player Automotivo Carro Bluetooth Usb Aux Rádio Fm Display Digital Iluminado Som Para Carro Com Controle",
   "fora": "R$72.02 -> R$75.99"
+ },
+ "3356050": {
+  "quando": "2026-12-25T16:04:19.020110",
+  "titulo": "Kit 4 Alto Falantes Coaxiais 6 Bomber Montadoras 200w Rms Cor Preto",
+  "link": "https://meli.la/1AQ63ca",
+  "publico": null,
+  "produto": "MLB37641074",
+  "preco": 124.02,
+  "cupom": null,
+  "msg": "PsoMQ90HQaZg08o-wrMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoMQ90HQaZg08o-wrMBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 4 Alto Falantes Coaxiais 6 Bomber Montadoras 200w Rms Cor Preto*\n\nDe ~R$159~\nPor *R$124* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1AQ63ca\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612627-MLA99442463656_112025-P.webp"
  }
 }
