@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T12:33:42.709571",
+  "quando": "2026-12-25T13:03:45.038700",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1301,13 +1301,6 @@
   "produto": "MLB4187398549",
   "preco": 31.29,
   "cupom": null,
-  "msg": "PsoJkXiK7Vo.Tio-wgIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoJkXiK7Vo.Tio-wgIBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Luva Motociclista Meio Dedo Moto Motoqueiro Motoboy Proteção Bege Único*\n\nDe ~R$47~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NbPFbt",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_808732-MLB115361372217_072026-P.webp",
-  "conferido": "2026-12-23T14:57:04.912414",
   "encerrada": "2026-12-23T14:57:11.613263"
  },
  "3349126": {
@@ -2060,7 +2053,8 @@
    "120363434791668964@g.us": "PsqSTpWbcz5H_94-wskBq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
+  "conferido": "2026-12-25T13:05:10.213717"
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -2116,5 +2110,20 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Preto/branco Global*\n\nPor *R$30* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/31HR3xh",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_654404-MLB109102836250_042026-P.webp"
+ },
+ "3353041": {
+  "quando": "2026-12-25T13:04:07.137949",
+  "titulo": "Capacete Moto Fechado Peels Icon Preto Masculino Feminino Marsala Ekko Fosco 5758",
+  "link": "https://meli.la/1DGYcnV",
+  "publico": null,
+  "produto": "MLB7572740982",
+  "preco": 368.0,
+  "cupom": null,
+  "msg": "Psrf7hwrAcLZXRI-wmsBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psrf7hwrAcLZXRI-wmsBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Moto Fechado Peels Icon Preto Masculino Feminino Marsala Ekko Fosco 57/58*\n\nDe ~R$665~\nPor *R$368* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DGYcnV",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_933526-MLB123139361529_122026-P.webp"
  }
 }
