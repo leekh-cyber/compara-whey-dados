@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T17:00:35.904872",
+  "quando": "2026-12-25T17:30:32.970451",
   "titulo": "ultima rodada da nuvem"
- },
- "3254086": {
-  "quando": "2026-11-25T17:27:37.860126",
-  "titulo": "Sandália de Laço (27 ao 34 diversas cores)",
-  "loja": "shopee"
- },
- "3254041": {
-  "quando": "2026-11-25T17:27:40.264591",
-  "titulo": "Kit 6 Peças Bebê Menino 100% Algodão (3 Body + 3 Calça Mijão Pagão) (Tam. RN ao GG)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/70LzIgUVQJ",
-  "publico": null,
-  "produto": "shopee:58208787657",
-  "preco": 69.8,
-  "shopee": [
-   859524128,
-   58208787657
-  ],
-  "cupom": null
- },
- "3254090": {
-  "quando": "2026-11-25T17:28:47.271806",
-  "titulo": "Relógio Casio Masculino G-shock Digital Preto Dw-5600bb-1dr.",
-  "link": "https://meli.la/1hPqoSg",
-  "publico": "masculino",
-  "produto": "MLB38224820",
-  "preco": 310.0,
-  "cupom": {
-   "codigo": "MELIAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3254160": {
   "quando": "2026-11-25T18:00:38.091109",
@@ -25326,15 +25293,7 @@
   "shopee": [
    1404215442,
    40223270668
-  ],
-  "msg": "Psp107JVew5vSD0-wrwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp107JVew5vSD0-wrwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrSKwsiIsrjOFE-13sBq53iqHP95g-Cak"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Garrafa Térmica Zaya Tuut 1L Canelada Design Sofisticado, Mantém Bebidas Quentes E Frias, Ideal Para Café E Chá Nude*\n\nDe ~R$199~\nPor *R$98* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qX7PJMvok",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvm-mmt7q825hpfnee",
-  "conferido": "2026-12-24T16:03:17.402736"
+  ]
  },
  "3349712": {
   "quando": "2026-12-22T17:32:17.922165",
@@ -25343,15 +25302,7 @@
   "publico": "feminino",
   "produto": "MLB5687536021",
   "preco": 163.93,
-  "cupom": null,
-  "msg": "Psq59WVW_.hXWSQ-wgYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq59WVW_.hXWSQ-wgYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspqT_bpWRneKK8-1wABq53iqHP95g-Cao"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Yara Elixir Lattafa 100ml Perfume Árabe Feminino Edp*\n\nDe ~R$269~\nPor *R$164* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Ck44Fa\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_629727-MLB121778345774_122026-P.webp",
-  "conferido": "2026-12-24T16:33:17.026451"
+  "cupom": null
  },
  "shopee:23793169776": {
   "quando": "2026-12-22T18:00:59.402520",
@@ -26618,7 +26569,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
-  "conferido": "2026-12-25T11:03:33.636637"
+  "conferido": "2026-12-25T17:33:21.003732"
  },
  "shopee:58215809395": {
   "quando": "2026-12-24T08:01:38.635823",
@@ -26785,7 +26736,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido In-ear Inova MD-12981 Bluetooth com Cancelamento de Ruído e Microfone*\n\nDe ~R$100~\nPor *R$55* 🔥\n\n🎟️ Cupom: *PRECOSPECIALML30* (30% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2gCGnVr",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641142-MLA111218528960_052026-P.webp",
-  "conferido": "2026-12-25T11:03:28.705322"
+  "conferido": "2026-12-25T17:33:17.865392"
  },
  "shopee:22294531585": {
   "quando": "2026-12-24T10:01:02.453904",
@@ -27306,7 +27257,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp",
-  "conferido": "2026-12-25T11:03:26.289580"
+  "conferido": "2026-12-25T17:33:14.940783"
  },
  "shopee:23498464792": {
   "quando": "2026-12-24T16:30:58.795990",
@@ -27980,7 +27931,8 @@
    "120363411869793766@newsletter": "PsoP7j8OJDadzcU-14kBq53iqHP95g-CjA"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Philips Barbeador Elétrico Série 1000 com Cabeças Flutuantes 3D Barbear rápido e confortável | Lâminas PowerCut | Uso seco e molhado | 35 min sem fio | S1882/00*\n\nDe ~R$224~\nPor *R$177* 🔥\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/23sDTwe\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_828874-MLA96187210595_102025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_828874-MLA96187210595_102025-P.webp",
+  "conferido": "2026-12-25T17:33:23.870823"
  },
  "shopee:58220170293": {
   "quando": "2026-12-25T12:01:02.559689",
@@ -28190,7 +28142,8 @@
    "120363411869793766@newsletter": "PsoCQytI62.pvqE-18QBq53iqHP95g-Cjs"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento*\n\nDe ~R$39~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgwKTUabO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
+  "conferido": "2026-12-25T17:33:14.333354"
  },
  "3354293": {
   "quando": "2026-12-25T14:32:12.215536",
@@ -28392,5 +28345,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 10 Calcinhas Tanga Sem Costura Corte Laser Sensitiv*\n\nDe ~R$89~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TQZZZk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983555-MLB120813059568_112026-P.webp"
+ },
+ "shopee:58207999914": {
+  "quando": "2026-12-25T17:30:58.258743",
+  "titulo": "Escova Modeladora Térmica Profissional Display Digital Bivolt 230°C Com Cerdas Protetoras",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1qef08JfTu",
+  "publico": null,
+  "produto": "shopee:58207999914",
+  "preco": 77.88,
+  "shopee": [
+   1063352009,
+   58207999914
+  ],
+  "msg": "PsoyOrWCpajj0Vg-wn4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoyOrWCpajj0Vg-wn4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrRvnqLOTUOw50-15sBq53iqHP95g-Ckc"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Escova Modeladora Térmica Profissional Display Digital Bivolt 230°C Com Cerdas Protetoras*\n\nDe ~R$129~\nA partir de *R$78* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qef08JfTu",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261y-mmhz7kfues5e0f"
+ },
+ "3356345": {
+  "quando": "2026-12-25T17:32:06.396439",
+  "titulo": "Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé",
+  "link": "https://meli.la/2Tg1nYm",
+  "publico": "masculino",
+  "produto": "MLB4169689055",
+  "preco": 21.75,
+  "cupom": null,
+  "msg": "Pspczmdj1b41heU-wgABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspczmdj1b41heU-wgABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoptWCM1CNON48-148Bq53iqHP95g-Ckg"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé*\n\nDe ~R$30~\nPor *R$22* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2Tg1nYm",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_627422-MLB113777937812_072026-P.webp"
  }
 }
