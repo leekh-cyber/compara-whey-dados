@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T10:03:43.771802",
+  "quando": "2026-12-25T10:34:07.171650",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1273,13 +1273,6 @@
   "produto": "MLB1854662025",
   "preco": 45.52,
   "cupom": null,
-  "msg": "PsrMCf5LePDLhCk-wkoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrMCf5LePDLhCk-wkoBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa Pra Cobrir Carro Automotiva 100% Impermeável Com  Forro*\n\nDe ~R$56~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yvuRfn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_929713-MLB117949809810_102026-P.webp",
-  "conferido": "2026-12-24T09:05:52.679954",
   "encerrada": "2026-12-24T09:05:59.514627"
  },
  "3348584": {
@@ -2082,5 +2075,20 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa"
+ },
+ "3354178": {
+  "quando": "2026-12-25T10:34:08.164796",
+  "titulo": "Par Espelho Retrovisor Honda Lente Azul Cg Titan Fan Start",
+  "link": "https://meli.la/15S5zfd",
+  "publico": null,
+  "produto": "MLB2133692646",
+  "preco": 31.99,
+  "cupom": null,
+  "msg": "PsrX_BbUSPtsRX0-wmUBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrX_BbUSPtsRX0-wmUBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Par Espelho Retrovisor Honda Lente Azul Cg Titan Fan Start*\n\nDe ~R$69~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15S5zfd",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_794576-MLB119895811242_112026-P.webp"
  }
 }

@@ -1,40 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T10:00:37.193764",
+  "quando": "2026-12-25T10:30:38.965126",
   "titulo": "ultima rodada da nuvem"
- },
- "3251840": {
-  "quando": "2026-11-25T10:30:30.375303",
-  "titulo": "Monitor Gamer Philips Evnia 27 Ips 144Hz 0.5ms Full Hd 27M2n3200nf Preto 127220V",
-  "loja": "shopee"
- },
- "3251801": {
-  "quando": "2026-11-25T10:30:32.369098",
-  "titulo": "Fones de ouvido Lenovo Thinkplus XT62 TWS Bluetooth 5.3 com cancelamento de ruído ENC até 20h de reprodução desi",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2qWPsNgE2P",
-  "publico": null,
-  "produto": "shopee:41331024447",
-  "preco": 49.28,
-  "shopee": [
-   1006215031,
-   41331024447
-  ],
-  "cupom": null
- },
- "3251807": {
-  "quando": "2026-11-25T10:31:39.443644",
-  "titulo": "Tênis Adidas Super (37 ao 42)",
-  "link": "https://meli.la/1BrW4iQ",
-  "publico": "masculino",
-  "produto": "MLB6722221830",
-  "preco": 399.99,
-  "cupom": {
-   "codigo": "SITETODO2511",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:OFFAUTO": {
   "quando": "2026-11-25T11:00:33.060578",
@@ -25450,15 +25417,7 @@
   "shopee": [
    1103946075,
    19899586753
-  ],
-  "msg": "Psr2TpOk1hhPK6M-wkkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr2TpOk1hhPK6M-wkkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqhLZcfbPHahu4-10oBq53iqHP95g-CY0"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00HTej5qO",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
-  "conferido": "2026-12-24T09:04:23.330288"
+  ]
  },
  "3348393": {
   "quando": "2026-12-22T10:32:32.480962",
@@ -25467,15 +25426,7 @@
   "publico": "masculino",
   "produto": "MLB5186402308",
   "preco": 69.98,
-  "cupom": null,
-  "msg": "PsphXrGjObGZT8Q-wkQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsphXrGjObGZT8Q-wkQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoMII_OyTTo7pc-1yABq53iqHP95g-CY4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Com 4 Cuecas Boxer Microfibra Mash Box Sem Costura*\n\nDe ~R$154~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CwzShS\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_938137-MLB98191733852_112025-P.webp",
-  "conferido": "2026-12-24T09:33:47.502324"
+  "cupom": null
  },
  "shopee:50618535435": {
   "quando": "2026-12-22T11:01:14.228879",
@@ -26640,7 +26591,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Refil Perfume Feminino Eau De Parfum, Fragrância Floral Gourmand Inebriante Com Íris Nobre E Baunilha, Aroma De Felicidade E Feminilidade, La Vie Est Belle Lancôme, Frasco Com 100ml*\n\nDe ~R$999~\nPor *R$525* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$472*\n\n👉 *Pegar promoção:* https://meli.la/1XB9Wk1\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902784-MLA122890304981_122026-P.webp",
-  "conferido": "2026-12-24T22:01:28.836830"
+  "conferido": "2026-12-25T10:33:56.651487"
  },
  "cupom:ECONOMIACOMMELI25": {
   "quando": "2026-12-23T12:30:46.579144",
@@ -26692,7 +26643,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Masculino Boss Bottled Beyond Eau De Parfum Vidro Com 100ml Hugo Boss*\n\nPor *R$545* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CNYDfw",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_940642-MLA89879109409_082025-P.webp",
-  "conferido": "2026-12-24T22:01:37.171257"
+  "conferido": "2026-12-25T10:34:05.108852"
  },
  "shopee:56619141652": {
   "quando": "2026-12-23T13:01:08.393321",
@@ -27175,7 +27126,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Mash Cano Curto Esportiva Unissex Algodão*\n\nPor *R$35* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/15qVduf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_714011-MLB123400583587_122026-P.webp",
-  "conferido": "2026-12-24T22:01:31.635742"
+  "conferido": "2026-12-25T10:33:59.508754"
  },
  "shopee:47550807236": {
   "quando": "2026-12-23T19:01:00.633711",
@@ -27218,7 +27169,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Jean Paul Gaultier Scandal Pour Homme Intense Masculino 100 ml*\n\nDe ~R$899~\nPor *R$572* 🔥\n\n🎟️ Cupom: *MELI3E*\n💸 Com o cupom: *R$487*\n\n👉 *Pegar promoção:* https://meli.la/1bPQuq5\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_678035-MLA96867963426_112025-P.webp",
-  "conferido": "2026-12-24T22:01:34.352169"
+  "conferido": "2026-12-25T10:34:02.244656"
  },
  "shopee:19599212641": {
   "quando": "2026-12-23T19:31:19.178579",
@@ -27423,7 +27374,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*aweshine Kit 2 Luzes De Natal Solares 22m Decoração Externa Festiva Pisca Pisca Led Fio De Fada Cordão Jardim Festas Colorido*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18q3D4J",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_741559-MLA120800443331_112026-P.webp",
-  "conferido": "2026-12-24T21:30:49.227174"
+  "conferido": "2026-12-25T10:33:50.737823"
  },
  "shopee:22893283679": {
   "quando": "2026-12-24T09:31:09.769186",
@@ -27949,7 +27900,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Natura Ilía Ser Deo Parfum 50ml Floral Intenso*\n\nDe ~R$199~\nPor *R$93* 🔥\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$83*\n\n👉 *Pegar promoção:* https://meli.la/2hnhmMB\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913389-MLA84537447686_052025-P.webp",
-  "conferido": "2026-12-24T22:01:25.940762"
+  "conferido": "2026-12-25T10:33:53.754936"
  },
  "shopee:23099337262": {
   "quando": "2026-12-24T16:01:02.423793",
@@ -28529,5 +28480,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Ralador Giratório 3 em 1 Fatiador Cortador de Legumes Manual Inox Multiuso 3 Lâminas Queijo Verduras*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjuGClG40",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn10pcv4lc7c7"
+ },
+ "shopee:20797690363": {
+  "quando": "2026-12-25T10:31:25.976553",
+  "titulo": "Lenços Huggies Higiene Superior Limpam 2x Mais 4 x 48 Un",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1LiNwOz3dq",
+  "publico": null,
+  "produto": "shopee:20797690363",
+  "preco": 39.9,
+  "shopee": [
+   1261893889,
+   20797690363
+  ],
+  "msg": "PspvfYZcygFuiNI-wsQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspvfYZcygFuiNI-wsQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr9gK8xvH8XNSk-14gBq53iqHP95g-Cis"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Lenços Huggies Higiene Superior Limpam 2x Mais 4 x 48 Un*\n\nDe ~R$76~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiNwOz3dq",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-mu9o4jj5hjwld4"
+ },
+ "3351997": {
+  "quando": "2026-12-25T10:32:41.607008",
+  "titulo": "Smartwatch Mertto Zl99j Com Chamadas Bluetooth E Tela Hd 2.01\" Para Android E Ios",
+  "link": "https://meli.la/1qpmj3r",
+  "publico": null,
+  "produto": "MLB50109695",
+  "preco": 96.19,
+  "cupom": null,
+  "msg": "PsqzH9O5MXybLl8-wlIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqzH9O5MXybLl8-wlIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspKVFxWgX1Ra9c-18QBq53iqHP95g-Ciw"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Smartwatch Mertto ZL99J Com Chamadas Bluetooth e Tela HD 2.01\" Para Android e iOS*\n\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qpmj3r",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850557-MLA99932608793_112025-P.webp"
  }
 }
