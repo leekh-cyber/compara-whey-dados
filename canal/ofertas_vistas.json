@@ -1,54 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T09:00:37.862176",
+  "quando": "2026-12-25T09:30:32.025363",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:LIVREHOJE": {
-  "quando": "2026-11-25T09:30:30.014269",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72541",
-  "publicado": "2026-11-25T09:07:18-03:00",
-  "ate": "2026-11-25T23:59:59-0300",
-  "encerrada": "2026-11-26T08:03:16.176772"
- },
- "3251465": {
-  "quando": "2026-11-25T09:31:35.234255",
-  "titulo": "Wella Professionals Oil Reflections Light - Óleo Capilar 100ml",
-  "loja": "shopee"
- },
- "3251415": {
-  "quando": "2026-11-25T09:31:36.336839",
-  "titulo": "Processador Intel Core Ultra 5 225F 3.3 Ghz (4.9Ghz Turbo) Série 2 10-Cores 10-Threa",
-  "loja": "shopee"
- },
- "3251417": {
-  "quando": "2026-11-25T09:31:38.048664",
-  "titulo": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-  "loja": "shopee"
- },
- "3251102": {
-  "quando": "2026-11-25T09:31:39.561133",
-  "titulo": "Alcool Isopropílico 99,8% Placas e Telas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/gRvEM6CWX",
-  "publico": null,
-  "produto": "shopee:42786983286",
-  "preco": 29.57,
-  "shopee": [
-   374548018,
-   42786983286
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-26T08:02:55.435051"
- },
- "3251278": {
-  "quando": "2026-11-25T09:32:48.432300",
-  "titulo": "Relógio Condor Masculino Co2117ax4p Prata Preto",
-  "link": "https://meli.la/2qxLFfQ",
-  "publico": "masculino",
-  "produto": "MLB74514975",
-  "preco": 87.45,
-  "cupom": null
  },
  "3251548": {
   "quando": "2026-11-25T10:00:39.590820",
@@ -25504,14 +25457,6 @@
    1919276685,
    58218522864
   ],
-  "msg": "PspuHrEMS2LxfGg-wnABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspuHrEMS2LxfGg-wnABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoQJ1An267b9JI-16ABq53iqHP95g-CYk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 12/24 SOPAMI Pastilhas para Limpeza de Máquinas de Lavar Roupas Efervescentes Multifuncional Limpeza profunda*\n\nDe ~R$51~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VIwQv8Qjt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mtc67rojsg7699",
-  "conferido": "2026-12-23T08:04:22.242178",
   "encerrada": "2026-12-23T08:04:36.083117"
  },
  "3348101": {
@@ -25521,15 +25466,7 @@
   "publico": "masculino",
   "produto": "MLB7833952204",
   "preco": 77.99,
-  "cupom": null,
-  "msg": "Psry5GqDAsKNczk-wr4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psry5GqDAsKNczk-wr4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspZSoMXhRQwauI-158Bq53iqHP95g-CYo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Calça Academia Poliamida Elastano Jogger Masculina Cinza - Verde P*\n\nDe ~R$149~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Ejwt4X",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_929306-MLB117816974389_092026-P.webp",
-  "conferido": "2026-12-24T08:33:26.391162"
+  "cupom": null
  },
  "shopee:21598138440": {
   "quando": "2026-12-22T10:01:02.068790",
@@ -27149,7 +27086,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Calças Masculinas Azul Elastano Lycra Jeans Trabalho*\n\nDe ~R$385~\nPor *R$162* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TMaqUQ",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_960041-MLB120008859937_102026-P.webp",
-  "conferido": "2026-12-24T21:00:45.609023"
+  "conferido": "2026-12-25T09:33:53.164887"
  },
  "shopee:58262596606": {
   "quando": "2026-12-23T17:01:01.605867",
@@ -27474,7 +27411,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 41 Blocos De Montar Geométricos Educativo Desenvolvimento Imã Covei Toys Trem Natalino*\n\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2GLBhy8",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796416-MLA119501474884_112026-P.webp",
-  "conferido": "2026-12-24T20:03:42.553275"
+  "conferido": "2026-12-25T09:33:47.905658"
  },
  "shopee:22999372705": {
   "quando": "2026-12-24T08:30:59.155644",
@@ -27868,7 +27805,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Patinete Infantil Dobrável com Assento e LED Brilhantes Menina e Menino*\n\nDe ~R$404~\nPor *R$186* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3J1GI7v",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mr2w4756dhja7b",
-  "conferido": "2026-12-24T22:30:38.024961"
+  "conferido": "2026-12-25T09:33:39.081826"
  },
  "3354862": {
   "quando": "2026-12-24T13:02:19.517005",
@@ -27924,7 +27861,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camiseta Blusa Feliz Ano Novo Reveillon Unissex 01 Unid*\n\nDe ~R$58~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RMQtJ3",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_741172-MLB120418523413_102026-P.webp",
-  "conferido": "2026-12-24T19:33:21.829623"
+  "conferido": "2026-12-25T09:33:39.489050"
  },
  "shopee:8337843814": {
   "quando": "2026-12-24T14:01:03.864899",
@@ -27962,7 +27899,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "conferido": "2026-12-24T20:03:39.984661"
+  "conferido": "2026-12-25T09:33:45.181186"
  },
  "shopee:20898029183": {
   "quando": "2026-12-24T14:30:58.761303",
@@ -28000,7 +27937,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia*\n\nDe ~R$249~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pZBV33\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp",
-  "conferido": "2026-12-24T21:00:42.837068"
+  "conferido": "2026-12-25T09:33:50.570115"
  },
  "shopee:22099906648": {
   "quando": "2026-12-24T15:01:05.998637",
@@ -28442,7 +28379,8 @@
    "120363411869793766@newsletter": "PsoKEKLvHd3nMLo-1zQBq53iqHP95g-Ch8"
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Iluminação Interior Neon Carro Kit 09 Leds Rgb*\n\nDe ~R$49~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1D4LqFA",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp",
+  "conferido": "2026-12-25T09:33:42.416561"
  },
  "shopee:58257682875": {
   "quando": "2026-12-25T08:01:03.368794",
@@ -28574,5 +28512,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit Cobre Leito Colcha Boutis Cama Queen Dulpa Face 3 Peças Porta Travesseiro*\n\nDe ~R$119~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fD1osP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611572-MLA117744714719_092026-P.webp"
+ },
+ "shopee:50268996070": {
+  "quando": "2026-12-25T09:31:18.647230",
+  "titulo": "Kit 3 Ventiladores de Teto 120W com Luminária LED Bocal E27 6 Hélices Controle Remoto 3 Cores de Luz Potente Silencioso",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3qPiqrsAb0",
+  "publico": null,
+  "produto": "shopee:50268996070",
+  "preco": 126.15,
+  "shopee": [
+   1199273298,
+   50268996070
+  ],
+  "msg": "Psr1I28ovbfQru4-wvgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr1I28ovbfQru4-wvgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso5Zh1JN8FVYZw-12gBq53iqHP95g-Cic"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 3 Ventiladores de Teto 120W com Luminária LED Bocal E27 6 Hélices Controle Remoto 3 Cores de Luz Potente Silencioso*\n\nDe ~R$210~\nPor *R$126* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPiqrsAb0",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-mu3txx3ffx1m57"
+ },
+ "3352311": {
+  "quando": "2026-12-25T09:32:32.355315",
+  "titulo": "Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor Iphone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro",
+  "link": "https://meli.la/1yW1Vzh",
+  "publico": null,
+  "produto": "MLB53212950",
+  "preco": 31.9,
+  "cupom": null,
+  "msg": "PsoD35CMqbOs_t4-wrUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoD35CMqbOs_t4-wrUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp26uoVPngnWrI-15UBq53iqHP95g-Cig"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor iPhone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro*\n\nDe ~R$59~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yW1Vzh\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_897773-MLA119582656788_112026-P.webp"
  }
 }
