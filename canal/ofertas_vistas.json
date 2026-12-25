@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T13:30:34.189617",
+  "quando": "2026-12-25T14:00:39.032184",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MENOSPRATECH": {
-  "quando": "2026-11-25T14:00:34.282719",
-  "titulo": "30% OFF em Eletrônicos com cupom Mercado Livre",
-  "id": "72564",
-  "publicado": "2026-11-25T13:16:16-03:00",
-  "ate": "2026-11-25T23:59:59-0300",
-  "encerrada": "2026-11-26T08:03:32.221543"
- },
- "3252950": {
-  "quando": "2026-11-25T14:01:40.035347",
-  "titulo": "Kit 2 Bermuda Modeladora para Gestante",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7KypT9HuWo",
-  "publico": "feminino",
-  "produto": "shopee:22993966834",
-  "preco": 69.3,
-  "shopee": [
-   1516041634,
-   22993966834
-  ],
-  "cupom": null
- },
- "3252966": {
-  "quando": "2026-11-25T14:02:46.336118",
-  "titulo": "Kit 3 Shorts 2 Em 1 Masculino De Compressão Corrida Academia",
-  "link": "https://meli.la/16UEK6u",
-  "publico": "masculino",
-  "produto": "MLB5877188254",
-  "preco": 77.0,
-  "cupom": {
-   "codigo": "SEMPREML",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3253025": {
   "quando": "2026-11-25T14:30:30.587281",
@@ -25379,15 +25343,7 @@
   "shopee": [
    1103946075,
    23393173375
-  ],
-  "msg": "Psp5uT6HsagI2ps-wvIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp5uT6HsagI2ps-wvIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqUFkt2zuVdtK8-1.kBq53iqHP95g-CZs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Frigideira Antiaderente 4 Partes Ovo Hambúrguer*\n\nDe ~R$85~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJhuNi6e4",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxl-ly5gce3lti2f62",
-  "conferido": "2026-12-24T12:33:17.978697"
+  ]
  },
  "3346792": {
   "quando": "2026-12-22T14:02:31.046491",
@@ -25401,15 +25357,7 @@
   "publico": null,
   "produto": "MLB59330343",
   "preco": 129.97,
-  "cupom": null,
-  "msg": "Psper992SRYaaME-wlQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psper992SRYaaME-wlQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqMZ6AWNO5qy2M-10cBq53iqHP95g-CZw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Parafusadeira Furadeira Impacto Sem Fio 21v 2 Bateria 2.000mAh Bivolt Kit Chave Completo Com Maleta brocas chaves carregador*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xbsy3B\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_811925-MLA107404790312_032026-P.webp",
-  "conferido": "2026-12-24T11:03:28.559033"
+  "cupom": null
  },
  "shopee:23694359005": {
   "quando": "2026-12-22T14:30:59.780322",
@@ -28004,7 +27952,8 @@
    "120363411869793766@newsletter": "PsraX2yw3bZygwI-1_MBq53iqHP95g-CiE"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde*\n\nDe ~R$164~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CLIENTETOP*\n💸 Com o cupom: *R$88*\n\n👉 *Pegar promoção:* https://meli.la/1Qg2J4g\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675725-MLB79035256950_092024-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675725-MLB79035256950_092024-P.webp",
+  "conferido": "2026-12-25T14:03:20.446386"
  },
  "shopee:22498946021": {
   "quando": "2026-12-25T08:31:35.635224",
@@ -28243,7 +28192,8 @@
    "120363411869793766@newsletter": "PspYcRH01CJjoDY-138Bq53iqHP95g-Ci0"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Sabão Omo Lava Roupas em Pó Todo Ciclo Lavanderia Profissional 5,6kg*\n\nDe ~R$118~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJmUfPPU5",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b",
+  "conferido": "2026-12-25T14:03:20.042404"
  },
  "3351795": {
   "quando": "2026-12-25T11:02:14.421602",
@@ -28455,5 +28405,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carolina Herrera 212 Nyc Men Edt Para Masculino*\n\nDe ~R$999~\nPor *R$569* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$505*\n\n👉 *Pegar promoção:* https://meli.la/2QeCwAj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709209-MLA74558590879_022024-P.webp"
+ },
+ "shopee:22794880529": {
+  "quando": "2026-12-25T14:01:02.404510",
+  "titulo": "Frigideira Elétrica Antiaderente Grill Portátil 110V 220V Panela Elétrica Chapa Grill para Cozinha",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3VmskmMXmA",
+  "publico": null,
+  "produto": "shopee:22794880529",
+  "preco": 95.0,
+  "shopee": [
+   1545872929,
+   22794880529
+  ],
+  "msg": "PspNGT0sdoXycHE-wsEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspNGT0sdoXycHE-wsEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrvrpjQ_OqhTxs-17IBq53iqHP95g-Cjk"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Frigideira Elétrica Antiaderente Grill Portátil 110V 220V Panela Elétrica Chapa Grill para Cozinha*\n\nDe ~R$190~\nPor *R$95* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmskmMXmA",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82628-mlrsx0ckeq6806"
+ },
+ "3352423": {
+  "quando": "2026-12-25T14:02:12.882137",
+  "titulo": "Tênis Hocks Flat Core Classic Black Unissex | Preto + Nf",
+  "link": "https://meli.la/1KpjaKR",
+  "publico": "masculino",
+  "produto": "MLB4034443441",
+  "preco": 226.22,
+  "cupom": null,
+  "msg": "PsrKA5mIgCPGBi4-wvYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrKA5mIgCPGBi4-wvYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspitFX4285sWl4-1.QBq53iqHP95g-Cjo"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Tênis Hocks Flat Core Classic Black Unissex | Preto + Nf*\n\nDe ~R$309~\nPor *R$226* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KpjaKR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782813-MLB113247920692_072026-P.webp"
  }
 }
