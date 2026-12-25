@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T17:33:28.191959",
+  "quando": "2026-12-25T18:03:35.339059",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1371,13 +1371,6 @@
   "produto": "MLB4958284367",
   "preco": 34.99,
   "cupom": null,
-  "msg": "Psq.3eNWbGoO4Sc-whcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq.3eNWbGoO4Sc-whcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pro Kit Super Led Universal 8000k12v24v H1 H4 H7 H11 Csp3570 H1 Branco-frio*\n\nDe ~R$78~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2B2STff\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_895335-MLB113931008236_072026-P.webp",
-  "conferido": "2026-12-23T08:06:57.354776",
   "encerrada": "2026-12-23T08:07:03.681924"
  },
  "3349529": {
@@ -2078,7 +2071,8 @@
    "120363434791668964@g.us": "PsqhkDfpwDUWNu4-wvoBq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Mini Rastreador Veicular Moto Carro Gps Compatível Com Ios Preto/branco Global*\n\nPor *R$30* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/31HR3xh",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_654404-MLB109102836250_042026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_654404-MLB109102836250_042026-P.webp",
+  "conferido": "2026-12-25T18:04:59.543656"
  },
  "3353041": {
   "quando": "2026-12-25T13:04:07.137949",
@@ -2174,5 +2168,25 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Peels Icon Fast Modelo Feminino E Masculino Cor Verde Água Fosco com Rosa Tamanho do capacete 58*\n\nDe ~R$479~\nPor *R$347* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uunBMR\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742796-MLA99408715590_112025-P.webp"
+ },
+ "3355988": {
+  "quando": "2026-12-25T18:03:56.794083",
+  "titulo": "Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva",
+  "link": "https://meli.la/2r4BRvf",
+  "publico": null,
+  "produto": "MLB7035802492",
+  "preco": 28.69,
+  "cupom": {
+   "codigo": "SONOMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrqMFNjLXdEY08-wlABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrqMFNjLXdEY08-wlABq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n🎟️ Cupom: *SONOMELI*\n💸 Com o cupom: *R$28*\n\n👉 *Pegar promoção:* https://meli.la/2r4BRvf\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641143-MLB121224794475_112026-P.webp"
  }
 }

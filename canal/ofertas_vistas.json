@@ -1,30 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T17:30:32.970451",
+  "quando": "2026-12-25T18:00:54.804349",
   "titulo": "ultima rodada da nuvem"
- },
- "3254160": {
-  "quando": "2026-11-25T18:00:38.091109",
-  "titulo": "Smartphone Honor Magic 7 Lite 5G 12Gb Ram 256Gb",
-  "loja": "shopee"
- },
- "3254333": {
-  "quando": "2026-11-25T18:00:39.310609",
-  "titulo": "Top Calvin Klein Regata Fitness Cotton Conforto Original Branco Liso M",
-  "link": "https://meli.la/23TbBbX",
-  "publico": "feminino",
-  "produto": "MLB4621101139",
-  "preco": 49.99,
-  "cupom": null
- },
- "3251207": {
-  "quando": "2026-11-25T18:01:43.610707",
-  "titulo": "Jaqueta Masculina Puffer Corta Vento Bobojaco Blusa De Frio",
-  "link": "https://meli.la/1hiL4Ms",
-  "publico": "masculino",
-  "produto": "MLB4667696125",
-  "preco": 64.0,
-  "cupom": null
  },
  "3253742": {
   "quando": "2026-11-25T18:30:29.024471",
@@ -25316,14 +25293,6 @@
    504754787,
    23793169776
   ],
-  "msg": "PspPI9N1nh9CSn0-whkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspPI9N1nh9CSn0-whkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq9IO1RsXMYeE8-1yoBq53iqHP95g-Cas"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bicicleta Infantil Aro 12 Freio Tambor 1 Marcha Cestinha Nathor C/ Rodinha Menina de 90cm a 1m*\n\nDe ~R$312~\nA partir de *R$175* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXscGEH48",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820lg-mqyemhwtko3o9e",
-  "conferido": "2026-12-22T21:30:35.157016",
   "encerrada": "2026-12-22T21:30:49.663391"
  },
  "3350062": {
@@ -25333,15 +25302,7 @@
   "publico": "masculino",
   "produto": "MLB3250794241",
   "preco": 58.9,
-  "cupom": null,
-  "msg": "PspOa6aC6XBKfvc-wggBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspOa6aC6XBKfvc-wggBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrcvRHouy2.mng-1y8Bq53iqHP95g-Caw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Short De Dormir Cueca Samba Canção Malha Fria Pijama*\n\nDe ~R$78~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DVkD1t\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_756141-MLB103947190342_012026-P.webp",
-  "conferido": "2026-12-24T16:33:25.812084"
+  "cupom": null
  },
  "shopee:58258536222": {
   "quando": "2026-12-22T18:31:01.972249",
@@ -27602,7 +27563,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Chinelo Rasteira Feminina com Strass Bico Quadrado Confortável e Elegante para Dia a Dia*\n\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkfImGpJW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlw6uebqwnb803",
-  "conferido": "2026-12-25T14:33:17.921379"
+  "conferido": "2026-12-25T18:03:31.887562"
  },
  "3352514": {
   "quando": "2026-12-25T08:02:17.863657",
@@ -27910,7 +27871,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Cadeira Gamer Ergonômica Reclinável Giratória Ajuste Altura Escritório DG-02 Apoio Pés*\n\nDe ~R$899~\nA partir de *R$450* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8Ks8LNazlu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-msxhku064phhd5",
-  "conferido": "2026-12-25T14:33:18.438724"
+  "conferido": "2026-12-25T18:03:32.100274"
  },
  "3355227": {
   "quando": "2026-12-25T11:32:32.455161",
@@ -27969,7 +27930,8 @@
    "120363411869793766@newsletter": "PspClCqFLBWvU_Y-1zsBq53iqHP95g-CjI"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Sabonete Limpeza Facial Vitamina C Antioleosidade Limpa Profundamente, Remove Oleosidade e Maquiagem Efeito Matte Reduz Marcas Uniform & Matte Garnier 120g*\n\nDe ~R$48~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1YJ4Rqw\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689755-MLA104797251724_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_689755-MLA104797251724_012026-P.webp",
+  "conferido": "2026-12-25T18:03:32.615655"
  },
  "shopee:58259558226": {
   "quando": "2026-12-25T12:31:16.460825",
@@ -28179,7 +28141,8 @@
    "120363411869793766@newsletter": "Pspfan_9lbgyYZs-12MBq53iqHP95g-Cj0"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Cesto Plástico  Porta Talheres Lava Louças Brastemp 8 Serviços Novo W10370945*\n\nDe ~R$51~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qm7e1YTSY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljeltt9ur4hr91"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljeltt9ur4hr91",
+  "conferido": "2026-12-25T18:03:32.369525"
  },
  "3353431": {
   "quando": "2026-12-25T15:02:35.874521",
@@ -28381,5 +28344,41 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 12 Pares Meia Soquete Cano Curto Algodão Anti Chulé*\n\nDe ~R$30~\nPor *R$22* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2Tg1nYm",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_627422-MLB113777937812_072026-P.webp"
+ },
+ "shopee:58265243935": {
+  "quando": "2026-12-25T18:01:19.347655",
+  "titulo": "Barbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7VJ1mdBywt",
+  "publico": null,
+  "produto": "shopee:58265243935",
+  "preco": 34.99,
+  "shopee": [
+   430146238,
+   58265243935
+  ],
+  "msg": "PspS51WtEVa4Wfc-wucBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspS51WtEVa4Wfc-wucBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoNKu0HE4G.sBE-1_UBq53iqHP95g-Ckk"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Barbeador Elétrico 4 Em 1 Para Mulheres Remoção De Pelos Corporais feminino/aparador de pelos do nariz e sobrancelhas*\n\nDe ~R$50~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VJ1mdBywt",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mr95fdmnjhtu54"
+ },
+ "3356262": {
+  "quando": "2026-12-25T18:02:26.035866",
+  "titulo": "Kit Body Splash Masculino Adventus E Enigma 200ml",
+  "link": "https://meli.la/1EsZ5CV",
+  "publico": "masculino",
+  "produto": "MLB6297550136",
+  "preco": 77.9,
+  "cupom": null,
+  "msg": "PsrN9_Vwj4_VIiw-wqEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrN9_Vwj4_VIiw-wqEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoGf_WQ.YdhQc8-17gBq53iqHP95g-Cko"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Body Splash Masculino Adventus E Enigma 200ml*\n\nDe ~R$140~\nPor *R$78* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1EsZ5CV\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_649701-MLB120368748977_102026-P.webp"
  }
 }
