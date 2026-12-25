@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T18:34:06.643982",
+  "quando": "2026-12-25T19:03:24.454274",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1380,14 +1380,7 @@
   "publico": null,
   "produto": "MLB75356635",
   "preco": 28.8,
-  "cupom": null,
-  "msg": "PspgClqF4g7jO_0-wqcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspgClqF4g7jO_0-wqcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Toalha Pano Microfibra Limpeza Automotiva 400gsm 40x40 Amarelo*\n\nDe ~R$53~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1SktDwA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_938775-MLA113150949032_072026-P.webp",
-  "conferido": "2026-12-24T16:05:02.853819"
+  "cupom": null
  },
  "3350240": {
   "quando": "2026-12-22T19:33:46.101557",
@@ -2087,7 +2080,8 @@
    "120363434791668964@g.us": "Psrf7hwrAcLZXRI-wmsBq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Moto Fechado Peels Icon Preto Masculino Feminino Marsala Ekko Fosco 57/58*\n\nDe ~R$665~\nPor *R$368* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DGYcnV",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_933526-MLB123139361529_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_933526-MLB123139361529_122026-P.webp",
+  "conferido": "2026-12-25T19:04:52.604655"
  },
  "3353428": {
   "quando": "2026-12-25T13:34:02.665902",
@@ -2188,5 +2182,24 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Guarda Chuva*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n🎟️ Cupom: *SONOMELI*\n💸 Com o cupom: *R$28*\n\n👉 *Pegar promoção:* https://meli.la/2r4BRvf\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641143-MLB121224794475_112026-P.webp"
+ },
+ "shopee:19198272023": {
+  "quando": "2026-12-25T19:03:46.661544",
+  "titulo": "Kit 2 Pneus 175/70R14 Goodyear Kelly Edge Touring 2 88T",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1qef6VREJI",
+  "publico": null,
+  "produto": "shopee:19198272023",
+  "preco": 849.99,
+  "shopee": [
+   936658468,
+   19198272023
+  ],
+  "msg": "Psp9JWYUAtp3V4Q-wgcBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psp9JWYUAtp3V4Q-wgcBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 2 Pneus 175/70R14 Goodyear Kelly Edge Touring 2 88T*\n\nDe ~R$1249~\nPor *R$850* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qef6VREJI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcnhtym45nw255"
  }
 }
