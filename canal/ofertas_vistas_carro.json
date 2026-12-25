@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-24T21:30:51.706518",
+  "quando": "2026-12-24T22:01:51.792768",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1225,13 +1225,6 @@
    316945044,
    22537905720
   ],
-  "msg": "PsrKI983sX9p4sU-wsYBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrKI983sX9p4sU-wsYBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx*\n\nDe ~R$157~\nPor *R$111* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qm1jI18cZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc",
-  "conferido": "2026-12-22T14:34:51.496989",
   "encerrada": "2026-12-22T14:34:57.370254"
  },
  "3347528": {
@@ -1576,7 +1569,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Jaqueta Moto Motociclista X11 Super Air Masculina Cinza*\n\nDe ~R$499~\nPor *R$398* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2jjAwqc\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713787-MLB88649773966_072025-P.webp",
-  "conferido": "2026-12-24T15:33:28.958394"
+  "conferido": "2026-12-24T22:03:21.559223"
  },
  "3350567": {
   "quando": "2026-12-23T08:34:00.438975",
@@ -1836,7 +1829,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Compressor de Ar Portátil QuantaCore com Power Bank USB-C para Carro e Moto Preto*\n\nDe ~R$157~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1WBqiVC\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_739379-MLA111253014140_052026-P.webp",
-  "conferido": "2026-12-24T15:05:03.883090"
+  "conferido": "2026-12-24T22:03:18.621451"
  },
  "shopee:22294531585": {
   "quando": "2026-12-24T10:03:57.870642",
@@ -2031,5 +2024,20 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Compressor De Ar Digital Portátil Para Pneus Recarregável Com Lanterna Carro Moto Bolas*\n\nDe ~R$99~\nPor *R$66* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n\n👉 *Pegar promoção:* https://meli.la/28iMbEj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_943711-MLA109790901713_032026-P.webp"
+ },
+ "3354754": {
+  "quando": "2026-12-24T22:02:15.355747",
+  "titulo": "Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido Cor Preto",
+  "link": "https://meli.la/2LN2YLS",
+  "publico": null,
+  "produto": "MLB75662195",
+  "preco": 110.0,
+  "cupom": null,
+  "msg": "PsqamlCgb3998lc-wowBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqamlCgb3998lc-wowBq53n_rQM5A"
+  },
+  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido Cor Preto*\n\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LN2YLS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846452-MLA116322235919_082026-P.webp"
  }
 }
