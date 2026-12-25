@@ -1,60 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T09:30:32.025363",
+  "quando": "2026-12-25T10:00:37.193764",
   "titulo": "ultima rodada da nuvem"
- },
- "3251548": {
-  "quando": "2026-11-25T10:00:39.590820",
-  "titulo": "Liquidificador Britânia 600W 2,1L 3 Velocidades BLQ900A",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2qWPqKNCUP",
-  "publico": null,
-  "produto": "shopee:58263936087",
-  "preco": 69.9,
-  "shopee": [
-   811879342,
-   58263936087
-  ],
-  "cupom": null
- },
- "3251547": {
-  "quando": "2026-11-25T10:00:33.906746",
-  "titulo": "Ventilador Circulador Britânia 30W 3 Velocidades BCA25A",
-  "loja": "shopee"
- },
- "3251400": {
-  "quando": "2026-11-25T10:00:34.736806",
-  "titulo": "TV Monitor Digital Portátil 14\" HD USB HDMI RCA AV Controle Remoto Bivolt",
-  "loja": "shopee"
- },
- "3251509": {
-  "quando": "2026-11-25T10:00:35.879491",
-  "titulo": "YoPRO Bebida Láctea UHT Chocolate 23g de proteínas 250ml 24 unidades",
-  "loja": "shopee"
- },
- "3251408": {
-  "quando": "2026-11-25T10:00:37.117893",
-  "titulo": "Console Nintendo Switch Lite - Turquesa",
-  "loja": "shopee"
- },
- "3251416": {
-  "quando": "2026-11-25T10:00:38.318523",
-  "titulo": "Celular Samsung Galaxy A17 128GB 4GB Ram Câmera de 50mp Tela De 6.7 NFC",
-  "loja": "shopee"
- },
- "3251655": {
-  "quando": "2026-11-25T10:01:45.399716",
-  "titulo": "Perfume Árabe Feminino Lattafa Fakhar Rose Eau De Parfum 100",
-  "link": "https://meli.la/1LJAMok",
-  "publico": "feminino",
-  "produto": "MLB5762950930",
-  "preco": 223.44,
-  "cupom": {
-   "codigo": "TODOSITE2511",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3251840": {
   "quando": "2026-11-25T10:30:30.375303",
@@ -25480,14 +25427,6 @@
    525446096,
    21598138440
   ],
-  "msg": "PsrSS8b63oCFsL0-wiUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrSS8b63oCFsL0-wiUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp5XCK8Ojd118Q-10QBq53iqHP95g-CYs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Churrasco Tábua Madeira Desenhada 1 Pote Faca Garra Urso*\n\nDe ~R$119~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3B9xJ0qxSE",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mw5toakjgc1t61",
-  "conferido": "2026-12-23T15:33:10.213243",
   "encerrada": "2026-12-23T15:33:24.017094"
  },
  "3345763": {
@@ -25498,14 +25437,6 @@
   "produto": "MLB8003903498",
   "preco": 573.66,
   "cupom": null,
-  "msg": "PsqPQ3JZWRkuGmg-wmsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqPQ3JZWRkuGmg-wmsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq_fAJr_d2rUDs-1yABq53iqHP95g-CYw"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Giorgio Armani Eau De Toilette 100 Ml Masculino Adgh Limited Edition*\n\nDe ~R$1019~\nPor *R$574* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1sBnMo2\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_860171-MLB121463131731_112026-P.webp",
-  "conferido": "2026-12-22T16:03:39.842872",
   "encerrada": "2026-12-22T16:03:53.695752"
  },
  "shopee:19899586753": {
@@ -26570,7 +26501,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Thrustmaster Simtask Kit De Direção Preto*\n\nPor *R$244* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2zKtSFQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_842820-MLA100007270573_122025-P.webp",
-  "conferido": "2026-12-24T21:00:51.174521"
+  "conferido": "2026-12-25T10:03:26.540810"
  },
  "cupom:ECONOMIZAMAIS25": {
   "quando": "2026-12-23T11:00:38.546542",
@@ -26628,7 +26559,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Presente Feminino Perfume Egeo Dolce (2 itens) O Boticário*\n\nPor *R$153* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$136*\n\n👉 *Pegar promoção:* https://meli.la/2Bvfv9X",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_776595-MLA117671963562_102026-P.webp",
-  "conferido": "2026-12-24T21:30:41.874085"
+  "conferido": "2026-12-25T10:03:34.697426"
  },
  "shopee:21449768277": {
   "quando": "2026-12-23T11:31:00.190340",
@@ -26666,7 +26597,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Térmicas Masculina Segunda Pele Camisa Uv50-*\n\nDe ~R$122~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xN3Nhm\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.webp",
-  "conferido": "2026-12-24T21:30:44.355378"
+  "conferido": "2026-12-25T10:03:37.372052"
  },
  "shopee:19497608994": {
   "quando": "2026-12-23T12:01:06.105636",
@@ -27129,7 +27060,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino 212 VIP Rosé NY Rodeo Carolina Herrera Eau de Parfum 80ml - Floral Frutado - Edição Limitada*\n\nDe ~R$839~\nPor *R$546* 🔥\n\n🎟️ Cupom: *MELILI*\n💸 Com o cupom: *R$506*\n\n👉 *Pegar promoção:* https://meli.la/1gfWSxj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_681220-MLA106493119635_022026-P.webp",
-  "conferido": "2026-12-24T21:30:39.403379"
+  "conferido": "2026-12-25T10:03:31.954996"
  },
  "shopee:23694205612": {
   "quando": "2026-12-23T17:30:59.733653",
@@ -27206,7 +27137,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Mochila Infantil Sweet Queen Feminina Escolar Rodinhas*\n\nDe ~R$399~\nPor *R$178* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ra5zrL",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_798707-MLB114255405084_082026-P.webp",
-  "conferido": "2026-12-24T21:30:46.807835"
+  "conferido": "2026-12-25T10:03:40.011057"
  },
  "shopee:58250441118": {
   "quando": "2026-12-23T18:31:00.779947",
@@ -27975,7 +27906,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Cuecas Boxer Masculina Cavalera Sem Costura Poliamida Sortimento Liso P*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/181o2MQ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676515-MLB113931828128_072026-P.webp",
-  "conferido": "2026-12-24T21:30:36.749974"
+  "conferido": "2026-12-25T10:03:29.379609"
  },
  "shopee:23197974712": {
   "quando": "2026-12-24T15:30:55.485857",
@@ -28548,5 +28479,55 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor iPhone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro*\n\nDe ~R$59~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yW1Vzh\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897773-MLA119582656788_112026-P.webp"
+ },
+ "shopee:58257784255": {
+  "quando": "2026-12-25T10:01:01.972556",
+  "titulo": "Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5VXwryIah8",
+  "publico": null,
+  "produto": "shopee:58257784255",
+  "preco": 19.65,
+  "shopee": [
+   451332066,
+   58257784255
+  ],
+  "msg": "Psrm1yaN59FO4Is-wuQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psrm1yaN59FO4Is-wuQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psotp7jiJFoOWzg-13UBq53iqHP95g-Cik"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa"
+ },
+ "3352124": {
+  "quando": "2026-12-25T10:02:15.871135",
+  "titulo": "Fone Dapon Open Ear Bluetooth",
+  "fora": "R$78.90 -> R$89.00"
+ },
+ "3352227": {
+  "quando": "2026-12-25T10:02:18.551342",
+  "titulo": "Fone Open Ear Dapon Dpf25 Bluetooth 6.0 Sem Fio Com Microfone Enc 6h Tempo De Espera De Até 200 Horas Cor Cinza",
+  "fora": "R$69.99 -> R$89.00"
+ },
+ "shopee:42623430366": {
+  "quando": "2026-12-25T10:02:19.005891",
+  "titulo": "Ralador Giratório 3 em 1 Fatiador Cortador de Legumes Manual Inox Multiuso 3 Lâminas Queijo Verduras",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fjuGClG40",
+  "publico": null,
+  "produto": "shopee:42623430366",
+  "preco": 39.98,
+  "shopee": [
+   1509818453,
+   42623430366
+  ],
+  "msg": "PsrLt7DQnwpLm9Q-wgsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrLt7DQnwpLm9Q-wgsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspZAAFaG..eOrg-114Bq53iqHP95g-Cio"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Ralador Giratório 3 em 1 Fatiador Cortador de Legumes Manual Inox Multiuso 3 Lâminas Queijo Verduras*\n\nDe ~R$79~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjuGClG40",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfn10pcv4lc7c7"
  }
 }

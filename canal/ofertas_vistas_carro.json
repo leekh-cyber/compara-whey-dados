@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T09:34:05.678074",
+  "quando": "2026-12-25T10:03:43.771802",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1263,14 +1263,7 @@
   "publico": null,
   "produto": "MLB6398785966",
   "preco": 477.69,
-  "cupom": null,
-  "msg": "PspV28hlSvnS.S0-wuwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspV28hlSvnS.S0-wuwBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Par Amortecedor Dianteiro Hg Nakata Gol Voyage G5 G6 G7*\n\nDe ~R$606~\nPor *R$478* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2aDPHRP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898510-MLB107313163854_032026-P.webp",
-  "conferido": "2026-12-24T08:35:19.980784"
+  "cupom": null
  },
  "3348019": {
   "quando": "2026-12-22T10:34:04.748948",
@@ -2070,5 +2063,24 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carregador de Bateria 12V 6A Bivolt Inteligente Carro Moto Caminhão Automotivo 4Ah a 100Ah Com Função Reparo Display Digital Proteção Carga Emergencia Portátil Resistente Eficiente Multifuncional*\n\nDe ~R$89~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Bn58w8\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892828-MLA122304393953_112026-P.webp"
+ },
+ "shopee:58257784255": {
+  "quando": "2026-12-25T10:04:05.243490",
+  "titulo": "Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5VXwryIah8",
+  "publico": null,
+  "produto": "shopee:58257784255",
+  "preco": 19.65,
+  "shopee": [
+   451332066,
+   58257784255
+  ],
+  "msg": "PsqSTpWbcz5H_94-wskBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqSTpWbcz5H_94-wskBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa"
  }
 }
