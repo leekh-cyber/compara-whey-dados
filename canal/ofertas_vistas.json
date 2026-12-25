@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T10:30:38.965126",
+  "quando": "2026-12-25T11:00:36.796012",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFFAUTO": {
-  "quando": "2026-11-25T11:00:33.060578",
-  "titulo": "Cupom de desconto Mercado Livre: 18% OFF em Automotivo",
-  "id": "72544",
-  "publicado": "2026-11-25T09:07:19-03:00",
-  "ate": "2026-11-25T23:59:59-0300",
-  "encerrada": "2026-11-26T08:03:21.516171"
- },
- "3251971": {
-  "quando": "2026-11-25T11:01:39.365053",
-  "titulo": "1 Million Masculino Eau de Toilette 100ml",
-  "loja": "shopee"
- },
- "3251809": {
-  "quando": "2026-11-25T11:01:40.756191",
-  "titulo": "Basike Carregador Portátil 10000mAh Indução para iPhoneAndroid Samsung Apple Sem fio Bateria Carga",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7pv5rhvS2F",
-  "publico": null,
-  "produto": "shopee:58256205838",
-  "preco": 152.0,
-  "shopee": [
-   1762161450,
-   58256205838
-  ],
-  "cupom": null
- },
- "3252025": {
-  "quando": "2026-11-25T11:02:48.583836",
-  "titulo": "Top Curve Allure Adaptiv Verde Allure P",
-  "link": "https://meli.la/2Z7NfAd",
-  "publico": "feminino",
-  "produto": "MLB8021543082",
-  "preco": 95.92,
-  "cupom": null
  },
  "3252209": {
   "quando": "2026-11-25T11:30:28.504368",
@@ -25439,15 +25403,7 @@
   "shopee": [
    908041635,
    50618535435
-  ],
-  "msg": "PspC8.3uzNOG6wg-wlsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspC8.3uzNOG6wg-wlsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspuiP.Xt1CcMVE-16IBq53iqHP95g-CY8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Chinelo Havaianas Slim Square Feminino Quadrado Leve e Macio Original*\n\nDe ~R$79~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gL9aOFy7d",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mui24dgczoqpce",
-  "conferido": "2026-12-24T09:04:24.556146"
+  ]
  },
  "3348559": {
   "quando": "2026-12-22T11:02:21.500182",
@@ -25456,15 +25412,7 @@
   "publico": "masculino",
   "produto": "MLB5324924835",
   "preco": 119.9,
-  "cupom": null,
-  "msg": "PsoleZ3ZMw80Lx8-wmgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoleZ3ZMw80Lx8-wmgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqRAU16sO9rZxE-10EBq53iqHP95g-CZA"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 10 Peças Dry Fit 5 Camisetas + 5 Shorts Academia Corrida Sortidos Dry Fit Gg*\n\nDe ~R$258~\nPor *R$120* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2fnhRHV\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956043-MLB117060682068_102026-P.webp",
-  "conferido": "2026-12-24T10:03:18.662448"
+  "cupom": null
  },
  "shopee:23494626157": {
   "quando": "2026-12-22T11:30:55.445086",
@@ -26681,7 +26629,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Conjunto Feminino Fitness Top Nadador + Legging + Short Preto G*\n\nDe ~R$144~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HGJEMG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_913333-MLB116906171910_092026-P.webp",
-  "conferido": "2026-12-24T22:01:40.005705"
+  "conferido": "2026-12-25T11:03:21.011036"
  },
  "shopee:42659958661": {
   "quando": "2026-12-23T13:31:01.764644",
@@ -26719,7 +26667,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
-  "conferido": "2026-12-24T22:30:46.499547"
+  "conferido": "2026-12-25T11:03:31.201112"
  },
  "shopee:52858085838": {
   "quando": "2026-12-23T14:01:38.757171",
@@ -27212,7 +27160,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Armani Beauty Perfume Masculino Stronger With You Parfum 100ml*\n\nDe ~R$1019~\nPor *R$564* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$508*\n\n👉 *Pegar promoção:* https://meli.la/2fQFMmx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_630405-MLA90655514750_082025-P.webp",
-  "conferido": "2026-12-24T22:30:38.189672"
+  "conferido": "2026-12-25T11:03:23.740087"
  },
  "shopee:58253567352": {
   "quando": "2026-12-23T19:53:02.392660",
@@ -27250,7 +27198,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
-  "conferido": "2026-12-24T22:30:49.139454"
+  "conferido": "2026-12-25T11:03:33.636637"
  },
  "shopee:58215809395": {
   "quando": "2026-12-24T08:01:38.635823",
@@ -27417,7 +27365,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Fone de Ouvido In-ear Inova MD-12981 Bluetooth com Cancelamento de Ruído e Microfone*\n\nDe ~R$100~\nPor *R$55* 🔥\n\n🎟️ Cupom: *PRECOSPECIALML30* (30% OFF, até R$500)\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/2gCGnVr",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641142-MLA111218528960_052026-P.webp",
-  "conferido": "2026-12-24T22:30:43.784165"
+  "conferido": "2026-12-25T11:03:28.705322"
  },
  "shopee:22294531585": {
   "quando": "2026-12-24T10:01:02.453904",
@@ -27938,7 +27886,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 6 Pares Meias Puma Algodão Cano Médio Alto Atoalhado 2 Pretas, 2 Cinzas E 2 Brancas G - 39 A 43*\n\nPor *R$62* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2XdxsjF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_617361-MLB54128842596_032023-P.webp",
-  "conferido": "2026-12-24T22:30:41.212131"
+  "conferido": "2026-12-25T11:03:26.289580"
  },
  "shopee:23498464792": {
   "quando": "2026-12-24T16:30:58.795990",
@@ -28282,7 +28230,8 @@
    "120363411869793766@newsletter": "Psq_XiC_bIlC4BI-17oBq53iqHP95g-CiA"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Chinelo Rasteira Feminina com Strass Bico Quadrado Confortável e Elegante para Dia a Dia*\n\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkfImGpJW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlw6uebqwnb803"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mlw6uebqwnb803",
+  "conferido": "2026-12-25T11:03:20.619726"
  },
  "3352514": {
   "quando": "2026-12-25T08:02:17.863657",
@@ -28516,5 +28465,46 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Smartwatch Mertto ZL99J Com Chamadas Bluetooth e Tela HD 2.01\" Para Android e iOS*\n\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qpmj3r",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850557-MLA99932608793_112025-P.webp"
+ },
+ "shopee:50670971229": {
+  "quando": "2026-12-25T11:01:00.106596",
+  "titulo": "Sabão Omo Lava Roupas em Pó Todo Ciclo Lavanderia Profissional 5,6kg",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AAJmUfPPU5",
+  "publico": null,
+  "produto": "shopee:50670971229",
+  "preco": 68.89,
+  "shopee": [
+   946161700,
+   50670971229
+  ],
+  "msg": "PsohN8j1basNzxM-wr0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsohN8j1basNzxM-wr0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspYcRH01CJjoDY-138Bq53iqHP95g-Ci0"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Sabão Omo Lava Roupas em Pó Todo Ciclo Lavanderia Profissional 5,6kg*\n\nDe ~R$118~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJmUfPPU5",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b"
+ },
+ "3351795": {
+  "quando": "2026-12-25T11:02:14.421602",
+  "titulo": "Kit Presente Egeo Choc (2 Itens) - O Boticário",
+  "link": "https://meli.la/21vFG2u",
+  "publico": null,
+  "produto": "MLB66992769",
+  "preco": 169.9,
+  "cupom": {
+   "codigo": "KITSDEPRESENTE",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsqHsOs2bXXd2Is-whwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqHsOs2bXXd2Is-whwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJ6nZ3MTFOF1g-1wIBq53iqHP95g-Ci4"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Presente Egeo Choc (2 Itens) - O Boticário*\n\nPor *R$170* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$120*\n\n👉 *Pegar promoção:* https://meli.la/21vFG2u",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850976-MLA108475130698_032026-P.webp"
  }
 }
