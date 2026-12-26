@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T13:03:23.592942",
+  "quando": "2026-12-26T13:33:37.996368",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -442,17 +442,23 @@
   "encerrada": "2026-12-21T08:06:16.013201"
  },
  "shopee:22494275045": {
-  "quando": "2026-12-23T13:03:48.287566",
+  "quando": "2026-12-26T13:33:59.076421",
   "titulo": "Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder ",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/W9DvYPZhg",
+  "link": "https://s.shopee.com.br/6fjw5dDNsf",
   "publico": null,
   "produto": "shopee:22494275045",
   "preco": 42.9,
   "shopee": [
    1576328185,
    22494275045
-  ]
+  ],
+  "msg": "Psrf8fvpNqZ9IUE-ws4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psrf8fvpNqZ9IUE-ws4Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjw5dDNsf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
  },
  "3334710": {
   "quando": "2026-12-20T13:03:51.620005",
@@ -1549,14 +1555,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoLp_WGufao6KA-wo0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoLp_WGufao6KA-wo0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Cera Automotiva Shampoo Apc Limpachuva Acida Pretinho*\n\nDe ~R$78~\nPor *R$72* 🔥\n\n🎟️ Cupom: *TUDONOMELHOR*\n💸 Com o cupom: *R$54*\n\n👉 *Pegar promoção:* https://meli.la/18sFqY3",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853319-MLB118499380997_092026-P.webp",
-  "conferido": "2026-12-25T09:06:35.449889"
+  }
  },
  "3352397": {
   "quando": "2026-12-23T15:33:44.989608",
