@@ -1,79 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T11:00:53.230063",
+  "quando": "2026-12-26T11:30:29.714819",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:ENERGIAMELI": {
-  "quando": "2026-11-26T11:30:28.735468",
-  "titulo": "18% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72633",
-  "publicado": "2026-11-26T08:06:32-03:00",
-  "ate": "2026-11-26T23:59:59-0300",
-  "encerrada": "2026-11-27T08:05:26.844005"
- },
- "3257928": {
-  "quando": "2026-11-26T11:31:42.746471",
-  "titulo": "Guarda Roupa Casal 6 Portas Easy Slim Amendoa Cleanoff White",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVgMZQa4R",
-  "publico": null,
-  "produto": "shopee:22998310712",
-  "preco": 639.9,
-  "shopee": [
-   1372644554,
-   22998310712
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-26T17:32:51.437714"
- },
- "3257939": {
-  "quando": "2026-11-26T11:31:35.667421",
-  "titulo": "Nível Laser Vonder NLR 020 20m Profissional",
-  "loja": "shopee"
- },
- "3257961": {
-  "quando": "2026-11-26T11:31:36.920057",
-  "titulo": "Fechadura Digital Intelbras FR 101 Touch Screen Preta com Senha",
-  "loja": "shopee"
- },
- "3258167": {
-  "quando": "2026-11-26T11:31:38.026026",
-  "titulo": "Placa de Vídeo Gigabyte AMD Radeon RX 9050 Gaming OC 8GB GDDR6 - 128Bits GV-R9050GAMIN",
-  "loja": "shopee"
- },
- "3257484": {
-  "quando": "2026-11-26T11:31:38.858038",
-  "titulo": "Console PlayStation 5 Slim Digital 825GB",
-  "loja": "shopee"
- },
- "3258068": {
-  "quando": "2026-11-26T11:31:39.770554",
-  "titulo": "Celular Samsung Galaxy S26+ 5G, 256GB, 12GB RAM",
-  "loja": "shopee"
- },
- "3257998": {
-  "quando": "2026-11-26T11:31:40.837844",
-  "titulo": "Celular Samsung Galaxy S26+ 5G 256GB 12GB RAM Câmera Tripla de 50+12+10 Tela Grande de 6.7\" Azul",
-  "loja": "shopee"
- },
- "3257735": {
-  "quando": "2026-11-26T11:31:41.591229",
-  "titulo": "Celular Samsung Galaxy S26+ 5G 256GB 12GB RAM Galaxy AI Câmera Tripla de 50+12+10 Tela de 6.7\"",
-  "loja": "shopee"
- },
- "3258137": {
-  "quando": "2026-11-26T11:32:48.366214",
-  "titulo": "Tênis Nike Air Max Alpha Trainer 6 Masculino",
-  "link": "https://meli.la/1KXaDJw",
-  "publico": "masculino",
-  "produto": "MLB4962090958",
-  "preco": 419.99,
-  "cupom": {
-   "codigo": "SUPEROFERTA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3257789": {
   "quando": "2026-11-26T12:00:34.204993",
@@ -25262,15 +25190,7 @@
   "shopee": [
    832031799,
    21449768277
-  ],
-  "msg": "Pspl0XQdhJ2H1NE-wrkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspl0XQdhJ2H1NE-wrkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrX7sk.nJKolcU-118Bq53iqHP95g-Ccc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório*\n\nDe ~R$37~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmpOh6rsa",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mr8dslz05zpd88",
-  "conferido": "2026-12-25T09:04:37.222187"
+  ]
  },
  "3351664": {
   "quando": "2026-12-23T11:32:07.859629",
@@ -25279,15 +25199,7 @@
   "publico": "masculino",
   "produto": "MLB1886834300",
   "preco": 76.9,
-  "cupom": null,
-  "msg": "Psqaa_34RSoRcsg-wpIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqaa_34RSoRcsg-wpIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqkSQMyYikxPvw-19sBq53iqHP95g-Ccg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Camisetas Térmicas Masculina Segunda Pele Camisa Uv50-*\n\nDe ~R$122~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xN3Nhm\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.webp",
-  "conferido": "2026-12-25T10:03:37.372052"
+  "cupom": null
  },
  "shopee:19497608994": {
   "quando": "2026-12-23T12:01:06.105636",
@@ -26520,7 +26432,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "conferido": "2026-12-25T22:30:48.739810"
+  "conferido": "2026-12-26T11:33:13.147678"
  },
  "shopee:20898029183": {
   "quando": "2026-12-24T14:30:58.761303",
@@ -27003,7 +26915,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Iluminação Interior Neon Carro Kit 09 Leds Rgb*\n\nDe ~R$49~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1D4LqFA",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp",
-  "conferido": "2026-12-25T22:30:46.355205"
+  "conferido": "2026-12-26T11:33:10.328836"
  },
  "shopee:58257682875": {
   "quando": "2026-12-25T08:01:03.368794",
@@ -28069,7 +27981,8 @@
    "120363411869793766@newsletter": "PsrXKXLSJeXrBAY-1y8Bq53iqHP95g-ClU"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Conjunto de Biquíni Calcinha Efeito Lipo e sutia Cortininha moda gringa moda praia verãok*\n\nDe ~R$57~\nA partir de *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7KzcY5P1eZ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ln-mwhww6cilyip3e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134201-820ln-mwhww6cilyip3e",
+  "conferido": "2026-12-26T11:33:10.071036"
  },
  "3356353": {
   "quando": "2026-12-26T08:32:41.583823",
@@ -28271,5 +28184,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recursos AI Android e Segurança Snapdragon - Branco*\n\nDe ~R$2212~\nPor *R$1398* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2u8DnLo\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_968548-MLA99944961199_112025-P.webp"
+ },
+ "shopee:58268716873": {
+  "quando": "2026-12-26T11:30:53.375595",
+  "titulo": "Decoração de Natal LED Papai Noel 3m para Escadas | Luz Branco Quente | Enfeite Decorativo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4qIHloBZ61",
+  "publico": null,
+  "produto": "shopee:58268716873",
+  "preco": 99.99,
+  "shopee": [
+   1848616823,
+   58268716873
+  ],
+  "msg": "PsotjVLDPOxjols-ws8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsotjVLDPOxjols-ws8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr3arhiQ6IXZXo-10UBq53iqHP95g-CmE"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Decoração de Natal LED Papai Noel 3m para Escadas | Luz Branco Quente | Enfeite Decorativo*\n\nDe ~R$169~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIHloBZ61",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtevqbu8j1tu72"
+ },
+ "3356244": {
+  "quando": "2026-12-26T11:32:02.657606",
+  "titulo": "Limpador Ultrassonico Uv Oculos Joias Relógio Multiuso",
+  "link": "https://meli.la/2AzmzCS",
+  "publico": null,
+  "produto": "MLB5225150855",
+  "preco": 36.57,
+  "cupom": null,
+  "msg": "PspZ2gh4bVDRp7I-wvQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspZ2gh4bVDRp7I-wvQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psol_i7Pfn.Powg-16MBq53iqHP95g-CmI"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Limpador Ultrassonico Uv Oculos Joias Relógio Multiuso 127/220v*\n\nDe ~R$69~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AzmzCS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843802-MLB116092721146_092026-P.webp"
  }
 }
