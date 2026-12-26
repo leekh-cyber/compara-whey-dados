@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T11:33:16.309834",
+  "quando": "2026-12-26T12:03:34.781671",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -906,14 +906,19 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653865-MLB81915017916_012025-P.webp"
  },
  "3339963": {
-  "quando": "2026-12-18T18:03:45.613438",
+  "quando": "2026-12-26T12:03:58.698423",
   "titulo": "Manta Térmica Escapamento Basalto Titânio 10m + 12 Zip Titânio  Bege Metálico",
   "link": "https://meli.la/197xDh5",
   "publico": null,
   "produto": "MLB6949496762",
-  "preco": 55.19,
+  "preco": 58.44,
   "cupom": null,
-  "encerrada": "2026-12-19T08:05:37.934844"
+  "msg": "Pso9JVEdd2nWZX4-wiMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso9JVEdd2nWZX4-wiMBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Manta Térmica Escapamento Basalto Titânio 10m + 12 Zip Titânio / Bege Metálico*\n\nDe ~R$78~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/197xDh5",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_854959-MLB111982714528_062026-P.webp"
  },
  "3340148": {
   "quando": "2026-12-18T19:04:00.268190",
@@ -1532,14 +1537,7 @@
   "publico": null,
   "produto": "MLB33651992",
   "preco": 24.4,
-  "cupom": null,
-  "msg": "PsoWmkcp3bb0tF4-wq8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoWmkcp3bb0tF4-wq8Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Colônia Disney Carros Relâmpago Mcqueen 25ml - Jequiti*\n\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1nKPke5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_912250-MLU74462425172_022024-P.webp",
-  "conferido": "2026-12-25T09:06:30.284471"
+  "cupom": null
  },
  "3352240": {
   "quando": "2026-12-23T13:33:18.833716",
