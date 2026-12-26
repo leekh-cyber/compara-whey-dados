@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T09:00:42.819705",
+  "quando": "2026-12-26T09:30:33.541974",
   "titulo": "ultima rodada da nuvem"
- },
- "3257061": {
-  "quando": "2026-11-26T09:30:32.017427",
-  "titulo": "Gabinete Gamer Pichau Osiris Mini-Tower Lateral de Vidro Preto PG-OSI-BK",
-  "loja": "shopee"
- },
- "3256299": {
-  "quando": "2026-11-26T09:30:33.568102",
-  "titulo": "Jbl Partybox Stage 320 Bluetooth 240W Preta",
-  "loja": "shopee"
- },
- "3256327": {
-  "quando": "2026-11-26T09:30:34.868524",
-  "titulo": "Smart Tv Lg 43 Ld Wifi Bluetooth Full 43lr6700psa Hdr10 Pro",
-  "loja": "shopee"
- },
- "3256445": {
-  "quando": "2026-11-26T09:30:36.900251",
-  "titulo": "Notebook Gamer Lenovo LOQ 15IRX9, FHD 144Hz, i5, 16GB, 512GB",
-  "loja": "shopee"
- },
- "3256424": {
-  "quando": "2026-11-26T09:30:38.152970",
-  "titulo": "Kit 100 Bolas de Natal com Estrela ou Kit 50 Enfeite Árvore Vermelha Dourada Mista Fosca Glitter",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9Kjv96O8Kd",
-  "publico": null,
-  "produto": "shopee:22394461600",
-  "preco": 79.9,
-  "shopee": [
-   1340072116,
-   22394461600
-  ],
-  "cupom": null
- },
- "3257035": {
-  "quando": "2026-11-26T09:31:45.114901",
-  "titulo": "Body Splash Masculino Barbarius 200ml By Primacial",
-  "link": "https://meli.la/1gePfYB",
-  "publico": "masculino",
-  "produto": "MLB5517550248",
-  "preco": 28.19,
-  "cupom": null
  },
  "cupom:PROJETOGRANDE": {
   "quando": "2026-11-26T10:00:31.984999",
@@ -25280,14 +25237,7 @@
   "titulo": "Mercado Livre: cupom de 30% OFF em produtos selecionados acima de R$ 1",
   "id": "73859",
   "publicado": "2026-12-23T00:00:05-03:00",
-  "ate": null,
-  "msg": "Pspc6dAJ5AJB3MU-whIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pspc6dAJ5AJB3MU-whIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspKH.y9vnN.K8Q-18sBq53iqHP95g-Cb0"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *ECONOMIZAMAIS30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "shopee:22696801601": {
   "quando": "2026-12-23T09:32:05.678792",
@@ -25300,15 +25250,7 @@
   "shopee": [
    1003085235,
    22696801601
-  ],
-  "msg": "PsrgA8GKzGpg32M-wg8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrgA8GKzGpg32M-wg8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoEK53CBUTLuXs-18ABq53iqHP95g-Cb4"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*KIT 2 Carteiras Fibra De Carbono Porta-Cartões Masculina Marca Preta Mágica Tripla De Couro Promoção*\n\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8Ks51PU8Xv",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvfgx7mz7bbe2c",
-  "conferido": "2026-12-25T08:34:00.841040"
+  ]
  },
  "3351461": {
   "quando": "2026-12-23T09:33:13.613098",
@@ -25322,15 +25264,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqeQjegqAt5tOk-wjkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqeQjegqAt5tOk-wjkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoT.r0Qs_e4VPU-14ABq53iqHP95g-Cb8"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Lancôme La Vie Est Belle L'Elixir Eau de Parfum 100ml*\n\nDe ~R$1439~\nPor *R$636* 🔥 no pix\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$572*\n\n👉 *Pegar promoção:* https://meli.la/1tSi5dt\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_748879-MLA121089437956_122026-P.webp",
-  "conferido": "2026-12-25T08:34:14.825248"
+  }
  },
  "shopee:21399546341": {
   "quando": "2026-12-23T10:01:04.305299",
@@ -26419,7 +26353,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Relógio Masculino Technos Acqua Exclusivo JS25BDW/1A*\n\nDe ~R$1199~\nPor *R$759* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$719*\n\n👉 *Pegar promoção:* https://meli.la/1mJ2Pje\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_814673-MLA117190786403_092026-P.webp",
-  "conferido": "2026-12-25T21:00:46.282266"
+  "conferido": "2026-12-26T09:33:24.503092"
  },
  "shopee:57317827440": {
   "quando": "2026-12-24T10:30:55.405650",
@@ -26837,7 +26771,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável usb*\n\nDe ~R$131~\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIEqVlVc3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mwasny4xrv9q8b",
-  "conferido": "2026-12-25T22:30:35.359663"
+  "conferido": "2026-12-26T09:33:10.877313"
  },
  "3355178": {
   "quando": "2026-12-24T15:32:03.675394",
@@ -27266,7 +27200,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 5 Toalhas De Banho - Gigante - Banhão 80 X 150 + Brinde*\n\nDe ~R$164~\nPor *R$120* 🔥\n\n🎟️ Cupom: *CLIENTETOP*\n💸 Com o cupom: *R$88*\n\n👉 *Pegar promoção:* https://meli.la/1Qg2J4g\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_675725-MLB79035256950_092024-P.webp",
-  "conferido": "2026-12-25T20:03:33.926589"
+  "conferido": "2026-12-26T09:33:19.718220"
  },
  "shopee:22498946021": {
   "quando": "2026-12-25T08:31:35.635224",
@@ -27343,7 +27277,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Capa Para Colchão Impermeavel Matelado Com Elastico*\n\nDe ~R$49~\nA partir de *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00MACwN60",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ltwjwwwq5uudff",
-  "conferido": "2026-12-25T22:30:35.563908"
+  "conferido": "2026-12-26T09:33:11.293945"
  },
  "3352267": {
   "quando": "2026-12-25T09:03:29.534782",
@@ -27633,7 +27567,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Rede Sombrite 99% Largura de 2 A 8 Metros Rede de Sombreamento em Nylon Resistente ao Calor Malha Reforçada de 18 Fios*\n\nDe ~R$263~\nA partir de *R$155* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXx2I1ua3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mnglyv3s02dg5d",
-  "conferido": "2026-12-25T22:30:35.780040"
+  "conferido": "2026-12-26T09:33:11.552221"
  },
  "3354211": {
   "quando": "2026-12-25T12:32:31.277896",
@@ -27732,7 +27666,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carolina Herrera 212 Nyc Men Edt Para Masculino*\n\nDe ~R$999~\nPor *R$569* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$505*\n\n👉 *Pegar promoção:* https://meli.la/2QeCwAj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709209-MLA74558590879_022024-P.webp",
-  "conferido": "2026-12-25T19:33:15.650612"
+  "conferido": "2026-12-26T09:33:12.103865"
  },
  "shopee:22794880529": {
   "quando": "2026-12-25T14:01:02.404510",
@@ -27770,7 +27704,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Tênis Hocks Flat Core Classic Black Unissex | Preto + Nf*\n\nDe ~R$309~\nPor *R$226* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KpjaKR\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_782813-MLB113247920692_072026-P.webp",
-  "conferido": "2026-12-25T20:03:31.104688"
+  "conferido": "2026-12-26T09:33:17.223938"
  },
  "shopee:21198286873": {
   "quando": "2026-12-25T14:30:59.900424",
@@ -27808,7 +27742,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Smartwatch Samsung Galaxy Watch9 44mm Bluetooth com GPS, Wi-Fi e NFC Preto*\n\nDe ~R$1649~\nPor *R$1329* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2rn8z7V",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_783863-MLA115662683113_082026-P.webp",
-  "conferido": "2026-12-25T21:00:43.090050"
+  "conferido": "2026-12-26T09:33:22.089664"
  },
  "shopee:21322375906": {
   "quando": "2026-12-25T15:01:24.205807",
@@ -27910,7 +27844,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-25T22:30:35.994976"
+  "conferido": "2026-12-26T09:33:11.797281"
  },
  "3356266": {
   "quando": "2026-12-25T16:02:32.252872",
@@ -28231,7 +28165,8 @@
    "120363411869793766@newsletter": "Psr_bUUYSnCB8Lo-14cBq53iqHP95g-ClI"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Caixa de Som Bluetooth Portátil Pequena com Rádio FM RGB IPX6 para Celular e Notebook Inova*\n\nDe ~R$121~\nPor *R$72* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2m7Artr",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_804527-MLA116627597201_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_804527-MLA116627597201_082026-P.webp",
+  "conferido": "2026-12-26T09:33:14.758916"
  },
  "shopee:52914885572": {
   "quando": "2026-12-26T08:01:04.480798",
@@ -28340,5 +28275,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reutilizável Micro E Freezer Mantimentos ponte lar utilidades*\n\nDe ~R$55~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2p9fpMB\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748154-MLA114700023633_072026-P.webp"
+ },
+ "shopee:41283575674": {
+  "quando": "2026-12-26T09:30:57.446596",
+  "titulo": "Ar Condicionado Portatil Haier 12000 Btu/h Frio R32 Hmpf-12fc1nbp Branco 127v",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9pgxalE9yA",
+  "publico": null,
+  "produto": "shopee:41283575674",
+  "preco": 1955.43,
+  "shopee": [
+   1009975506,
+   41283575674
+  ],
+  "msg": "Psp.0Dmitw808pk-woIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp.0Dmitw808pk-woIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp3MemgX8M2nns-190Bq53iqHP95g-Clk"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ar Condicionado Portatil Haier 12000 Btu/h Frio R32 Hmpf-12fc1nbp Branco 127v*\n\nDe ~R$3990~\nPor *R$1955* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgxalE9yA",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-mrw4bjwqczcw87"
+ },
+ "3356354": {
+  "quando": "2026-12-26T09:32:04.699972",
+  "titulo": "Maquina De Corte Black Titanium T923 9 Em 1 Gama Full",
+  "link": "https://meli.la/1BjQVmM",
+  "publico": null,
+  "produto": "MLB44808921",
+  "preco": 99.9,
+  "cupom": null,
+  "msg": "PsqgETvjunmzdiY-wu4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqgETvjunmzdiY-wu4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrRPQZ7qpWffYc-17oBq53iqHP95g-Clo"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Maquina De Corte Black Titanium T923 9 Em 1 Gama Full*\n\nDe ~R$189~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1BjQVmM\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993647-MLA100069530679_122025-P.webp"
  }
 }
