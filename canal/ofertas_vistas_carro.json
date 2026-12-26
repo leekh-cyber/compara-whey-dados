@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T10:04:03.070594",
+  "quando": "2026-12-26T10:33:35.705052",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -319,18 +319,24 @@
   "encerrada": "2026-12-15T14:35:01.052163"
  },
  "3324932": {
-  "quando": "2026-12-18T15:04:38.197630",
+  "quando": "2026-12-26T10:33:59.732567",
   "titulo": "Quebra Sol Para Brisa Carro Protetor Solar Chuva",
   "link": "https://meli.la/1v1nA5T",
   "publico": null,
   "produto": "MLB7139607982",
-  "preco": 35.9,
+  "preco": 39.9,
   "cupom": {
    "codigo": "VANTAGEMMELI",
    "id": null,
    "publicado": null,
    "ate": null
-  }
+  },
+  "msg": "Psr0JryXWKPRJjs-wngBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psr0JryXWKPRJjs-wngBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Chuva(olho Preto)*\n\nDe ~R$49~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1v1nA5T",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866498-MLB114584034111_072026-P.webp"
  },
  "3325496": {
   "quando": "2026-12-14T12:03:24.489665",
@@ -1502,14 +1508,7 @@
   "publico": null,
   "produto": "MLB4726418097",
   "preco": 27.99,
-  "cupom": null,
-  "msg": "Psqppgmp8GEl1w4-wtQBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqppgmp8GEl1w4-wtQBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Capa De Volante Direção Universal Silicone  Antiderrapante Preto*\n\nDe ~R$45~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2o8xM9Y\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_638260-MLB112536633581_052026-P.webp",
-  "conferido": "2026-12-25T08:36:04.253518"
+  "cupom": null
  },
  "3351675": {
   "quando": "2026-12-23T11:33:41.268686",
