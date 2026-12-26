@@ -1,55 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T19:30:30.315707",
+  "quando": "2026-12-26T20:00:38.667137",
   "titulo": "ultima rodada da nuvem"
- },
- "3261138": {
-  "quando": "2026-11-26T20:00:37.630388",
-  "titulo": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-  "loja": "shopee"
- },
- "3261446": {
-  "quando": "2026-11-26T20:00:39.935594",
-  "titulo": "Gabinete Gamer Pichau Magpie 4XB Mini-Tower Lateral de Vidro Com 3 Fans Preto PG-M",
-  "loja": "shopee"
- },
- "3260917": {
-  "quando": "2026-11-26T20:00:42.607765",
-  "titulo": "Monitor Gamer HQ 34\" Branco Curvo 1ms 180Hz UltraWide (QHD) - 3440x1440 AMD FreeSync,",
-  "loja": "shopee"
- },
- "3261119": {
-  "quando": "2026-11-26T20:00:43.949551",
-  "titulo": "Ar Condicionado 12000 BTUs Split Hi Wall Inverter TCL Frio Breezein 220V",
-  "loja": "shopee"
- },
- "3261407": {
-  "quando": "2026-11-26T20:00:45.690978",
-  "titulo": "Copo de Treinamento Antivazamento Magia Uni 207ml Lillo",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1LheJfqiLr",
-  "publico": null,
-  "produto": "shopee:10919685904",
-  "preco": 32.11,
-  "shopee": [
-   481992044,
-   10919685904
-  ],
-  "cupom": null
- },
- "3261270": {
-  "quando": "2026-11-26T20:01:53.253661",
-  "titulo": "Perfume Carolina Herrera Good Girl Crystal Class EDP 80ml Feminino",
-  "link": "https://meli.la/2X6boC7",
-  "publico": "feminino",
-  "produto": "MLB5563966245",
-  "preco": 736.44,
-  "cupom": {
-   "codigo": "PROMOAGORA",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:CORREHOJEAGORA": {
   "quando": "2026-11-26T21:00:42.914688",
@@ -25038,15 +24990,7 @@
   "shopee": [
    1412103756,
    58253567352
-  ],
-  "msg": "Psq5WirJlJYZI0c-wugBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq5WirJlJYZI0c-wugBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspItPrruBhnvqs-1_EBq53iqHP95g-Ces"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Faca Cutelo e Camping Artesanal, Aço Inox Afiado com Bainha de Couro Legítimo, Ideal para Desossar Carne e Aventura*\n\nDe ~R$32~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag8JuRDRG",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260n-mjnui2ml5rls51",
-  "conferido": "2026-12-25T19:03:20.785992"
+  ]
  },
  "3353261": {
   "quando": "2026-12-23T19:54:11.398890",
@@ -25055,15 +24999,7 @@
   "publico": null,
   "produto": "MLB5088745905",
   "preco": 42.9,
-  "cupom": null,
-  "msg": "PspckXj0FWPeDq4-wsUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspckXj0FWPeDq4-wsUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrxyvXIErngH2A-1.wBq53iqHP95g-Cew"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Ping Pong Elite 2 Raquetes 3 Bolas + Bolsa De Transporte*\n\nDe ~R$99~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BRcEjN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_759481-MLB115002830002_082026-P.webp",
-  "conferido": "2026-12-25T17:33:21.003732"
+  "cupom": null
  },
  "shopee:58215809395": {
   "quando": "2026-12-24T08:01:38.635823",
@@ -26764,7 +26700,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-26T16:33:17.803180"
+  "conferido": "2026-12-26T20:03:17.267246"
  },
  "3356266": {
   "quando": "2026-12-25T16:02:32.252872",
@@ -27260,7 +27196,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lavadora de Alta Pressão WAP Atacama Black Potência 1400W Pressão 1500PSI Motor Universal*\n\nDe ~R$596~\nPor *R$370* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00NpA15fc",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257w-msllcryekooyf9",
-  "conferido": "2026-12-26T16:33:18.246311"
+  "conferido": "2026-12-26T20:03:17.542670"
  },
  "3356175": {
   "quando": "2026-12-26T10:02:34.711648",
@@ -27539,7 +27475,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lanterna Mais Forte Do Mundo Ultra Potente Sitio Fazenda T9 P90 Forte Longo Alcance Recarregável Pesca Camping 63*\n\nDe ~R$53~\nA partir de *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJoFsVAUg",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-muuu7qnez8jkc8",
-  "conferido": "2026-12-26T16:33:18.441129"
+  "conferido": "2026-12-26T20:03:17.766022"
  },
  "shopee:22794940563": {
   "quando": "2026-12-26T13:32:26.155792",
@@ -27560,7 +27496,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*10-20 Pçs Isca Artificial Flexível Para Pesca De Camarão Com Anzóis*\n\nDe ~R$38~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEYV4gnyh",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mnwhypx672td1a",
-  "conferido": "2026-12-26T16:33:18.670015"
+  "conferido": "2026-12-26T20:03:17.976662"
  },
  "shopee:22099685820": {
   "quando": "2026-12-26T14:01:16.715658",
@@ -27831,7 +27767,8 @@
    "120363413729895221@g.us": "PspGNAFB92r4kWo-woUBq53jF1LjNQ"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa De Chuva Moto Motoqueiro Impermeável Reforçada*\n\nDe ~R$65~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1D2NaunHL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mr1ttllhr3lxbb"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mr1ttllhr3lxbb",
+  "conferido": "2026-12-26T20:03:18.180642"
  },
  "shopee:28845782567": {
   "quando": "2026-12-26T17:03:03.158598",
@@ -27851,7 +27788,8 @@
    "120363411869793766@newsletter": "PsoWGYTU1hvatYs-1wABq53iqHP95g-Cng"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Jogo De Panelas 15 Peças c/ Grill Antiaderente 3 Camadas Cerâmica PFOA Free Indução todos os fogões PPG Neoglide Tuut*\n\nDe ~R$857~\nPor *R$403* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQW7gNbJ0",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mt17ptb0kykk64"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mt17ptb0kykk64",
+  "conferido": "2026-12-26T20:03:18.382628"
  },
  "shopee:19799547650": {
   "quando": "2026-12-26T17:30:58.545771",
@@ -28052,5 +27990,45 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Astgn X Basike Ventilador de Mesa Portátil, Silencioso e Potente com Display Digital*\n\nDe ~R$199~\nA partir de *R$98* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNY3jWy8K",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf28wlicq5txe7"
+ },
+ "shopee:22494277939": {
+  "quando": "2026-12-26T20:01:02.954109",
+  "titulo": "Fogão Elétrico Cooktop 2 bocas Indução Portátil 127v 220v Fogareiro Camping Linha Premium",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1gLGZ1V4TC",
+  "publico": null,
+  "produto": "shopee:22494277939",
+  "preco": 52.47,
+  "shopee": [
+   801744963,
+   22494277939
+  ],
+  "msg": "PspGG.qBU62P6og-wgMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspGG.qBU62P6og-wgMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr5QnRVkrna720-18sBq53iqHP95g-CoM"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Fogão Elétrico Cooktop 2 bocas Indução Portátil 127v 220v Fogareiro Camping Linha Premium*\n\nDe ~R$100~\nA partir de *R$52* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLGZ1V4TC",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcqx6pcqi5mp34"
+ },
+ "shopee:58219283002": {
+  "quando": "2026-12-26T20:02:10.793860",
+  "titulo": "Almofadas Retangular Laço Natal Decoração Super Elegante",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8AYkJ2vN0A",
+  "publico": null,
+  "produto": "shopee:58219283002",
+  "preco": 48.9,
+  "shopee": [
+   824236063,
+   58219283002
+  ],
+  "msg": "PsqNpyyZnJia8yo-wqYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqNpyyZnJia8yo-wqYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqk7Pga.CKvpSs-16YBq53iqHP95g-CoQ"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Almofadas Retangular Laço Natal Decoração Super Elegante*\n\nDe ~R$90~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYkJ2vN0A",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mtpm0s47ioldcf"
  }
 }
