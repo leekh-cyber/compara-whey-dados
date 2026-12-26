@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T20:03:20.892344",
+  "quando": "2026-12-26T20:30:36.713827",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -584,14 +584,7 @@
   "shopee": [
    1520796626,
    58263968484
-  ],
-  "msg": "PsrlLsgQF7LUnno-wvABq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrlLsgQF7LUnno-wvABq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSecb3Rxb",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6",
-  "conferido": "2026-12-25T18:34:08.790395"
+  ]
  },
  "3336321": {
   "quando": "2026-12-20T19:03:43.003225",
@@ -2265,5 +2258,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol para*\n\nDe ~R$58~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1qKphhV2",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mt7yl8xynhty8d"
+ },
+ "shopee:23294336245": {
+  "quando": "2026-12-26T20:30:58.022716",
+  "titulo": "Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fysAagfCL",
+  "publico": null,
+  "produto": "shopee:23294336245",
+  "preco": 19.9,
+  "shopee": [
+   224767626,
+   23294336245
+  ],
+  "msg": "Pso3g1r8zbvHIME-wtsBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso3g1r8zbvHIME-wtsBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fysAagfCL",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7"
  }
 }
