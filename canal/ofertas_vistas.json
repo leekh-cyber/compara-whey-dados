@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T17:00:34.746193",
+  "quando": "2026-12-26T17:30:33.827763",
   "titulo": "ultima rodada da nuvem"
- },
- "3260491": {
-  "quando": "2026-11-26T17:30:30.053389",
-  "titulo": "Smart TV 65\" QLED 4K Toshiba M450RS",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7AfR64pnDF",
-  "publico": null,
-  "produto": "shopee:58221797199",
-  "preco": 3127.16,
-  "shopee": [
-   1388709282,
-   58221797199
-  ],
-  "cupom": {
-   "codigo": "BLACK300",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-27T22:00:43.481642"
- },
- "3260421": {
-  "quando": "2026-11-26T17:31:38.546000",
-  "titulo": "Tênis New Balance Masculino 460v4 Corrida Training Original",
-  "link": "https://meli.la/13ZZ6yQ",
-  "publico": "masculino",
-  "produto": "MLB3975650491",
-  "preco": 245.99,
-  "cupom": {
-   "codigo": "MPODAWSB82GA6",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:OFERTAVIP": {
   "quando": "2026-11-26T18:00:41.721230",
@@ -25129,15 +25095,7 @@
   "shopee": [
    419739190,
    23694205612
-  ],
-  "msg": "PsrPA5z2CIH2Op0-wq0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrPA5z2CIH2Op0-wq0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsottjQOgQYa31I-1yoBq53iqHP95g-CeE"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Conjunto Fitness Feminino Legging + Top Academia Suplex Zero Transparência*\n\nDe ~R$120~\nA partir de *R$75* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g6Fzipsfy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mvax97ax08hted",
-  "conferido": "2026-12-25T16:03:39.165749"
+  ]
  },
  "3352925": {
   "quando": "2026-12-23T17:32:09.324104",
@@ -25147,14 +25105,6 @@
   "produto": "MLB6181289350",
   "preco": 35.99,
   "cupom": null,
-  "msg": "PsqMJGfqvOJiYHg-wuEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqMJGfqvOJiYHg-wuEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr188JtvGTLjZc-178Bq53iqHP95g-CeI"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Regata Masculina Verão Treino Canelada Americana Slim*\n\nDe ~R$78~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pS7pWE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_736445-MLB105233260645_012026-P.webp",
-  "conferido": "2026-12-24T08:33:32.303336",
   "encerrada": "2026-12-24T08:33:46.129231"
  },
  "shopee:21399069053": {
@@ -26331,7 +26281,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Árabe 9pm Afnan Masculino 100ML*\n\nDe ~R$324~\nPor *R$213* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NhXhDn\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_883855-MLA113719306613_062026-P.webp",
-  "conferido": "2026-12-26T11:04:01.118225"
+  "conferido": "2026-12-26T17:33:17.064227"
  },
  "shopee:18297687418": {
   "quando": "2026-12-24T20:01:22.829921",
@@ -26369,7 +26319,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Iluminação Interior Neon Carro Kit 09 Leds Rgb*\n\nDe ~R$49~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1D4LqFA",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_996113-MLB119651007052_112026-P.webp",
-  "conferido": "2026-12-26T11:33:10.328836"
+  "conferido": "2026-12-26T17:33:28.356396"
  },
  "shopee:58257682875": {
   "quando": "2026-12-25T08:01:03.368794",
@@ -26544,7 +26494,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit Tomada Usb Veicular Carregador Turbo 60w Carro Plug Acendedor iPhone Ios Portátil Rápido Embutir Cinzeiro Extensão 2 Saídas Pro*\n\nDe ~R$59~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1yW1Vzh\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897773-MLA119582656788_112026-P.webp",
-  "conferido": "2026-12-26T11:04:06.945806"
+  "conferido": "2026-12-26T17:33:22.823263"
  },
  "shopee:58257784255": {
   "quando": "2026-12-25T10:01:01.972556",
@@ -27073,7 +27023,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Conjunto Trikini Kit 3 Peças Biquini Short Moda Praia Lindo*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1QcfwHm",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892426-MLB119573879505_102026-P.webp",
-  "conferido": "2026-12-26T11:04:04.130521"
+  "conferido": "2026-12-26T17:33:20.038606"
  },
  "shopee:58257674342": {
   "quando": "2026-12-25T16:31:09.798744",
@@ -27687,7 +27637,8 @@
    "120363411869793766@newsletter": "Psol_i7Pfn.Powg-16MBq53iqHP95g-CmI"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Limpador Ultrassonico Uv Oculos Joias Relógio Multiuso 127/220v*\n\nDe ~R$69~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AzmzCS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843802-MLB116092721146_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843802-MLB116092721146_092026-P.webp",
+  "conferido": "2026-12-26T17:33:25.545225"
  },
  "shopee:23199020709": {
   "quando": "2026-12-26T12:01:14.424027",
@@ -27912,7 +27863,8 @@
    "120363411869793766@newsletter": "PspL0bj.FCpJlS4-1yQBq53iqHP95g-Cm0"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Detergente Roupa Preta Protege O Preto | Realça A Cor | Evita Desbotamento 1kg AlvejaPro Oficial*\n\nDe ~R$47~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2LawzcERJr",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvdv57fbhzb6fc"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mvdv57fbhzb6fc",
+  "conferido": "2026-12-26T17:33:16.499113"
  },
  "shopee:56767252007": {
   "quando": "2026-12-26T14:32:36.777131",
@@ -27932,7 +27884,8 @@
    "120363411869793766@newsletter": "PspjjMVhv.8T65c-19YBq53iqHP95g-Cm4"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador de torre silencioso com controle remoto, tela LED, 3 velocidades de vento, 60 Hz, Oscilação de cerca de 70°*\n\nDe ~R$807~\nPor *R$339* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y6b54ozy",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtc5e7fnti4j73"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtc5e7fnti4j73",
+  "conferido": "2026-12-26T17:33:16.870890"
  },
  "shopee:58209208472": {
   "quando": "2026-12-26T15:01:04.008983",
@@ -28132,5 +28085,45 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Jogo De Panelas 15 Peças c/ Grill Antiaderente 3 Camadas Cerâmica PFOA Free Indução todos os fogões PPG Neoglide Tuut*\n\nDe ~R$857~\nPor *R$403* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQW7gNbJ0",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mt17ptb0kykk64"
+ },
+ "shopee:19799547650": {
+  "quando": "2026-12-26T17:30:58.545771",
+  "titulo": "【110V】Cortina de LED Natalina 3,5 m 110 V com Estrelas Coloridas, Lua e Estrelas ou Enfeites Natalinos",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W9J0ZbyCs",
+  "publico": null,
+  "produto": "shopee:19799547650",
+  "preco": 49.99,
+  "shopee": [
+   1241281618,
+   19799547650
+  ],
+  "msg": "PsoLaRetlV7_8Rc-wgQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoLaRetlV7_8Rc-wgQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsolBWN25tU2YK0-14IBq53iqHP95g-Cnk"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*【110V】Cortina de LED Natalina 3,5 m 110 V com Estrelas Coloridas, Lua e Estrelas ou Enfeites Natalinos*\n\nDe ~R$99~\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9J0ZbyCs",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvlmp2oud79dfe"
+ },
+ "shopee:48518406302": {
+  "quando": "2026-12-26T17:32:09.208425",
+  "titulo": "Panettone Lindt Trufado ao Leite 410g",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/20y6nPYz0m",
+  "publico": null,
+  "produto": "shopee:48518406302",
+  "preco": 77.0,
+  "shopee": [
+   1633726335,
+   48518406302
+  ],
+  "msg": "PspeSsYZpierfqA-wncBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspeSsYZpierfqA-wncBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqpsF4M8t1C294-17IBq53iqHP95g-Cno"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Panettone Lindt Trufado ao Leite 410g*\n\nDe ~R$110~\nPor *R$77* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y6nPYz0m",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mt9k5unlqlfn32"
  }
 }
