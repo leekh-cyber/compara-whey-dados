@@ -1,33 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T14:30:45.536068",
+  "quando": "2026-12-26T15:00:38.665508",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:DESCONTOHOJE": {
-  "quando": "2026-11-26T15:00:43.828122",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "72653",
-  "publicado": "2026-11-26T14:06:39-03:00",
-  "ate": "2026-11-26T23:59:59-0300",
-  "encerrada": "2026-11-27T08:05:37.885294"
- },
- "3259444": {
-  "quando": "2026-11-26T15:01:48.521698",
-  "titulo": "Regata Dri-fit Nike Feminina Azul Dri-fit P",
-  "link": "https://meli.la/1hSDq7K",
-  "publico": "feminino",
-  "produto": "MLB7613978014",
-  "preco": 73.68,
-  "cupom": null
- },
- "3259405": {
-  "quando": "2026-11-26T15:02:52.776708",
-  "titulo": "Conjunto Calça Legging E Top Fitness Sem",
-  "link": "https://meli.la/1R5qwLG",
-  "publico": "feminino",
-  "produto": "MLB4794920917",
-  "preco": 44.99,
-  "cupom": null
  },
  "3259511": {
   "quando": "2026-11-26T15:30:28.666092",
@@ -25180,15 +25154,7 @@
   "shopee": [
    1661007426,
    22795030307
-  ],
-  "msg": "Pso7u706yjvkiGo-wmgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso7u706yjvkiGo-wmgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso5Efd_yzBHeRU-104Bq53iqHP95g-Cdc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*EPS-3091 Churrasqueira Elétrica De Mesa Epsilon Controle De Temperatura Grill Grelhador Portátil Cozinha*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjrOTJVmI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-msmyilnzka9y79",
-  "conferido": "2026-12-25T12:33:38.603139"
+  ]
  },
  "3352104": {
   "quando": "2026-12-23T14:55:25.861044",
@@ -25197,15 +25163,7 @@
   "publico": "feminino",
   "produto": "MLB5360656",
   "preco": 298.83,
-  "cupom": null,
-  "msg": "Psq1FEBOqbUovPI-wpMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq1FEBOqbUovPI-wpMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psqahmv4O_VVgBI-18QBq53iqHP95g-Cdg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Feminino Eau de Parfum, Fragrância Floral Gourmand Inebriante com Íris Nobre e Baunilha, Aroma de Felicidade e Feminilidade, La Vie Est Belle Lancôme, Frasco com 30ml*\n\nDe ~R$599~\nPor *R$299* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1BV9ke9\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662420-MLA121091951874_122026-P.webp",
-  "conferido": "2026-12-25T14:33:24.530250"
+  "cupom": null
  },
  "shopee:23299025195": {
   "quando": "2026-12-23T15:30:55.740175",
@@ -26929,7 +26887,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit Presente Egeo Choc (2 Itens) - O Boticário*\n\nPor *R$170* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$120*\n\n👉 *Pegar promoção:* https://meli.la/21vFG2u",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850976-MLA108475130698_032026-P.webp",
-  "conferido": "2026-12-26T08:34:09.170932"
+  "conferido": "2026-12-26T15:03:25.944671"
  },
  "shopee:22998902914": {
   "quando": "2026-12-25T11:31:19.344623",
@@ -26972,7 +26930,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Philips Barbeador Elétrico Série 1000 com Cabeças Flutuantes 3D Barbear rápido e confortável | Lâminas PowerCut | Uso seco e molhado | 35 min sem fio | S1882/00*\n\nDe ~R$224~\nPor *R$177* 🔥\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$158*\n\n👉 *Pegar promoção:* https://meli.la/23sDTwe\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828874-MLA96187210595_102025-P.webp",
-  "conferido": "2026-12-26T08:34:47.104292"
+  "conferido": "2026-12-26T15:03:29.087036"
  },
  "shopee:58220170293": {
   "quando": "2026-12-25T12:01:02.559689",
@@ -27744,7 +27702,8 @@
    "120363411869793766@newsletter": "PsruwJEZNNvfBpU-1.oBq53iqHP95g-Clg"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 10 Potes 1 Litro Transparente Marmita Fitness Bpa Free Tampa Hermética Reutilizável Micro E Freezer Mantimentos ponte lar utilidades*\n\nDe ~R$55~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2p9fpMB\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_748154-MLA114700023633_072026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_748154-MLA114700023633_072026-P.webp",
+  "conferido": "2026-12-26T15:03:31.938550"
  },
  "shopee:41283575674": {
   "quando": "2026-12-26T09:30:57.446596",
@@ -27954,7 +27913,8 @@
    "120363411869793766@newsletter": "Pspej1Iv0noszoo-13UBq53iqHP95g-CmM"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cozedor de Ovos Elétrico Portátil Cozinha à Vapor 110V/220V Cores disponíveis （Branco Azul Rosa Amarelo）*\n\nA partir de *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40jAoMSy5F",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytb2po8gzk07",
+  "conferido": "2026-12-26T15:03:25.498540"
  },
  "3356211": {
   "quando": "2026-12-26T12:02:21.702890",
@@ -28171,5 +28131,45 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador de torre silencioso com controle remoto, tela LED, 3 velocidades de vento, 60 Hz, Oscilação de cerca de 70°*\n\nDe ~R$807~\nPor *R$339* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y6b54ozy",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mtc5e7fnti4j73"
+ },
+ "shopee:58209208472": {
+  "quando": "2026-12-26T15:01:04.008983",
+  "titulo": "Faca Tatica Militar Esportiva Caça Mergulho Albatroz Com Cinto Duplo E Bainha Cor Preto",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKdEYLloZd",
+  "publico": null,
+  "produto": "shopee:58209208472",
+  "preco": 30.99,
+  "shopee": [
+   1770331247,
+   58209208472
+  ],
+  "msg": "PsomnoWjNYnKR3U-wtsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsomnoWjNYnKR3U-wtsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoBcyKZccNNctw-1ycBq53iqHP95g-Cm8"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Faca Tatica Militar Esportiva Caça Mergulho Albatroz Com Cinto Duplo E Bainha Cor Preto*\n\nDe ~R$75~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdEYLloZd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mn9rigpyqupwee"
+ },
+ "shopee:58214422256": {
+  "quando": "2026-12-26T15:02:15.107100",
+  "titulo": "Quadro GTA 6 Grand Theft Auto VI 3 Peças Decoração Quarto Gamer Poster Game Parede Jogo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6Anfam47qo",
+  "publico": null,
+  "produto": "shopee:58214422256",
+  "preco": 29.9,
+  "shopee": [
+   603373476,
+   58214422256
+  ],
+  "msg": "Pso2JzRVko5v7e0-wiEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso2JzRVko5v7e0-wiEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqQEmsdWsciaek-118Bq53iqHP95g-CnA"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quadro GTA 6 Grand Theft Auto VI 3 Peças Decoração Quarto Gamer Poster Game Parede Jogo*\n\nDe ~R$69~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6Anfam47qo",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mri1frjhf1tw49"
  }
 }
