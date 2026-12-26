@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T09:33:26.662099",
+  "quando": "2026-12-26T10:04:03.070594",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1493,14 +1493,7 @@
   "publico": null,
   "produto": "MLB80070789",
   "preco": 32.99,
-  "cupom": null,
-  "msg": "PsqAfKCX9kGJ_WI-wucBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqAfKCX9kGJ_WI-wucBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Par De Luva Motoqueiro Balaclava Térmica E Impermeável Touch Screen Ideal Para Inverno Tamanho Único Pholex*\n\nDe ~R$49~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KYiXAJ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_757634-MLA118462085695_092026-P.webp",
-  "conferido": "2026-12-25T08:36:01.475080"
+  "cupom": null
  },
  "3351581": {
   "quando": "2026-12-23T10:34:06.254534",
@@ -2231,5 +2224,24 @@
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 2 Pneu Aro 14 - 175/70 R14 Remold Linha Premium Selo do Inmetro*\n\nDe ~R$501~\nA partir de *R$376* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60UEA9OMRU",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ra3y-m4p3136cecgya5",
   "conferido": "2026-12-26T08:05:08.683720"
+ },
+ "shopee:58207786315": {
+  "quando": "2026-12-26T10:04:25.716320",
+  "titulo": "Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1BOzJ8G89p",
+  "publico": null,
+  "produto": "shopee:58207786315",
+  "preco": 19.65,
+  "shopee": [
+   962458284,
+   58207786315
+  ],
+  "msg": "PsqEoKvtJzPBuVk-wtsBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqEoKvtJzPBuVk-wtsBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzJ8G89p",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49"
  }
 }
