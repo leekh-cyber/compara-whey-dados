@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T21:30:53.219997",
+  "quando": "2026-12-25T22:01:20.986126",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -619,7 +619,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOw1A3JfT",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-  "conferido": "2026-12-25T18:34:09.607550"
+  "conferido": "2026-12-25T22:02:47.439578"
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -678,7 +678,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C*\n\nA partir de *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDkCbv7fu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d",
-  "conferido": "2026-12-25T18:34:08.291403"
+  "conferido": "2026-12-25T22:02:46.854954"
  },
  "3337099": {
   "quando": "2026-12-17T21:03:29.832867",
@@ -712,7 +712,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls*\n\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8poNqTibyz",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma9vuzkgahfab7",
-  "conferido": "2026-12-25T18:34:09.867744"
+  "conferido": "2026-12-25T22:02:47.631595"
  },
  "3336460": {
   "quando": "2026-12-18T08:04:00.779107",
@@ -724,18 +724,23 @@
   "cupom": null
  },
  "shopee:58264167992": {
-  "quando": "2026-12-18T08:33:57.766274",
+  "quando": "2026-12-25T22:01:43.333954",
   "titulo": "Jogo 2 Pneus Aro 15 Kpatos 185/60R15 88H XL FM601 Alta Performance Reforçado Kit Par",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/LpfSGMfIO",
+  "link": "https://s.shopee.com.br/5qAntivwSn",
   "publico": null,
   "produto": "shopee:58264167992",
-  "preco": 503.15,
+  "preco": 589.0,
   "shopee": [
    1827668023,
    58264167992
   ],
-  "encerrada": "2026-12-18T11:35:16.080492"
+  "msg": "Psq7Zs.u3_Ak8II-wmgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq7Zs.u3_Ak8II-wmgBq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Jogo 2 Pneus Aro 15 Kpatos 185/60R15 88H XL FM601 Alta Performance Reforçado Kit Par*\n\nDe ~R$1178~\nPor *R$589* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAntivwSn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mqmcbiz7a9z57e"
  },
  "3336386": {
   "quando": "2026-12-21T16:35:11.378727",
@@ -786,7 +791,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-25T18:34:06.644753"
+  "conferido": "2026-12-25T22:02:45.992721"
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -820,7 +825,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1CzQEfx26",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b",
-  "conferido": "2026-12-25T18:34:07.189588"
+  "conferido": "2026-12-25T22:02:46.423363"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1427,14 +1432,7 @@
    "id": "73445",
    "publicado": "2026-12-11T00:00:04-03:00",
    "ate": null
-  },
-  "msg": "PsoMOm_ojuDlTaA-whoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoMOm_ojuDlTaA-whoBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Rastreador Veicular Carro Moto Localizador Gps Android Preto/branco*\n\nDe ~R$97~\nPor *R$62* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$40*\n\n👉 *Pegar promoção:* https://meli.la/1jpDDjN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_647369-MLB114866884108_082026-P.webp",
-  "conferido": "2026-12-24T16:34:58.481051"
+  }
  },
  "3350538": {
   "quando": "2026-12-23T08:05:43.173477",
@@ -1730,7 +1728,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9Kkdq7uHH3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c",
-  "conferido": "2026-12-25T18:34:06.946847"
+  "conferido": "2026-12-25T22:02:46.197909"
  },
  "3354366": {
   "quando": "2026-12-24T10:33:26.617902",
@@ -1766,7 +1764,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm*\n\nDe ~R$59~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjslbhGpP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lu3mlgis6hkn5d",
-  "conferido": "2026-12-25T18:34:08.555478"
+  "conferido": "2026-12-25T22:02:47.206338"
  },
  "3354305": {
   "quando": "2026-12-24T12:04:10.214644",
@@ -1814,7 +1812,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 3 Em 1 Motociclista Luva Respirável Moto Touch Screen, Balaclava Respirável E Manga Protetora De Braço Uv, Acessórios Versáteis, Ideal Para Motocicleta E Motocross*\n\nDe ~R$56~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13SJQ8S",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_707642-MLA123517054807_122026-P.webp",
-  "conferido": "2026-12-25T15:33:42.557850"
+  "conferido": "2026-12-25T22:02:50.219785"
  },
  "3355074": {
   "quando": "2026-12-24T16:33:49.182713",
@@ -1850,7 +1848,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag9lFKXqt",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
-  "conferido": "2026-12-25T18:34:08.067572"
+  "conferido": "2026-12-25T22:02:46.637158"
  },
  "3354861": {
   "quando": "2026-12-24T18:03:49.995061",
@@ -1972,7 +1970,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Carregador de Bateria 12V 6A Bivolt Inteligente Carro Moto Caminhão Automotivo 4Ah a 100Ah Com Função Reparo Display Digital Proteção Carga Emergencia Portátil Resistente Eficiente Multifuncional*\n\nDe ~R$89~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Bn58w8\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892828-MLA122304393953_112026-P.webp",
-  "conferido": "2026-12-25T15:05:42.139057"
+  "conferido": "2026-12-25T22:02:47.841189"
  },
  "shopee:58257784255": {
   "quando": "2026-12-25T10:04:05.243490",
