@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-25T20:30:36.308316",
+  "quando": "2026-12-25T21:01:00.209094",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -493,18 +493,23 @@
   "cupom": null
  },
  "shopee:58214180851": {
-  "quando": "2026-12-17T14:04:01.641499",
+  "quando": "2026-12-25T21:01:23.977451",
   "titulo": "Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/1gL1oUPy0e",
+  "link": "https://s.shopee.com.br/5frNnczW1s",
   "publico": null,
   "produto": "shopee:58214180851",
-  "preco": 503.15,
+  "preco": 589.0,
   "shopee": [
    1827668023,
    58214180851
   ],
-  "encerrada": "2026-12-18T15:05:48.561077"
+  "msg": "PsrTI_N9rojtid0-wvABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrTI_N9rojtid0-wvABq53n_rQM5A"
+  },
+  "texto": "🎄 *FELIZ NATAL*\n\n*Par Jogo 2 Pneus Kpatos FM601 185/65R15 Aro 15 88H Alta Performance Reforçado Kit*\n\nDe ~R$1154~\nPor *R$589* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frNnczW1s",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mw74ua5fo7pe57"
  },
  "3335915": {
   "quando": "2026-12-20T15:03:49.354866",
@@ -1407,14 +1412,7 @@
   "publico": null,
   "produto": "MLB7114616932",
   "preco": 53.99,
-  "cupom": null,
-  "msg": "Psr0c7fCEhHqfyo-wvMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psr0c7fCEhHqfyo-wvMBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Moto Luva Touch Balaclava Manguito Proteção Motoboy Uv50 Preto Unico*\n\nDe ~R$99~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18YJrvG",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_648942-MLB114222316821_072026-P.webp",
-  "conferido": "2026-12-24T16:34:52.425630"
+  "cupom": null
  },
  "3350560": {
   "quando": "2026-12-22T22:01:23.655080",
@@ -1747,7 +1745,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Óleo Para Moto 10w-50 Elf Moto 4 Tech Sintético*\n\nDe ~R$206~\nPor *R$147* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13ojL8W\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_874424-MLA97863324963_112025-P.webp",
-  "conferido": "2026-12-25T14:35:02.893866"
+  "conferido": "2026-12-25T21:02:37.513244"
  },
  "shopee:3997173375": {
   "quando": "2026-12-24T11:33:57.930908",
@@ -1783,7 +1781,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Remendo Metal Reparo Macarrão Pneu Carro Moto C/ Maleta*\n\nDe ~R$55~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Urupnx\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_614899-MLB111668050633_052026-P.webp",
-  "conferido": "2026-12-25T14:35:08.338561"
+  "conferido": "2026-12-25T21:02:43.448820"
  },
  "3354312": {
   "quando": "2026-12-24T13:33:36.828781",
@@ -1831,7 +1829,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Pulverizador de Espuma Elétrico 2L 7,4V USB-C para Lavagem e Limpeza Automotiva*\n\nDe ~R$118~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1qf72uT",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914630-MLA121440454837_112026-P.webp",
-  "conferido": "2026-12-25T14:35:00.300691"
+  "conferido": "2026-12-25T21:02:34.609815"
  },
  "shopee:58269277355": {
   "quando": "2026-12-24T17:33:55.145222",
@@ -1872,7 +1870,7 @@
   },
   "texto": "🎄 *PRESENTE DE NATAL*\n\n*Trava De Segurança Para Capacete De Moto E Bike Com 2 Chaves*\n\nDe ~R$29~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24tff1R",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_837385-MLB117596189868_102026-P.webp",
-  "conferido": "2026-12-25T14:35:05.735530"
+  "conferido": "2026-12-25T21:02:40.568770"
  },
  "3354539": {
   "quando": "2026-12-24T19:33:26.476698",
@@ -1941,7 +1939,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Retrovisor Bmw Gs F800 Rebaixado Haste Curta Média Honda Par Curta 90 Grau Rebaixado*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1dTqHRq",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_857556-MLB110186693848_052026-P.webp",
-  "conferido": "2026-12-25T14:34:57.365896"
+  "conferido": "2026-12-25T21:02:31.647864"
  },
  "3354618": {
   "quando": "2026-12-25T08:34:47.088573",
@@ -2098,7 +2096,8 @@
    "120363434791668964@g.us": "Pspc8irG3LdE3Ug-wu8Bq53n_rQM5A"
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Capa Chuva Motoqueiro Pvc Impermeável Motoboy Preto M*\n\nDe ~R$99~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2SGgv8w",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_998902-MLB123501911983_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_998902-MLB123501911983_122026-P.webp",
+  "conferido": "2026-12-25T21:02:28.443261"
  },
  "3353124": {
   "quando": "2026-12-25T15:04:22.095927",
