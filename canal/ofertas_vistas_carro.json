@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T12:33:17.689955",
+  "quando": "2026-12-26T13:03:23.592942",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -452,14 +452,7 @@
   "shopee": [
    1576328185,
    22494275045
-  ],
-  "msg": "PspGP68t4zKXXXg-wvcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspGP68t4zKXXXg-wvcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9DvYPZhg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
-  "conferido": "2026-12-25T11:35:21.089034"
+  ]
  },
  "3334710": {
   "quando": "2026-12-20T13:03:51.620005",
@@ -921,14 +914,19 @@
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_854959-MLB111982714528_062026-P.webp"
  },
  "3340148": {
-  "quando": "2026-12-18T19:04:00.268190",
+  "quando": "2026-12-26T13:03:49.160936",
   "titulo": "Snow Foam Pulverizador Manual Borrifador Espuma 2 Litros Alta Pressao Profissional Com 2 Bicos Automotivo Lavagem Carro Moto Limpeza Detalhamento Jard",
   "link": "https://meli.la/2iCgJnx",
   "publico": null,
   "produto": "MLB75675441",
-  "preco": 35.9,
+  "preco": 37.99,
   "cupom": null,
-  "encerrada": "2026-12-19T14:35:15.094155"
+  "msg": "PsoLtaBgdaUW.vU-wogBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoLtaBgdaUW.vU-wogBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Snow Foam Pulverizador Manual Borrifador Espuma 2 Litros Alta Pressao Profissional Com 2 Bicos Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Sensacional*\n\nDe ~R$58~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iCgJnx\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732403-MLA120818686743_112026-P.webp"
  },
  "3338854": {
   "quando": "2026-12-18T19:33:34.774988",
@@ -2238,6 +2236,7 @@
    "120363434791668964@g.us": "PsqEoKvtJzPBuVk-wtsBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzJ8G89p",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49",
+  "conferido": "2026-12-26T13:04:52.254215"
  }
 }
