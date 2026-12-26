@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-26T18:33:10.910075",
+  "quando": "2026-12-26T19:03:19.248563",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -562,14 +562,7 @@
   "shopee": [
    1064041485,
    20898029183
-  ],
-  "msg": "PsrsYrwWdWWMy7k-wnUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrsYrwWdWWMy7k-wnUBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSeWahzbP",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf",
-  "conferido": "2026-12-25T18:34:09.331623"
+  ]
  },
  "3336410": {
   "quando": "2026-12-20T18:03:38.906676",
@@ -937,7 +930,8 @@
    "120363434791668964@g.us": "PsoLtaBgdaUW.vU-wogBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Snow Foam Pulverizador Manual Borrifador Espuma 2 Litros Alta Pressao Profissional Com 2 Bicos Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Sensacional*\n\nDe ~R$58~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iCgJnx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732403-MLA120818686743_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732403-MLA120818686743_112026-P.webp",
+  "conferido": "2026-12-26T19:04:44.762084"
  },
  "3338854": {
   "quando": "2026-12-26T14:34:16.576002",
@@ -2239,5 +2233,24 @@
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzJ8G89p",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49",
   "conferido": "2026-12-26T16:05:09.852250"
+ },
+ "shopee:58272113065": {
+  "quando": "2026-12-26T19:03:42.032042",
+  "titulo": "Painel Guarda Sol Proteção Solar Uv Para-brisa Carro",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1BOzuAPo4g",
+  "publico": null,
+  "produto": "shopee:58272113065",
+  "preco": 21.99,
+  "shopee": [
+   1936844765,
+   58272113065
+  ],
+  "msg": "PsrScdZ5fWLkAmY-woEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrScdZ5fWLkAmY-woEBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzuAPo4g",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6"
  }
 }
