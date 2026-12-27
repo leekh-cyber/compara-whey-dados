@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T17:33:14.327761",
+  "quando": "2026-12-27T18:03:35.618545",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -568,7 +568,8 @@
    "120363434791668964@g.us": "PspMfIyIAgI6.gY-wjMBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYlZUJe3w",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf",
+  "conferido": "2026-12-27T18:05:01.439934"
  },
  "3336410": {
   "quando": "2026-12-20T18:03:38.906676",
@@ -1734,14 +1735,7 @@
   "publico": null,
   "produto": "MLB4132126769",
   "preco": 21.99,
-  "cupom": null,
-  "msg": "PsrkcFBH6ca5hz4-woUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrkcFBH6ca5hz4-woUBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Trava De Segurança Para Capacete De Moto E Bike Com 2 Chaves*\n\nDe ~R$29~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24tff1R",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_837385-MLB117596189868_102026-P.webp",
-  "conferido": "2026-12-26T15:33:48.038721"
+  "cupom": null
  },
  "3354539": {
   "quando": "2026-12-24T19:33:26.476698",
@@ -2447,5 +2441,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml*\n\nDe ~R$72~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11Zcwh2",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_823860-MLB93858526018_102025-P.webp"
+ },
+ "shopee:18299238369": {
+  "quando": "2026-12-27T18:03:58.017733",
+  "titulo": "2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7fcVAtu6ue",
+  "publico": null,
+  "produto": "shopee:18299238369",
+  "preco": 19.99,
+  "shopee": [
+   1177319319,
+   18299238369
+  ],
+  "msg": "PspYdz_rIAQ4QhU-wggBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspYdz_rIAQ4QhU-wggBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcVAtu6ue",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a"
  }
 }

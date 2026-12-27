@@ -1,89 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T17:30:30.868316",
+  "quando": "2026-12-27T18:00:36.940180",
   "titulo": "ultima rodada da nuvem"
- },
- "3269817": {
-  "quando": "2026-11-27T18:00:44.974726",
-  "titulo": "Fonte Cougar Atlas 650W 80 Plus Bronze ATX 3.1 PFC Ativo Preto - 31AA065001P01",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/50ay93qRBX",
-  "publico": null,
-  "produto": "shopee:44228846684",
-  "preco": 301.04,
-  "shopee": [
-   778397589,
-   44228846684
-  ],
-  "cupom": null
- },
- "3269483": {
-  "quando": "2026-11-27T18:00:36.007443",
-  "titulo": "LANÇAMENTO IPhone 18 Pro 18 Pro Max 256GB Novo Original com NF e Lacrado",
-  "loja": "shopee"
- },
- "3269406": {
-  "quando": "2026-11-27T18:00:37.545753",
-  "titulo": "Smart TV HQ 32\" HD tela sem Bordas Sistema Android Design Slim HQS32NKHM",
-  "loja": "shopee"
- },
- "3269384": {
-  "quando": "2026-11-27T18:00:38.507544",
-  "titulo": "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B",
-  "loja": "shopee"
- },
- "3269288": {
-  "quando": "2026-11-27T18:00:39.778119",
-  "titulo": "Smart TV 32' LG HD LCD AI WebOS",
-  "loja": "shopee"
- },
- "3269802": {
-  "quando": "2026-11-27T18:00:40.777375",
-  "titulo": "Monitor Gamer HQ Ultra 32\" Curvo 1ms 180Hz Quad HD (QHD) - 2560x1440 AMD FreeSync H",
-  "loja": "shopee"
- },
- "3269399": {
-  "quando": "2026-11-27T18:00:41.711808",
-  "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
-  "loja": "shopee"
- },
- "3269650": {
-  "quando": "2026-11-27T18:00:42.717535",
-  "titulo": "PlayStation 5 Digital",
-  "loja": "shopee"
- },
- "3269511": {
-  "quando": "2026-11-27T18:00:43.991474",
-  "titulo": "Robô Aspirador e Passa Pano KABUM! smart K800 - Bivolt",
-  "loja": "shopee"
- },
- "3269837": {
-  "quando": "2026-11-27T18:01:51.751252",
-  "titulo": "Tamanco Feminino Sandália Salto Taça Juta Confortável Baixo",
-  "link": "https://meli.la/1EhoaA6",
-  "publico": "feminino",
-  "produto": "MLB5995133266",
-  "preco": 72.0,
-  "cupom": {
-   "codigo": "MODARELAMPAGO",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3269822": {
-  "quando": "2026-11-27T18:02:56.553018",
-  "titulo": "Top Puma Original Feminino Alta Sustentação Academia Fitness",
-  "link": "https://meli.la/1tQuL6p",
-  "publico": "feminino",
-  "produto": "MLB7894692362",
-  "preco": 32.79,
-  "cupom": {
-   "codigo": "ECONOMIZE",
-   "id": "72678",
-   "publicado": "2026-11-26T16:46:01-03:00",
-   "ate": "2026-12-24T23:59:59-0300"
-  }
  },
  "cupom:TUDOPARAOBRA": {
   "quando": "2026-11-27T18:30:29.091040",
@@ -24319,15 +24237,7 @@
   "shopee": [
    323760756,
    19397761194
-  ],
-  "msg": "PspJ8B5v37htlDo-wvUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspJ8B5v37htlDo-wvUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr1gCFVqXXFssY-13EBq53iqHP95g-ChY"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Sandália Rasteira Feminina Lumiss Tachas Spike Pirâmide Bico Quadrado Confortável Blogueira*\n\nDe ~R$120~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8VBXNaL0LT",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzgmajgc0rkl52",
-  "conferido": "2026-12-26T16:03:23.284336"
+  ]
  },
  "3354760": {
   "quando": "2026-12-24T18:02:33.876626",
@@ -24336,15 +24246,7 @@
   "publico": null,
   "produto": "MLB4883733297",
   "preco": 59.99,
-  "cupom": null,
-  "msg": "Psp_rsmwRJEQAX0-wroBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp_rsmwRJEQAX0-wroBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp5ri7UQ_7NfZc-1yUBq53iqHP95g-Chc"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Tigelas Bowls Em Aço Inox Saladeira Alta Qualidade Inox*\n\nDe ~R$119~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/18xJjDn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_855889-MLB114457173175_072026-P.webp",
-  "conferido": "2026-12-26T17:04:12.708853"
+  "cupom": null
  },
  "shopee:58263968484": {
   "quando": "2026-12-24T18:31:18.605085",
@@ -26910,7 +26812,8 @@
    "120363411869793766@newsletter": "PsoGBMwD9cqCGck-1_0Bq53iqHP95g-CpY"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Eucatex Latex Acrílico Peg Pint 18litros Acabamento Fosco Cor Branco neve*\n\nDe ~R$239~\nPor *R$167* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DfeG34\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_775855-MLA86415920735_062025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_775855-MLA86415920735_062025-P.webp",
+  "conferido": "2026-12-27T18:03:34.795237"
  },
  "shopee:29965841120": {
   "quando": "2026-12-27T12:31:27.728703",
@@ -27125,7 +27028,9 @@
    "120363411869793766@newsletter": "PspMc9BTjJut_3g-114Bq53iqHP95g-CqE"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Fonte Bebedouro H2O Plus para Cães e Gatos de 1.5 Litros com Torneira Inox*\n\nDe ~R$50~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1rd2ALL7",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpxzyubpkw023d"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpxzyubpkw023d",
+  "conferido": "2026-12-27T18:03:19.620548",
+  "encerrada": "2026-12-27T18:03:34.794769"
  },
  "3358915": {
   "quando": "2026-12-27T15:02:36.432422",
@@ -27326,5 +27231,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Camiseta Feminina Para Ano Novo Branca Algodão Reveillon Branco G*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DEKxH2",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_745074-MLB121605396841_112026-P.webp"
+ },
+ "shopee:22299211022": {
+  "quando": "2026-12-27T18:01:01.910330",
+  "titulo": "Banheiro Sanitário Com Dreno e Mangueira Lavável Para Cães Tapete Higiênico Envio Imediato",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/BWUEuo3D1",
+  "publico": null,
+  "produto": "shopee:22299211022",
+  "preco": 99.79,
+  "shopee": [
+   864888375,
+   22299211022
+  ],
+  "msg": "PsocUJlJr6HuTG8-wlgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsocUJlJr6HuTG8-wlgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrwc862wP0f6EI-19wBq53iqHP95g-Cq0"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Banheiro Sanitário Com Dreno e Mangueira Lavável Para Cães Tapete Higiênico Envio Imediato*\n\nDe ~R$199~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWUEuo3D1",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mrstusfy9iis91"
+ },
+ "3359123": {
+  "quando": "2026-12-27T18:02:13.141630",
+  "titulo": "Piscina Inflável Retangular 778 Litros Familiar Azul",
+  "link": "https://meli.la/11g9VnS",
+  "publico": null,
+  "produto": "MLB79755117",
+  "preco": 201.0,
+  "cupom": null,
+  "msg": "PsqqPXrlHgKWCNs-wngBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqqPXrlHgKWCNs-wngBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqtqYY96n_EsCI-118Bq53iqHP95g-Cq4"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Piscina Inflável Retangular 778 Litros Familiar Azul*\n\nDe ~R$269~\nPor *R$201* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11g9VnS\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660568-MLA116674419604_092026-P.webp"
  }
 }
