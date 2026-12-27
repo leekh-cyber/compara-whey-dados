@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T13:00:36.631995",
+  "quando": "2026-12-27T13:30:32.148072",
   "titulo": "ultima rodada da nuvem"
- },
- "3267413": {
-  "quando": "2026-11-27T13:30:28.362330",
-  "titulo": "Mochila Pichau Vulcan, Preto e Vermelho, PCH-VULC-BL01",
-  "loja": "shopee"
- },
- "3267402": {
-  "quando": "2026-11-27T13:30:33.779662",
-  "titulo": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,ZNO-ZNNBO210-BK01-V2",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3qP0SMb2LY",
-  "publico": null,
-  "produto": "shopee:19998132816",
-  "preco": 154.91,
-  "shopee": [
-   627750190,
-   19998132816
-  ],
-  "cupom": {
-   "codigo": "VEMGASTAR40AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-27T19:34:01.143901"
- },
- "3267384": {
-  "quando": "2026-11-27T13:31:42.575178",
-  "titulo": "Tênis Kappa Park 2.0 Original Unissex Caminhada Academia",
-  "link": "https://meli.la/1MUt4nj",
-  "publico": "masculino",
-  "produto": "MLB4049279695",
-  "preco": 66.49,
-  "cupom": null
- },
- "3267364": {
-  "quando": "2026-11-27T13:32:46.909043",
-  "titulo": "Relógio Casio Masculino Digital Preto De Resina W-59-1vq",
-  "link": "https://meli.la/2Nc6k1a",
-  "publico": "masculino",
-  "produto": "MLB21693452",
-  "preco": 85.26,
-  "cupom": null
  },
  "cupom:VALEAGORA": {
   "quando": "2026-11-27T14:00:36.506703",
@@ -24610,14 +24567,6 @@
    1102604016,
    22999395063
   ],
-  "msg": "Psr9.jo3wkSYPso-wtcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr9.jo3wkSYPso-wtcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspt7V_bQlB66r4-16QBq53iqHP95g-CgQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Máquina de café expresso em aço inoxidável,  prepara 12 xícaras de café aromático100-600 ML*\n\nDe ~R$69~\nA partir de *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvqHoGpY2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mly6z4jt0um8a0",
-  "conferido": "2026-12-25T08:03:28.754578",
   "encerrada": "2026-12-25T08:03:43.045407"
  },
  "3354919": {
@@ -24627,15 +24576,7 @@
   "publico": "masculino",
   "produto": "MLB4282499813",
   "preco": 34.8,
-  "cupom": null,
-  "msg": "Psr4uB7xx7sUPfA-wocBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr4uB7xx7sUPfA-wocBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqseDZCQoH8Y90-1wEBq53iqHP95g-CgU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Camiseta Blusa Feliz Ano Novo Reveillon Unissex 01 Unid*\n\nDe ~R$58~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2RMQtJ3",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_741172-MLB120418523413_102026-P.webp",
-  "conferido": "2026-12-26T11:04:09.786340"
+  "cupom": null
  },
  "shopee:8337843814": {
   "quando": "2026-12-24T14:01:03.864899",
@@ -25763,7 +25704,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Cesto Plástico  Porta Talheres Lava Louças Brastemp 8 Serviços Novo W10370945*\n\nDe ~R$51~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qm7e1YTSY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljeltt9ur4hr91",
-  "conferido": "2026-12-27T10:03:17.865102"
+  "conferido": "2026-12-27T13:33:30.808707"
  },
  "3353431": {
   "quando": "2026-12-25T15:02:35.874521",
@@ -26038,7 +25979,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Climatizador Ar Ventisol Portátil Turbo Evaporativo 16 Litros 5 em 1 Umidificador CLIN16PRO 130W*\n\nDe ~R$799~\nA partir de *R$480* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJmzbgWG3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mim06zyx9ji900",
-  "conferido": "2026-12-27T10:03:18.089392"
+  "conferido": "2026-12-27T13:33:31.146085"
  },
  "3356376": {
   "quando": "2026-12-25T18:32:41.433157",
@@ -26267,7 +26208,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cascata Cortina 300 Leds 3x3 Metros Amarelo Festa/Casamento/Eventos Quente e Branco*\n\nDe ~R$64~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3qPkPgZVQC",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259p-mrlxh7mxu70g7e",
-  "conferido": "2026-12-27T10:03:18.333153"
+  "conferido": "2026-12-27T13:33:31.339709"
  },
  "3356352": {
   "quando": "2026-12-26T09:02:15.908481",
@@ -26835,7 +26776,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Lâmpadas LED Empalux 30W E27 6500K Branco Frio Econômica – Iluminação Potente e Duradoura*\n\nDe ~R$49~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARHEKAZzJ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mlqpl5qdkiki89",
-  "conferido": "2026-12-27T10:03:18.550541"
+  "conferido": "2026-12-27T13:33:31.506291"
  },
  "shopee:21697463452": {
   "quando": "2026-12-26T16:02:12.578903",
@@ -26856,7 +26797,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Guirlanda de Natal + Fio de Fada Porta Decorada 33cm  Decoração Luxuosa Festa e Casa Natal*\n\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V47d17I59",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mwvfmuifx98idc",
-  "conferido": "2026-12-27T10:03:18.867437"
+  "conferido": "2026-12-27T13:33:31.690414"
  },
  "shopee:18697111683": {
   "quando": "2026-12-26T16:31:03.049400",
@@ -27399,7 +27340,8 @@
    "120363411869793766@newsletter": "PsrDjOylcQrCt78-10MBq53iqHP95g-Co4"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Com 3 Até 5 Conjuntos Baby Doll Estampados Sem Bojo Tecido Leve e Confortável*\n\nDe ~R$65~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLHUmryLD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muy33trf6mtcf4"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muy33trf6mtcf4",
+  "conferido": "2026-12-27T13:33:30.582179"
  },
  "shopee:58213598834": {
   "quando": "2026-12-27T10:30:56.935829",
@@ -27419,7 +27361,8 @@
    "120363411869793766@newsletter": "PspyPi39H2Lal1Y-19oBq53iqHP95g-Co8"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cortina Solar Automotiva Anti-UV Ajustável para Janela de Carro Proteção Infantil Verão*\n\nDe ~R$60~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qmAXEP7vl",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mq6rumsinoxsa3"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mq6rumsinoxsa3",
+  "conferido": "2026-12-27T13:33:31.840267"
  },
  "shopee:22498117558": {
   "quando": "2026-12-27T10:32:07.225087",
@@ -27439,7 +27382,8 @@
    "120363411869793766@newsletter": "PsoHrtfkIhoQ7LQ-150Bq53iqHP95g-CpA"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carregador Portátil Turbo 20000mah Power Bank Universal Com Indicador De Bateria Original*\n\nDe ~R$100~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6Angt77Cdn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mu7yemegieww12"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mu7yemegieww12",
+  "conferido": "2026-12-27T13:33:32.024590"
  },
  "shopee:40323564549": {
   "quando": "2026-12-27T11:01:00.802446",
@@ -27629,5 +27573,46 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Roupa Casaco Organizadores Edredom Pequeno Médio E Grande*\n\nDe ~R$85~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QDkCiq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_643292-MLA121720239350_122026-P.webp"
+ },
+ "shopee:58265938142": {
+  "quando": "2026-12-27T13:31:16.378511",
+  "titulo": "2pes Universal Suporte de Cabide com 1par Presilha para Encosto de Cabeça de Carro com 2 Ganchos Duplos para Armazenamen",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/Lpu8hFqEc",
+  "publico": null,
+  "produto": "shopee:58265938142",
+  "preco": 17.98,
+  "shopee": [
+   1915310094,
+   58265938142
+  ],
+  "msg": "PsrFGnvWyvDGGxE-wi8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrFGnvWyvDGGxE-wi8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoXNd2fjhfAKug-16MBq53iqHP95g-Cps"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2pes Universal Suporte de Cabide com 1par Presilha para Encosto de Cabeça de Carro com 2 Ganchos Duplos para Armazenamen*\n\nDe ~R$39~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lpu8hFqEc",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257z-mrrb987iojrad9"
+ },
+ "3358748": {
+  "quando": "2026-12-27T13:32:24.445305",
+  "titulo": "Tênis Flyer Runner Mesh Bdp Puma",
+  "link": "https://meli.la/2Soc8Qy",
+  "publico": "masculino",
+  "produto": "MLB3806655487",
+  "preco": 199.99,
+  "cupom": {
+   "codigo": "MELIOI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrZXMmxWugo8og-wskBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrZXMmxWugo8og-wskBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqRUzGNHXxdmUM-130Bq53iqHP95g-Cpw"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Flyer Runner Mesh Bdp Puma*\n\nDe ~R$349~\nPor *R$200* 🔥\n\n🎟️ Cupom: *MELIOI*\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2Soc8Qy\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931746-MLB121990592509_112026-P.webp"
  }
 }
