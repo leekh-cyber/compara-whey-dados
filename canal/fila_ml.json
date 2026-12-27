@@ -188,18 +188,6 @@
   "cupom": null
  },
  {
-  "id": "3358868",
-  "quando": "2026-12-27T14:06:28.198234",
-  "titulo": "Conjunto  Feminino Verão Cropped Short  Saída De Praia Look",
-  "texto": "*Conjunto  Feminino Verão Cropped Short  Saída De Praia Look*\n\nDe ~R$114~\nPor *R$98* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2SJyXpN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875619-MLB119680599242_112026-P.webp",
-  "link": "https://meli.la/2SJyXpN",
-  "produto": "MLB3846693337",
-  "publico": "feminino",
-  "preco": 97.66,
-  "cupom": null
- },
- {
   "id": "3358856",
   "quando": "2026-12-27T14:06:36.387606",
   "titulo": "Tênis Slip On Aramis Daily",
@@ -233,6 +221,59 @@
   "produto": "MLB7076173060",
   "publico": "feminino",
   "preco": 59.99,
+  "cupom": null
+ },
+ {
+  "id": "3358913",
+  "quando": "2026-12-27T14:41:28.998811",
+  "titulo": "Kit C4 Body Splash Árabe Masculino Linha Exclusiva Body Man",
+  "texto": "*Kit C/4 Body Splash Árabe Masculino Linha Exclusiva Body Man*\n\nPor *R$67* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XrwdM1\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875058-MLA117086450121_092026-P.webp",
+  "link": "https://meli.la/2XrwdM1",
+  "produto": "MLB7580195718",
+  "publico": "masculino",
+  "preco": 66.99,
+  "cupom": null
+ },
+ {
+  "id": "3358914",
+  "quando": "2026-12-27T14:41:35.702853",
+  "titulo": "Relógio Masculino Casio MTP-B146D-1AV Daydate Prateado de Aço",
+  "texto": "*Relógio Masculino Casio MTP-B146D-1AV Daydate Prateado de Aço*\n\nPor *R$125* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YP9jG2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_648744-MLA84580435471_052025-P.webp",
+  "link": "https://meli.la/2YP9jG2",
+  "produto": "MLB49578508",
+  "publico": "masculino",
+  "preco": 125.36,
+  "cupom": null
+ },
+ {
+  "id": "3358935",
+  "quando": "2026-12-27T14:41:46.163099",
+  "titulo": "Aparador Pelos Corpo Unissex Barbeador Prova D'agua Sem Fio",
+  "texto": "*Aparador Pelos Corpo Unissex Barbeador Prova D'agua Sem Fio Preto 127/220v*\n\nDe ~R$184~\nPor *R$107* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$86*\n\n👉 *Pegar promoção:* https://meli.la/28YT5ww",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_674224-MLB110086085099_042026-P.webp",
+  "link": "https://meli.la/28YT5ww",
+  "produto": "MLB5664663226",
+  "publico": "masculino",
+  "preco": 107.0,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3358915",
+  "quando": "2026-12-27T14:41:59.776615",
+  "titulo": "Sapato Social Masculino Oxford Casual Moderno E Confortável",
+  "texto": "*Sapato Social Masculino Oxford Casual Moderno E Confortável*\n\nDe ~R$299~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EVkH79\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_673482-MLB92982557002_092025-P.webp",
+  "link": "https://meli.la/1EVkH79",
+  "produto": "MLB4222467453",
+  "publico": "masculino",
+  "preco": 188.99,
   "cupom": null
  }
 ]
