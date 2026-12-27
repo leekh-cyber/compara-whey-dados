@@ -72,18 +72,6 @@
   "cupom": null
  },
  {
-  "id": "3358703",
-  "quando": "2026-12-27T12:21:29.576787",
-  "titulo": "Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Rou",
-  "texto": "*Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Roupa Casaco Organizadores Edredom Pequeno Médio E Grande*\n\nDe ~R$85~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QDkCiq\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_643292-MLA121720239350_122026-P.webp",
-  "link": "https://meli.la/2QDkCiq",
-  "produto": "MLB77269587",
-  "publico": null,
-  "preco": 35.91,
-  "cupom": null
- },
- {
   "id": "3358688",
   "quando": "2026-12-27T12:21:51.696222",
   "titulo": "Pijama Americano Verão Algodão - Listrado Marinho Coração",
@@ -174,5 +162,58 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3358821",
+  "quando": "2026-12-27T13:32:14.292109",
+  "titulo": "Camisa Polo Tommy Masculina",
+  "texto": "*Camisa Polo Tommy Masculina*\n\nDe ~R$350~\nPor *R$146* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$119*\n\n👉 *Pegar promoção:* https://meli.la/2rFYnDD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_702222-MLB106597080109_022026-P.webp",
+  "link": "https://meli.la/2rFYnDD",
+  "produto": "MLB5513844630",
+  "publico": "masculino",
+  "preco": 145.79,
+  "cupom": {
+   "codigo": "PAGUEMENOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3358817",
+  "quando": "2026-12-27T13:32:23.382393",
+  "titulo": "Kit 2 Chinelos Estampados Polo Wear",
+  "texto": "*Kit 2 Chinelos Estampados Polo Wear*\n\nDe ~R$99~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31SR6Vd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_695648-MLB118262083275_092026-P.webp",
+  "link": "https://meli.la/31SR6Vd",
+  "produto": "MLB5292468551",
+  "publico": "masculino",
+  "preco": 59.99,
+  "cupom": null
+ },
+ {
+  "id": "3358840",
+  "quando": "2026-12-27T13:32:39.227522",
+  "titulo": "Tenis Adidas Boost Run",
+  "texto": "*Tênis Boost Run adidas Preto Lisa 40 Br*\n\nDe ~R$499~\nPor *R$345* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2MXQz9Y\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_900672-MLB117458626082_102026-P.webp",
+  "link": "https://meli.la/2MXQz9Y",
+  "produto": "MLB5361402747",
+  "publico": "masculino",
+  "preco": 344.99,
+  "cupom": null
+ },
+ {
+  "id": "3358844",
+  "quando": "2026-12-27T13:33:03.878754",
+  "titulo": "Perfume Nautica Midnight Voyage Eau De Toilette Feminino 50 Ml",
+  "texto": "*Perfume Nautica Midnight Voyage Eau De Toilette Feminino 50 Ml*\n\nDe ~R$149~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1oCvkFX\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898181-MLB112265956056_062026-P.webp",
+  "link": "https://meli.la/1oCvkFX",
+  "produto": "MLB4969405057",
+  "publico": "feminino",
+  "preco": 89.66,
+  "cupom": null
  }
 ]
