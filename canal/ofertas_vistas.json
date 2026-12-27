@@ -1,93 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T14:21:57.838637",
+  "quando": "2026-12-27T15:00:39.290639",
   "titulo": "ultima rodada da nuvem"
- },
- "3267739": {
-  "quando": "2026-11-27T14:30:38.004539",
-  "titulo": "GOKOCO Secador De Cabelo De Alta Velocidade Profissional 1500W 2 Minutos De Secagem Rápida",
-  "loja": "shopee"
- },
- "3267389": {
-  "quando": "2026-11-27T14:30:38.867217",
-  "titulo": "Echo Dot Smart speaker com Alexa",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5VXEVYFH9Y",
-  "publico": null,
-  "produto": "shopee:58219769743",
-  "preco": 274.0,
-  "shopee": [
-   1929663743,
-   58219769743
-  ],
-  "cupom": {
-   "codigo": "VEMGASTAR40AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-28T11:33:00.633494"
- },
- "3267920": {
-  "quando": "2026-11-27T14:31:45.789680",
-  "titulo": "Top Sutiã Calvin Klein",
-  "link": "https://meli.la/2yhMzV8",
-  "publico": "feminino",
-  "produto": "MLB6646572546",
-  "preco": 47.49,
-  "cupom": null
- },
- "3267887": {
-  "quando": "2026-11-27T14:32:50.991125",
-  "titulo": "Kit 2 Camisetas Suspiro Bordado Reserva",
-  "link": "https://meli.la/2QMasMm",
-  "publico": "masculino",
-  "produto": "MLB4278141317",
-  "preco": 111.99,
-  "cupom": {
-   "codigo": "QEQPLAMDPRASD",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3268075": {
-  "quando": "2026-11-27T15:00:35.900260",
-  "titulo": "Processador Intel Core Ultra 5 225F 3.3 Ghz (4.9Ghz Turbo) Série 2 10-Cores 10-Threa",
-  "loja": "shopee"
- },
- "3268095": {
-  "quando": "2026-11-27T15:00:37.252637",
-  "titulo": "Notebook Acer Aspire 16GB Ram 512GB 5 15.6'' Ryzen 5 5500U DDR4",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4VehLluBjL",
-  "publico": null,
-  "produto": "shopee:48819665106",
-  "preco": 2899.0,
-  "shopee": [
-   683223635,
-   48819665106
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-27T18:04:11.038882"
- },
- "3266811": {
-  "quando": "2026-11-27T15:01:43.296748",
-  "titulo": "Kit com 9 Pares de Meias Sapatilha Kappa",
-  "link": "https://meli.la/27bwa39",
-  "publico": "masculino",
-  "produto": "MLB4969918141",
-  "preco": 55.95,
-  "cupom": null
- },
- "3266777": {
-  "quando": "2026-11-27T15:02:48.645808",
-  "titulo": "Kit 10 Cuecas Box Lupo Algodão Boxer Masculina Cotton",
-  "link": "https://meli.la/1EEvdJ4",
-  "publico": "masculino",
-  "produto": "MLB990656402",
-  "preco": 159.51,
-  "cupom": null
  },
  "cupom:SUPEROFF": {
   "quando": "2026-11-27T15:30:30.282984",
@@ -24567,15 +24481,7 @@
   "shopee": [
    1064041485,
    20898029183
-  ],
-  "msg": "PsohEhPO.3H9BME-wgsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsohEhPO.3H9BME-wgsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr49WmfDqlWgAw-14UBq53iqHP95g-Cgg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20y3PBgRQs",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf",
-  "conferido": "2026-12-26T12:33:12.936946"
+  ]
  },
  "3355004": {
   "quando": "2026-12-24T14:32:07.729488",
@@ -24584,15 +24490,7 @@
   "publico": "masculino",
   "produto": "MLB3919297417",
   "preco": 109.99,
-  "cupom": null,
-  "msg": "PsrdFgt4kw1YW0A-wmwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrdFgt4kw1YW0A-wmwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqEk3iFgoAnYLE-19EBq53iqHP95g-Cgk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 8 Camisas Sandrini Dry- Fit Masculina Caminhada Academia*\n\nDe ~R$249~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pZBV33\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.webp",
-  "conferido": "2026-12-26T14:03:35.995112"
+  "cupom": null
  },
  "shopee:22099906648": {
   "quando": "2026-12-24T15:01:05.998637",
@@ -24605,15 +24503,7 @@
   "shopee": [
    575218903,
    22099906648
-  ],
-  "msg": "Psqgi_NpGJfOom0-wrABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqgi_NpGJfOom0-wrABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrfSj1BB2p0S.I-1_EBq53iqHP95g-Cgo"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bóia de Piscina Inflável com Rede Flutuante - Colchão de Água Reclinável e Confortável*\n\nDe ~R$40~\nPor *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmrE0p1Pl",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82590-mv9ci9vaozk56d",
-  "conferido": "2026-12-26T12:33:13.433610"
+  ]
  },
  "3355075": {
   "quando": "2026-12-24T15:02:16.768259",
@@ -24622,15 +24512,7 @@
   "publico": "masculino",
   "produto": "MLB7273245520",
   "preco": 39.99,
-  "cupom": null,
-  "msg": "PsryDLIc4six1vE-wrABq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsryDLIc4six1vE-wrABq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqDCIBFyqavNU8-1wkBq53iqHP95g-Cgs"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 5 Cuecas Boxer Masculina Cavalera Sem Costura Poliamida Sortimento Liso P*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/181o2MQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_676515-MLB113931828128_072026-P.webp",
-  "conferido": "2026-12-26T14:03:55.442770"
+  "cupom": null
  },
  "shopee:23197974712": {
   "quando": "2026-12-24T15:30:55.485857",
@@ -25687,7 +25569,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Power Bank 20000/30000/50000mAh Carga Rápida Display Digital 33W~66W USB Type-C*\n\nDe ~R$140~\nA partir de *R$73* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjucmRECS",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g8-mh0rgqvlskjs8d",
-  "conferido": "2026-12-27T11:33:14.163190"
+  "conferido": "2026-12-27T15:03:45.259388"
  },
  "3356239": {
   "quando": "2026-12-25T15:32:14.130292",
@@ -25742,7 +25624,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Conjunto Trikini Kit 3 Peças Biquini Short Moda Praia Lindo*\n\nDe ~R$78~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1QcfwHm",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892426-MLB119573879505_102026-P.webp",
-  "conferido": "2026-12-27T08:33:10.404520"
+  "conferido": "2026-12-27T15:03:47.512858"
  },
  "shopee:58257674342": {
   "quando": "2026-12-25T16:31:09.798744",
@@ -25820,7 +25702,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Kit 10 Calcinhas Tanga Sem Costura Corte Laser Sensitiv*\n\nDe ~R$89~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TQZZZk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_983555-MLB120813059568_112026-P.webp",
-  "conferido": "2026-12-27T09:03:26.929936"
+  "conferido": "2026-12-27T15:03:58.773678"
  },
  "shopee:58207999914": {
   "quando": "2026-12-25T17:30:58.258743",
@@ -25957,7 +25839,7 @@
   },
   "texto": "🎄 *FELIZ NATAL*\n\n*Faca Alicate Universal Multiferramenta Dobráveis 25 em 1 com Kit Chave de Fenda 11 em1*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHVUvmPGo",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mmk03rdpzuv822",
-  "conferido": "2026-12-27T11:33:13.936606"
+  "conferido": "2026-12-27T15:03:45.027514"
  },
  "3356370": {
   "quando": "2026-12-25T19:02:11.467700",
@@ -26089,7 +25971,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio de pulso Orinet PREMIUM XII1159 com corria de aço inoxidável cor prateado - fondo branco*\n\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1k5uch4\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_869400-MLA116666406269_082026-P.webp",
-  "conferido": "2026-12-27T08:33:20.714153"
+  "conferido": "2026-12-27T15:03:55.969156"
  },
  "shopee:56266734618": {
   "quando": "2026-12-26T08:31:32.466756",
@@ -26127,7 +26009,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Dominó Profissional Osso Pedra Grossa 28 Peças Maleta Luxo Divertido 10 Milímitros de Couro*\n\nDe ~R$59~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24a3T7s\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712156-MLA107889868344_032026-P.webp",
-  "conferido": "2026-12-27T09:03:29.888609"
+  "conferido": "2026-12-27T15:04:01.524558"
  },
  "shopee:58215800426": {
   "quando": "2026-12-26T09:01:07.404166",
@@ -26362,7 +26244,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Limpador Ultrassonico Uv Oculos Joias Relógio Multiuso 127/220v*\n\nDe ~R$69~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AzmzCS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843802-MLB116092721146_092026-P.webp",
-  "conferido": "2026-12-27T08:33:15.759152"
+  "conferido": "2026-12-27T15:03:50.435427"
  },
  "shopee:23199020709": {
   "quando": "2026-12-26T12:01:14.424027",
@@ -26400,7 +26282,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Mochila C/ Rodas Estojo E Lancheira Avengers Luxcel Preto Liso*\n\nPor *R$161* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/13rUn6x\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_855165-MLB94692177645_102025-P.webp",
-  "conferido": "2026-12-27T08:33:18.232539"
+  "conferido": "2026-12-27T15:03:53.178591"
  },
  "shopee:18997974535": {
   "quando": "2026-12-26T12:30:57.126075",
@@ -26421,7 +26303,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Jogo 2/4/6 Taças 340Ml Vidro Diamond Bico Jaca Abacaxi Conjunto Taça Para Água Vinho Tinto Suco Diamante Mesa Posta*\n\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60UFE4rhuo",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mldnylumwikm80",
-  "conferido": "2026-12-27T11:33:13.502073"
+  "conferido": "2026-12-27T15:03:44.538142"
  },
  "shopee:23293909383": {
   "quando": "2026-12-26T12:32:05.005058",
@@ -26442,7 +26324,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bolsa Térmica De Grande Capacidade De Alta Qualidade Adequada Para Viagens De Piquenique Na Praia*\n\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V47OaPVZH",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reoo-m8uns1iu3kx370",
-  "conferido": "2026-12-27T11:33:13.738335"
+  "conferido": "2026-12-27T15:03:44.785903"
  },
  "shopee:23199878049": {
   "quando": "2026-12-26T13:01:03.235839",
@@ -26463,7 +26345,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Trijunto Maré Calcinha Larga – Biquíni com Saia Pareô e Detalhes Dourados*\n\nDe ~R$79~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyrfh75QN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mvlnub33e2o10a",
-  "conferido": "2026-12-27T11:33:27.584874"
+  "conferido": "2026-12-27T15:03:45.462152"
  },
  "shopee:58216920720": {
   "quando": "2026-12-26T13:02:12.282367",
@@ -26484,7 +26366,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint*\n\nDe ~R$111~\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frOrbwnA8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwu21tc5a03n4c",
-  "conferido": "2026-12-27T11:33:27.811730"
+  "conferido": "2026-12-27T15:03:45.669564"
  },
  "shopee:58221671938": {
   "quando": "2026-12-26T13:31:17.631275",
@@ -26758,7 +26640,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit C/3 Coletor Tira Pelos E Fiapos Flutuante Para Máquinas De Lavar Lavadoura Coletor De Pelos Filtro*\n\nDe ~R$36~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDnWRNDTI",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mspc3rgykyyq32",
-  "conferido": "2026-12-27T11:33:28.067062"
+  "conferido": "2026-12-27T15:03:45.892741"
  },
  "shopee:22499247158": {
   "quando": "2026-12-26T16:32:11.139658",
@@ -26779,7 +26661,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning*\n\nDe ~R$58~\nA partir de *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qII6V3fS5",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
-  "conferido": "2026-12-27T11:33:28.703146"
+  "conferido": "2026-12-27T15:03:46.814820"
  },
  "shopee:41619217982": {
   "quando": "2026-12-26T17:00:58.830659",
@@ -27009,7 +26891,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzuAPo4g",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6",
-  "conferido": "2026-12-27T11:33:12.912816"
+  "conferido": "2026-12-27T15:03:44.095123"
  },
  "shopee:42221297574": {
   "quando": "2026-12-26T19:32:02.796740",
@@ -27030,7 +26912,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Astgn X Basike Ventilador de Mesa Portátil, Silencioso e Potente com Display Digital*\n\nDe ~R$199~\nA partir de *R$98* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNY3jWy8K",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf28wlicq5txe7",
-  "conferido": "2026-12-27T11:33:13.263461"
+  "conferido": "2026-12-27T15:03:44.328827"
  },
  "shopee:22494277939": {
   "quando": "2026-12-26T20:01:02.954109",
@@ -27051,7 +26933,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Fogão Elétrico Cooktop 2 bocas Indução Portátil 127v 220v Fogareiro Camping Linha Premium*\n\nDe ~R$100~\nA partir de *R$52* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLGZ1V4TC",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcqx6pcqi5mp34",
-  "conferido": "2026-12-27T12:03:32.695518"
+  "conferido": "2026-12-27T15:03:47.280807"
  },
  "shopee:58219283002": {
   "quando": "2026-12-26T20:02:10.793860",
@@ -27135,7 +27017,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol Portátil Potente Clin 60 Pro CLIN60PRO-02, 60 Litros, 150W, Branco/Cinza*\n\nDe ~R$1195~\nA partir de *R$849* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frQ9rxYbk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz4o2wfi77r09",
-  "conferido": "2026-12-27T11:33:28.289002"
+  "conferido": "2026-12-27T15:03:46.385090"
  },
  "shopee:23294336245": {
   "quando": "2026-12-27T08:32:00.300087",
@@ -27156,7 +27038,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fysAagfCL",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7",
-  "conferido": "2026-12-27T11:33:28.520157"
+  "conferido": "2026-12-27T15:03:46.587684"
  },
  "shopee:58272573697": {
   "quando": "2026-12-27T09:01:03.178429",
@@ -27385,7 +27267,8 @@
    "120363411869793766@newsletter": "PsrXTXI6q_l4kQI-15sBq53iqHP95g-CpM"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYk4k65p2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
+  "conferido": "2026-12-27T15:03:43.829708"
  },
  "3358605": {
   "quando": "2026-12-27T11:32:06.294946",
@@ -27421,7 +27304,8 @@
    "120363411869793766@newsletter": "Psp2zqtCGEOY8EM-13ABq53iqHP95g-CpU"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chaleira Elétrica Jarra Café Chá Inox 110v*\n\nDe ~R$71~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frQOJwGBg",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mr7oweocldl204"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mr7oweocldl204",
+  "conferido": "2026-12-27T15:03:47.060877"
  },
  "3358634": {
   "quando": "2026-12-27T12:02:27.582664",
@@ -27628,5 +27512,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Conjunto  Feminino Verão Cropped Short  Saída De Praia Look*\n\nDe ~R$114~\nPor *R$98* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2SJyXpN",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875619-MLB119680599242_112026-P.webp"
+ },
+ "shopee:23992058945": {
+  "quando": "2026-12-27T15:01:27.606830",
+  "titulo": "Fonte Bebedouro H2O Plus para Cães e Gatos de 1.5 Litros com Torneira Inox",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1W1rd2ALL7",
+  "publico": null,
+  "produto": "shopee:23992058945",
+  "preco": 24.58,
+  "shopee": [
+   371502285,
+   23992058945
+  ],
+  "msg": "PsonbmG2StbeiII-whMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsonbmG2StbeiII-whMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspMc9BTjJut_3g-114Bq53iqHP95g-CqE"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Fonte Bebedouro H2O Plus para Cães e Gatos de 1.5 Litros com Torneira Inox*\n\nDe ~R$50~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1rd2ALL7",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpxzyubpkw023d"
+ },
+ "3358915": {
+  "quando": "2026-12-27T15:02:36.432422",
+  "titulo": "Sapato Social Masculino Oxford Casual Moderno E Confortável",
+  "link": "https://meli.la/1EVkH79",
+  "publico": "masculino",
+  "produto": "MLB4222467453",
+  "preco": 188.99,
+  "cupom": null,
+  "msg": "PsreLMMdMSAvg9s-wuUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsreLMMdMSAvg9s-wuUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspXK4.ilHwX01k-11oBq53iqHP95g-CqI"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sapato Social Masculino Oxford Casual Moderno E Confortável*\n\nDe ~R$299~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EVkH79\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_673482-MLB92982557002_092025-P.webp"
  }
 }
