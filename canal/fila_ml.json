@@ -472,18 +472,6 @@
   "cupom": null
  },
  {
-  "id": "3359138",
-  "quando": "2026-12-27T18:11:40.541924",
-  "titulo": "Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa",
-  "texto": "*Caixa De Som Portatil Inova Caixinha Com Rgb Tws Recarregável Subwoofer, Potente Caixas Bluetooth Ideal Festas Ao Ar Livre E Uso Diário Cor Roxa*\n\nDe ~R$143~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/317H5CW",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939527-MLA111432898886_052026-P.webp",
-  "link": "https://meli.la/317H5CW",
-  "produto": "MLB61642613",
-  "publico": null,
-  "preco": 78.99,
-  "cupom": null
- },
- {
   "id": "3359144",
   "quando": "2026-12-27T18:12:26.737048",
   "titulo": "Pegboard Painel Organizador em MDF 59x34cm",
@@ -493,6 +481,47 @@
   "produto": "MLB56341864",
   "publico": null,
   "preco": 38.69,
+  "cupom": null
+ },
+ {
+  "id": "3359214",
+  "quando": "2026-12-27T18:46:28.451391",
+  "titulo": "Kit 2 Refletor De Led 500w Super Holofote Bivolt Ip67 Branco Frio 6500k Alta Potência Eterno",
+  "texto": "*Kit 2 Refletor De Led 500w Super Holofote Bivolt Ip67 Branco Frio 6500k Alta Potência Eterno*\n\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27K4ztA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632533-MLA111582852840_062026-P.webp",
+  "link": "https://meli.la/27K4ztA",
+  "produto": "MLB63272528",
+  "publico": null,
+  "preco": 52.99,
+  "cupom": null
+ },
+ {
+  "id": "3359234",
+  "quando": "2026-12-27T18:46:45.759513",
+  "titulo": "Shorts Fitness Canelado Sem Costura Academia Feminino Treino",
+  "texto": "*Shorts Fitness Canelado Sem Costura Academia Feminino Treino Preto G-gg*\n\nDe ~R$74~\nPor *R$36* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2ST3gNK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898561-MLB110297325068_052026-P.webp",
+  "link": "https://meli.la/2ST3gNK",
+  "produto": "MLB4654525471",
+  "publico": "feminino",
+  "preco": 35.87,
+  "cupom": {
+   "codigo": "PAGUEMENOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3359205",
+  "quando": "2026-12-27T18:46:57.112045",
+  "titulo": "Kit 4 Baby Doll Conjunto Pijama Feminino Estampados",
+  "texto": "*Kit 4 Baby Doll Conjunto Pijama Feminino Estampados*\n\nDe ~R$120~\nPor *R$52* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2PyUB8E\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_822410-MLB107425455207_022026-P.webp",
+  "link": "https://meli.la/2PyUB8E",
+  "produto": "MLB6279373068",
+  "publico": "feminino",
+  "preco": 52.28,
   "cupom": null
  }
 ]
