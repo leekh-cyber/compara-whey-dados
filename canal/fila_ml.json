@@ -265,15 +265,56 @@
   }
  },
  {
-  "id": "3358915",
-  "quando": "2026-12-27T14:41:59.776615",
-  "titulo": "Sapato Social Masculino Oxford Casual Moderno E Confortável",
-  "texto": "*Sapato Social Masculino Oxford Casual Moderno E Confortável*\n\nDe ~R$299~\nPor *R$189* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1EVkH79\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_673482-MLB92982557002_092025-P.webp",
-  "link": "https://meli.la/1EVkH79",
-  "produto": "MLB4222467453",
+  "id": "3358944",
+  "quando": "2026-12-27T15:16:28.797844",
+  "titulo": "Tênis Feminino Plataforma Conforto Sneaker Estilo Garantidos",
+  "texto": "*Tênis Feminino Plataforma Conforto Sneaker Estilo Garantidos*\n\nDe ~R$180~\nPor *R$79* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$64*\n\n👉 *Pegar promoção:* https://meli.la/2noASP2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925129-MLB107951856169_032026-P.webp",
+  "link": "https://meli.la/2noASP2",
+  "produto": "MLB6224366166",
+  "publico": "feminino",
+  "preco": 78.99,
+  "cupom": {
+   "codigo": "PAGUEMENOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3358964",
+  "quando": "2026-12-27T15:16:36.479258",
+  "titulo": "Kit 2 Chinelos Antiderrapantes Polo Wear Original",
+  "texto": "*Kit 2 Chinelos Antiderrapantes Polo Wear Original Sortido 43/44*\n\nDe ~R$119~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Nseny4\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_853175-MLB111000002485_042026-P.webp",
+  "link": "https://meli.la/2Nseny4",
+  "produto": "MLB4475198561",
   "publico": "masculino",
-  "preco": 188.99,
+  "preco": 48.49,
+  "cupom": null
+ },
+ {
+  "id": "3358956",
+  "quando": "2026-12-27T15:16:41.507046",
+  "titulo": "Kit 2 Chinelos Antiderrapantes Polo Wear",
+  "texto": "*Kit 2 Chinelos Antiderrapantes Polo Wear Original Branco 43/44*\n\nDe ~R$119~\nPor *R$48* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tLwqmr\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715301-MLB110999825223_042026-P.webp",
+  "link": "https://meli.la/1tLwqmr",
+  "produto": "MLB4475276699",
+  "publico": "masculino",
+  "preco": 48.0,
+  "cupom": null
+ },
+ {
+  "id": "3358939",
+  "quando": "2026-12-27T15:16:49.282034",
+  "titulo": "Tênis Fila Speed Lite",
+  "texto": "*Tênis Fila Masculino Speed Lite Esportivo Treino Original*\n\nDe ~R$399~\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2MSNnmD\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_631393-MLB119772573111_102026-P.webp",
+  "link": "https://meli.la/2MSNnmD",
+  "produto": "MLB5937227400",
+  "publico": "masculino",
+  "preco": 199.99,
   "cupom": null
  }
 ]
