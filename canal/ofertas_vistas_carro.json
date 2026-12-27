@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T17:03:37.480925",
+  "quando": "2026-12-27T17:33:14.327761",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1720,14 +1720,7 @@
   "shopee": [
    1921399168,
    58269277355
-  ],
-  "msg": "PsrBoWMiTpzY4_E-wmUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrBoWMiTpzY4_E-wmUBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7Ag9lFKXqt",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
-  "conferido": "2026-12-26T14:35:20.057992"
+  ]
  },
  "3354861": {
   "quando": "2026-12-24T18:03:49.995061",
@@ -2352,7 +2345,8 @@
    "120363434791668964@g.us": "Psq8liN6G6GYTL0-wsABq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Capas Protetora Para Banco De Carro Universal Preto*\n\nDe ~R$49~\nPor *R$34* 🔥\n\n🎟️ Cupom: *BOASOFERTAS*\n💸 Com o cupom: *R$25*\n\n👉 *Pegar promoção:* https://meli.la/1WCLd22",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641926-MLB117975618491_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_641926-MLB117975618491_092026-P.webp",
+  "conferido": "2026-12-27T17:34:18.121786"
  },
  "shopee:58250381202": {
   "quando": "2026-12-27T12:04:35.439952",
@@ -2438,5 +2432,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capacete Moto Fechado Masculino E Feminino Pro Tork R8 Fosco Cor Rosa Tamanho do capacete 60*\n\nDe ~R$209~\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2q2pWgk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704483-MLA99931780099_112025-P.webp"
+ },
+ "3359059": {
+  "quando": "2026-12-27T17:33:15.060181",
+  "titulo": "Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml",
+  "link": "https://meli.la/11Zcwh2",
+  "publico": null,
+  "produto": "MLB5770502288",
+  "preco": 57.86,
+  "cupom": null,
+  "msg": "PspWbTbPD17lJ3o-wmABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspWbTbPD17lJ3o-wmABq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml*\n\nDe ~R$72~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11Zcwh2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823860-MLB93858526018_102025-P.webp"
  }
 }

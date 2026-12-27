@@ -1,79 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T17:00:39.068500",
+  "quando": "2026-12-27T17:30:30.868316",
   "titulo": "ultima rodada da nuvem"
- },
- "3269520": {
-  "quando": "2026-11-27T17:30:29.622466",
-  "titulo": "Lenço Umedecido Huggies Hidratação e Nutrição 192 Unidades (4 pacotes)",
-  "loja": "shopee"
- },
- "3269587": {
-  "quando": "2026-11-27T17:30:31.426251",
-  "titulo": "Geladeira Electrolux 240L RE31 Porta Branca Degelo Fácil",
-  "loja": "shopee"
- },
- "3269275": {
-  "quando": "2026-11-27T17:30:32.431228",
-  "titulo": "KIT 01 und Panettone Frutas Cristalizadas 400g + 01 und Chocottone 400g Bauducco",
-  "loja": "shopee"
- },
- "3269446": {
-  "quando": "2026-11-27T17:30:33.645922",
-  "titulo": "Smart TV 50\" Philips 4K",
-  "loja": "shopee"
- },
- "3269354": {
-  "quando": "2026-11-27T17:30:34.789481",
-  "titulo": "Placa Mãe ASRock B650M-HM.2+ Chipset B650 AMD AM5 mATX DDR5",
-  "loja": "shopee"
- },
- "3268956": {
-  "quando": "2026-11-27T17:30:36.210347",
-  "titulo": "Monitor LG UltraFine 27\" 4K UHD IPS - 27U711B",
-  "loja": "shopee"
- },
- "3269303": {
-  "quando": "2026-11-27T17:30:37.063334",
-  "titulo": "Boné GTA 6 Branco Grand Theft Auto VI Jogo Unissex Boné Masculino Feminino Logo Branca Street Estampado",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7AfSgyP5Nf",
-  "publico": null,
-  "produto": "shopee:55321799537",
-  "preco": 29.94,
-  "shopee": [
-   582661926,
-   55321799537
-  ],
-  "cupom": null
- },
- "3269508": {
-  "quando": "2026-11-27T17:31:46.415460",
-  "titulo": "Conjunto Fitness Academia Top Shorts Meia Coxa Cintura Alta",
-  "link": "https://meli.la/2uJudJn",
-  "publico": "feminino",
-  "produto": "MLB4329880807",
-  "preco": 37.9,
-  "cupom": {
-   "codigo": "DESCOTOSMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3269391": {
-  "quando": "2026-11-27T17:32:50.871453",
-  "titulo": "Kit 3 Perfumes Cebolinha Jequiti 25ml Infantil Turma Da Mônica Colônia Masculina Kit Presente Original",
-  "link": "https://meli.la/1JWiaay",
-  "publico": "masculino",
-  "produto": "MLB41221309",
-  "preco": 78.9,
-  "cupom": {
-   "codigo": "AGORAVAI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3269817": {
   "quando": "2026-11-27T18:00:44.974726",
@@ -24364,15 +24292,7 @@
   "shopee": [
    1412103756,
    23693573414
-  ],
-  "msg": "PsodbrtlopNybwU-wgIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsodbrtlopNybwU-wgIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr1llFCF49IHGI-184Bq53iqHP95g-ChQ"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Selante Impermeável Invisível 30/100/300ML Para Reparo De Vazamento E Isolamento De Paredes*\n\nDe ~R$54~\nA partir de *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fUxXo1whq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkc5mki6qmtdc0",
-  "conferido": "2026-12-26T16:03:23.015062"
+  ]
  },
  "3355230": {
   "quando": "2026-12-24T17:32:12.619020",
@@ -24386,15 +24306,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoneoiqkxMCabU-wooBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoneoiqkxMCabU-wooBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqDNIUjca8_.Co-1xcBq53iqHP95g-ChU"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Furadeira Parafusadeira Bateria Kit WAP BPF 12K3 BLACK*\n\nDe ~R$272~\nPor *R$116* 🔥 no pix\n\n🎟️ Cupom: *MELIWE*\n💸 Com o cupom: *R$81*\n\n👉 *Pegar promoção:* https://meli.la/1tNj8Lg\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_645093-MLA99955987563_112025-P.webp",
-  "conferido": "2026-12-26T16:33:26.464386"
+  }
  },
  "shopee:19397761194": {
   "quando": "2026-12-24T18:01:25.919067",
@@ -26960,7 +26872,8 @@
    "120363411869793766@newsletter": "Psqa6DJqe2uBVA8-130Bq53iqHP95g-CpQ"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Caixa Termica Suv Cooler Com Alça 20 Litros Praia Pesca Camping Cor Preto E Amarelo Termolar*\n\nDe ~R$120~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uh7Fk2",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_733302-MLA99505909882_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_733302-MLA99505909882_112025-P.webp",
+  "conferido": "2026-12-27T17:33:13.332701"
  },
  "shopee:22593915398": {
   "quando": "2026-12-27T12:01:19.747658",
@@ -27175,7 +27088,8 @@
    "120363411869793766@newsletter": "PsoQgqnpWW.KLIQ-18ABq53iqHP95g-Cp8"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Brightech 71-107cm Ventilador De Teto Turbo 127/220V Bivolt Silencioso Retrátil LED Controle Remoto*\n\nDe ~R$967~\nA partir de *R$445* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSkaox2rY",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu310opv1erkae"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu310opv1erkae",
+  "conferido": "2026-12-27T17:33:12.709679"
  },
  "3358868": {
   "quando": "2026-12-27T14:23:35.102619",
@@ -27376,5 +27290,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46 Coqueiro + Preto/amarelo 39/40*\n\nDe ~R$99~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Hey4ry\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_715598-MLB119781535441_102026-P.webp"
+ },
+ "shopee:58200345903": {
+  "quando": "2026-12-27T17:30:55.868954",
+  "titulo": "Mixer Elétrico TURU HOME 1000W 6 em 1 Tela Digital 21 Velocidades Batedor Espumador Multifuncional Cozinha Doméstica",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1LiRazZa3Z",
+  "publico": null,
+  "produto": "shopee:58200345903",
+  "preco": 219.0,
+  "shopee": [
+   1611271950,
+   58200345903
+  ],
+  "msg": "PsraKmFnLDJzB9s-wjcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsraKmFnLDJzB9s-wjcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psod62fwHDgoQJE-16EBq53iqHP95g-Cqs"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mixer Elétrico TURU HOME 1000W 6 em 1 Tela Digital 21 Velocidades Batedor Espumador Multifuncional Cozinha Doméstica*\n\nDe ~R$534~\nPor *R$219* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiRazZa3Z",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mv19m80ikn41ad"
+ },
+ "3359071": {
+  "quando": "2026-12-27T17:32:05.699980",
+  "titulo": "Camiseta Feminina Branca Algodão Reveillon",
+  "link": "https://meli.la/1DEKxH2",
+  "publico": "feminino",
+  "produto": "MLB7998598008",
+  "preco": 29.9,
+  "cupom": null,
+  "msg": "PsqMXmFxPjfskQ0-wtgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqMXmFxPjfskQ0-wtgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp9blIRMdLf9uY-14UBq53iqHP95g-Cqw"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Camiseta Feminina Para Ano Novo Branca Algodão Reveillon Branco G*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DEKxH2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745074-MLB121605396841_112026-P.webp"
  }
 }
