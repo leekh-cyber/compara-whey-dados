@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T11:33:30.979737",
+  "quando": "2026-12-27T12:04:13.802783",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1689,14 +1689,7 @@
   "publico": null,
   "produto": "MLB5011480586",
   "preco": 32.99,
-  "cupom": null,
-  "msg": "PsolBZuGBsUJbxU-wqcBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsolBZuGBsUJbxU-wqcBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Remendo Metal Reparo Macarrão Pneu Carro Moto C/ Maleta*\n\nDe ~R$55~\nPor *R$33* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Urupnx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_614899-MLB111668050633_052026-P.webp",
-  "conferido": "2026-12-26T09:05:30.521851"
+  "cupom": null
  },
  "3354312": {
   "quando": "2026-12-24T13:33:36.828781",
@@ -2308,7 +2301,8 @@
    "120363434791668964@g.us": "PsoTw3t_zSryBD0-wnABq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00PK1xjMD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b",
+  "conferido": "2026-12-27T12:05:38.666002"
  },
  "shopee:18672096501": {
   "quando": "2026-12-27T09:04:04.555896",
@@ -2327,7 +2321,8 @@
    "120363434791668964@g.us": "Pso2_.Ot37n2w5k-wrgBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar para Carro Capa Protetor para Janela Cortina de Carro Cortina Blackout para Carro*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g6LoTMs9u",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01",
+  "conferido": "2026-12-27T12:05:38.903605"
  },
  "shopee:54967954522": {
   "quando": "2026-12-27T10:03:45.339302",
@@ -2386,5 +2381,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Capas Protetora Para Banco De Carro Universal Preto*\n\nDe ~R$49~\nPor *R$34* 🔥\n\n🎟️ Cupom: *BOASOFERTAS*\n💸 Com o cupom: *R$25*\n\n👉 *Pegar promoção:* https://meli.la/1WCLd22",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641926-MLB117975618491_092026-P.webp"
+ },
+ "shopee:58250381202": {
+  "quando": "2026-12-27T12:04:35.439952",
+  "titulo": "Protetor de Parabrisa Térmico Quebra Sol Automotivo Refletivo | Mantém o Carro Fresco | Anti Calor | Para-brisa 120x60cm",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gDop22AAf",
+  "publico": null,
+  "produto": "shopee:58250381202",
+  "preco": 17.89,
+  "shopee": [
+   1626194943,
+   58250381202
+  ],
+  "msg": "PspgpKBj43HfYTE-wkoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspgpKBj43HfYTE-wkoBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor de Parabrisa Térmico Quebra Sol Automotivo Refletivo | Mantém o Carro Fresco | Anti Calor | Para-brisa 120x60cm*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDop22AAf",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgpyrxari03oc7"
  }
 }
