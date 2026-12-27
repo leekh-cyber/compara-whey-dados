@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T10:03:24.051470",
+  "quando": "2026-12-27T10:33:18.804399",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1667,14 +1667,7 @@
   "publico": null,
   "produto": "MLB62004254",
   "preco": 147.35,
-  "cupom": null,
-  "msg": "Psp.0j.2m1B6VSY-wl0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psp.0j.2m1B6VSY-wl0Bq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit 2 Óleo Para Moto 10w-50 Elf Moto 4 Tech Sintético*\n\nDe ~R$206~\nPor *R$147* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13ojL8W\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874424-MLA97863324963_112025-P.webp",
-  "conferido": "2026-12-26T09:05:24.419729"
+  "cupom": null
  },
  "shopee:3997173375": {
   "quando": "2026-12-24T11:33:57.930908",
@@ -2359,5 +2352,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol Universal para Todos Modelos de Carro*\n\nDe ~R$58~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2cTUS11m",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mt7yygnxqpds3f"
+ },
+ "shopee:23598095981": {
+  "quando": "2026-12-27T10:33:40.185916",
+  "titulo": "Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9fNZ3eUZTu",
+  "publico": null,
+  "produto": "shopee:23598095981",
+  "preco": 28.9,
+  "shopee": [
+   343936854,
+   23598095981
+  ],
+  "msg": "Psq58s.AUAjnFnQ-wmwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq58s.AUAjnFnQ-wmwBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar*\n\nDe ~R$40~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNZ3eUZTu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m42feehn1tmp03"
  }
 }

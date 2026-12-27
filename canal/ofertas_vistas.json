@@ -1,55 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T10:00:36.957108",
+  "quando": "2026-12-27T10:30:31.749263",
   "titulo": "ultima rodada da nuvem"
- },
- "3266137": {
-  "quando": "2026-11-27T10:30:36.431564",
-  "titulo": "Huawei WiFi Ax2s Roteador Ws7000 V2 Dual Band 4 Antenas 5 GHz Wi-Fi 6",
-  "loja": "shopee"
- },
- "3266017": {
-  "quando": "2026-11-27T10:30:38.151907",
-  "titulo": "Bundle Nintendo Switch 2 + Resort Sports Nacional",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6Amv2IPCLA",
-  "publico": null,
-  "produto": "shopee:58271614441",
-  "preco": 4099.9,
-  "shopee": [
-   498370128,
-   58271614441
-  ],
-  "cupom": {
-   "codigo": "BF500AF",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  },
-  "encerrada": "2026-11-28T11:32:51.949284"
- },
- "3266060": {
-  "quando": "2026-11-27T10:31:46.561044",
-  "titulo": "Kit Conjunto Fitness Top Nadador + Legging + Short",
-  "link": "https://meli.la/2ECebp1",
-  "publico": "feminino",
-  "produto": "MLB5312291223",
-  "preco": 73.14,
-  "cupom": null
- },
- "3266057": {
-  "quando": "2026-11-27T10:32:50.682245",
-  "titulo": "Calça Legging Leg Zero Transparência Cintura Alta Academia",
-  "link": "https://meli.la/1PUqrsE",
-  "publico": "feminino",
-  "produto": "MLB5039179504",
-  "preco": 29.86,
-  "cupom": {
-   "codigo": "OFERTAJA30",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "cupom:PRECINHOBLACK": {
   "quando": "2026-11-27T11:00:35.670560",
@@ -24808,15 +24760,7 @@
   "shopee": [
    826382935,
    57317827440
-  ],
-  "msg": "PspAfo3Br41XL0k-wsMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspAfo3Br41XL0k-wsMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrPeVbKSRLHDKw-17UBq53iqHP95g-Cfg"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Kit Jogo De Tapetes Para Cozinha Passadeira 2 Peças Antiderrapante Belga*\n\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHTL0aFr1",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mrn0vckep4at4e",
-  "conferido": "2026-12-26T09:03:22.801307"
+  ]
  },
  "3354387": {
   "quando": "2026-12-24T10:32:04.670155",
@@ -24830,15 +24774,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrxV95BJLWUETQ-wr8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrxV95BJLWUETQ-wr8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq3OoHD8TdWxV0-1z8Bq53iqHP95g-Cfk"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Perfume Rabanne Lady Million Royal Eau de Parfum 80 ml feminino*\n\nDe ~R$869~\nPor *R$539* 🔥\n\n🎟️ Cupom: *MELI8W*\n💸 Com o cupom: *R$480*\n\n👉 *Pegar promoção:* https://meli.la/1LQ7BqH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845613-MLA104760924067_012026-P.webp",
-  "conferido": "2026-12-26T10:03:47.964006"
+  }
  },
  "shopee:58253866047": {
   "quando": "2026-12-24T11:01:03.049449",
@@ -27830,5 +27766,45 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Com 3 Até 5 Conjuntos Baby Doll Estampados Sem Bojo Tecido Leve e Confortável*\n\nDe ~R$65~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLHUmryLD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muy33trf6mtcf4"
+ },
+ "shopee:58213598834": {
+  "quando": "2026-12-27T10:30:56.935829",
+  "titulo": "Cortina Solar Automotiva Anti-UV Ajustável para Janela de Carro Proteção Infantil Verão",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/qmAXEP7vl",
+  "publico": null,
+  "produto": "shopee:58213598834",
+  "preco": 35.58,
+  "shopee": [
+   1800621646,
+   58213598834
+  ],
+  "msg": "PsriWu5jUX_XGig-wjkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsriWu5jUX_XGig-wjkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspyPi39H2Lal1Y-19oBq53iqHP95g-Co8"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cortina Solar Automotiva Anti-UV Ajustável para Janela de Carro Proteção Infantil Verão*\n\nDe ~R$60~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qmAXEP7vl",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-mq6rumsinoxsa3"
+ },
+ "shopee:22498117558": {
+  "quando": "2026-12-27T10:32:07.225087",
+  "titulo": "Carregador Portátil Turbo 20000mah Power Bank Universal Com Indicador De Bateria Original",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6Angt77Cdn",
+  "publico": null,
+  "produto": "shopee:22498117558",
+  "preco": 56.34,
+  "shopee": [
+   1183719086,
+   22498117558
+  ],
+  "msg": "Psp1nd1nfpSki.w-wusBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp1nd1nfpSki.w-wusBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoHrtfkIhoQ7LQ-150Bq53iqHP95g-CpA"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carregador Portátil Turbo 20000mah Power Bank Universal Com Indicador De Bateria Original*\n\nDe ~R$100~\nA partir de *R$56* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6Angt77Cdn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mu7yemegieww12"
  }
 }
