@@ -84,23 +84,6 @@
   "cupom": null
  },
  {
-  "id": "3358748",
-  "quando": "2026-12-27T12:22:10.871283",
-  "titulo": "Tênis Flyer Runner Mesh Bdp Puma",
-  "texto": "*Tênis Flyer Runner Mesh Bdp Puma*\n\nDe ~R$349~\nPor *R$200* 🔥\n\n🎟️ Cupom: *MELIOI*\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2Soc8Qy\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931746-MLB121990592509_112026-P.webp",
-  "link": "https://meli.la/2Soc8Qy",
-  "produto": "MLB3806655487",
-  "publico": "masculino",
-  "preco": 199.99,
-  "cupom": {
-   "codigo": "MELIOI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3358774",
   "quando": "2026-12-27T12:56:29.375406",
   "titulo": "Mochila Grande Tática Militar Impermeável Reforçada 50 Litros Trilhas E Viagens Cor Preto",
@@ -205,15 +188,51 @@
   "cupom": null
  },
  {
-  "id": "3358844",
-  "quando": "2026-12-27T13:33:03.878754",
-  "titulo": "Perfume Nautica Midnight Voyage Eau De Toilette Feminino 50 Ml",
-  "texto": "*Perfume Nautica Midnight Voyage Eau De Toilette Feminino 50 Ml*\n\nDe ~R$149~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1oCvkFX\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898181-MLB112265956056_062026-P.webp",
-  "link": "https://meli.la/1oCvkFX",
-  "produto": "MLB4969405057",
+  "id": "3358868",
+  "quando": "2026-12-27T14:06:28.198234",
+  "titulo": "Conjunto  Feminino Verão Cropped Short  Saída De Praia Look",
+  "texto": "*Conjunto  Feminino Verão Cropped Short  Saída De Praia Look*\n\nDe ~R$114~\nPor *R$98* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2SJyXpN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_875619-MLB119680599242_112026-P.webp",
+  "link": "https://meli.la/2SJyXpN",
+  "produto": "MLB3846693337",
   "publico": "feminino",
-  "preco": 89.66,
+  "preco": 97.66,
+  "cupom": null
+ },
+ {
+  "id": "3358856",
+  "quando": "2026-12-27T14:06:36.387606",
+  "titulo": "Tênis Slip On Aramis Daily",
+  "texto": "*Tênis Masculino Casual Aramis Daily Slip Confortável Moderno Preto-off White Lisa 40 Br*\n\nDe ~R$339~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1W6dqce\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_717173-MLB113734307510_072026-P.webp",
+  "link": "https://meli.la/1W6dqce",
+  "produto": "MLB7238722220",
+  "publico": "masculino",
+  "preco": 169.99,
+  "cupom": null
+ },
+ {
+  "id": "3358849",
+  "quando": "2026-12-27T14:06:40.509829",
+  "titulo": "Top Selene Alta Sustentação Sem Costura Fitness Academia",
+  "texto": "*Top Selene Alta Sustentação Sem Costura Fitness Academia*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/12LM67R\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_881375-MLB112332805547_052026-P.webp",
+  "link": "https://meli.la/12LM67R",
+  "produto": "MLB4132087625",
+  "publico": "feminino",
+  "preco": 28.99,
+  "cupom": null
+ },
+ {
+  "id": "3358853",
+  "quando": "2026-12-27T14:06:48.700374",
+  "titulo": "Chinelo De Dedo Feminino Rasteirinha Casual Brilho Perolas",
+  "texto": "*Chinelo De Dedo Feminino Rasteirinha Casual Brilho Perolas*\n\nDe ~R$149~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26k7gbq",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907585-MLB118630715465_102026-P.webp",
+  "link": "https://meli.la/26k7gbq",
+  "produto": "MLB7076173060",
+  "publico": "feminino",
+  "preco": 59.99,
   "cupom": null
  }
 ]
