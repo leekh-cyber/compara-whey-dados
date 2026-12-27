@@ -301,18 +301,6 @@
   "cupom": null
  },
  {
-  "id": "3358987",
-  "quando": "2026-12-27T15:51:28.706008",
-  "titulo": "Kit 10 Cuecas Adulto Sunga Masculina Lupo",
-  "texto": "*Kit 10 Cuecas Adulto Sunga Masculina Lupo Preto Liso G*\n\nDe ~R$370~\nPor *R$180* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ZnaHZd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_840045-MLB95396263172_102025-P.webp",
-  "link": "https://meli.la/1ZnaHZd",
-  "produto": "MLB6433762164",
-  "publico": "masculino",
-  "preco": 179.99,
-  "cupom": null
- },
- {
   "id": "3358946",
   "quando": "2026-12-27T15:51:36.164828",
   "titulo": "Lanterna Tática Ultra Zoom",
@@ -346,6 +334,64 @@
   "produto": "MLB80613939",
   "publico": null,
   "preco": 24.99,
+  "cupom": null
+ },
+ {
+  "id": "3359005",
+  "quando": "2026-12-27T16:26:29.360588",
+  "titulo": "Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46",
+  "texto": "*Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46 Coqueiro + Preto/amarelo 39/40*\n\nDe ~R$99~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Hey4ry\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715598-MLB119781535441_102026-P.webp",
+  "link": "https://meli.la/1Hey4ry",
+  "produto": "MLB5410975971",
+  "publico": "masculino",
+  "preco": 69.9,
+  "cupom": null
+ },
+ {
+  "id": "3359018",
+  "quando": "2026-12-27T16:26:36.798609",
+  "titulo": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k",
+  "texto": "*Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k*\n\nDe ~R$66~\nPor *R$37* 🔥\n\n🎟️ Cupom: *MELIOFF18*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/1uC2QbG",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_861345-MLB83608621344_042025-P.webp",
+  "link": "https://meli.la/1uC2QbG",
+  "produto": "MLB4033721319",
+  "publico": null,
+  "preco": 36.79,
+  "cupom": {
+   "codigo": "MELIOFF18",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3359045",
+  "quando": "2026-12-27T16:26:41.850786",
+  "titulo": "Perfume The Most Wanted Azzaro Parfum, 100ml",
+  "texto": "*Perfume Masculino Alta Fixação, The Most Wanted Azzaro Parfum, 100ml*\n\nPor *R$570* 🔥\n\n🎟️ Cupom: *BOASFESTAS*\n💸 Com o cupom: *R$524*\n\n👉 *Pegar promoção:* https://meli.la/1da2EA7",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_784340-MLA115651266915_082026-P.webp",
+  "link": "https://meli.la/1da2EA7",
+  "produto": "MLB27096041",
+  "publico": null,
+  "preco": 569.65,
+  "cupom": {
+   "codigo": "BOASFESTAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3358902",
+  "quando": "2026-12-27T16:27:10.342845",
+  "titulo": "Maquina De Cortar Cabelo Wahl Style Pro Com",
+  "texto": "*Maquina de Cortar Cabelo Wahl Style Pro Com*\n\nDe ~R$149~\nPor *R$135* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QpRrff\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_770914-MLA119414163238_112026-P.webp",
+  "link": "https://meli.la/2QpRrff",
+  "produto": "MLB23803161",
+  "publico": null,
+  "preco": 134.9,
   "cupom": null
  }
 ]
