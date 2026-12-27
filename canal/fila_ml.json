@@ -36,18 +36,6 @@
   "cupom": null
  },
  {
-  "id": "3358634",
-  "quando": "2026-12-27T11:46:29.503418",
-  "titulo": "Eucatex Latex Acrílico Peg Pint 18litros Acabamento Fosco Cor Branco Neve",
-  "texto": "*Eucatex Latex Acrílico Peg Pint 18litros Acabamento Fosco Cor Branco neve*\n\nDe ~R$239~\nPor *R$167* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DfeG34\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_775855-MLA86415920735_062025-P.webp",
-  "link": "https://meli.la/2DfeG34",
-  "produto": "MLB51437454",
-  "publico": null,
-  "preco": 167.0,
-  "cupom": null
- },
- {
   "id": "3358666",
   "quando": "2026-12-27T11:46:36.098586",
   "titulo": "Tenis Casual Kappa Zenit",
@@ -82,5 +70,63 @@
   "publico": null,
   "preco": 39.9,
   "cupom": null
+ },
+ {
+  "id": "3358703",
+  "quando": "2026-12-27T12:21:29.576787",
+  "titulo": "Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Rou",
+  "texto": "*Sacos A Vácuo Kit 10 Unidades - Viagem Mala Avião Embalagem Com Bomba Reutilizável Viagem Organização (2x - 70x110) (3x - 60x80) (5x - 50x60) Roupa Casaco Organizadores Edredom Pequeno Médio E Grande*\n\nDe ~R$85~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QDkCiq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_643292-MLA121720239350_122026-P.webp",
+  "link": "https://meli.la/2QDkCiq",
+  "produto": "MLB77269587",
+  "publico": null,
+  "preco": 35.91,
+  "cupom": null
+ },
+ {
+  "id": "3358725",
+  "quando": "2026-12-27T12:21:38.515317",
+  "titulo": "Fone De Ouvido Bluetooth Sem Fio Over Ear Air Top Dr Hank Headphone Premium Abafa Ruído Espacial Bateria Longa Confortável Microfone Dobrável Branc",
+  "texto": "*Fone De Ouvido Bluetooth Sem Fio Over Ear Air Top Dr Hank Headphone Premium Abafa Ruído Espacial Bateria Longa Confortável Microfone Dobrável Branco*\n\nDe ~R$59~\nPor *R$40* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$32*\n\n👉 *Pegar promoção:* https://meli.la/1hQR8WT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_693047-MLA114452946011_072026-P.webp",
+  "link": "https://meli.la/1hQR8WT",
+  "produto": "MLB75414653",
+  "publico": null,
+  "preco": 39.99,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3358688",
+  "quando": "2026-12-27T12:21:51.696222",
+  "titulo": "Pijama Americano Verão Algodão - Listrado Marinho Coração",
+  "texto": "*Pijama Americano Verão Algodão - Listrado Marinho Coração*\n\nDe ~R$109~\nPor *R$75* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2crQQsJ\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866841-MLB94250814614_102025-P.webp",
+  "link": "https://meli.la/2crQQsJ",
+  "produto": "MLB5512124900",
+  "publico": "feminino",
+  "preco": 75.0,
+  "cupom": null
+ },
+ {
+  "id": "3358748",
+  "quando": "2026-12-27T12:22:10.871283",
+  "titulo": "Tênis Flyer Runner Mesh Bdp Puma",
+  "texto": "*Tênis Flyer Runner Mesh Bdp Puma*\n\nDe ~R$349~\nPor *R$200* 🔥\n\n🎟️ Cupom: *MELIOI*\n💸 Com o cupom: *R$180*\n\n👉 *Pegar promoção:* https://meli.la/2Soc8Qy\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931746-MLB121990592509_112026-P.webp",
+  "link": "https://meli.la/2Soc8Qy",
+  "produto": "MLB3806655487",
+  "publico": "masculino",
+  "preco": 199.99,
+  "cupom": {
+   "codigo": "MELIOI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
