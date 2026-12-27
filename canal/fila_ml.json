@@ -325,18 +325,6 @@
   "cupom": null
  },
  {
-  "id": "3359005",
-  "quando": "2026-12-27T16:26:29.360588",
-  "titulo": "Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46",
-  "texto": "*Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46 Coqueiro + Preto/amarelo 39/40*\n\nDe ~R$99~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Hey4ry\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715598-MLB119781535441_102026-P.webp",
-  "link": "https://meli.la/1Hey4ry",
-  "produto": "MLB5410975971",
-  "publico": "masculino",
-  "preco": 69.9,
-  "cupom": null
- },
- {
   "id": "3359018",
   "quando": "2026-12-27T16:26:36.798609",
   "titulo": "Kit 10 Spot Luminária 7w Qd Rd Frio 6500k Quente 3000k",
@@ -383,18 +371,6 @@
   "cupom": null
  },
  {
-  "id": "3359071",
-  "quando": "2026-12-27T17:01:28.739261",
-  "titulo": "Camiseta Feminina Branca Algodão Reveillon",
-  "texto": "*Camiseta Feminina Para Ano Novo Branca Algodão Reveillon Branco G*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DEKxH2",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745074-MLB121605396841_112026-P.webp",
-  "link": "https://meli.la/1DEKxH2",
-  "produto": "MLB7998598008",
-  "publico": "feminino",
-  "preco": 29.9,
-  "cupom": null
- },
- {
   "id": "3359064",
   "quando": "2026-12-27T17:01:35.543697",
   "titulo": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque De Pluma De Ganso Oaktex Cor Branco",
@@ -433,6 +409,54 @@
   "produto": "MLB66286586",
   "publico": null,
   "preco": 2060.0,
+  "cupom": null
+ },
+ {
+  "id": "3359123",
+  "quando": "2026-12-27T17:36:30.810345",
+  "titulo": "Piscina Inflável Retangular 778 Litros Familiar Azul",
+  "texto": "*Piscina Inflável Retangular 778 Litros Familiar Azul*\n\nDe ~R$269~\nPor *R$201* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11g9VnS\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660568-MLA116674419604_092026-P.webp",
+  "link": "https://meli.la/11g9VnS",
+  "produto": "MLB79755117",
+  "publico": null,
+  "preco": 201.0,
+  "cupom": null
+ },
+ {
+  "id": "3359120",
+  "quando": "2026-12-27T17:36:38.046959",
+  "titulo": "Tenis Kappa Run 200 Original Caminhada Academia",
+  "texto": "*Tênis Kappa Run 200 Original Caminhada Academia*\n\nDe ~R$169~\nPor *R$99* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KBkhsN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_852419-MLB97073558744_112025-P.webp",
+  "link": "https://meli.la/1KBkhsN",
+  "produto": "MLB4028845341",
+  "publico": "masculino",
+  "preco": 99.0,
+  "cupom": null
+ },
+ {
+  "id": "3358910",
+  "quando": "2026-12-27T17:36:43.017655",
+  "titulo": "Relógio Masculino Technos Ts Digitech Bj4060aa1v",
+  "texto": "*Relógio Masculino Technos TS Digitech BJ4060AA/1V*\n\nDe ~R$999~\nPor *R$648* 🔥\n\n👉 *Pegar promoção:* https://meli.la/188RcFg\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_628051-MLA117077569835_092026-P.webp",
+  "link": "https://meli.la/188RcFg",
+  "produto": "MLB78824906",
+  "publico": "masculino",
+  "preco": 648.0,
+  "cupom": null
+ },
+ {
+  "id": "3359116",
+  "quando": "2026-12-27T17:37:03.657391",
+  "titulo": "Lixeira Inteligente De Abertura Sensorial, Fechamento Automático, Isolamento De Odor, Resistente",
+  "texto": "*Lixeira inteligente de abertura sensorial, fechamento automático, isolamento de odor, resistente*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QiVPtf",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716341-MLA123302766041_122026-P.webp",
+  "link": "https://meli.la/2QiVPtf",
+  "produto": "MLB86873808",
+  "publico": null,
+  "preco": 59.99,
   "cupom": null
  }
 ]
