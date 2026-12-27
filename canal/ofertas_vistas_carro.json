@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-27T12:34:04.511489",
+  "quando": "2026-12-27T13:03:22.037602",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -779,14 +779,7 @@
   "shopee": [
    874603044,
    22794290449
-  ],
-  "msg": "PsqXo0mLnaNfC1s-wisBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqXo0mLnaNfC1s-wisBq53n_rQM5A"
-  },
-  "texto": "🎄 *PRESENTE DE NATAL*\n\n*Bomba de Ar Portatil Compressor Inflator Multi-função 4 em 1 PowerBank 8kmah Bateria Calibrador de Carro Auto Pneu*\n\nDe ~R$298~\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdBEWOBqX",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md4vuscumrsi3e",
-  "conferido": "2026-12-26T11:34:43.042657"
+  ]
  },
  "shopee:22695005585": {
   "quando": "2026-12-18T12:04:03.011291",
@@ -2341,7 +2334,8 @@
    "120363434791668964@g.us": "PspNgmIJvOVkkng-wkYBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol Universal para Todos Modelos de Carro*\n\nDe ~R$58~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2cTUS11m",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mt7yygnxqpds3f"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mt7yygnxqpds3f",
+  "conferido": "2026-12-27T13:04:25.494375"
  },
  "shopee:23598095981": {
   "quando": "2026-12-27T10:33:40.185916",
@@ -2400,5 +2394,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor de Parabrisa Térmico Quebra Sol Automotivo Refletivo | Mantém o Carro Fresco | Anti Calor | Para-brisa 120x60cm*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDop22AAf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgpyrxari03oc7"
+ },
+ "3357990": {
+  "quando": "2026-12-27T13:03:22.887901",
+  "titulo": "Par Retrovisor Moto Honda Titan Fan Start Cg 125 150 160",
+  "link": "https://meli.la/1hNUoZG",
+  "publico": null,
+  "produto": "MLB6429041026",
+  "preco": 31.8,
+  "cupom": null,
+  "msg": "PsrE3nRJ72YHuos-wh4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrE3nRJ72YHuos-wh4Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Par Retrovisor Moto Honda Titan Fan Start Cg 125 150 160*\n\nDe ~R$39~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hNUoZG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_946456-MLB110558590723_042026-P.webp"
  }
 }
