@@ -265,23 +265,6 @@
   }
  },
  {
-  "id": "3358944",
-  "quando": "2026-12-27T15:16:28.797844",
-  "titulo": "Tênis Feminino Plataforma Conforto Sneaker Estilo Garantidos",
-  "texto": "*Tênis Feminino Plataforma Conforto Sneaker Estilo Garantidos*\n\nDe ~R$180~\nPor *R$79* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$64*\n\n👉 *Pegar promoção:* https://meli.la/2noASP2\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925129-MLB107951856169_032026-P.webp",
-  "link": "https://meli.la/2noASP2",
-  "produto": "MLB6224366166",
-  "publico": "feminino",
-  "preco": 78.99,
-  "cupom": {
-   "codigo": "PAGUEMENOS",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3358964",
   "quando": "2026-12-27T15:16:36.479258",
   "titulo": "Kit 2 Chinelos Antiderrapantes Polo Wear Original",
@@ -315,6 +298,54 @@
   "produto": "MLB5937227400",
   "publico": "masculino",
   "preco": 199.99,
+  "cupom": null
+ },
+ {
+  "id": "3358987",
+  "quando": "2026-12-27T15:51:28.706008",
+  "titulo": "Kit 10 Cuecas Adulto Sunga Masculina Lupo",
+  "texto": "*Kit 10 Cuecas Adulto Sunga Masculina Lupo Preto Liso G*\n\nDe ~R$370~\nPor *R$180* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ZnaHZd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_840045-MLB95396263172_102025-P.webp",
+  "link": "https://meli.la/1ZnaHZd",
+  "produto": "MLB6433762164",
+  "publico": "masculino",
+  "preco": 179.99,
+  "cupom": null
+ },
+ {
+  "id": "3358946",
+  "quando": "2026-12-27T15:51:36.164828",
+  "titulo": "Lanterna Tática Ultra Zoom",
+  "texto": "*Lanterna Tatica Militar Led Cree Ultra Potente 1km Zoom Super Branco*\n\nPor *R$27* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iyzror\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826952-MLB119351161297_102026-P.webp",
+  "link": "https://meli.la/2iyzror",
+  "produto": "MLB4275605683",
+  "publico": null,
+  "preco": 26.97,
+  "cupom": null
+ },
+ {
+  "id": "3358955",
+  "quando": "2026-12-27T15:51:40.991217",
+  "titulo": "Mineralvitamina Bodyaction Nutri Science Magnésio E Inositol Taurina Melatonina 210g Em Pó Sabor Maracujá X 210g",
+  "texto": "*Mineral/vitamina Bodyaction Nutri Science Magnésio E Inositol Taurina Melatonina 210g Em Pó Sabor Maracujá X 210g*\n\nDe ~R$72~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1JLszx3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_936109-MLB123473034285_122026-P.webp",
+  "link": "https://meli.la/1JLszx3",
+  "produto": "MLB35959035",
+  "publico": null,
+  "preco": 41.64,
+  "cupom": null
+ },
+ {
+  "id": "3358958",
+  "quando": "2026-12-27T15:51:49.310065",
+  "titulo": "Lanterna Tatica Led Mais Forte Do Mundo 1000m Potente Zoom Telescópico Alto Brilho Resistente Agua Sitio Fazenda Apegashop",
+  "texto": "*Lanterna Tatica LED Mais Forte do Mundo 1000m Potente Zoom Telescópico Alto Brilho Resistente Agua Sitio Fazenda APEGASHOP*\n\nDe ~R$49~\nPor *R$25* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16fhDHR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_704327-MLA119663540241_102026-P.webp",
+  "link": "https://meli.la/16fhDHR",
+  "produto": "MLB80613939",
+  "publico": null,
+  "preco": 24.99,
   "cupom": null
  }
 ]
