@@ -484,18 +484,6 @@
   "cupom": null
  },
  {
-  "id": "3359214",
-  "quando": "2026-12-27T18:46:28.451391",
-  "titulo": "Kit 2 Refletor De Led 500w Super Holofote Bivolt Ip67 Branco Frio 6500k Alta Potência Eterno",
-  "texto": "*Kit 2 Refletor De Led 500w Super Holofote Bivolt Ip67 Branco Frio 6500k Alta Potência Eterno*\n\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27K4ztA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632533-MLA111582852840_062026-P.webp",
-  "link": "https://meli.la/27K4ztA",
-  "produto": "MLB63272528",
-  "publico": null,
-  "preco": 52.99,
-  "cupom": null
- },
- {
   "id": "3359234",
   "quando": "2026-12-27T18:46:45.759513",
   "titulo": "Shorts Fitness Canelado Sem Costura Academia Feminino Treino",
@@ -523,5 +511,22 @@
   "publico": "feminino",
   "preco": 52.28,
   "cupom": null
+ },
+ {
+  "id": "3359250",
+  "quando": "2026-12-27T19:21:28.448833",
+  "titulo": "Kit 12 Pares Meia Sapatilha Invisível Unissex Atacado Básica",
+  "texto": "*Kit 12 Pares Meia Sapatilha Invisível Unissex Atacado Básica*\n\nDe ~R$39~\nPor *R$32* 🔥\n\n🎟️ Cupom: *MEGADESCONTO*\n💸 Com o cupom: *R$26*\n\n👉 *Pegar promoção:* https://meli.la/2Kyqucf",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843701-MLB113786890928_072026-P.webp",
+  "link": "https://meli.la/2Kyqucf",
+  "produto": "MLB4831989946",
+  "publico": "masculino",
+  "preco": 31.99,
+  "cupom": {
+   "codigo": "MEGADESCONTO",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
