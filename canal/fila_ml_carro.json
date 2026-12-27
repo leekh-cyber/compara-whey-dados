@@ -130,5 +130,34 @@
   "publico": null,
   "preco": 78.99,
   "cupom": null
+ },
+ {
+  "id": "3359053",
+  "quando": "2026-12-27T17:02:02.047593",
+  "titulo": "Água Desmineralizada Koube 3 L Para Radiadores – Proteção Contra Incrustações E Corrosão",
+  "texto": "*Água Desmineralizada Koube 3 L para Radiadores – Proteção Contra Incrustações e Corrosão*\n\nDe ~R$23~\nPor *R$20* 🔥\n\n🎟️ Cupom: *SHOWDEPROMO25*\n💸 Com o cupom: *R$15*\n\n👉 *Pegar promoção:* https://meli.la/2dydWPi",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_629817-MLA100083527503_122025-P.webp",
+  "link": "https://meli.la/2dydWPi",
+  "produto": "MLB26242897",
+  "publico": null,
+  "preco": 20.38,
+  "cupom": {
+   "codigo": "SHOWDEPROMO25",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3359059",
+  "quando": "2026-12-27T17:02:10.134674",
+  "titulo": "Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml",
+  "texto": "*Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml*\n\nDe ~R$72~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11Zcwh2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823860-MLB93858526018_102025-P.webp",
+  "link": "https://meli.la/11Zcwh2",
+  "produto": "MLB5770502288",
+  "publico": null,
+  "preco": 57.86,
+  "cupom": null
  }
 ]
