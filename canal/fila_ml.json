@@ -212,18 +212,6 @@
   "cupom": null
  },
  {
-  "id": "3358853",
-  "quando": "2026-12-27T14:06:48.700374",
-  "titulo": "Chinelo De Dedo Feminino Rasteirinha Casual Brilho Perolas",
-  "texto": "*Chinelo De Dedo Feminino Rasteirinha Casual Brilho Perolas*\n\nDe ~R$149~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26k7gbq",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907585-MLB118630715465_102026-P.webp",
-  "link": "https://meli.la/26k7gbq",
-  "produto": "MLB7076173060",
-  "publico": "feminino",
-  "preco": 59.99,
-  "cupom": null
- },
- {
   "id": "3358913",
   "quando": "2026-12-27T14:41:28.998811",
   "titulo": "Kit C4 Body Splash Árabe Masculino Linha Exclusiva Body Man",
@@ -392,6 +380,59 @@
   "produto": "MLB23803161",
   "publico": null,
   "preco": 134.9,
+  "cupom": null
+ },
+ {
+  "id": "3359071",
+  "quando": "2026-12-27T17:01:28.739261",
+  "titulo": "Camiseta Feminina Branca Algodão Reveillon",
+  "texto": "*Camiseta Feminina Para Ano Novo Branca Algodão Reveillon Branco G*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DEKxH2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_745074-MLB121605396841_112026-P.webp",
+  "link": "https://meli.la/1DEKxH2",
+  "produto": "MLB7998598008",
+  "publico": "feminino",
+  "preco": 29.9,
+  "cupom": null
+ },
+ {
+  "id": "3359064",
+  "quando": "2026-12-27T17:01:35.543697",
+  "titulo": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque De Pluma De Ganso Oaktex Cor Branco",
+  "texto": "*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp",
+  "link": "https://meli.la/2gcCrEE",
+  "produto": "MLB43954645",
+  "publico": null,
+  "preco": 35.99,
+  "cupom": {
+   "codigo": "LEVEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3359055",
+  "quando": "2026-12-27T17:01:41.362758",
+  "titulo": "Cadeira Camping Praia Pesca Dobrável Com 2 Porta Copos Bolsa",
+  "texto": "*Cadeira Camping Praia Pesca Dobrável Com 2 Porta Copos Bolsa Preto*\n\nDe ~R$120~\nPor *R$62* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Jo58aq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613291-MLB121748257230_122026-P.webp",
+  "link": "https://meli.la/1Jo58aq",
+  "produto": "MLB5685853011",
+  "publico": null,
+  "preco": 61.9,
+  "cupom": null
+ },
+ {
+  "id": "3359056",
+  "quando": "2026-12-27T17:01:49.284711",
+  "titulo": "Máquina De Lavar Intuitive+ Panasonic 19kg Smartsense Sistema Ciclone Dial Ciclo Pet Branca Na-f190a1w 127v",
+  "texto": "*Máquina de lavar Intuitive+ Panasonic 19kg SmartSense Sistema Ciclone Dial Ciclo Pet Branca NA-F190A1W 127V*\n\nDe ~R$3389~\nPor *R$2060* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1cBT98i\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653094-MLA107533543186_032026-P.webp",
+  "link": "https://meli.la/1cBT98i",
+  "produto": "MLB66286586",
+  "publico": null,
+  "preco": 2060.0,
   "cupom": null
  }
 ]
