@@ -1,14 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T10:30:33.439426",
+  "quando": "2026-12-28T11:00:44.061488",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72666": {
-  "quando": "2026-11-28T11:00:29.616287",
-  "titulo": "15% OFF em Pampers com cupom Mercado Livre",
-  "id": "72666",
-  "publicado": "2026-11-26T14:39:51-03:00",
-  "ate": "2026-12-31T23:59:59-0300"
  },
  "3273113": {
   "quando": "2026-11-28T11:30:36.174426",
@@ -23909,15 +23902,7 @@
   "shopee": [
    946161700,
    50670971229
-  ],
-  "msg": "PsohN8j1basNzxM-wr0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsohN8j1basNzxM-wr0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspYcRH01CJjoDY-138Bq53iqHP95g-Ci0"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Sabão Omo Lava Roupas em Pó Todo Ciclo Lavanderia Profissional 5,6kg*\n\nDe ~R$118~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJmUfPPU5",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b1-muxkvy4ovls74b",
-  "conferido": "2026-12-27T09:34:33.050286"
+  ]
  },
  "3351795": {
   "quando": "2026-12-25T11:02:14.421602",
@@ -23931,15 +23916,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsqHsOs2bXXd2Is-whwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqHsOs2bXXd2Is-whwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqJ6nZ3MTFOF1g-1wIBq53iqHP95g-Ci4"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Presente Egeo Choc (2 Itens) - O Boticário*\n\nPor *R$170* 🔥\n\n🎟️ Cupom: *KITSDEPRESENTE*\n💸 Com o cupom: *R$120*\n\n👉 *Pegar promoção:* https://meli.la/21vFG2u",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_850976-MLA108475130698_032026-P.webp",
-  "conferido": "2026-12-27T09:03:32.697811"
+  }
  },
  "shopee:22998902914": {
   "quando": "2026-12-25T11:31:19.344623",
@@ -26878,5 +26855,40 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mala de bordo 10kg ABS Rodas 360° Removíveis Havana Swiss Move Roxo*\n\nPor *R$134* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fKJRcz\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_687641-MLA116764106645_082026-P.webp"
+ },
+ "shopee:58265860706": {
+  "quando": "2026-12-28T11:01:09.998993",
+  "titulo": "Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3Vmuqbvccz",
+  "publico": null,
+  "produto": "shopee:58265860706",
+  "preco": 21.82,
+  "shopee": [
+   1654808008,
+   58265860706
+  ],
+  "msg": "PsrHjT7Uvwh8GI4-10sBq53iqHP95g-CsM",
+  "msgs": {
+   "120363411869793766@newsletter": "PsrHjT7Uvwh8GI4-10sBq53iqHP95g-CsM"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vmuqbvccz",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938"
+ },
+ "3359056": {
+  "quando": "2026-12-28T11:03:16.297235",
+  "titulo": "Máquina De Lavar Intuitive+ Panasonic 19kg Smartsense Sistema Ciclone Dial Ciclo Pet Branca Na-f190a1w 127v",
+  "link": "https://meli.la/1cBT98i",
+  "publico": null,
+  "produto": "MLB66286586",
+  "preco": 2060.0,
+  "cupom": null,
+  "msg": "PsrbD25wfcV_1lQ-wk8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrbD25wfcV_1lQ-wk8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr2dtCPqzIjj0I-1yYBq53iqHP95g-CsQ"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Máquina de lavar Intuitive+ Panasonic 19kg SmartSense Sistema Ciclone Dial Ciclo Pet Branca NA-F190A1W 127V*\n\nDe ~R$3389~\nPor *R$2060* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1cBT98i\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_653094-MLA107533543186_032026-P.webp"
  }
 }
