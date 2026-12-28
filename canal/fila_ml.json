@@ -371,23 +371,6 @@
   "cupom": null
  },
  {
-  "id": "3359064",
-  "quando": "2026-12-27T17:01:35.543697",
-  "titulo": "Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque De Pluma De Ganso Oaktex Cor Branco",
-  "texto": "*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp",
-  "link": "https://meli.la/2gcCrEE",
-  "produto": "MLB43954645",
-  "publico": null,
-  "preco": 35.99,
-  "cupom": {
-   "codigo": "LEVEAGORA35",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3359120",
   "quando": "2026-12-27T17:36:38.046959",
   "titulo": "Tenis Kappa Run 200 Original Caminhada Academia",
@@ -522,6 +505,18 @@
   "produto": "MLB5755197830",
   "publico": "masculino",
   "preco": 78.99,
+  "cupom": null
+ },
+ {
+  "id": "3360844",
+  "quando": "2026-12-28T13:50:06.064986",
+  "titulo": "Piscina inflavel redonda jilong avenli de 1000 l, azul com kit reparo",
+  "texto": "*Piscina Inflável Redonda Jilong Avenli de 1000 L, Azul com Kit Reparo*\n\nDe ~R$204~\nPor *R$145* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15TJBW1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867960-MLB121991004990_122026-P.webp",
+  "link": "https://meli.la/15TJBW1",
+  "produto": "MLB55911008",
+  "publico": null,
+  "preco": 144.88,
   "cupom": null
  }
 ]
