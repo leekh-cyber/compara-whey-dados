@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T09:34:20.523509",
+  "quando": "2026-12-28T10:03:19.310013",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1821,13 +1821,6 @@
    451332066,
    58257784255
   ],
-  "msg": "PsqSTpWbcz5H_94-wskBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqSTpWbcz5H_94-wskBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$39~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXwryIah8",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-26T21:32:37.683338",
   "encerrada": "2026-12-26T21:32:44.029603"
  },
  "3354178": {
@@ -2509,5 +2502,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Óleo de motor semi-sintético 5100 4T 10W40 4 Litros Motul*\n\nDe ~R$459~\nPor *R$311* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/13rg649",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_982346-MLA99439267820_112025-P.webp"
+ },
+ "3359984": {
+  "quando": "2026-12-28T10:03:20.189447",
+  "titulo": "Bota Chuva Polaina Impermeável Galocha Capa Moto Motoboy Preto",
+  "link": "https://meli.la/1okwFdA",
+  "publico": null,
+  "produto": "MLB7933467540",
+  "preco": 34.5,
+  "cupom": null,
+  "msg": "PsoC1MHOpU61_G8-wkUBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoC1MHOpU61_G8-wkUBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Chuva Polaina Impermeável Galocha Capa Moto Motoboy Preto 42/43*\n\nDe ~R$59~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1okwFdA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682704-MLB121236704820_122026-P.webp"
  }
 }
