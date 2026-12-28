@@ -508,15 +508,20 @@
   "cupom": null
  },
  {
-  "id": "3361213",
-  "quando": "2026-12-28T16:10:05.361802",
-  "titulo": "Tênis Feminino Ramarim Fly High Branco - Original",
-  "texto": "*Tênis Feminino Ramarim Fly High Branco - Original*\n\nDe ~R$249~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jM9ceN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_997676-MLB123065555661_122026-P.webp",
-  "link": "https://meli.la/1jM9ceN",
-  "produto": "MLB4635950440",
-  "publico": "feminino",
-  "preco": 117.45,
-  "cupom": null
+  "id": "3361250",
+  "quando": "2026-12-28T16:45:04.989334",
+  "titulo": "Tinta Latex Acrílica Pintura Parede Econômica 3,6 Qualyvinil Branco Gelo 003 Fosco",
+  "texto": "*Tinta Latex Acrílica Pintura Parede Econômica 3,6 Qualyvinil Branco Gelo 003 Fosco*\n\nDe ~R$89~\nPor *R$45* 🔥\n\n🎟️ Cupom: *COMPRAS*\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1JDkhLj",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_810577-MLB117277129740_102026-P.webp",
+  "link": "https://meli.la/1JDkhLj",
+  "produto": "MLB5385254477",
+  "publico": null,
+  "preco": 44.9,
+  "cupom": {
+   "codigo": "COMPRAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
