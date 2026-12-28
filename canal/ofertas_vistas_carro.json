@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T13:03:27.110988",
+  "quando": "2026-12-28T13:33:18.078231",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -610,17 +610,23 @@
   "cupom": null
  },
  "shopee:22892833180": {
-  "quando": "2026-12-24T08:34:17.274048",
+  "quando": "2026-12-28T13:33:40.777072",
   "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/1BOw1A3JfT",
+  "link": "https://s.shopee.com.br/6L78smKCLd",
   "publico": null,
   "produto": "shopee:22892833180",
-  "preco": 29.9,
+  "preco": 28.99,
   "shopee": [
    832036467,
    22892833180
-  ]
+  ],
+  "msg": "Psq6ZQmWvSR61Dc-wuIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq6ZQmWvSR61Dc-wuIBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L78smKCLd",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -1828,7 +1834,8 @@
    "120363434791668964@g.us": "PsoJaQAvDMzgBcs-wm0Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwhe4AEuz",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
+  "conferido": "2026-12-28T13:34:43.384770"
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -1883,14 +1890,7 @@
   "publico": null,
   "produto": "MLB72602204",
   "preco": 48.6,
-  "cupom": null,
-  "msg": "Psqjgudi5FtW8zc-whwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqjgudi5FtW8zc-whwBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Carregador Bateria 12V 6A Inteligente Reparo Carro Moto Bivolt*\n\nDe ~R$119~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uqzhDa",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_921572-MLA112798558889_062026-P.webp",
-  "conferido": "2026-12-27T09:05:22.339156"
+  "cupom": null
  },
  "3352769": {
   "quando": "2026-12-25T14:33:54.573223",
