@@ -1,52 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T12:00:39.464738",
+  "quando": "2026-12-28T12:30:34.172295",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:72810": {
-  "quando": "2026-11-28T12:30:26.246881",
-  "titulo": "Cupom de desconto Mercado Livre: R$ 200 OFF em Móveis",
-  "id": "72810",
-  "publicado": "2026-11-27T13:45:52-03:00",
-  "ate": "2026-12-27T23:59:59-0300"
- },
- "3273273": {
-  "quando": "2026-11-28T12:31:31.504564",
-  "titulo": "Placa Mãe Maxsun eSport B650M WiFi Ice Chipset B650 AMD AM5 mATX DDR5 Branco",
-  "loja": "shopee"
- },
- "3273313": {
-  "quando": "2026-11-28T12:31:32.966285",
-  "titulo": "Manta Saída de Maternidade Antialérgica Pipoquinha (Diversas cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1W17CubkxK",
-  "publico": null,
-  "produto": "shopee:19399650709",
-  "preco": 29.9,
-  "shopee": [
-   344202040,
-   19399650709
-  ],
-  "cupom": null
- },
- "3273419": {
-  "quando": "2026-11-28T12:32:45.190923",
-  "titulo": "Memória RAM Para Notebook DDR4 8GB 3200Mhz Kingston Sodimm Preto",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9KjyXOEiP5",
-  "publico": null,
-  "produto": "shopee:22198558430",
-  "preco": 396.0,
-  "shopee": [
-   415184329,
-   22198558430
-  ],
-  "cupom": null
- },
- "3273366": {
-  "quando": "2026-11-28T12:32:43.952142",
-  "titulo": "Monitor Gamer HQ Ultra 32\" Curvo 1ms 180Hz Quad HD (QHD) - 2560x1440 AMD FreeSync H",
-  "loja": "shopee"
  },
  "3273653": {
   "quando": "2026-11-28T13:30:32.283890",
@@ -23905,15 +23860,7 @@
   "shopee": [
    1708047532,
    58259558226
-  ],
-  "msg": "PsoXmE0oFXFnR5o-wqcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoXmE0oFXFnR5o-wqcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrGDXDUm6OjX0I-11MBq53iqHP95g-CjM"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Rede Sombrite 99% Largura de 2 A 8 Metros Rede de Sombreamento em Nylon Resistente ao Calor Malha Reforçada de 18 Fios*\n\nDe ~R$263~\nA partir de *R$155* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VXx2I1ua3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mnglyv3s02dg5d",
-  "conferido": "2026-12-27T11:33:27.363472"
+  ]
  },
  "3354211": {
   "quando": "2026-12-25T12:32:31.277896",
@@ -23923,14 +23870,6 @@
   "produto": "MLB2147554247",
   "preco": 209.47,
   "cupom": null,
-  "msg": "Psr2wBQdoFZLLT8-wtgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr2wBQdoFZLLT8-wtgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspXM7REeMTsJz0-19YBq53iqHP95g-CjQ"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Tênis Lacoste T-base Lancamento*\n\nDe ~R$489~\nPor *R$209* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1ESdE3P\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_618359-MLB120871248993_112026-P.webp",
-  "conferido": "2026-12-25T18:33:51.910550",
   "encerrada": "2026-12-25T18:34:05.620300"
  },
  "shopee:19499545730": {
@@ -24928,7 +24867,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Trijunto Maré Calcinha Larga – Biquíni com Saia Pareô e Detalhes Dourados*\n\nDe ~R$79~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyrfh75QN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mvlnub33e2o10a",
-  "conferido": "2026-12-28T09:04:22.402557"
+  "conferido": "2026-12-28T12:33:53.939907"
  },
  "shopee:58216920720": {
   "quando": "2026-12-26T13:02:12.282367",
@@ -24949,7 +24888,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint*\n\nDe ~R$111~\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frOrbwnA8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwu21tc5a03n4c",
-  "conferido": "2026-12-28T09:04:22.639393"
+  "conferido": "2026-12-28T12:33:54.270403"
  },
  "shopee:58221671938": {
   "quando": "2026-12-26T13:31:17.631275",
@@ -25224,7 +25163,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit C/3 Coletor Tira Pelos E Fiapos Flutuante Para Máquinas De Lavar Lavadoura Coletor De Pelos Filtro*\n\nDe ~R$36~\nPor *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDnWRNDTI",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-mspc3rgykyyq32",
-  "conferido": "2026-12-28T09:04:22.872024"
+  "conferido": "2026-12-28T12:33:54.484072"
  },
  "shopee:22499247158": {
   "quando": "2026-12-26T16:32:11.139658",
@@ -25475,7 +25414,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BOzuAPo4g",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6",
-  "conferido": "2026-12-28T09:04:21.418119"
+  "conferido": "2026-12-28T12:33:53.516737"
  },
  "shopee:42221297574": {
   "quando": "2026-12-26T19:32:02.796740",
@@ -25496,7 +25435,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Astgn X Basike Ventilador de Mesa Portátil, Silencioso e Potente com Display Digital*\n\nDe ~R$199~\nA partir de *R$98* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNY3jWy8K",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf28wlicq5txe7",
-  "conferido": "2026-12-28T09:04:21.648430"
+  "conferido": "2026-12-28T12:33:53.733692"
  },
  "shopee:22494277939": {
   "quando": "2026-12-26T20:01:02.954109",
@@ -25581,7 +25520,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mini Ar Condicionado Portátil Arctic Air Cooler Umidificador Climatizador Luz Led USB / Ar puro*\n\nDe ~R$99~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9pgz5YZduw",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034q42xa5z1db",
-  "conferido": "2026-12-28T09:04:19.483724"
+  "conferido": "2026-12-28T12:33:51.796301"
  },
  "shopee:23198510819": {
   "quando": "2026-12-27T08:30:53.105052",
@@ -25813,7 +25752,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*【READY STOCK】Ventilador Flexível Pescoço Dobrável 360 , Direção Ajustável E Resfriamento Silencioso Para Dormitório/Via*\n\nDe ~R$67~\nA partir de *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qf9HHphF",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j4-mfoenzb165u2cc",
-  "conferido": "2026-12-28T09:04:18.910461"
+  "conferido": "2026-12-28T12:33:36.071057"
  },
  "shopee:19097992542": {
   "quando": "2026-12-27T11:02:07.965328",
@@ -25834,7 +25773,8 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Espuma Desengordurante Zip Clean 300ml My Place*\n\nDe ~R$31~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSkN4BZ5p",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-ms4pshf2nz7qe0",
-  "conferido": "2026-12-28T09:04:19.201035"
+  "conferido": "2026-12-28T12:33:36.428227",
+  "encerrada": "2026-12-28T12:33:51.796275"
  },
  "shopee:58222398324": {
   "quando": "2026-12-27T11:30:57.120464",
@@ -25855,7 +25795,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYk4k65p2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
-  "conferido": "2026-12-28T09:04:21.197830"
+  "conferido": "2026-12-28T12:33:53.232950"
  },
  "3358605": {
   "quando": "2026-12-27T11:32:06.294946",
@@ -26095,7 +26035,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Brightech 71-107cm Ventilador De Teto Turbo 127/220V Bivolt Silencioso Retrátil LED Controle Remoto*\n\nDe ~R$967~\nA partir de *R$445* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSkaox2rY",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mu310opv1erkae",
-  "conferido": "2026-12-28T09:04:19.952588"
+  "conferido": "2026-12-28T12:33:52.369874"
  },
  "3358868": {
   "quando": "2026-12-27T14:23:35.102619",
@@ -26329,7 +26269,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mixer Elétrico TURU HOME 1000W 6 em 1 Tela Digital 21 Velocidades Batedor Espumador Multifuncional Cozinha Doméstica*\n\nDe ~R$534~\nPor *R$219* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiRazZa3Z",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mv19m80ikn41ad",
-  "conferido": "2026-12-28T09:04:19.720839"
+  "conferido": "2026-12-28T12:33:52.098873"
  },
  "3359071": {
   "quando": "2026-12-27T17:32:05.699980",
@@ -26367,7 +26307,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Banheiro Sanitário Com Dreno e Mangueira Lavável Para Cães Tapete Higiênico Envio Imediato*\n\nDe ~R$199~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWUEuo3D1",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mrstusfy9iis91",
-  "conferido": "2026-12-28T09:04:20.252248"
+  "conferido": "2026-12-28T12:33:52.607676"
  },
  "3359123": {
   "quando": "2026-12-27T18:02:13.141630",
@@ -26406,7 +26346,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Fofo Pata Tapete Para Alimentação de Cães e Gatos, Impermeável e Antiderrapante, Fácil de Limpar 44 x 24CM*\n\nDe ~R$53~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fjy0vd7A7",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-murg6o4jak8x29",
-  "conferido": "2026-12-28T09:04:20.505986"
+  "conferido": "2026-12-28T12:33:52.967969"
  },
  "3359138": {
   "quando": "2026-12-27T18:32:21.416799",
@@ -26665,7 +26605,9 @@
    "120363411869793766@newsletter": "PspzamW5.Qd3.Pw-148Bq53iqHP95g-Cr0"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ar Condicionado Portátil HQ 12.000 BTU/h Frio Monofásico Branco HQ-AP12KJ*\n\nDe ~R$5039~\nPor *R$2368* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MpPNgD9w",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mu3wq22xy6th22"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258j-mu3wq22xy6th22",
+  "conferido": "2026-12-28T12:33:54.723160",
+  "encerrada": "2026-12-28T12:34:07.432324"
  },
  "3359885": {
   "quando": "2026-12-28T09:32:46.182379",
@@ -26861,5 +26803,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cadeira Camping Praia Pesca Dobrável Com 2 Porta Copos Bolsa Preto*\n\nDe ~R$120~\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Jo58aq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613291-MLB121748257230_122026-P.webp"
+ },
+ "shopee:3997173375": {
+  "quando": "2026-12-28T12:31:22.629005",
+  "titulo": "Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3LTWwq855J",
+  "publico": null,
+  "produto": "shopee:3997173375",
+  "preco": 36.39,
+  "shopee": [
+   421977782,
+   3997173375
+  ],
+  "msg": "Psqwg6Zx4iK7dGA-wiYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqwg6Zx4iK7dGA-wiYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqd0.uEgxJGENA-18UBq53iqHP95g-Csk"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo Para Carros Com Ponto Cego 300mm*\n\nDe ~R$59~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTWwq855J",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5u-lu3mlgis6hkn5d"
+ },
+ "3360522": {
+  "quando": "2026-12-28T12:32:29.825800",
+  "titulo": "Kit 3 Camisetas Hering Masculino Branco Branco",
+  "link": "https://meli.la/1Cdw4xu",
+  "publico": "masculino",
+  "produto": "MLB6220088940",
+  "preco": 74.33,
+  "cupom": null,
+  "msg": "PspJ9vpdi.1Z_2Y-wvABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspJ9vpdi.1Z_2Y-wvABq53jF1LjNQ",
+   "120363411869793766@newsletter": "Pso2OyesKN4BXHw-1y4Bq53iqHP95g-Cso"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Camisetas Hering Masculino Branco Branco Lobo P Liso*\n\nDe ~R$159~\nPor *R$74* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1Cdw4xu\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_735167-MLB101057985114_122025-P.webp"
  }
 }
