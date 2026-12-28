@@ -484,18 +484,6 @@
   "cupom": null
  },
  {
-  "id": "3361138",
-  "quando": "2026-12-28T15:35:48.002658",
-  "titulo": "Tênis New Balance Fresh Foam Arishiv4 Casual Confortável",
-  "texto": "*Tênis New Balance Fresh Foam Arishiv4 Casual Confortável Cinza Lisa 42 Br*\n\nDe ~R$499~\nPor *R$229* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KWnquZ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_797952-MLB116755649601_082026-P.webp",
-  "link": "https://meli.la/1KWnquZ",
-  "produto": "MLB5138215225",
-  "publico": "masculino",
-  "preco": 229.38,
-  "cupom": null
- },
- {
   "id": "3361558",
   "quando": "2026-12-28T18:30:04.955500",
   "titulo": "Kit 3 Tops Nadador",
@@ -508,20 +496,27 @@
   "cupom": null
  },
  {
-  "id": "3361665",
-  "quando": "2026-12-28T19:05:04.969293",
-  "titulo": "Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3",
-  "texto": "*Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3 Preto Geométrico*\n\nDe ~R$318~\nPor *R$159* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$104*\n\n👉 *Pegar promoção:* https://meli.la/1fpcDyP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_770952-MLB113555553132_072026-P.webp",
-  "link": "https://meli.la/1fpcDyP",
-  "produto": "MLB6620838212",
-  "publico": "masculino",
-  "preco": 159.49,
-  "cupom": {
-   "codigo": "MAISOFERTAS35",
-   "id": "73445",
-   "publicado": "2026-12-11T00:00:04-03:00",
-   "ate": null
-  }
+  "id": "3361746",
+  "quando": "2026-12-28T19:40:06.428736",
+  "titulo": "Projetor PFL5211 Full HD 5200lm Branco Intelbras 127220V",
+  "texto": "*Projetor PFL5211 Full HD 5200lm Branco Intelbras 127/220V*\n\nDe ~R$1148~\nPor *R$974* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1aMYpWn\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_830137-MLA123563422163_122026-P.webp",
+  "link": "https://meli.la/1aMYpWn",
+  "produto": "MLB49756297",
+  "publico": null,
+  "preco": 973.83,
+  "cupom": null
+ },
+ {
+  "id": "3361735",
+  "quando": "2026-12-28T19:40:22.372784",
+  "titulo": "Tablet Lenovo Tab 10.1 Wifi 5 64gb 4gb De Ram Android 14 Cinza",
+  "texto": "*Tablet Lenovo Tab 10.1¨ Wifi 5 64gb 4gb De Ram Android 14 Cinza*\n\nDe ~R$1899~\nPor *R$919* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/14WEGJo",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684905-MLA106055190360_022026-P.webp",
+  "link": "https://meli.la/14WEGJo",
+  "produto": "MLB56676058",
+  "publico": null,
+  "preco": 919.08,
+  "cupom": null
  }
 ]
