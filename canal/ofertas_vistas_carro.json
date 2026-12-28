@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T16:03:25.300110",
+  "quando": "2026-12-28T16:33:44.793341",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -619,7 +619,8 @@
    "120363434791668964@g.us": "Psq6ZQmWvSR61Dc-wuIBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L78smKCLd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+  "conferido": "2026-12-28T16:35:08.265930"
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -1725,17 +1726,23 @@
   "cupom": null
  },
  "shopee:58269277355": {
-  "quando": "2026-12-24T17:33:55.145222",
+  "quando": "2026-12-28T16:34:05.630742",
   "titulo": "Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/7Ag9lFKXqt",
+  "link": "https://s.shopee.com.br/7fcWfcPj4R",
   "publico": null,
   "produto": "shopee:58269277355",
   "preco": 21.99,
   "shopee": [
    1921399168,
    58269277355
-  ]
+  ],
+  "msg": "PsqkLgU.bRfcgoo-wr8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqkLgU.bRfcgoo-wr8Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcWfcPj4R",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1"
  },
  "3354861": {
   "quando": "2026-12-24T18:03:49.995061",
@@ -1828,7 +1835,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwhe4AEuz",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-28T13:34:43.384770"
+  "conferido": "2026-12-28T16:35:08.635076"
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -1915,14 +1922,7 @@
   "publico": null,
   "produto": "MLB2116892275",
   "preco": 2514.0,
-  "cupom": null,
-  "msg": "PspXLG2vuXn2HV0-wt4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspXLG2vuXn2HV0-wt4Bq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Kit Par Pneu Pirelli Scorpion Rally Ktm Ibex 450 Africa Twin*\n\nDe ~R$3309~\nPor *R$2514* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2So6epg",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_960401-MLB121309423476_122026-P.webp",
-  "conferido": "2026-12-27T15:05:35.808231"
+  "cupom": null
  },
  "3355972": {
   "quando": "2026-12-25T17:33:50.794379",
