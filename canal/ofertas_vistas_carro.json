@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T15:33:43.343235",
+  "quando": "2026-12-28T16:03:25.300110",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1906,14 +1906,7 @@
   "publico": null,
   "produto": "MLB37641074",
   "preco": 124.02,
-  "cupom": null,
-  "msg": "PsoMQ90HQaZg08o-wrMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoMQ90HQaZg08o-wrMBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Kit 4 Alto Falantes Coaxiais 6 Bomber Montadoras 200w Rms Cor Preto*\n\nDe ~R$159~\nPor *R$124* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1AQ63ca\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_612627-MLA99442463656_112025-P.webp",
-  "conferido": "2026-12-27T09:34:59.799173"
+  "cupom": null
  },
  "3356253": {
   "quando": "2026-12-25T16:33:58.087540",
@@ -2483,7 +2476,8 @@
    "120363434791668964@g.us": "PsoC1MHOpU61_G8-wkUBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Chuva Polaina Impermeável Galocha Capa Moto Motoboy Preto 42/43*\n\nDe ~R$59~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1okwFdA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682704-MLB121236704820_122026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682704-MLB121236704820_122026-P.webp",
+  "conferido": "2026-12-28T16:04:28.766217"
  },
  "3360205": {
   "quando": "2026-12-28T11:34:25.998922",
@@ -2539,5 +2533,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pulverizador Elétrico Recarregável Alta Pressão Ideal Para Lavagem Automotiva Limpeza Jardim Híbrido*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n🎟️ Cupom: *ECONOMIACOMMELI30*\n\n👉 *Pegar promoção:* https://meli.la/2Nao7GU",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612500-MLA116321886117_082026-P.webp"
+ },
+ "3361072": {
+  "quando": "2026-12-28T16:03:25.980583",
+  "titulo": "Compressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável",
+  "link": "https://meli.la/1tiywFt",
+  "publico": null,
+  "produto": "MLB61376192",
+  "preco": 69.99,
+  "cupom": null,
+  "msg": "PsrJlGlPHZ4cW1M-wpwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrJlGlPHZ4cW1M-wpwBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Compressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável Para Pneus De Bicicleta Moto Carro Bolas Infláveis*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tiywFt\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_673819-MLA112851730885_062026-P.webp"
  }
 }
