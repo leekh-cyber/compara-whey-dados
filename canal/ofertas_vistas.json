@@ -1,26 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T18:00:35.352288",
+  "quando": "2026-12-28T18:28:41.961445",
   "titulo": "ultima rodada da nuvem"
- },
- "3274887": {
-  "quando": "2026-11-28T18:30:28.996325",
-  "titulo": "Smartwatch W11 Pro 46mm AMOLED GPS IP68 1GB + 2 Pulseiras",
-  "loja": "shopee"
- },
- "3274906": {
-  "quando": "2026-11-28T18:30:30.910293",
-  "titulo": "Kit Meia Sapatilha Antiderrapante (Tam. 2 a 10 anos)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3qP2NqsLQx",
-  "publico": null,
-  "produto": "shopee:15457501449",
-  "preco": 22.9,
-  "shopee": [
-   400477897,
-   15457501449
-  ],
-  "cupom": null
  },
  "3274841": {
   "quando": "2026-11-28T18:31:46.495880",
@@ -23991,15 +23972,7 @@
   "shopee": [
    601021305,
    44503561166
-  ],
-  "msg": "PsqVTFu1JGttnGM-wnUBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqVTFu1JGttnGM-wnUBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoSgqdJEupqkv8-1wYBq53iqHP95g-Cks"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Climatizador Ar Ventisol Portátil Turbo Evaporativo 16 Litros 5 em 1 Umidificador CLIN16PRO 130W*\n\nDe ~R$799~\nA partir de *R$480* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJmzbgWG3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mim06zyx9ji900",
-  "conferido": "2026-12-27T16:34:21.923573"
+  ]
  },
  "3356376": {
   "quando": "2026-12-25T18:32:41.433157",
@@ -26741,7 +26714,8 @@
    "120363411869793766@newsletter": "Pso7Xxvo8W_R1_U-1.4Bq53iqHP95g-CtU"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Caminha Redonda Pets Sherpa Cachorro e Gatos Macia Quente Confortável Pele de Carneiro Cama Pet - Pequena Média e Grande*\n\nDe ~R$45~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L790ppoTt",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms5i12u2jw932d"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-ms5i12u2jw932d",
+  "conferido": "2026-12-28T18:31:33.797060"
  },
  "3360633": {
   "quando": "2026-12-28T15:32:09.271412",
@@ -26934,5 +26908,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Umidificador de Ar 2,5L Elétrico Difusor Ambiente Ultrassônico Bivolt Branco Importway Iwele063br*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2DCN44P",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616463-MLA112061118650_062026-P.webp"
+ },
+ "shopee:19672264732": {
+  "quando": "2026-12-28T18:29:17.823857",
+  "titulo": "Capa Cortina Proteção Solar Janela Carro Quebra Sol Cortina Blackout para Carro Proteja seu Bebe",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/60UIoT0vDq",
+  "publico": null,
+  "produto": "shopee:19672264732",
+  "preco": 19.85,
+  "shopee": [
+   551450284,
+   19672264732
+  ],
+  "msg": "PsrehvuIDDiQAAE-wjgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrehvuIDDiQAAE-wjgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr0w9Yw6A36IpQ-108Bq53iqHP95g-CuE"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa Cortina Proteção Solar Janela Carro Quebra Sol Cortina Blackout para Carro Proteja seu Bebe*\n\nDe ~R$35~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60UIoT0vDq",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr6x0quc8"
+ },
+ "3360309": {
+  "quando": "2026-12-28T18:30:27.874131",
+  "titulo": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+  "link": "https://meli.la/17wVkZP",
+  "publico": "feminino",
+  "produto": "MLB4240314159",
+  "preco": 29.99,
+  "cupom": null,
+  "msg": "PsogellMWLdqs78-wjkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsogellMWLdqs78-wjkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrTEbZ7cytX5nA-19ABq53iqHP95g-CuI"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Calça Legging Fitness Zero Transparência Cintura Alta Koenig*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17wVkZP",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.webp"
  }
 }
