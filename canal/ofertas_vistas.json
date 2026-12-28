@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T13:30:34.055163",
+  "quando": "2026-12-28T14:00:40.347262",
   "titulo": "ultima rodada da nuvem"
  },
  "3273937": {
@@ -23917,15 +23917,7 @@
   "shopee": [
    1545872929,
    22794880529
-  ],
-  "msg": "PspNGT0sdoXycHE-wsEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspNGT0sdoXycHE-wsEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrvrpjQ_OqhTxs-17IBq53iqHP95g-Cjk"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Frigideira Elétrica Antiaderente Grill Portátil 110V 220V Panela Elétrica Chapa Grill para Cozinha*\n\nDe ~R$190~\nPor *R$95* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmskmMXmA",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82628-mlrsx0ckeq6806",
-  "conferido": "2026-12-27T13:03:19.240073"
+  ]
  },
  "3352423": {
   "quando": "2026-12-25T14:02:12.882137",
@@ -23934,15 +23926,7 @@
   "publico": "masculino",
   "produto": "MLB4034443441",
   "preco": 226.22,
-  "cupom": null,
-  "msg": "PsrKA5mIgCPGBi4-wvYBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrKA5mIgCPGBi4-wvYBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspitFX4285sWl4-1.QBq53iqHP95g-Cjo"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Tênis Hocks Flat Core Classic Black Unissex | Preto + Nf*\n\nDe ~R$309~\nPor *R$226* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KpjaKR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782813-MLB113247920692_072026-P.webp",
-  "conferido": "2026-12-27T10:03:19.102769"
+  "cupom": null
  },
  "shopee:21198286873": {
   "quando": "2026-12-25T14:30:59.900424",
@@ -26669,7 +26653,8 @@
    "120363411869793766@newsletter": "PsrHjT7Uvwh8GI4-10sBq53iqHP95g-CsM"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vmuqbvccz",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938",
+  "conferido": "2026-12-28T14:03:27.869184"
  },
  "3359056": {
   "quando": "2026-12-28T11:03:16.297235",
@@ -26871,5 +26856,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Travesseiros 70x50 Antialérgico Lavável Fibra Siliconada Toque de Pluma de Ganso Oaktex Cor Branco*\n\nDe ~R$63~\nPor *R$36* 🔥\n\n🎟️ Cupom: *LEVEAGORA35*\n💸 Com o cupom: *R$23*\n\n👉 *Pegar promoção:* https://meli.la/2gcCrEE\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774639-MLA100083759943_122025-P.webp"
+ },
+ "shopee:21099702664": {
+  "quando": "2026-12-28T14:01:07.039709",
+  "titulo": "Carregador Rápido Compativel 11 12 13 14 Pro Max X Xr Xs Completo 20W Lightning",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LEbipGPPU",
+  "publico": null,
+  "produto": "shopee:21099702664",
+  "preco": 39.9,
+  "shopee": [
+   1486046321,
+   21099702664
+  ],
+  "msg": "Psp_T0IoHmIFgWM-wlsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp_T0IoHmIFgWM-wlsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq3XKcFGFBGmc0-1_sBq53iqHP95g-Cs8"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carregador Rápido Compativel 11 12 13 14 Pro Max X Xr Xs Completo 20W Lightning*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEbipGPPU",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb3rlvsu6f744"
+ },
+ "3360844": {
+  "quando": "2026-12-28T14:02:19.587636",
+  "titulo": "Piscina inflavel redonda jilong avenli de 1000 l, azul com kit reparo",
+  "link": "https://meli.la/15TJBW1",
+  "publico": null,
+  "produto": "MLB55911008",
+  "preco": 144.88,
+  "cupom": null,
+  "msg": "PspCOkrrnTWmgJk-wgABq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspCOkrrnTWmgJk-wgABq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqSk1LkONaSyKM-1wQBq53iqHP95g-CtA"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Piscina Inflável Redonda Jilong Avenli de 1000 L, Azul com Kit Reparo*\n\nDe ~R$204~\nPor *R$145* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15TJBW1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_867960-MLB121991004990_122026-P.webp"
  }
 }
