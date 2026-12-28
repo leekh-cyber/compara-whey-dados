@@ -496,18 +496,6 @@
   "cupom": null
  },
  {
-  "id": "3361122",
-  "quando": "2026-12-28T15:35:07.346611",
-  "titulo": "Chinelo Aramis Malaga 2",
-  "texto": "*Chinelo Aramis Malaga 2 Casual Praia Piscina Passeio Diário Preto 40 Br*\n\nDe ~R$179~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/12vc7kN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_798458-MLB118118686021_092026-P.webp",
-  "link": "https://meli.la/12vc7kN",
-  "produto": "MLB5282246651",
-  "publico": "masculino",
-  "preco": 90.38,
-  "cupom": null
- },
- {
   "id": "3361138",
   "quando": "2026-12-28T15:35:48.002658",
   "titulo": "Tênis New Balance Fresh Foam Arishiv4 Casual Confortável",
@@ -517,6 +505,18 @@
   "produto": "MLB5138215225",
   "publico": "masculino",
   "preco": 229.38,
+  "cupom": null
+ },
+ {
+  "id": "3361213",
+  "quando": "2026-12-28T16:10:05.361802",
+  "titulo": "Tênis Feminino Ramarim Fly High Branco - Original",
+  "texto": "*Tênis Feminino Ramarim Fly High Branco - Original*\n\nDe ~R$249~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jM9ceN\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_997676-MLB123065555661_122026-P.webp",
+  "link": "https://meli.la/1jM9ceN",
+  "produto": "MLB4635950440",
+  "publico": "feminino",
+  "preco": 117.45,
   "cupom": null
  }
 ]
