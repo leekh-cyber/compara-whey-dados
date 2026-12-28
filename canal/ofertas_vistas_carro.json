@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T12:34:07.575401",
+  "quando": "2026-12-28T13:03:27.110988",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1874,14 +1874,7 @@
   "publico": null,
   "produto": "MLB7572740982",
   "preco": 368.0,
-  "cupom": null,
-  "msg": "Psrf7hwrAcLZXRI-wmsBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psrf7hwrAcLZXRI-wmsBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Moto Fechado Peels Icon Preto Masculino Feminino Marsala Ekko Fosco 57/58*\n\nDe ~R$665~\nPor *R$368* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1DGYcnV",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_933526-MLB123139361529_122026-P.webp",
-  "conferido": "2026-12-27T09:05:16.518870"
+  "cupom": null
  },
  "3353428": {
   "quando": "2026-12-25T13:34:02.665902",
@@ -2518,5 +2511,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pneu General By Continental Aro 14 175/65r14 82t Tl Altimax*\n\nDe ~R$382~\nPor *R$288* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2oVQ616\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602842-MLB115823165103_082026-P.webp"
+ },
+ "3360569": {
+  "quando": "2026-12-28T13:03:28.013126",
+  "titulo": "Rastreador Veicular Gps Com Chip E Aplicativo Em Tempo Real!",
+  "link": "https://meli.la/1tjkV5m",
+  "publico": null,
+  "produto": "MLB3978975423",
+  "preco": 70.0,
+  "cupom": {
+   "codigo": "VALEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoIiA5AVpM.Mak-wuMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoIiA5AVpM.Mak-wuMBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Rastreador Veicular Gps Com Chip E Aplicativo Em Tempo Real! Preto*\n\nPor *R$70* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$45*\n\n👉 *Pegar promoção:* https://meli.la/1tjkV5m",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681316-MLB117108251302_102026-P.webp"
  }
 }
