@@ -197,18 +197,6 @@
   "cupom": null
  },
  {
-  "id": "3360205",
-  "quando": "2026-12-28T10:20:16.479045",
-  "titulo": "Pneu General By Continental Aro 14 17565r14 82t Tl Altimax",
-  "texto": "*Pneu General By Continental Aro 14 175/65r14 82t Tl Altimax*\n\nDe ~R$382~\nPor *R$288* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2oVQ616\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602842-MLB115823165103_082026-P.webp",
-  "link": "https://meli.la/2oVQ616",
-  "produto": "MLB4762758959",
-  "publico": null,
-  "preco": 287.87,
-  "cupom": null
- },
- {
   "id": "3360363",
   "quando": "2026-12-28T11:30:54.180421",
   "titulo": "Capa Banco De Moto Térmica Impermeável Titan Cg 125 150 160 Preto",
@@ -219,5 +207,22 @@
   "publico": null,
   "preco": 22.9,
   "cupom": null
+ },
+ {
+  "id": "3360569",
+  "quando": "2026-12-28T12:05:17.405810",
+  "titulo": "Rastreador Veicular Gps Com Chip E Aplicativo Em Tempo Real!",
+  "texto": "*Rastreador Veicular Gps Com Chip E Aplicativo Em Tempo Real! Preto*\n\nPor *R$70* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$45*\n\n👉 *Pegar promoção:* https://meli.la/1tjkV5m",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681316-MLB117108251302_102026-P.webp",
+  "link": "https://meli.la/1tjkV5m",
+  "produto": "MLB3978975423",
+  "publico": null,
+  "preco": 70.0,
+  "cupom": {
+   "codigo": "VALEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
