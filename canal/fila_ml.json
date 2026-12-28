@@ -472,18 +472,6 @@
   "cupom": null
  },
  {
-  "id": "3360309",
-  "quando": "2026-12-28T10:55:36.140339",
-  "titulo": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-  "texto": "*Calça Legging Fitness Zero Transparência Cintura Alta Koenig*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17wVkZP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.webp",
-  "link": "https://meli.la/17wVkZP",
-  "produto": "MLB4240314159",
-  "publico": "feminino",
-  "preco": 29.99,
-  "cupom": null
- },
- {
   "id": "3360975",
   "quando": "2026-12-28T15:00:42.126898",
   "titulo": "Relógio Mondaine Masculino Esportivo Prateado E Preto Com Pulseira De Silicone",
@@ -518,5 +506,22 @@
   "publico": "feminino",
   "preco": 36.99,
   "cupom": null
+ },
+ {
+  "id": "3361665",
+  "quando": "2026-12-28T19:05:04.969293",
+  "titulo": "Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3",
+  "texto": "*Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3 Preto Geométrico*\n\nDe ~R$318~\nPor *R$159* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$104*\n\n👉 *Pegar promoção:* https://meli.la/1fpcDyP",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_770952-MLB113555553132_072026-P.webp",
+  "link": "https://meli.la/1fpcDyP",
+  "produto": "MLB6620838212",
+  "publico": "masculino",
+  "preco": 159.49,
+  "cupom": {
+   "codigo": "MAISOFERTAS35",
+   "id": "73445",
+   "publicado": "2026-12-11T00:00:04-03:00",
+   "ate": null
+  }
  }
 ]
