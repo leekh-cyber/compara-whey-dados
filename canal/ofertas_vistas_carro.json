@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T17:04:34.525943",
+  "quando": "2026-12-28T17:34:20.833347",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1931,14 +1931,7 @@
   "publico": null,
   "produto": "MLB24701591",
   "preco": 347.0,
-  "cupom": null,
-  "msg": "Psp3KATL.AJEOVM-wpkBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psp3KATL.AJEOVM-wpkBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Capacete Peels Icon Fast Modelo Feminino E Masculino Cor Verde Água Fosco com Rosa Tamanho do capacete 58*\n\nDe ~R$479~\nPor *R$347* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uunBMR\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_742796-MLA99408715590_112025-P.webp",
-  "conferido": "2026-12-27T15:05:38.604955"
+  "cupom": null
  },
  "3355988": {
   "quando": "2026-12-25T18:03:56.794083",
@@ -2492,7 +2485,8 @@
    "120363434791668964@g.us": "PsqPEN2UdUe5Adk-wooBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pneu General By Continental Aro 14 175/65r14 82t Tl Altimax*\n\nDe ~R$382~\nPor *R$288* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2oVQ616\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602842-MLB115823165103_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_602842-MLB115823165103_082026-P.webp",
+  "conferido": "2026-12-28T17:35:24.676649"
  },
  "3360569": {
   "quando": "2026-12-28T13:03:28.013126",
@@ -2548,5 +2542,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Compressor De Ar Mini Bomba Calibrador De Ar Portátil Recarregável Para Pneus De Bicicleta Moto Carro Bolas Infláveis*\n\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1tiywFt\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_673819-MLA112851730885_062026-P.webp"
+ },
+ "3361406": {
+  "quando": "2026-12-28T17:34:21.558456",
+  "titulo": "Trava De Segurança Para Capacete De Moto E Bike Com 2 Chaves",
+  "link": "https://meli.la/24tff1R",
+  "publico": null,
+  "produto": "MLB4132126769",
+  "preco": 21.99,
+  "cupom": null,
+  "msg": "PspV4tdCwWIKLK0-wkQBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspV4tdCwWIKLK0-wkQBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Trava De Segurança Para Capacete De Moto E Bike Com 2 Chaves*\n\nDe ~R$29~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/24tff1R",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_837385-MLB117596189868_102026-P.webp"
  }
 }
