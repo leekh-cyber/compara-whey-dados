@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T08:35:00.094014",
+  "quando": "2026-12-28T09:04:37.751262",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -941,7 +941,8 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Amortecedor Nmax 160 2017 2018 2019 Original Gp7*\n\nDe ~R$189~\nPor *R$137* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Wmrp5X",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925120-MLB74998483141_032024-P.webp",
-  "conferido": "2026-12-27T22:30:48.270346"
+  "conferido": "2026-12-28T09:06:09.335877",
+  "encerrada": "2026-12-28T09:06:15.980649"
  },
  "3340249": {
   "quando": "2026-12-26T18:04:23.610406",
@@ -1640,17 +1641,23 @@
   "cupom": null
  },
  "shopee:22294531585": {
-  "quando": "2026-12-24T10:03:57.870642",
+  "quando": "2026-12-28T09:04:59.673245",
   "titulo": "Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/9Kkdq7uHH3",
+  "link": "https://s.shopee.com.br/gSlpug3NB",
   "publico": null,
   "produto": "shopee:22294531585",
   "preco": 15.99,
   "shopee": [
    1576335074,
    22294531585
-  ]
+  ],
+  "msg": "PsoMZ82K5IM.f2U-wrgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoMZ82K5IM.f2U-wrgBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pastilha Limpa Para-brisa Automotivo Concentrada Tablete Efervescente Limpador de Vidro Carro Rende 4L Kit 5/10 Unidades*\n\nDe ~R$25~\nA partir de *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSlpug3NB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-muaa0wcgczr76c"
  },
  "3354366": {
   "quando": "2026-12-24T10:33:26.617902",
@@ -1800,14 +1807,7 @@
   "publico": null,
   "produto": "MLB62564330",
   "preco": 42.9,
-  "cupom": null,
-  "msg": "Psq1L0qWNgw38NY-whgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq1L0qWNgw38NY-whgBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Carregador de Bateria 12V 6A Bivolt Inteligente Carro Moto Caminhão Automotivo 4Ah a 100Ah Com Função Reparo Display Digital Proteção Carga Emergencia Portátil Resistente Eficiente Multifuncional*\n\nDe ~R$89~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Bn58w8\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_892828-MLA122304393953_112026-P.webp",
-  "conferido": "2026-12-26T22:31:20.484837"
+  "cupom": null
  },
  "shopee:58257784255": {
   "quando": "2026-12-25T10:04:05.243490",
@@ -2399,7 +2399,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capacete Moto Fechado Masculino E Feminino Pro Tork R8 Fosco Cor Rosa Tamanho do capacete 60*\n\nDe ~R$209~\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2q2pWgk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704483-MLA99931780099_112025-P.webp",
-  "conferido": "2026-12-27T22:30:43.217465"
+  "conferido": "2026-12-28T09:06:06.441951"
  },
  "3359059": {
   "quando": "2026-12-27T17:33:15.060181",
@@ -2492,7 +2492,8 @@
    "120363434791668964@g.us": "Pspm27RCZYpOLws-wn0Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo Cor Preto*\n\nPor *R$150* 🔥\n\n🎟️ Cupom: *MILIKBS*\n💸 Com o cupom: *R$135*\n\n👉 *Pegar promoção:* https://meli.la/16UvcL8",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.webp",
+  "conferido": "2026-12-28T09:06:03.616433"
  },
  "3359405": {
   "quando": "2026-12-28T08:35:00.715236",
