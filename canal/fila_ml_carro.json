@@ -289,5 +289,34 @@
   "publico": null,
   "preco": 52.99,
   "cupom": null
+ },
+ {
+  "id": "3362009",
+  "quando": "2026-12-28T21:25:07.018142",
+  "titulo": "Bolsa Caixa Organizar Porta Malas Multiuso Veicular Cinza Cinza",
+  "texto": "*Bolsa Caixa Organizar Porta Malas Multiuso Veicular Cinza Cinza*\n\nDe ~R$52~\nPor *R$40* 🔥\n\n🎟️ Cupom: *PEGUEISEU*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2F85X7J",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_886078-MLB107431763766_032026-P.webp",
+  "link": "https://meli.la/2F85X7J",
+  "produto": "MLB4499702247",
+  "publico": null,
+  "preco": 39.99,
+  "cupom": {
+   "codigo": "PEGUEISEU",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3362004",
+  "quando": "2026-12-28T21:25:15.514156",
+  "titulo": "Cera Líquida Carnaúba Spray Vonixx Native Para Carros 500ml",
+  "texto": "*Cera Líquida Carnaúba Spray Vonixx Native Para Carros 500ml*\n\nDe ~R$71~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FATu2Y",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964132-MLA99926490513_112025-P.webp",
+  "link": "https://meli.la/1FATu2Y",
+  "produto": "MLB22864876",
+  "publico": null,
+  "preco": 35.29,
+  "cupom": null
  }
 ]
