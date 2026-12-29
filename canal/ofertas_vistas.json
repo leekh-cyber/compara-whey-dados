@@ -1,12 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T13:00:40.477077",
+  "quando": "2026-12-29T13:30:35.023838",
   "titulo": "ultima rodada da nuvem"
- },
- "3276597": {
-  "quando": "2026-11-29T13:30:32.884106",
-  "titulo": "Ar Condicionado Split Midea Inverter 24.000 BTU",
-  "loja": "shopee"
  },
  "3276661": {
   "quando": "2026-11-29T14:00:38.501221",
@@ -24083,15 +24078,7 @@
   "shopee": [
    252209534,
    58221671938
-  ],
-  "msg": "Psqoh6ZbRTXIInQ-wpMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqoh6ZbRTXIInQ-wpMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqxwNbrUNQB_Do-1y0Bq53iqHP95g-Cmk"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lanterna Mais Forte Do Mundo Ultra Potente Sitio Fazenda T9 P90 Forte Longo Alcance Recarregável Pesca Camping 63*\n\nDe ~R$53~\nA partir de *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJoFsVAUg",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259q-muuu7qnez8jkc8",
-  "conferido": "2026-12-28T13:03:25.563139"
+  ]
  },
  "shopee:22794940563": {
   "quando": "2026-12-26T13:32:26.155792",
@@ -24104,15 +24091,7 @@
   "shopee": [
    1624940780,
    22794940563
-  ],
-  "msg": "PsqcgQaQ4wfQa3k-wgIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqcgQaQ4wfQa3k-wgIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqNgCALjaTWGj0-13IBq53iqHP95g-Cmo"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*10-20 Pçs Isca Artificial Flexível Para Pesca De Camarão Com Anzóis*\n\nDe ~R$38~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEYV4gnyh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mnwhypx672td1a",
-  "conferido": "2026-12-28T13:03:25.779848"
+  ]
  },
  "shopee:22099685820": {
   "quando": "2026-12-26T14:01:16.715658",
@@ -26834,7 +26813,8 @@
    "120363411869793766@newsletter": "Psp1aHM.aydKZLQ-1zwBq53iqHP95g-CvU"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Extratora Higienizadora Portátil  Borrifa Esfrega e Extrai Sujeira Colchão Sofá W3 1450W Wap*\n\nDe ~R$905~\nPor *R$543* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLKiaUQ6N",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn7-lqeu1vzxvsrqba",
+  "conferido": "2026-12-29T13:34:24.395926"
  },
  "3359234": {
   "quando": "2026-12-29T10:33:40.374380",
@@ -27053,5 +27033,55 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Micro-ondas Continental Branco 34 Litros com Função Descongelar MC34B*\n\nDe ~R$827~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFroZU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_975430-MLA95942613943_102025-P.webp"
+ },
+ "cupom:OFERTACOMDESCONTO25": {
+  "quando": "2026-12-29T13:30:38.886816",
+  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
+  "id": "73981",
+  "publicado": "2026-12-29T00:00:04-03:00",
+  "ate": null,
+  "msg": "PsqYCjPuJmiIjE0-whkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqYCjPuJmiIjE0-whkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psrk5w6BCF2uebo-12cBq53iqHP95g-CwI"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *OFERTACOMDESCONTO25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "shopee:44507228624": {
+  "quando": "2026-12-29T13:32:06.164486",
+  "titulo": "Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/8AYoevkwKH",
+  "publico": null,
+  "produto": "shopee:44507228624",
+  "preco": 24.99,
+  "shopee": [
+   818186604,
+   44507228624
+  ],
+  "msg": "PspM.5kRe2BtZaU-wvgBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspM.5kRe2BtZaU-wvgBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspqiNTS0ZOO7ZQ-17QBq53iqHP95g-CwM"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico*\n\nDe ~R$40~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYoevkwKH",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mwk2htc6rdoh27"
+ },
+ "3363553": {
+  "quando": "2026-12-29T13:33:17.491084",
+  "titulo": "Cômoda 5 Gavetas Para Quarto Adulto Solteiro Com Nicho Pés Corrediças Telescópicas Multiuso Organizadora De Roupas Cor Branco",
+  "link": "https://meli.la/1zkPQfk",
+  "publico": null,
+  "produto": "MLB47797943",
+  "preco": 271.5,
+  "cupom": null,
+  "msg": "PsrXkWcaP8xtrL4-wiQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrXkWcaP8xtrL4-wiQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrhDYgHOyGRGP8-10QBq53iqHP95g-CwQ"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cômoda 5 Gavetas Para Quarto Adulto Solteiro Com Nicho Pés Corrediças Telescópicas Multiuso Organizadora De Roupas Cor Branco*\n\nPor *R$272* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zkPQfk\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732212-MLA119120014346_112026-P.webp"
  }
 }
