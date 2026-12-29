@@ -1,17 +1,5 @@
 [
  {
-  "id": "3357957",
-  "quando": "2026-12-27T12:57:25.793884",
-  "titulo": "Líquido Arrefecimento Motul Motocool Radiador 2 Frascos",
-  "texto": "*Líquido Arrefecimento Motul Motocool Radiador 2 Frascos*\n\nDe ~R$131~\nPor *R$96* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2EJV2nX",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_934162-MLA99426328014_112025-P.webp",
-  "link": "https://meli.la/2EJV2nX",
-  "produto": "MLB37156292",
-  "publico": null,
-  "preco": 96.29,
-  "cupom": null
- },
- {
   "id": "3357943",
   "quando": "2026-12-27T13:33:19.938466",
   "titulo": "Capacete Moto Esportivo Mx2 Storm Brilhante Vis Transparente Grafite 5758",
@@ -224,20 +212,32 @@
   }
  },
  {
-  "id": "3363417",
-  "quando": "2026-12-29T12:35:05.727479",
-  "titulo": "Kit 6 Pano Microfibra Automotivo Lavar Limpeza Carro Moto",
-  "texto": "*Kit 6 Pano Microfibra Automotivo Lavar Limpeza Carro Moto*\n\nDe ~R$49~\nPor *R$35* 🔥\n\n🎟️ Cupom: *COMPRAS*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/2z8n9mZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_780030-MLB116317694621_082026-P.webp",
-  "link": "https://meli.la/2z8n9mZ",
-  "produto": "MLB4217264847",
+  "id": "3363585",
+  "quando": "2026-12-29T13:07:51.771018",
+  "titulo": "Kit Compressor de Ar Compacto 150 Psi + Auxiliar de Partida + Powerbank",
+  "texto": "*Mini Compressor de Ar Digital B&G Portátil para Carro, Moto e Bicicleta com Power Bank*\n\nDe ~R$259~\nPor *R$168* 🔥\n\n🎟️ Cupom: *MEGADESCONTO*\n💸 Com o cupom: *R$137*\n\n👉 *Pegar promoção:* https://meli.la/2daRUMX",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632733-MLA116076712096_092026-P.webp",
+  "link": "https://meli.la/2daRUMX",
+  "produto": "MLB53921316",
   "publico": null,
-  "preco": 34.99,
+  "preco": 167.99,
   "cupom": {
-   "codigo": "COMPRAS",
+   "codigo": "MEGADESCONTO",
    "id": null,
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3362832",
+  "quando": "2026-12-29T13:08:30.878497",
+  "titulo": "Suporte Reforço De Aço Placa Mercosul Moto + Lacre Antifurto",
+  "texto": "*Suporte Reforço De Aço Placa Mercosul Moto + Lacre Antifurto*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1rGBgnc\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_675412-MLB105024408094_012026-P.webp",
+  "link": "https://meli.la/1rGBgnc",
+  "produto": "MLB4914289172",
+  "publico": null,
+  "preco": 23.94,
+  "cupom": null
  }
 ]
