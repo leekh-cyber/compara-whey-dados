@@ -1,5 +1,78 @@
 {
-  "atualizado": "2026-12-25T13:36-03:00",
+  "atualizado": "2026-12-29T00:42-03:00",
   "fonte": "Promobit",
-  "cupons": []
+  "cupons": [
+    {
+      "codigo": "POUPAAGORA35",
+      "pct": 35,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    },
+    {
+      "codigo": "LEVEAGORA35",
+      "pct": 35,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    },
+    {
+      "codigo": "PRECOESPECIAL30",
+      "pct": 30,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    },
+    {
+      "codigo": "OFERTACOMDESCONTO25",
+      "pct": 25,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    },
+    {
+      "codigo": "PRECINHO22",
+      "pct": 22,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    },
+    {
+      "codigo": "QUEROPROMOS20",
+      "pct": 20,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-29T00:00-03:00"
+    }
+  ]
 }
