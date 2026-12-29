@@ -1,29 +1,5 @@
 [
  {
-  "id": "3359120",
-  "quando": "2026-12-27T17:36:38.046959",
-  "titulo": "Tenis Kappa Run 200 Original Caminhada Academia",
-  "texto": "*Tênis Kappa Run 200 Original Caminhada Academia*\n\nDe ~R$169~\nPor *R$99* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KBkhsN\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_852419-MLB97073558744_112025-P.webp",
-  "link": "https://meli.la/1KBkhsN",
-  "produto": "MLB4028845341",
-  "publico": "masculino",
-  "preco": 99.0,
-  "cupom": null
- },
- {
-  "id": "3359116",
-  "quando": "2026-12-27T17:37:03.657391",
-  "titulo": "Lixeira Inteligente De Abertura Sensorial, Fechamento Automático, Isolamento De Odor, Resistente",
-  "texto": "*Lixeira inteligente de abertura sensorial, fechamento automático, isolamento de odor, resistente*\n\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QiVPtf",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716341-MLA123302766041_122026-P.webp",
-  "link": "https://meli.la/2QiVPtf",
-  "produto": "MLB86873808",
-  "publico": null,
-  "preco": 59.99,
-  "cupom": null
- },
- {
   "id": "3359144",
   "quando": "2026-12-27T18:12:26.737048",
   "titulo": "Pegboard Painel Organizador em MDF 59x34cm",
@@ -354,18 +330,6 @@
   }
  },
  {
-  "id": "3364367",
-  "quando": "2026-12-29T17:12:09.565673",
-  "titulo": "Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia",
-  "texto": "*Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia*\n\nDe ~R$74~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pvjBhm",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660884-MLB114532891838_082026-P.webp",
-  "link": "https://meli.la/1pvjBhm",
-  "produto": "MLB5221332016",
-  "publico": "masculino",
-  "preco": 54.9,
-  "cupom": null
- },
- {
   "id": "3364343",
   "quando": "2026-12-29T17:12:18.551646",
   "titulo": "Whey Protein Chocolate 450g Parmalat",
@@ -399,6 +363,59 @@
   "produto": "MLB4153099051",
   "publico": "masculino",
   "preco": 58.29,
+  "cupom": null
+ },
+ {
+  "id": "3364544",
+  "quando": "2026-12-29T17:47:09.844042",
+  "titulo": "Calca Legging Fitness Polo Wear",
+  "texto": "*Calça Legging Fitness Polo Wear*\n\nDe ~R$159~\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AyNuFM\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_755260-MLB114011579759_072026-P.webp",
+  "link": "https://meli.la/2AyNuFM",
+  "produto": "MLB4837332713",
+  "publico": "feminino",
+  "preco": 64.9,
+  "cupom": null
+ },
+ {
+  "id": "3364545",
+  "quando": "2026-12-29T17:47:17.054832",
+  "titulo": "Perfume Árabe Lattafa Fakhar Rose 100ml Feminino",
+  "texto": "*Perfume da Sereia - Lattafa Fakhar Rose Feminino Eau de parfum*\n\nPor *R$159* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1bngXpP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_750217-MLA114107455086_082026-P.webp",
+  "link": "https://meli.la/1bngXpP",
+  "produto": "MLB64151935",
+  "publico": "feminino",
+  "preco": 159.0,
+  "cupom": null
+ },
+ {
+  "id": "3364512",
+  "quando": "2026-12-29T17:47:22.580858",
+  "titulo": "Creatina Monohidratada Pura 1kg Dark Lab Unidade Sem sabor",
+  "texto": "*Creatina Monohidratada 1kg 100% Pura - Dark Lab*\n\nDe ~R$159~\nPor *R$69* 🔥\n\n🎟️ Cupom: *QUEROPROMOS20* (20% OFF, até R$500)\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1coiN7g\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
+  "link": "https://meli.la/1coiN7g",
+  "produto": "MLB25929487",
+  "publico": null,
+  "preco": 68.99,
+  "cupom": {
+   "codigo": "QUEROPROMOS20",
+   "id": "73985",
+   "publicado": "2026-12-29T00:00:06-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3364542",
+  "quando": "2026-12-29T17:47:31.623225",
+  "titulo": "Brae Kit Divine Shampoo 250ml + Condicionador 250ml",
+  "texto": "*Brae Kit Divine Shampoo 250ml + Condicionador 250ml*\n\nPor *R$81* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zWNTir\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_643849-MLA99934079455_112025-P.webp",
+  "link": "https://meli.la/1zWNTir",
+  "produto": "MLB31010970",
+  "publico": null,
+  "preco": 80.91,
   "cupom": null
  }
 ]
