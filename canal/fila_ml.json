@@ -308,18 +308,6 @@
   "cupom": null
  },
  {
-  "id": "3364268",
-  "quando": "2026-12-29T16:37:13.906169",
-  "titulo": "Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia",
-  "texto": "*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "link": "https://meli.la/28quE5a",
-  "produto": "MLB3443829616",
-  "publico": "masculino",
-  "preco": 77.9,
-  "cupom": null
- },
- {
   "id": "3364267",
   "quando": "2026-12-29T16:38:24.527799",
   "titulo": "Kit 2 Shorts Linho Masculina Bermuda Estilo Mauricinho Leve",
@@ -364,5 +352,53 @@
    "publicado": null,
    "ate": null
   }
+ },
+ {
+  "id": "3364367",
+  "quando": "2026-12-29T17:12:09.565673",
+  "titulo": "Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia",
+  "texto": "*Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia*\n\nDe ~R$74~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pvjBhm",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660884-MLB114532891838_082026-P.webp",
+  "link": "https://meli.la/1pvjBhm",
+  "produto": "MLB5221332016",
+  "publico": "masculino",
+  "preco": 54.9,
+  "cupom": null
+ },
+ {
+  "id": "3364343",
+  "quando": "2026-12-29T17:12:18.551646",
+  "titulo": "Whey Protein Chocolate 450g Parmalat",
+  "texto": "*Whey Protein Chocolate 450g Parmalat*\n\nDe ~R$85~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sttQQT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613393-MLA99484849270_112025-P.webp",
+  "link": "https://meli.la/2sttQQT",
+  "produto": "MLB19930269",
+  "publico": null,
+  "preco": 56.24,
+  "cupom": null
+ },
+ {
+  "id": "3364129",
+  "quando": "2026-12-29T17:12:30.415748",
+  "titulo": "Tênis Fila Vector Feminino Esportivo Leve Conforto Diário",
+  "texto": "*Tênis Fila Vector Feminino Esportivo Leve Conforto Diário*\n\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Lp9uLK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_897657-MLB108420100281_032026-P.webp",
+  "link": "https://meli.la/1Lp9uLK",
+  "produto": "MLB4228693817",
+  "publico": "feminino",
+  "preco": 149.99,
+  "cupom": null
+ },
+ {
+  "id": "3364373",
+  "quando": "2026-12-29T17:12:37.698349",
+  "titulo": "Jaqueta Masculina Bomber Chimpa Com Zíper E Bolsos",
+  "texto": "*Jaqueta Masculina Bomber Chimpa Com Zíper E Bolsos*\n\nDe ~R$110~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FKSbD1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_963621-MLB106905856790_022026-P.webp",
+  "link": "https://meli.la/1FKSbD1",
+  "produto": "MLB4153099051",
+  "publico": "masculino",
+  "preco": 58.29,
+  "cupom": null
  }
 ]
