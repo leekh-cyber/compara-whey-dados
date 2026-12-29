@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T16:03:35.576009",
+  "quando": "2026-12-29T16:34:40.448905",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -445,7 +445,8 @@
    "120363434791668964@g.us": "PspZtVLfVVAi6m8-wnwBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder*\n\nDe ~R$61~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvD5biiKc",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771",
+  "conferido": "2026-12-29T16:36:06.814207"
  },
  "3334710": {
   "quando": "2026-12-20T13:03:51.620005",
@@ -1056,14 +1057,7 @@
   "shopee": [
    1898472593,
    58222398324
-  ],
-  "msg": "Psoptah2TxqQcoc-wnUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psoptah2TxqQcoc-wnUBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lavadora De Alta Pressão Recarregável Sem Fio 48V com 2 Baterias Linha Premium Para Carros, Moto e Jardins*\n\nDe ~R$207~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYk4k65p2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mv76wtj5kw02ca",
-  "conferido": "2026-12-28T15:06:01.119173"
+  ]
  },
  "shopee:22194549076": {
   "quando": "2026-12-20T15:34:11.213133",
@@ -1955,7 +1949,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfW3wzcTO",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49",
-  "conferido": "2026-12-29T13:04:55.643599"
+  "conferido": "2026-12-29T16:36:06.389340"
  },
  "shopee:58272113065": {
   "quando": "2026-12-26T19:03:42.032042",
@@ -2582,7 +2576,8 @@
    "120363434791668964@g.us": "PsqueL1E8v9PR1E-wlABq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cera Líquida Carnaúba Spray Vonixx Native Para Carros 500ml*\n\nDe ~R$71~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FATu2Y",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964132-MLA99926490513_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964132-MLA99926490513_112025-P.webp",
+  "conferido": "2026-12-29T16:36:07.058046"
  },
  "shopee:19397732017": {
   "quando": "2026-12-29T11:35:08.362356",
@@ -2661,5 +2656,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Eps-9450 Carregador De Bateria Inteligente 12v Automotivo Amarelo*\n\nDe ~R$78~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1bMGBTY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_883514-MLA115103227410_082026-P.webp"
+ },
+ "shopee:22094965111": {
+  "quando": "2026-12-29T16:35:03.379160",
+  "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AKdJRTasS2",
+  "publico": null,
+  "produto": "shopee:22094965111",
+  "preco": 29.68,
+  "shopee": [
+   1357069533,
+   22094965111
+  ],
+  "msg": "PsoLumaYsTvelUY-wpwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoLumaYsTvelUY-wpwBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nDe ~R$70~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdJRTasS2",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e"
  }
 }
