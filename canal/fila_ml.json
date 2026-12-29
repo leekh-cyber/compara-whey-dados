@@ -455,18 +455,6 @@
   "cupom": null
  },
  {
-  "id": "3364691",
-  "quando": "2026-12-29T18:57:30.860860",
-  "titulo": "Purificador Filtro De Água Consul Eletrônico Com Refrigeração Cpb33ab - Branco",
-  "texto": "*Purificador Filtro De Água Consul Eletrônico Com Refrigeração Cpb33ab - Branco*\n\nDe ~R$799~\nPor *R$534* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sPDPbJ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_891306-MLA111345371709_052026-P.webp",
-  "link": "https://meli.la/2sPDPbJ",
-  "produto": "MLB20199064",
-  "publico": null,
-  "preco": 533.51,
-  "cupom": null
- },
- {
   "id": "3364815",
   "quando": "2026-12-29T19:32:09.465018",
   "titulo": "Secadora De Roupas 12kg Wanke Comfort 12 Programas Branca Swsa120p",
@@ -476,18 +464,6 @@
   "produto": "MLB39020893",
   "publico": null,
   "preco": 1793.0,
-  "cupom": null
- },
- {
-  "id": "3364795",
-  "quando": "2026-12-29T19:32:16.545242",
-  "titulo": "Purificador de Água Latina Pa335 Eletrônico Refrigerado Branco Bivolt",
-  "texto": "*Purificador de Água Latina Pa335 Eletrônico Refrigerado Branco Bivolt*\n\nDe ~R$549~\nPor *R$455* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GY1StT",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_833097-MLA111403273898_052026-P.webp",
-  "link": "https://meli.la/2GY1StT",
-  "produto": "MLB28513267",
-  "publico": null,
-  "preco": 455.05,
   "cupom": null
  },
  {
@@ -512,6 +488,35 @@
   "produto": "MLB3824515417",
   "publico": "masculino",
   "preco": 58.99,
+  "cupom": null
+ },
+ {
+  "id": "3364879",
+  "quando": "2026-12-29T20:07:11.085735",
+  "titulo": "Bicicleta Aro 29 Absolute Nero 5 12v Freio Hidráulico Trava Azulbranco 15",
+  "texto": "*Bicicleta Aro 29 Absolute Nero 5 12v Freio Hidráulico Trava Azul/branco 15*\n\nDe ~R$2399~\nPor *R$1557* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$1168*\n\n👉 *Pegar promoção:* https://meli.la/2MJfN6j\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636219-MLA108241388128_032026-P.webp",
+  "link": "https://meli.la/2MJfN6j",
+  "produto": "MLB66825392",
+  "publico": null,
+  "preco": 1557.0,
+  "cupom": {
+   "codigo": "OFERTACOMDESCONTO25",
+   "id": "73981",
+   "publicado": "2026-12-29T00:00:04-03:00",
+   "ate": null
+  }
+ },
+ {
+  "id": "3364873",
+  "quando": "2026-12-29T20:07:20.226924",
+  "titulo": "Tênis Feminino Olympikus Delta 122",
+  "texto": "*Tênis Feminino Olympikus Delta 122*\n\nDe ~R$229~\nPor *R$102* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1JzRe8P\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_719573-MLB85642916761_062025-P.webp",
+  "link": "https://meli.la/1JzRe8P",
+  "produto": "MLB4470378431",
+  "publico": "feminino",
+  "preco": 101.64,
   "cupom": null
  }
 ]
