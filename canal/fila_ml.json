@@ -1,17 +1,5 @@
 [
  {
-  "id": "3359144",
-  "quando": "2026-12-27T18:12:26.737048",
-  "titulo": "Pegboard Painel Organizador em MDF 59x34cm",
-  "texto": "*Pegboard Premium Mdf Setup Gamer Home Office Preto Top Full*\n\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qasnuu",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_769104-MLA99970233331_112025-P.webp",
-  "link": "https://meli.la/2qasnuu",
-  "produto": "MLB56341864",
-  "publico": null,
-  "preco": 38.69,
-  "cupom": null
- },
- {
   "id": "3361735",
   "quando": "2026-12-28T19:40:22.372784",
   "titulo": "Tablet Lenovo Tab 10.1 Wifi 5 64gb 4gb De Ram Android 14 Cinza",
@@ -330,18 +318,6 @@
   }
  },
  {
-  "id": "3364343",
-  "quando": "2026-12-29T17:12:18.551646",
-  "titulo": "Whey Protein Chocolate 450g Parmalat",
-  "texto": "*Whey Protein Chocolate 450g Parmalat*\n\nDe ~R$85~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sttQQT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613393-MLA99484849270_112025-P.webp",
-  "link": "https://meli.la/2sttQQT",
-  "produto": "MLB19930269",
-  "publico": null,
-  "preco": 56.24,
-  "cupom": null
- },
- {
   "id": "3364129",
   "quando": "2026-12-29T17:12:30.415748",
   "titulo": "Tênis Fila Vector Feminino Esportivo Leve Conforto Diário",
@@ -416,6 +392,54 @@
   "produto": "MLB31010970",
   "publico": null,
   "preco": 80.91,
+  "cupom": null
+ },
+ {
+  "id": "3364565",
+  "quando": "2026-12-29T18:22:09.916400",
+  "titulo": "Porteiro Residencial Ipr 8010 PretoBranco Intelbras",
+  "texto": "*Porteiro Residencial Ipr 8010 Preto/Branco Intelbras*\n\nDe ~R$317~\nPor *R$169* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1VWRghq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_915528-MLA99931618165_112025-P.webp",
+  "link": "https://meli.la/1VWRghq",
+  "produto": "MLB38112373",
+  "publico": null,
+  "preco": 169.15,
+  "cupom": null
+ },
+ {
+  "id": "3364572",
+  "quando": "2026-12-29T18:22:17.639679",
+  "titulo": "Kit com 3 T-shirts Oversized Classic Algodao Clea Store",
+  "texto": "*Kit 3 T-shirts Oversized Classic Algodão Cléa Store*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pEVvfP\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_635641-MLB113144873198_072026-P.webp",
+  "link": "https://meli.la/2pEVvfP",
+  "produto": "MLB4187952579",
+  "publico": "masculino",
+  "preco": 129.9,
+  "cupom": null
+ },
+ {
+  "id": "3364624",
+  "quando": "2026-12-29T18:22:22.612632",
+  "titulo": "Perfume Natura Homem Evolutio 100ml",
+  "texto": "*Perfume Masculino Homem Evolut.io 100ml Natura*\n\nPor *R$187* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pkniAf",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956621-MLA120035417191_102026-P.webp",
+  "link": "https://meli.la/1pkniAf",
+  "produto": "MLB50275420",
+  "publico": "masculino",
+  "preco": 187.0,
+  "cupom": null
+ },
+ {
+  "id": "3364622",
+  "quando": "2026-12-29T18:22:30.255061",
+  "titulo": "Tênis Feminino Venture Tracer 2 Fila Casual E Academia",
+  "texto": "*Tênis Feminino Venture Tracer 2 Fila Casual E Academia*\n\nDe ~R$399~\nPor *R$240* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppa9Rg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_779974-MLB119519362550_112026-P.webp",
+  "link": "https://meli.la/1ppa9Rg",
+  "produto": "MLB7975017034",
+  "publico": "feminino",
+  "preco": 240.49,
   "cupom": null
  }
 ]
