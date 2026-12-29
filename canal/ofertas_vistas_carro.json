@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T19:03:40.993020",
+  "quando": "2026-12-29T19:33:16.714473",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1968,14 +1968,7 @@
   "shopee": [
    1866976757,
    56217949695
-  ],
-  "msg": "PspztjzmfKlTuLw-wmoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspztjzmfKlTuLw-wmoBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quebra sol para brisa carro protetor solar guarda chuva Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol para*\n\nDe ~R$58~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1qKphhV2",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mt7yl8xynhty8d",
-  "conferido": "2026-12-28T18:06:37.317044"
+  ]
  },
  "shopee:23294336245": {
   "quando": "2026-12-26T20:30:58.022716",
@@ -2698,5 +2691,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ddpai N1 Dual Câmera Veicular 1296p+1080p Uber Nightvis App*\n\nDe ~R$998~\nPor *R$518* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1wt1Yq7\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_706795-MLB115003789643_072026-P.webp"
+ },
+ "3364727": {
+  "quando": "2026-12-29T19:33:17.588300",
+  "titulo": "Pneu Barum By Continental 17570r14 88t Xl Bravuris 5hm",
+  "link": "https://meli.la/2uCcwmt",
+  "publico": null,
+  "produto": "MLB1875143425",
+  "preco": 289.9,
+  "cupom": null,
+  "msg": "Psrl3H6VqNB.vJA-wjMBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psrl3H6VqNB.vJA-wjMBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pneu Barum By Continental 175/70r14 88t Xl Bravuris 5hm*\n\nDe ~R$385~\nPor *R$290* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uCcwmt\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939639-MLB109853956540_042026-P.webp"
  }
 }
