@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-28T21:30:53.874305",
+  "quando": "2026-12-28T22:01:26.885703",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -732,14 +732,7 @@
   "shopee": [
    1827668023,
    58264167992
-  ],
-  "msg": "Psq7Zs.u3_Ak8II-wmgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq7Zs.u3_Ak8II-wmgBq53n_rQM5A"
-  },
-  "texto": "🎄 *FELIZ NATAL*\n\n*Jogo 2 Pneus Aro 15 Kpatos 185/60R15 88H XL FM601 Alta Performance Reforçado Kit Par*\n\nDe ~R$1178~\nPor *R$589* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAntivwSn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mqmcbiz7a9z57e",
-  "conferido": "2026-12-27T18:33:34.034454"
+  ]
  },
  "3336386": {
   "quando": "2026-12-21T16:35:11.378727",
@@ -2329,7 +2322,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capacete Moto Fechado Masculino E Feminino Pro Tork R8 Fosco Cor Rosa Tamanho do capacete 60*\n\nDe ~R$209~\nPor *R$176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2q2pWgk",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704483-MLA99931780099_112025-P.webp",
-  "conferido": "2026-12-28T15:33:47.241115"
+  "conferido": "2026-12-28T22:02:33.136333"
  },
  "3359059": {
   "quando": "2026-12-27T17:33:15.060181",
@@ -2423,7 +2416,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bomba Elétrica Portátil Digital Para Encher Pneu De Carro Moto Bicicleta Inflador Automotivo Cor Preto*\n\nPor *R$150* 🔥\n\n🎟️ Cupom: *MILIKBS*\n💸 Com o cupom: *R$135*\n\n👉 *Pegar promoção:* https://meli.la/16UvcL8",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.webp",
-  "conferido": "2026-12-28T15:33:44.516648"
+  "conferido": "2026-12-28T22:02:30.530564"
  },
  "3359405": {
   "quando": "2026-12-28T08:35:00.715236",
@@ -2574,5 +2567,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 4 Filtros Bosch Óleo Ar Cabine Combustível Original Gol G5 G6 1.0 Ea111 2008-2016*\n\nDe ~R$114~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2N7U97Z\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_969382-MLB110463361522_052026-P.webp"
+ },
+ "3362009": {
+  "quando": "2026-12-28T22:01:27.556911",
+  "titulo": "Bolsa Caixa Organizar Porta Malas Multiuso Veicular Cinza Cinza",
+  "link": "https://meli.la/2F85X7J",
+  "publico": null,
+  "produto": "MLB4499702247",
+  "preco": 39.99,
+  "cupom": {
+   "codigo": "PEGUEISEU",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrhXuNZXNQkQ2M-wjwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrhXuNZXNQkQ2M-wjwBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bolsa Caixa Organizar Porta Malas Multiuso Veicular Cinza Cinza*\n\nDe ~R$52~\nPor *R$40* 🔥\n\n🎟️ Cupom: *PEGUEISEU*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2F85X7J",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_886078-MLB107431763766_032026-P.webp"
  }
 }
