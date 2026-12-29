@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T11:34:45.308381",
+  "quando": "2026-12-29T12:04:43.505305",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -879,14 +879,7 @@
   "publico": null,
   "produto": "MLB6949496762",
   "preco": 58.44,
-  "cupom": null,
-  "msg": "Pso9JVEdd2nWZX4-wiMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso9JVEdd2nWZX4-wiMBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Manta Térmica Escapamento Basalto Titânio 10m + 12 Zip Titânio / Bege Metálico*\n\nDe ~R$78~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/197xDh5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_854959-MLB111982714528_062026-P.webp",
-  "conferido": "2026-12-28T08:36:12.315498"
+  "cupom": null
  },
  "3340148": {
   "quando": "2026-12-26T13:03:49.160936",
@@ -2623,5 +2616,20 @@
    1129772667,
    19397732017
   ]
+ },
+ "3361895": {
+  "quando": "2026-12-29T12:04:44.400375",
+  "titulo": "Macaco Sanfona Belffe 1,5 Toneladas Preto Para Carros",
+  "link": "https://meli.la/22kkiog",
+  "publico": null,
+  "produto": "MLB61696544",
+  "preco": 52.99,
+  "cupom": null,
+  "msg": "PspTdP8LMB5A1KE-wgkBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspTdP8LMB5A1KE-wgkBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Macaco Sanfona Belffe 1,5 Toneladas Preto para Carros*\n\nDe ~R$78~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22kkiog\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_710334-MLA113404441879_062026-P.webp"
  }
 }
