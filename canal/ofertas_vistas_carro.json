@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T17:03:53.856637",
+  "quando": "2026-12-29T17:33:55.724503",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1524,14 +1524,7 @@
   "shopee": [
    603381147,
    21399069053
-  ],
-  "msg": "PsrxHSIqybgX2O0-whIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrxHSIqybgX2O0-whIBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Caneta Paint Original Reparadora Pintura Automotiva Permanente Não Sai Na Água Tira Riscos Carro Moto Retoque de Placa Tênis Pneus para Ferro Metal Madeira Plástico Gesso Vidro Couro Tecido Cores Preto Branco Prata (Cinza) Dourado Azul Vermelha*\n\nDe ~R$41~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6AnflBcMRP",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e",
-  "conferido": "2026-12-28T15:06:01.788238"
+  ]
  },
  "3352761": {
   "quando": "2026-12-23T18:03:38.212821",
@@ -2675,5 +2668,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nDe ~R$70~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdJRTasS2",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e"
+ },
+ "3364321": {
+  "quando": "2026-12-29T17:33:56.613082",
+  "titulo": "Multimidia Mp5 Liso Tela 7'' Espelhamento Android +camera Ré",
+  "link": "https://meli.la/2twXnTE",
+  "publico": null,
+  "produto": "MLB3924881013",
+  "preco": 248.39,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoCIvI9Sqx2qDI-wqgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoCIvI9Sqx2qDI-wqgBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Multimidia Mp5 Liso Tela 7'' Espelhamento Android +camera Ré*\n\nDe ~R$269~\nPor *R$248* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/2twXnTE",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_692348-MLB92377289655_092025-P.webp"
  }
 }
