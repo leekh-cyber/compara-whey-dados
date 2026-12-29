@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T12:33:39.673824",
+  "quando": "2026-12-29T13:03:27.565247",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -888,14 +888,7 @@
   "publico": null,
   "produto": "MLB75675441",
   "preco": 37.99,
-  "cupom": null,
-  "msg": "PsoLtaBgdaUW.vU-wogBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoLtaBgdaUW.vU-wogBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Snow Foam Pulverizador Manual Borrifador Espuma 2 Litros Alta Pressao Profissional Com 2 Bicos Automotivo Lavagem Carro Moto Limpeza Detalhamento Jardim Uso Geral Sensacional*\n\nDe ~R$58~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iCgJnx\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_732403-MLA120818686743_112026-P.webp",
-  "conferido": "2026-12-28T08:36:14.944001"
+  "cupom": null
  },
  "3338854": {
   "quando": "2026-12-26T14:34:16.576002",
@@ -1977,7 +1970,8 @@
    "120363434791668964@g.us": "PsqjS3bL87gLmrQ-wm8Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfW3wzcTO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49",
+  "conferido": "2026-12-29T13:04:55.643599"
  },
  "shopee:58272113065": {
   "quando": "2026-12-26T19:03:42.032042",
@@ -2631,5 +2625,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Macaco Sanfona Belffe 1,5 Toneladas Preto para Carros*\n\nDe ~R$78~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22kkiog\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_710334-MLA113404441879_062026-P.webp"
+ },
+ "3363417": {
+  "quando": "2026-12-29T13:03:52.636035",
+  "titulo": "Kit 6 Pano Microfibra Automotivo Lavar Limpeza Carro Moto",
+  "link": "https://meli.la/2z8n9mZ",
+  "publico": null,
+  "produto": "MLB4217264847",
+  "preco": 34.99,
+  "cupom": {
+   "codigo": "COMPRAS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsoVRZgL16FL.Ic-wjEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoVRZgL16FL.Ic-wjEBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 6 Pano Microfibra Automotivo Lavar Limpeza Carro Moto*\n\nDe ~R$49~\nPor *R$35* 🔥\n\n🎟️ Cupom: *COMPRAS*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/2z8n9mZ",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_780030-MLB116317694621_082026-P.webp"
  }
 }
