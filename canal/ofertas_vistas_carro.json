@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T10:04:20.814363",
+  "quando": "2026-12-29T10:35:04.035028",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -330,14 +330,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Psr0JryXWKPRJjs-wngBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psr0JryXWKPRJjs-wngBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quebra Sol Para Brisa Carro Protetor Solar Chuva(olho Preto)*\n\nDe ~R$49~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1v1nA5T",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_866498-MLB114584034111_072026-P.webp",
-  "conferido": "2026-12-28T08:36:04.443523"
+  }
  },
  "3325496": {
   "quando": "2026-12-14T12:03:24.489665",
@@ -2608,5 +2601,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Polaina Impermeável Galocha Para Motociclista E Motoboy Preto Xxl*\n\nDe ~R$69~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1KWy14o",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_869248-MLB109890810036_042026-P.webp"
+ },
+ "3362004": {
+  "quando": "2026-12-29T10:35:04.884853",
+  "titulo": "Cera Líquida Carnaúba Spray Vonixx Native Para Carros 500ml",
+  "link": "https://meli.la/1FATu2Y",
+  "publico": null,
+  "produto": "MLB22864876",
+  "preco": 35.29,
+  "cupom": null,
+  "msg": "PsqueL1E8v9PR1E-wlABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqueL1E8v9PR1E-wlABq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cera Líquida Carnaúba Spray Vonixx Native Para Carros 500ml*\n\nDe ~R$71~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1FATu2Y",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_964132-MLA99926490513_112025-P.webp"
  }
 }
