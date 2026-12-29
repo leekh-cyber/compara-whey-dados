@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-29T11:00:40.076075",
+  "quando": "2026-12-29T11:30:48.983352",
   "titulo": "ultima rodada da nuvem"
- },
- "3276189": {
-  "quando": "2026-11-29T11:30:30.732817",
-  "titulo": "Capa Couro Moto Interior Anti Risco Anti UV",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1CKwr8Dbk",
-  "publico": null,
-  "produto": "shopee:18427631885",
-  "preco": 49.9,
-  "shopee": [
-   288458346,
-   18427631885
-  ],
-  "cupom": null
- },
- "3276207": {
-  "quando": "2026-11-29T11:31:44.686261",
-  "titulo": "Jogo Panelas 10 Peças Antiaderente com Utensílios",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9AQZrmkMc2",
-  "publico": null,
-  "produto": "shopee:54857767078",
-  "preco": 185.24,
-  "shopee": [
-   762919982,
-   54857767078
-  ],
-  "cupom": null
  },
  "3276262": {
   "quando": "2026-11-29T12:00:38.571668",
@@ -24034,15 +24006,7 @@
   "shopee": [
    1848616823,
    58268716873
-  ],
-  "msg": "PsotjVLDPOxjols-ws8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsotjVLDPOxjols-ws8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr3arhiQ6IXZXo-10UBq53iqHP95g-CmE"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Decoração de Natal LED Papai Noel 3m para Escadas | Luz Branco Quente | Enfeite Decorativo*\n\nDe ~R$169~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIHloBZ61",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mtevqbu8j1tu72",
-  "conferido": "2026-12-28T08:06:18.228931"
+  ]
  },
  "3356244": {
   "quando": "2026-12-26T11:32:02.657606",
@@ -24051,15 +24015,7 @@
   "publico": null,
   "produto": "MLB5225150855",
   "preco": 36.57,
-  "cupom": null,
-  "msg": "PspZ2gh4bVDRp7I-wvQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspZ2gh4bVDRp7I-wvQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psol_i7Pfn.Powg-16MBq53iqHP95g-CmI"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Limpador Ultrassonico Uv Oculos Joias Relógio Multiuso 127/220v*\n\nDe ~R$69~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AzmzCS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_843802-MLB116092721146_092026-P.webp",
-  "conferido": "2026-12-28T09:33:57.814444"
+  "cupom": null
  },
  "shopee:23199020709": {
   "quando": "2026-12-26T12:01:14.424027",
@@ -27000,5 +26956,40 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp"
+ },
+ "shopee:23599444626": {
+  "quando": "2026-12-29T11:31:33.982464",
+  "titulo": "Repelente Eletrônico Ultrassônico De Insetos Acessível Para Moscas E Morcegos",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2gDryXoiWP",
+  "publico": null,
+  "produto": "shopee:23599444626",
+  "preco": 20.99,
+  "shopee": [
+   1663105531,
+   23599444626
+  ],
+  "msg": "Psr73wHqMgSJA1g-wisBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr73wHqMgSJA1g-wisBq53jF1LjNQ"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Repelente Eletrônico Ultrassônico De Insetos Acessível Para Moscas E Morcegos*\n\nDe ~R$30~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDryXoiWP",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lh-mnn6il41nvgh1b"
+ },
+ "3358849": {
+  "quando": "2026-12-29T11:33:38.097566",
+  "titulo": "Top Selene Alta Sustentação Sem Costura Fitness Academia",
+  "link": "https://meli.la/12LM67R",
+  "publico": "feminino",
+  "produto": "MLB4132087625",
+  "preco": 28.99,
+  "cupom": null,
+  "msg": "Psq1XoM5CDmplwQ-wjMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq1XoM5CDmplwQ-wjMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp4ZGx_6RyyN1U-1ykBq53iqHP95g-Cvo"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Top Selene Alta Sustentação Sem Costura Fitness Academia*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/12LM67R\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_881375-MLB112332805547_052026-P.webp"
  }
 }
