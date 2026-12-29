@@ -229,15 +229,37 @@
   "cupom": null
  },
  {
-  "id": "3363827",
-  "quando": "2026-12-29T14:17:51.403106",
-  "titulo": "Eps-9450 Carregador De Bateria Inteligente 12v Automotivo Amarelo",
-  "texto": "*Eps-9450 Carregador De Bateria Inteligente 12v Automotivo Amarelo*\n\nDe ~R$78~\nPor *R$43* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1bMGBTY",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_883514-MLA115103227410_082026-P.webp",
-  "link": "https://meli.la/1bMGBTY",
-  "produto": "MLB77847936",
+  "id": "3364252",
+  "quando": "2026-12-29T16:39:00.712741",
+  "titulo": "Capa De Moto Banco Universal Em Couro Impermeável Não Rasga",
+  "texto": "*Capa De Moto Banco Universal Em Couro Impermeável Não Rasga*\n\nDe ~R$38~\nPor *R$24* 🔥\n\n🎟️ Cupom: *ESPECIAL*\n💸 Com o cupom: *R$17*\n\n👉 *Pegar promoção:* https://meli.la/1czCHAy",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_737724-MLB115542591084_082026-P.webp",
+  "link": "https://meli.la/1czCHAy",
+  "produto": "MLB7159152268",
   "publico": null,
-  "preco": 43.39,
-  "cupom": null
+  "preco": 23.99,
+  "cupom": {
+   "codigo": "ESPECIAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3364321",
+  "quando": "2026-12-29T16:39:12.951815",
+  "titulo": "Multimidia Mp5 Liso Tela 7'' Espelhamento Android +camera Ré",
+  "texto": "*Multimidia Mp5 Liso Tela 7'' Espelhamento Android +camera Ré*\n\nDe ~R$269~\nPor *R$248* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/2twXnTE",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_692348-MLB92377289655_092025-P.webp",
+  "link": "https://meli.la/2twXnTE",
+  "produto": "MLB3924881013",
+  "publico": null,
+  "preco": 248.39,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
