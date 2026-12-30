@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T20:03:22.233298",
+  "quando": "2026-12-30T20:31:10.222553",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2031,17 +2031,23 @@
   "conferido": "2026-12-30T18:33:16.635344"
  },
  "shopee:58222308638": {
-  "quando": "2026-12-27T08:04:11.160356",
+  "quando": "2026-12-30T20:31:32.151427",
   "titulo": "Painel Guarda Sol Proteção Solar UV para-brisa Quebra Sol para Painel Carro",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/1qehYzVnnP",
+  "link": "https://s.shopee.com.br/1LiWa4FtbG",
   "publico": null,
   "produto": "shopee:58222308638",
   "preco": 36.9,
   "shopee": [
    1931738612,
    58222308638
-  ]
+  ],
+  "msg": "Psppgc_Jq3kOg_Q-wksBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psppgc_Jq3kOg_Q-wksBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar UV para-brisa Quebra Sol para Painel Carro*\n\nDe ~R$60~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiWa4FtbG",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mwjof036c0lfa2"
  },
  "shopee:58265851887": {
   "quando": "2026-12-30T13:05:16.002702",
@@ -2225,14 +2231,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PspQa5tqSTMBgTE-wnoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspQa5tqSTMBgTE-wnoBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Central Multimídia Universal Mp5 1 Din 7 Espelha Bluetooth*\n\nDe ~R$389~\nPor *R$186* 🔥\n\n🎟️ Cupom: *MILIKBS*\n💸 Com o cupom: *R$170*\n\n👉 *Pegar promoção:* https://meli.la/2Sw3VFp",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_716125-MLB120859570151_112026-P.webp",
-  "conferido": "2026-12-29T15:06:35.967213"
+  }
  },
  "3359348": {
   "quando": "2026-12-27T22:00:49.966198",
