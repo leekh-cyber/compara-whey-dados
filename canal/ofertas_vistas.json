@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T08:00:38.889365",
+  "quando": "2026-12-30T08:30:31.918987",
   "titulo": "ultima rodada da nuvem"
- },
- "3278743": {
-  "quando": "2026-11-30T08:30:30.452335",
-  "titulo": "Fonte ATX Gamemax 600W GS600 com Cabo PFC Ativo 80 Plus White Preto",
-  "loja": "shopee"
- },
- "3278728": {
-  "quando": "2026-11-30T08:30:37.930433",
-  "titulo": "Processador Intel Core Ultra 5 225F 3.3 Ghz (4.9Ghz Turbo) Série 2 10-Cores 10-Threa",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9fMrr9mQnW",
-  "publico": null,
-  "produto": "shopee:22298730453",
-  "preco": 1149.99,
-  "shopee": [
-   1552226494,
-   22298730453
-  ],
-  "cupom": null
- },
- "3278552": {
-  "quando": "2026-11-30T08:30:33.037300",
-  "titulo": "Monitor AOC AGON 34 pol Ultrawide",
-  "loja": "shopee"
- },
- "3278517": {
-  "quando": "2026-11-30T08:30:34.283947",
-  "titulo": "Geladeira Consul Frost Free Crm40mbana 333L Branco 220V",
-  "loja": "shopee"
- },
- "3278345": {
-  "quando": "2026-11-30T08:30:35.579305",
-  "titulo": "Smart TV LG 55\" LED 4K UHD 55UN85CBPSA HDR10",
-  "loja": "shopee"
- },
- "3278549": {
-  "quando": "2026-11-30T08:30:36.685621",
-  "titulo": "Placa de Vídeo RTX 5060 Ti 16GB Zotac Gaming Twin Edge OC",
-  "loja": "shopee"
  },
  "aviso:Cyber Monday:2026-11-30": {
   "quando": "2026-11-30T09:00:35.836813",
@@ -24113,14 +24074,6 @@
    601021305,
    23198510819
   ],
-  "msg": "PsoXKHVsvozSotU-wkgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoXKHVsvozSotU-wkgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrJ_5MT.vvi1aU-16wBq53iqHP95g-Coc"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol Portátil Potente Clin 60 Pro CLIN60PRO-02, 60 Litros, 150W, Branco/Cinza*\n\nDe ~R$1195~\nA partir de *R$849* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frQ9rxYbk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz4o2wfi77r09",
-  "conferido": "2026-12-28T16:33:15.408421",
   "encerrada": "2026-12-28T16:33:28.773026"
  },
  "shopee:23294336245": {
@@ -24134,15 +24087,7 @@
   "shopee": [
    224767626,
    23294336245
-  ],
-  "msg": "Psoz5b6boqeIF8k-wq4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psoz5b6boqeIF8k-wq4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrBO2L6mzVvC0A-10kBq53iqHP95g-Cog"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fysAagfCL",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7",
-  "conferido": "2026-12-29T08:04:27.163357"
+  ]
  },
  "shopee:58272573697": {
   "quando": "2026-12-27T09:01:03.178429",
@@ -25229,7 +25174,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador Ventisol Cli0601 6 Litros Branco Cinza 60W*\n\nDe ~R$496~\nPor *R$358* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2e4C2VrE",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj06c2m8m58j9d",
-  "conferido": "2026-12-29T21:00:41.542694"
+  "conferido": "2026-12-30T08:33:12.771920"
  },
  "3359976": {
   "quando": "2026-12-28T10:02:10.149492",
@@ -25267,7 +25212,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v*\n\nDe ~R$393~\nPor *R$169* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmxJ1WsJm",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98r-llozo06hixo6b4",
-  "conferido": "2026-12-29T21:00:42.110185"
+  "conferido": "2026-12-30T08:33:13.220332"
  },
  "3359170": {
   "quando": "2026-12-28T10:32:04.582268",
@@ -25458,7 +25403,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Câmera De Segurança Lente Dupla IP66 Wi-Fi 360° Sensor Movimento Visão Noturna+MICROSD 16GB*\n\nDe ~R$301~\nA partir de *R$157* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvBSOfBrS",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcab5rq4n47dc",
-  "conferido": "2026-12-29T21:00:41.117612"
+  "conferido": "2026-12-30T08:33:12.449702"
  },
  "3360592": {
   "quando": "2026-12-28T13:02:16.633892",
@@ -25496,7 +25441,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda*\n\nDe ~R$189~\nPor *R$104* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frS5N9iYD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mps6km6k5xc1fc",
-  "conferido": "2026-12-29T21:00:41.718221"
+  "conferido": "2026-12-30T08:33:12.942745"
  },
  "3359064": {
   "quando": "2026-12-28T13:32:10.286801",
@@ -25539,7 +25484,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carregador Rápido Compativel 11 12 13 14 Pro Max X Xr Xs Completo 20W Lightning*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEbipGPPU",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkb3rlvsu6f744",
-  "conferido": "2026-12-29T22:30:54.586129"
+  "conferido": "2026-12-30T08:33:14.350549"
  },
  "3360844": {
   "quando": "2026-12-28T14:02:19.587636",
@@ -25771,7 +25716,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bermuda Feminino Social Linho Rústico Elegante com Bolso Tendência*\n\nA partir de *R$34* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1D5ZOYvzW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mr7pr9zwsah1dd",
-  "conferido": "2026-12-29T21:00:41.921573"
+  "conferido": "2026-12-30T08:33:13.069896"
  },
  "3361250": {
   "quando": "2026-12-28T17:03:23.419649",
@@ -26002,7 +25947,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha E Apoio Para Pés*\n\nDe ~R$700~\nA partir de *R$469* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARKgdAVI8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
-  "conferido": "2026-12-29T21:00:41.318418"
+  "conferido": "2026-12-30T08:33:12.621484"
  },
  "3361746": {
   "quando": "2026-12-28T20:02:48.717022",
@@ -26055,7 +26000,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol CLIN80 PRO, 80 Litros 150W Potente Branco Original Resistente Grande*\n\nDe ~R$1455~\nA partir de *R$990* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcXhM4uFv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfclnvwzyuww8c",
-  "conferido": "2026-12-29T21:00:40.903378"
+  "conferido": "2026-12-30T08:33:12.106856"
  },
  "3361814": {
   "quando": "2026-12-29T08:03:19.226283",
@@ -26302,7 +26247,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
-  "conferido": "2026-12-29T17:03:50.125677"
+  "conferido": "2026-12-30T08:33:14.483569"
  },
  "shopee:23599444626": {
   "quando": "2026-12-29T11:31:33.982464",
@@ -26322,7 +26267,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Repelente Eletrônico Ultrassônico De Insetos Acessível Para Moscas E Morcegos*\n\nDe ~R$30~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDryXoiWP",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-820lh-mnn6il41nvgh1b",
-  "conferido": "2026-12-29T21:00:42.303888"
+  "conferido": "2026-12-30T08:33:13.366539"
  },
  "3358849": {
   "quando": "2026-12-29T11:33:38.097566",
@@ -26339,7 +26284,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Top Selene Alta Sustentação Sem Costura Fitness Academia*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/12LM67R\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_881375-MLB112332805547_052026-P.webp",
-  "conferido": "2026-12-29T17:33:41.532718"
+  "conferido": "2026-12-30T08:33:33.228002"
  },
  "cupom:PRECOESPECIAL30": {
   "quando": "2026-12-29T12:00:54.602737",
@@ -26374,7 +26319,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Jogo De Panelas 10 Peças Antiaderente Conjunto com Tampas de Vidro e Kit de Utensílios Marfim*\n\nDe ~R$343~\nPor *R$185* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frTaAhv2p",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mpm9dmjlux36be",
-  "conferido": "2026-12-29T22:00:38.597489"
+  "conferido": "2026-12-30T08:33:13.956673"
  },
  "3358910": {
   "quando": "2026-12-29T12:03:30.003341",
@@ -26391,7 +26336,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Masculino Technos TS Digitech BJ4060AA/1V*\n\nDe ~R$999~\nPor *R$648* 🔥\n\n👉 *Pegar promoção:* https://meli.la/188RcFg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_628051-MLA117077569835_092026-P.webp",
-  "conferido": "2026-12-29T18:03:37.336620"
+  "conferido": "2026-12-30T08:33:38.472689"
  },
  "shopee:58207657402": {
   "quando": "2026-12-29T12:31:19.649217",
@@ -26635,7 +26580,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa de Cobrir Moto em Couro Forrada Impermeável Anti-Uv Protetora Anti-Risco*\n\nDe ~R$54~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20yBPmYZev",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyf1l76vxp2d35",
-  "conferido": "2026-12-29T21:30:56.781268"
+  "conferido": "2026-12-30T08:33:13.637729"
  },
  "3363900": {
   "quando": "2026-12-29T15:03:18.498372",
@@ -26674,7 +26619,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar UV para-brisa Quebra Sol para Painel Carro*\n\nDe ~R$60~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qehYzVnnP",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mwjof036c0lfa2",
-  "conferido": "2026-12-29T22:00:38.887635"
+  "conferido": "2026-12-30T08:33:14.101120"
  },
  "3363981": {
   "quando": "2026-12-29T15:32:21.412983",
@@ -26856,7 +26801,9 @@
    "120363411869793766@newsletter": "PspxiVny5GqtPno-160Bq53iqHP95g-CxY"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia*\n\nDe ~R$74~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pvjBhm",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660884-MLB114532891838_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660884-MLB114532891838_082026-P.webp",
+  "conferido": "2026-12-30T08:33:17.248009",
+  "encerrada": "2026-12-30T08:33:31.227801"
  },
  "shopee:58257107729": {
   "quando": "2026-12-29T18:01:20.203135",
@@ -26877,7 +26824,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Espelho Orgânico 120x50 e 80x40 Com Moldura EM COURO Corpo Inteiro Morderno Luxo*\n\nDe ~R$199~\nA partir de *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLLDTUjI1",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-msohhyq6mrr8c7",
-  "conferido": "2026-12-29T21:30:56.312490"
+  "conferido": "2026-12-30T08:33:13.518433"
  },
  "3364343": {
   "quando": "2026-12-29T18:02:29.930047",
@@ -26893,7 +26840,8 @@
    "120363411869793766@newsletter": "Psr5D.pqa..vjRk-12wBq53iqHP95g-Cxg"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Whey Protein Chocolate 450g Parmalat*\n\nDe ~R$85~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sttQQT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613393-MLA99484849270_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613393-MLA99484849270_112025-P.webp",
+  "conferido": "2026-12-30T08:33:35.814172"
  },
  "shopee:23298844166": {
   "quando": "2026-12-29T18:30:57.933006",
@@ -26914,7 +26862,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Carrinho de Equilíbrio Infantil  4 Rodas Sem Pedal | Brinquedo para Aprender Andar | Assento Confortável*\n\nDe ~R$198~\nA partir de *R$91* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWXSkh9Vb",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mwwa5vz3rf2955",
-  "conferido": "2026-12-29T22:00:38.187144"
+  "conferido": "2026-12-30T08:33:13.807803"
  },
  "3364565": {
   "quando": "2026-12-29T18:32:08.042839",
@@ -26930,7 +26878,8 @@
    "120363411869793766@newsletter": "PsrTIKHJ4aPcADU-1.sBq53iqHP95g-Cxo"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Porteiro Residencial Ipr 8010 Preto/Branco Intelbras*\n\nDe ~R$317~\nPor *R$169* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1VWRghq\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_915528-MLA99931618165_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_915528-MLA99931618165_112025-P.webp",
+  "conferido": "2026-12-30T08:33:41.070590"
  },
  "shopee:58251614409": {
   "quando": "2026-12-29T19:01:11.321460",
@@ -26951,7 +26900,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*ROMANTIC CROWN Copo Térmico Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável À prova de vazamentos*\n\nDe ~R$79~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MrdO0IKD",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-msdnnzmmtpfp25",
-  "conferido": "2026-12-29T22:30:54.295850"
+  "conferido": "2026-12-30T08:33:14.228804"
  },
  "3364714": {
   "quando": "2026-12-29T19:02:19.365806",
@@ -27097,5 +27046,46 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bicicleta Aro 29 Absolute Nero 5 12v Freio Hidráulico Trava Azul/branco 15*\n\nDe ~R$2399~\nPor *R$1557* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$1168*\n\n👉 *Pegar promoção:* https://meli.la/2MJfN6j\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636219-MLA108241388128_032026-P.webp"
+ },
+ "shopee:45156121804": {
+  "quando": "2026-12-30T08:30:54.662755",
+  "titulo": "Climatizador de Ar Ventisol CLIN80 PRO, 80 Litros 150W Turbo Branco Original Resistente Grande",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5VY4kEhVVB",
+  "publico": null,
+  "produto": "shopee:45156121804",
+  "preco": 999.99,
+  "shopee": [
+   601021305,
+   45156121804
+  ],
+  "msg": "PspRfFHZrFvEq34-wscBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspRfFHZrFvEq34-wscBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoNtDO_EkzVy5s-16UBq53iqHP95g-CyQ"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol CLIN80 PRO, 80 Litros 150W Turbo Branco Original Resistente Grande*\n\nDe ~R$1449~\nPor *R$1000* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VY4kEhVVB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu2-mklg66rzp1qba8"
+ },
+ "3364815": {
+  "quando": "2026-12-30T08:32:02.510869",
+  "titulo": "Secadora De Roupas 12kg Wanke Comfort 12 Programas Branca Swsa120p",
+  "fora": "R$1793.00 -> R$1999.00"
+ },
+ "3364696": {
+  "quando": "2026-12-30T08:32:05.128964",
+  "titulo": "Piscina Inflável Redonda 4600 Litros Azul Bestway",
+  "link": "https://meli.la/2X1qWMA",
+  "publico": null,
+  "produto": "MLB13683491",
+  "preco": 314.1,
+  "cupom": null,
+  "msg": "PsrYqjIpsH9J8Qg-wqMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrYqjIpsH9J8Qg-wqMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspiaB3f0w9RfgQ-1xYBq53iqHP95g-CyU"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Piscina Inflável Redonda 4600 Litros Azul Bestway*\n\nDe ~R$599~\nPor *R$314* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2X1qWMA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_821556-MLA120021412865_102026-P.webp"
  }
 }
