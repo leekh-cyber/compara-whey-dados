@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29T00:42-03:00",
+  "atualizado": "2026-12-30T14:01-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
@@ -27,7 +27,7 @@
       "publicado": "2026-12-29T00:00-03:00"
     },
     {
-      "codigo": "PRECOESPECIAL30",
+      "codigo": "SEUFAVORITO30",
       "pct": 30,
       "fixo": null,
       "minimo": 0.0,
@@ -36,11 +36,11 @@
       "suplementos": false,
       "automatico": false,
       "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
+      "publicado": "2026-12-30T00:00-03:00"
     },
     {
-      "codigo": "OFERTACOMDESCONTO25",
-      "pct": 25,
+      "codigo": "SELECAONOML30",
+      "pct": 30,
       "fixo": null,
       "minimo": 0.0,
       "teto": 500.0,
@@ -48,11 +48,11 @@
       "suplementos": false,
       "automatico": false,
       "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
+      "publicado": "2026-12-30T00:00-03:00"
     },
     {
-      "codigo": "PRECINHO22",
-      "pct": 22,
+      "codigo": "OFERTANAMAO30",
+      "pct": 30,
       "fixo": null,
       "minimo": 0.0,
       "teto": 500.0,
@@ -60,11 +60,11 @@
       "suplementos": false,
       "automatico": false,
       "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
+      "publicado": "2026-12-30T00:00-03:00"
     },
     {
-      "codigo": "QUEROPROMOS20",
-      "pct": 20,
+      "codigo": "OFERTACOMDESCONTO30",
+      "pct": 30,
       "fixo": null,
       "minimo": 0.0,
       "teto": 500.0,
@@ -72,7 +72,7 @@
       "suplementos": false,
       "automatico": false,
       "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
+      "publicado": "2026-12-30T00:00-03:00"
     }
   ]
 }
