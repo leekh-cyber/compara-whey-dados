@@ -1,136 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T09:00:37.688962",
+  "quando": "2026-12-30T09:30:33.472864",
   "titulo": "ultima rodada da nuvem"
- },
- "3278885": {
-  "quando": "2026-11-30T09:04:21.216860",
-  "titulo": "Lava Louças 8 Serviços Brastemp Cinza - BLF08BS",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gD7YblITy",
-  "publico": null,
-  "produto": "shopee:58200412404",
-  "preco": 1673.07,
-  "shopee": [
-   1648122739,
-   58200412404
-  ],
-  "cupom": null,
-  "encerrada": "2026-11-30T19:32:09.248130"
- },
- "3278857": {
-  "quando": "2026-11-30T09:04:16.032928",
-  "titulo": "Fechadura Eletrônica Digital Smart Lock com Biometria de Sobrepor SL140B - Papaiz",
-  "loja": "shopee"
- },
- "3278901": {
-  "quando": "2026-11-30T09:04:18.652033",
-  "titulo": "Geladeira Frost Free Duplex Consul 377 Litros cor Inox - CRM44MK",
-  "loja": "shopee"
- },
- "3278841": {
-  "quando": "2026-11-30T09:04:20.169811",
-  "titulo": "Monitor Gamer HQ 34\" Preto Curvo 1ms 180Hz UltraWide (QHD) - 3440x1440 AMD FreeSync,",
-  "loja": "shopee"
- },
- "3279095": {
-  "quando": "2026-11-30T09:30:57.395854",
-  "titulo": "Micro-ondas Philco 20L Pmo24b 127V Branco",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/5qA9MFpbWO",
-  "publico": null,
-  "produto": "shopee:45672256294",
-  "preco": 389.9,
-  "shopee": [
-   1343318906,
-   45672256294
-  ],
-  "cupom": null
- },
- "3279096": {
-  "quando": "2026-11-30T09:30:34.926688",
-  "titulo": "Caixa De Som Speaker Philco Extreme 180W PBS60 Bivolt",
-  "loja": "shopee"
- },
- "3279128": {
-  "quando": "2026-11-30T09:30:36.229832",
-  "titulo": "Mixer Elétrico Triturador Desmontável Liquidificador Chef MIX-20 3 em 1 200W Preto Elgin",
-  "loja": "shopee"
- },
- "3279135": {
-  "quando": "2026-11-30T09:30:37.149605",
-  "titulo": "Micro-ondas Philco 20L PMO24B - 127V Branco",
-  "loja": "shopee"
- },
- "3279020": {
-  "quando": "2026-11-30T09:30:38.687207",
-  "titulo": "Controle Sem Fio Xbox - Carbon Black",
-  "loja": "shopee"
- },
- "3279074": {
-  "quando": "2026-11-30T09:30:39.935656",
-  "titulo": "Panela Pressão Elétrica 11 Funções 6L Multilaser",
-  "loja": "shopee"
- },
- "3279124": {
-  "quando": "2026-11-30T09:30:40.935460",
-  "titulo": "Lenço Umedecido Bepantol Baby 4 Pacotes com 48 Unidades Cada",
-  "loja": "shopee"
- },
- "3279114": {
-  "quando": "2026-11-30T09:30:42.056280",
-  "titulo": "Fralda Pampers Confort Sec Jumbo Plus M com 148un",
-  "loja": "shopee"
- },
- "3279123": {
-  "quando": "2026-11-30T09:30:42.907473",
-  "titulo": "Desinfetante Herbal Vet Bactericida Concentrado 1L Herbalvet",
-  "loja": "shopee"
- },
- "3279092": {
-  "quando": "2026-11-30T09:30:43.726048",
-  "titulo": "Air Fryer Philco 11L 8 Funções 1800W",
-  "loja": "shopee"
- },
- "3279141": {
-  "quando": "2026-11-30T09:30:44.589730",
-  "titulo": "Lenços Umedecidos Pampers Cuidado de Bebê 576 Unidades",
-  "loja": "shopee"
- },
- "3279133": {
-  "quando": "2026-11-30T09:30:45.881296",
-  "titulo": "Cadeira De Escritório Ergonômica Mesh Cinza Presidente NR17 Com Apoio Lombar Braço Retr",
-  "loja": "shopee"
- },
- "3279100": {
-  "quando": "2026-11-30T09:30:47.904251",
-  "titulo": "Gabinete Gamer Mancer CV450, Mini-Tower, Lateral de Vidro, Com 9 Fans, Preto, MCR-CV4509F-BK",
-  "loja": "shopee"
- },
- "3279105": {
-  "quando": "2026-11-30T09:30:49.920188",
-  "titulo": "Chuveiro Lorenzetti Loren Shower Multi Temperatura 7500W",
-  "loja": "shopee"
- },
- "3279039": {
-  "quando": "2026-11-30T09:30:50.726196",
-  "titulo": "Controle para Xbox sem Fio Microsoft",
-  "loja": "shopee"
- },
- "3279157": {
-  "quando": "2026-11-30T09:30:52.935398",
-  "titulo": "Smart Tv 49\" Philco Uhd 4K Dled Roku P49cra",
-  "loja": "shopee"
- },
- "3279087": {
-  "quando": "2026-11-30T09:30:54.255554",
-  "titulo": "Robô Aspirador e Passa Pano KABUM! smart K800",
-  "loja": "shopee"
- },
- "3279071": {
-  "quando": "2026-11-30T09:30:56.580087",
-  "titulo": "Placa de Vídeo Husky Alpha RX 580 AMD 8GB Gddr5 256-bit",
-  "loja": "shopee"
  },
  "3279289": {
   "quando": "2026-11-30T10:00:37.288959",
@@ -24078,14 +23949,7 @@
   "shopee": [
    335244857,
    41018235013
-  ],
-  "msg": "PsrqjX6fgqlKhx0-wqoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrqjX6fgqlKhx0-wqoBq53jF1LjNQ"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*PARAFUSADEIRA E FURADEIRA A BATERIA PF21B2 21V COM DUAS BATERIAS F02 4979 - FALASCA*\n\nDe ~R$265~\nPor *R$117* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyt2BBnzP",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ij-mefom612h69td4",
-  "conferido": "2026-12-29T08:35:07.824713"
+  ]
  },
  "shopee:58221418751": {
   "quando": "2026-12-27T09:33:21.128011",
@@ -24098,15 +23962,7 @@
   "shopee": [
    1836115036,
    58221418751
-  ],
-  "msg": "PsqnKQAqcOOg8S0-wnEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqnKQAqcOOg8S0-wnEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspY_mg0uAJfrCw-16ABq53iqHP95g-Cow"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Faca Albatroz QS-M20A Tática Esportiva Preta, Uso Caça Mergulho, Bainha + Cinto Duplo Inclusos*\n\nDe ~R$75~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115afaDSxH",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-murosz184ete3f",
-  "conferido": "2026-12-29T08:35:08.664041"
+  ]
  },
  "shopee:26492487943": {
   "quando": "2026-12-27T10:01:01.756649",
@@ -25203,7 +25059,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Máquina de lavar Intuitive+ Panasonic 19kg SmartSense Sistema Ciclone Dial Ciclo Pet Branca NA-F190A1W 127V*\n\nDe ~R$3389~\nPor *R$2060* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1cBT98i\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653094-MLA107533543186_032026-P.webp",
-  "conferido": "2026-12-29T21:00:48.469454"
+  "conferido": "2026-12-30T09:33:44.445202"
  },
  "shopee:58207882794": {
   "quando": "2026-12-28T11:30:58.736403",
@@ -25674,7 +25530,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tinta Latex Acrílica Pintura Parede Econômica 3,6 Qualyvinil Branco Gelo 003 Fosco*\n\nDe ~R$89~\nPor *R$45* 🔥\n\n🎟️ Cupom: *COMPRAS*\n💸 Com o cupom: *R$38*\n\n👉 *Pegar promoção:* https://meli.la/1JDkhLj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_810577-MLB117277129740_102026-P.webp",
-  "conferido": "2026-12-29T21:00:45.489905"
+  "conferido": "2026-12-30T09:33:41.824586"
  },
  "shopee:58211647742": {
   "quando": "2026-12-28T17:30:57.863451",
@@ -25712,7 +25568,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Dc Shoes New Flash 2tx Unissex | Preto Branco Original Preto 41 Br*\n\nDe ~R$299~\nPor *R$142* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2wv6SYF\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729386-MLB121223118147_112026-P.webp",
-  "conferido": "2026-12-29T21:00:51.289358"
+  "conferido": "2026-12-30T09:33:46.869421"
  },
  "shopee:58255613401": {
   "quando": "2026-12-28T18:00:59.503556",
@@ -25953,7 +25809,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Casual Masculino Sneaker Solado Branco Liso Leve Macio*\n\nDe ~R$179~\nPor *R$107* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NUHXRo",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704265-MLB120733533753_112026-P.webp",
-  "conferido": "2026-12-29T20:03:45.748436"
+  "conferido": "2026-12-30T09:33:36.995629"
  },
  "shopee:40134479626": {
   "quando": "2026-12-29T08:30:58.165355",
@@ -26443,7 +26299,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Camisetas Aramis Basic Lisa Branca/azul*\n\nPor *R$170* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1eSKiDr\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp",
-  "conferido": "2026-12-29T20:03:43.393990"
+  "conferido": "2026-12-30T09:33:34.472987"
  },
  "shopee:20103606180": {
   "quando": "2026-12-29T14:30:57.150666",
@@ -26481,7 +26337,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Bermuda Kit 3 Fitness Academia Praia Bolso Premium*\n\nDe ~R$72~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Z7er2B\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_733104-MLB93913237380_102025-P.webp",
-  "conferido": "2026-12-29T21:00:42.577162"
+  "conferido": "2026-12-30T09:33:39.387200"
  },
  "cupom:PRECINHO22": {
   "quando": "2026-12-29T15:00:42.574816",
@@ -27062,5 +26918,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Seculus Feminino A Prova D'água Com Bolsa Original Dourado Branco*\n\nPor *R$181* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2nT5Udw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817042-MLA116208908863_082026-P.webp"
+ },
+ "shopee:58264520557": {
+  "quando": "2026-12-30T09:31:18.535406",
+  "titulo": "LYNKALAT Ventilador Teto Com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fyxoqvG0L",
+  "publico": null,
+  "produto": "shopee:58264520557",
+  "preco": 299.0,
+  "shopee": [
+   1824020058,
+   58264520557
+  ],
+  "msg": "PspKhxNHCtRgzbI-wh4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspKhxNHCtRgzbI-wh4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqvo.LPnnPmhGU-14MBq53iqHP95g-Cyg"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*LYNKALAT Ventilador Teto Com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt*\n\nDe ~R$695~\nPor *R$299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyxoqvG0L",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mqskatha4xdvad"
+ },
+ "3365479": {
+  "quando": "2026-12-30T09:32:28.046463",
+  "titulo": "Micro-ondas Panasonic 21 Litros Branco - Nn-st25lwru",
+  "link": "https://meli.la/1fCvmmm",
+  "publico": null,
+  "produto": "MLB17325969",
+  "preco": 444.06,
+  "cupom": null,
+  "msg": "PsrNSJ6s4mGBR98-wvUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrNSJ6s4mGBR98-wvUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrCNqLxBVrljsc-14kBq53iqHP95g-Cyk"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Micro-ondas Panasonic 21 Litros Branco - NN-ST25lWRU*\n\nDe ~R$649~\nPor *R$444* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1fCvmmm\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_858576-MLA99527267354_122025-P.webp"
  }
 }
