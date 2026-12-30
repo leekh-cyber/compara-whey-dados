@@ -215,5 +215,22 @@
   "publico": null,
   "preco": 49.99,
   "cupom": null
+ },
+ {
+  "id": "3365721",
+  "quando": "2026-12-30T10:20:17.961254",
+  "titulo": "Pulverizador Elétrico Snow Foam Para Carro, Moto E Jardim – 2 L",
+  "texto": "*Pulverizador Elétrico Snow Foam para Carro, Moto e Jardim – 2 L*\n\nDe ~R$99~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2rTWCNE",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_746190-MLA116818615537_082026-P.webp",
+  "link": "https://meli.la/2rTWCNE",
+  "produto": "MLB78626582",
+  "publico": null,
+  "preco": 88.99,
+  "cupom": {
+   "codigo": "VALEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
