@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T10:04:47.169010",
+  "quando": "2026-12-30T10:33:51.144417",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2093,14 +2093,7 @@
   "shopee": [
    343936854,
    23598095981
-  ],
-  "msg": "Psq58s.AUAjnFnQ-wmwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq58s.AUAjnFnQ-wmwBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar*\n\nDe ~R$40~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9fNZ3eUZTu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m42feehn1tmp03",
-  "conferido": "2026-12-29T08:06:29.534072"
+  ]
  },
  "3357947": {
   "quando": "2026-12-27T11:33:31.466450",
@@ -2750,5 +2743,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chave De Roda Cruz Estrela 4 Bocas 17mm 19mm 21mm 23mm Aço Universal Carro Profissional 35cm Troca Pneu Blueforce*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jTy78a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_799733-MLA96890665292_112025-P.webp"
+ },
+ "3365721": {
+  "quando": "2026-12-30T10:33:52.039816",
+  "titulo": "Pulverizador Elétrico Snow Foam Para Carro, Moto E Jardim – 2 L",
+  "link": "https://meli.la/2rTWCNE",
+  "publico": null,
+  "produto": "MLB78626582",
+  "preco": 88.99,
+  "cupom": {
+   "codigo": "VALEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Pso8NoCGPeF9Y5g-ws8Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso8NoCGPeF9Y5g-ws8Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pulverizador Elétrico Snow Foam para Carro, Moto e Jardim – 2 L*\n\nDe ~R$99~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2rTWCNE",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_746190-MLA116818615537_082026-P.webp"
  }
 }
