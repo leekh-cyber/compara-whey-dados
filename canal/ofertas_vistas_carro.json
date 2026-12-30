@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T12:33:15.995120",
+  "quando": "2026-12-30T13:04:52.870245",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2015,7 +2015,8 @@
    "120363434791668964@g.us": "PsoJqd6XTIQIlFw-wm4Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAvFJphrm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938",
+  "conferido": "2026-12-30T13:06:21.473086"
  },
  "shopee:58223156992": {
   "quando": "2026-12-30T11:35:42.974875",
@@ -2050,17 +2051,23 @@
   ]
  },
  "shopee:58265851887": {
-  "quando": "2026-12-27T08:33:46.357827",
+  "quando": "2026-12-30T13:05:16.002702",
   "titulo": "Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/A00PK1xjMD",
+  "link": "https://s.shopee.com.br/70MsppjPwH",
   "publico": null,
   "produto": "shopee:58265851887",
   "preco": 21.82,
   "shopee": [
    1512084630,
    58265851887
-  ]
+  ],
+  "msg": "Psq8uLo2PIwIG5A-whIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq8uLo2PIwIG5A-whIBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MsppjPwH",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b"
  },
  "shopee:18672096501": {
   "quando": "2026-12-27T09:04:04.555896",
@@ -2135,14 +2142,7 @@
   "publico": null,
   "produto": "MLB6429041026",
   "preco": 31.8,
-  "cupom": null,
-  "msg": "PsrE3nRJ72YHuos-wh4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrE3nRJ72YHuos-wh4Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Par Retrovisor Moto Honda Titan Fan Start Cg 125 150 160*\n\nDe ~R$39~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1hNUoZG\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_946456-MLB110558590723_042026-P.webp",
-  "conferido": "2026-12-29T08:37:01.308421"
+  "cupom": null
  },
  "shopee:58265938142": {
   "quando": "2026-12-27T13:33:55.258030",
