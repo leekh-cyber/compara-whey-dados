@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T11:35:22.019330",
+  "quando": "2026-12-30T12:03:36.091115",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2126,14 +2126,7 @@
   "shopee": [
    1626194943,
    58250381202
-  ],
-  "msg": "PspgpKBj43HfYTE-wkoBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspgpKBj43HfYTE-wkoBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor de Parabrisa Térmico Quebra Sol Automotivo Refletivo | Mantém o Carro Fresco | Anti Calor | Para-brisa 120x60cm*\n\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2gDop22AAf",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgpyrxari03oc7",
-  "conferido": "2026-12-29T11:37:12.820977"
+  ]
  },
  "3357990": {
   "quando": "2026-12-27T13:03:22.887901",
@@ -2763,5 +2756,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pulverizador Elétrico Snow Foam para Carro, Moto e Jardim – 2 L*\n\nDe ~R$99~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2rTWCNE",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_746190-MLA116818615537_082026-P.webp"
+ },
+ "3364978": {
+  "quando": "2026-12-30T12:03:36.775783",
+  "titulo": "Eletro-aromatizador De Carro Premium Perfume Sólido Duradouro Morango",
+  "link": "https://meli.la/1TqaDPN",
+  "publico": null,
+  "produto": "MLB78804692",
+  "preco": 49.99,
+  "cupom": null,
+  "msg": "PsrXqA7Ru3RHn28-wgoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrXqA7Ru3RHn28-wgoBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Eletro-aromatizador De Carro Premium Perfume Sólido Duradouro | Elimina Odores E Deixa O Carro Cheiroso Cor Morango Fragrância Morango*\n\nDe ~R$83~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TqaDPN",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846671-MLA117046089989_092026-P.webp"
  }
 }
