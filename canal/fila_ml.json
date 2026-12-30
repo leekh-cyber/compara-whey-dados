@@ -491,23 +491,6 @@
   "cupom": null
  },
  {
-  "id": "3364879",
-  "quando": "2026-12-29T20:07:11.085735",
-  "titulo": "Bicicleta Aro 29 Absolute Nero 5 12v Freio Hidráulico Trava Azulbranco 15",
-  "texto": "*Bicicleta Aro 29 Absolute Nero 5 12v Freio Hidráulico Trava Azul/branco 15*\n\nDe ~R$2399~\nPor *R$1557* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$1168*\n\n👉 *Pegar promoção:* https://meli.la/2MJfN6j\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636219-MLA108241388128_032026-P.webp",
-  "link": "https://meli.la/2MJfN6j",
-  "produto": "MLB66825392",
-  "publico": null,
-  "preco": 1557.0,
-  "cupom": {
-   "codigo": "OFERTACOMDESCONTO25",
-   "id": "73981",
-   "publicado": "2026-12-29T00:00:04-03:00",
-   "ate": null
-  }
- },
- {
   "id": "3364873",
   "quando": "2026-12-29T20:07:20.226924",
   "titulo": "Tênis Feminino Olympikus Delta 122",
@@ -517,6 +500,18 @@
   "produto": "MLB4470378431",
   "publico": "feminino",
   "preco": 101.64,
+  "cupom": null
+ },
+ {
+  "id": "3365313",
+  "quando": "2026-12-30T08:35:04.823650",
+  "titulo": "Relógio Seculus Feminino A Prova D'água Com Bolsa Original Dourado Branco",
+  "texto": "*Relógio Seculus Feminino A Prova D'água Com Bolsa Original Dourado Branco*\n\nPor *R$181* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2nT5Udw\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817042-MLA116208908863_082026-P.webp",
+  "link": "https://meli.la/2nT5Udw",
+  "produto": "MLB77375228",
+  "publico": "feminino",
+  "preco": 181.35,
   "cupom": null
  }
 ]
