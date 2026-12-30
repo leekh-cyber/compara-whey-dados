@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T09:33:49.814042",
+  "quando": "2026-12-30T10:04:47.169010",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1999,17 +1999,23 @@
   "conferido": "2026-12-30T08:05:55.371615"
  },
  "shopee:58265860706": {
-  "quando": "2026-12-26T21:31:35.465462",
+  "quando": "2026-12-30T10:05:07.605945",
   "titulo": "Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/3Vmuqbvccz",
+  "link": "https://s.shopee.com.br/5qAvFJphrm",
   "publico": null,
   "produto": "shopee:58265860706",
   "preco": 21.82,
   "shopee": [
    1654808008,
    58265860706
-  ]
+  ],
+  "msg": "PsoJqd6XTIQIlFw-wm4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoJqd6XTIQIlFw-wm4Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAvFJphrm",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938"
  },
  "shopee:58223156992": {
   "quando": "2026-12-26T22:01:45.610124",
@@ -2074,14 +2080,7 @@
   "shopee": [
    1866976757,
    54967954522
-  ],
-  "msg": "PspNgmIJvOVkkng-wkYBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspNgmIJvOVkkng-wkYBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv para-brisa Quebra Sol Universal para Todos Modelos de Carro*\n\nDe ~R$58~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2cTUS11m",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a3-mt7yygnxqpds3f",
-  "conferido": "2026-12-29T08:36:53.402039"
+  ]
  },
  "shopee:23598095981": {
   "quando": "2026-12-27T10:33:40.185916",
