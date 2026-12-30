@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T16:00:35.196801",
+  "quando": "2026-12-30T16:30:40.093214",
   "titulo": "ultima rodada da nuvem"
- },
- "3281408": {
-  "quando": "2026-11-30T16:30:30.628827",
-  "titulo": "Placa-mãe Asus pAMD AM4 B550M-Plus TUF Gaming",
-  "loja": "shopee"
- },
- "3281403": {
-  "quando": "2026-11-30T16:30:32.405010",
-  "titulo": "Air Fryer Britânia 4,2L Dura Mais 1500W Bfr38",
-  "loja": "shopee"
- },
- "3281502": {
-  "quando": "2026-11-30T16:30:33.559277",
-  "titulo": "Pulseira Difusora De Perfume Ajustável",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/40iVdhVof2",
-  "publico": null,
-  "produto": "shopee:54016555725",
-  "preco": 44.41,
-  "shopee": [
-   427564165,
-   54016555725
-  ],
-  "cupom": null
- },
- "3281418": {
-  "quando": "2026-11-30T16:31:39.028599",
-  "titulo": "Sandália Menina Infantil Dedinho (Tam. 13 ao 18)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4VemEh9wzT",
-  "publico": null,
-  "produto": "shopee:22997652988",
-  "preco": 39.99,
-  "shopee": [
-   478457753,
-   22997652988
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-01T16:32:59.021210"
  },
  "3281570": {
   "quando": "2026-11-30T17:00:34.781941",
@@ -23480,14 +23441,7 @@
   "shopee": [
    1124078721,
    22699168460
-  ],
-  "msg": "PspuS8VlQaynRKs-1.8Bq53iqHP95g-Cqc",
-  "msgs": {
-   "120363411869793766@newsletter": "PspuS8VlQaynRKs-1.8Bq53iqHP95g-Cqc"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Luva Nitrílica Vinil Preta Azul Rosa Descartável Sem Pó Resistente*\n\nDe ~R$59~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEaIEQhdj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mt17us0w2a6d07",
-  "conferido": "2026-12-29T15:33:29.664145"
+  ]
  },
  "3358853": {
   "quando": "2026-12-27T16:33:12.248362",
@@ -23496,15 +23450,7 @@
   "publico": "feminino",
   "produto": "MLB7076173060",
   "preco": 59.99,
-  "cupom": null,
-  "msg": "PsoAJRsZUSur.SI-ws0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoAJRsZUSur.SI-ws0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrdEYzKSXT5EWA-190Bq53iqHP95g-Cqg"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chinelo De Dedo Feminino Rasteirinha Casual Brilho Perolas*\n\nDe ~R$149~\nPor *R$60* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26k7gbq",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907585-MLB118630715465_102026-P.webp",
-  "conferido": "2026-12-29T15:33:42.968520"
+  "cupom": null
  },
  "shopee:23698853317": {
   "quando": "2026-12-27T17:01:02.753262",
@@ -24613,7 +24559,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Calça Legging Fitness Zero Transparência Cintura Alta Koenig*\n\nDe ~R$59~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/17wVkZP",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.webp",
-  "conferido": "2026-12-30T10:04:34.938650"
+  "conferido": "2026-12-30T16:33:24.341615"
  },
  "shopee:58203668922": {
   "quando": "2026-12-28T19:01:01.982032",
@@ -24694,7 +24640,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3 Preto Geométrico*\n\nDe ~R$318~\nPor *R$159* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$104*\n\n👉 *Pegar promoção:* https://meli.la/1fpcDyP",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_770952-MLB113555553132_072026-P.webp",
-  "conferido": "2026-12-30T10:04:40.723026"
+  "conferido": "2026-12-30T16:33:27.061907"
  },
  "shopee:20999202881": {
   "quando": "2026-12-28T20:01:40.838701",
@@ -24853,7 +24799,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Mondaine Masculino Esportivo Prateado e Preto com Pulseira de Silicone*\n\nPor *R$173* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1c2XqtU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_979311-MLA113703070867_062026-P.webp",
-  "conferido": "2026-12-30T10:04:43.589431"
+  "conferido": "2026-12-30T16:33:29.931569"
  },
  "cupom:LEVEAGORA35": {
   "quando": "2026-12-29T09:30:45.606360",
@@ -25976,7 +25922,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tira Mata Mofo PREMIUM Com Spray Anti Não Volta Elimina Parede Teto Piso 1LT Armário Madeira Bolor*\n\nDe ~R$96~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIO3HTYwZ",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mqz77qq4bw93f4",
-  "conferido": "2026-12-30T13:04:51.147981"
+  "conferido": "2026-12-30T16:33:20.946320"
  },
  "3363930": {
   "quando": "2026-12-30T10:03:21.315148",
@@ -25992,7 +25938,8 @@
    "120363411869793766@newsletter": "PsqUWbHjeDAj2fI-14QBq53iqHP95g-Cyw"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cortina Led Decoração 3x3 Metros 300 Leds Luzes Amarelo Pisca Pisca Natal Festa De Casamento Branco Quente 110v/220v - Marca Camperluz*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/22QBVXZ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_922575-MLA119217283624_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_922575-MLA119217283624_112026-P.webp",
+  "conferido": "2026-12-30T16:33:21.416321"
  },
  "shopee:19599890018": {
   "quando": "2026-12-30T10:31:17.942700",
@@ -26029,7 +25976,8 @@
    "120363411869793766@newsletter": "PsqW_TLL2meYEV0-1ysBq53iqHP95g-Cy4"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sofá Cama 2 Lugares Inflável Camping Casa Praia 160kg Bege*\n\nDe ~R$426~\nPor *R$357* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PXTyfM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935379-MLB104558297003_012026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935379-MLB104558297003_012026-P.webp",
+  "conferido": "2026-12-30T16:33:32.735377"
  },
  "shopee:52410060223": {
   "quando": "2026-12-30T11:01:42.008299",
@@ -26260,7 +26208,8 @@
    "120363411869793766@newsletter": "PsqqbXYVEOqimMY-1wsBq53iqHP95g-Czs"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MsppjPwH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b",
+  "conferido": "2026-12-30T16:33:21.180032"
  },
  "3366065": {
   "quando": "2026-12-30T13:33:21.226102",
@@ -26476,5 +26425,46 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sunga Boxer Mash Lisa Cordão De Regulagem Original Forrada*\n\nDe ~R$89~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BTAmZj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700474-MLB85963599744_062025-P.webp"
+ },
+ "shopee:40830814218": {
+  "quando": "2026-12-30T16:31:04.288074",
+  "titulo": "Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/3Vn0tXGrMI",
+  "publico": null,
+  "produto": "shopee:40830814218",
+  "preco": 149.99,
+  "shopee": [
+   342086228,
+   40830814218
+  ],
+  "msg": "Psq4mh_lAZ3MT9E-wuUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq4mh_lAZ3MT9E-wuUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsobZ6Xa5OpIK8g-1w8Bq53iqHP95g-C0g"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Aspirador De Pó Vertical 2 Em 1 Portátil Gaabor 650w*\n\nDe ~R$220~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vn0tXGrMI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mo5vncqk1ssi68"
+ },
+ "3364873": {
+  "quando": "2026-12-30T16:32:11.193156",
+  "titulo": "Tênis Feminino Olympikus Delta 122",
+  "fora": "R$101.64 -> R$123.49"
+ },
+ "3364622": {
+  "quando": "2026-12-30T16:32:14.047555",
+  "titulo": "Tênis Feminino Venture Tracer 2 Fila Casual E Academia",
+  "link": "https://meli.la/1ppa9Rg",
+  "publico": "feminino",
+  "produto": "MLB7975017034",
+  "preco": 240.49,
+  "cupom": null,
+  "msg": "PsqiVcsT5vBBgzw-wmMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqiVcsT5vBBgzw-wmMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrTa.oJqbw8VVQ-1wwBq53iqHP95g-C0k"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Feminino Venture Tracer 2 Fila Casual E Academia*\n\nDe ~R$399~\nPor *R$240* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppa9Rg",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_779974-MLB119519362550_112026-P.webp"
  }
 }
