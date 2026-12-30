@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T17:03:58.345631",
+  "quando": "2026-12-30T17:33:14.052489",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -566,17 +566,23 @@
   "cupom": null
  },
  "shopee:58263968484": {
-  "quando": "2026-12-27T16:34:44.337635",
+  "quando": "2026-12-30T17:33:34.894460",
   "titulo": "Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/qm6HY2og4",
+  "link": "https://s.shopee.com.br/gSpacYaXp",
   "publico": null,
   "produto": "shopee:58263968484",
   "preco": 39.9,
   "shopee": [
    1520796626,
    58263968484
-  ]
+  ],
+  "msg": "PsqysGEHPb5QSl8-wt4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqysGEHPb5QSl8-wt4Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Snow Foam Manual Pulverizador Automotivo Borrifador de Espuma 2 Litros para Lavar Carro e Moto*\n\nDe ~R$75~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSpacYaXp",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6"
  },
  "3336321": {
   "quando": "2026-12-20T19:03:43.003225",
@@ -2080,7 +2086,8 @@
    "120363434791668964@g.us": "PsqUBWwlTsh1wQE-wp4Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar para Carro Capa Protetor para Janela Cortina de Carro Cortina Blackout para Carro*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VJ9Wt83h6",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01",
+  "conferido": "2026-12-30T17:34:38.042604"
  },
  "shopee:54967954522": {
   "quando": "2026-12-27T10:03:45.339302",
@@ -2183,14 +2190,7 @@
   "publico": null,
   "produto": "MLB5770502288",
   "preco": 57.86,
-  "cupom": null,
-  "msg": "PspWbTbPD17lJ3o-wmABq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspWbTbPD17lJ3o-wmABq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Restaurador Plásticos Automotivo Externo E Interno Vonixx 1 Restaurax 240ml + 1 Intense 240ml*\n\nDe ~R$72~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11Zcwh2",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823860-MLB93858526018_102025-P.webp",
-  "conferido": "2026-12-29T15:06:29.752007"
+  "cupom": null
  },
  "shopee:18299238369": {
   "quando": "2026-12-27T18:03:58.017733",
