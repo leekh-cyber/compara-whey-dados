@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T19:03:49.875022",
+  "quando": "2026-12-30T19:33:47.102138",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -634,14 +634,7 @@
   "shopee": [
    1127030290,
    19499545730
-  ],
-  "msg": "PsomZU2owQvv_pM-whsBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsomZU2owQvv_pM-whsBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mini Compressor De Ar Portátil Recarregável Digital USB Calibrador De Pneus Carro Moto Bicicleta Infláveis Automático*\n\nDe ~R$199~\nA partir de *R$98* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/LpuXdBM6c",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5k-m7r1faf4n6ivbc",
-  "conferido": "2026-12-29T18:33:21.272784"
+  ]
  },
  "3336318": {
   "quando": "2026-12-20T22:01:32.352207",
@@ -2015,7 +2008,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAvFJphrm",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938",
-  "conferido": "2026-12-30T16:34:41.140539"
+  "conferido": "2026-12-30T19:34:51.426406"
  },
  "shopee:58223156992": {
   "quando": "2026-12-30T11:35:42.974875",
@@ -2068,7 +2061,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MsppjPwH",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b",
-  "conferido": "2026-12-30T16:05:20.198108"
+  "conferido": "2026-12-30T19:34:51.151726"
  },
  "shopee:18672096501": {
   "quando": "2026-12-30T14:34:36.357611",
@@ -2761,7 +2754,8 @@
    "120363434791668964@g.us": "PsozZNI7bRyfoYE-wp8Bq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa De Chuva Pvc Para Moto/motoqueiro Masculina E Feminina*\n\nDe ~R$78~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31vXdZi",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_670520-MLB113605916597_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_670520-MLB113605916597_062026-P.webp",
+  "conferido": "2026-12-30T19:34:51.683460"
  },
  "3366136": {
   "quando": "2026-12-30T15:05:03.204834",
@@ -2812,5 +2806,25 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit de 4 pneus Pirelli Cinturato P1 P 195/65R15 91 H*\n\nDe ~R$2999~\nPor *R$2176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LmG4DG\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959815-MLA99450365786_112025-P.webp"
+ },
+ "3364252": {
+  "quando": "2026-12-30T19:33:47.982561",
+  "titulo": "Capa De Moto Banco Universal Em Couro Impermeável Não Rasga",
+  "link": "https://meli.la/1czCHAy",
+  "publico": null,
+  "produto": "MLB7159152268",
+  "preco": 23.99,
+  "cupom": {
+   "codigo": "ESPECIAL",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "PsrIuUZeo33cHOY-wrgBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrIuUZeo33cHOY-wrgBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa De Moto Banco Universal Em Couro Impermeável Não Rasga*\n\nDe ~R$38~\nPor *R$24* 🔥\n\n🎟️ Cupom: *ESPECIAL*\n💸 Com o cupom: *R$17*\n\n👉 *Pegar promoção:* https://meli.la/1czCHAy",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_737724-MLB115542591084_082026-P.webp"
  }
 }
