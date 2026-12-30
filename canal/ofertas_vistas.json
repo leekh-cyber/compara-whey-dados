@@ -1,56 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T16:30:40.093214",
+  "quando": "2026-12-30T17:00:36.903523",
   "titulo": "ultima rodada da nuvem"
- },
- "3281570": {
-  "quando": "2026-11-30T17:00:34.781941",
-  "titulo": "Chinelo Infantil Nuvem Slide Unissex (21 ao 28, 4 Cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7AfXRaCBpz",
-  "publico": null,
-  "produto": "shopee:58270684830",
-  "preco": 15.4,
-  "shopee": [
-   311566600,
-   58270684830
-  ],
-  "cupom": null
- },
- "3281616": {
-  "quando": "2026-11-30T17:01:43.519541",
-  "titulo": "Placa Mãe ASRock B650M-HM.2+ Chipset B650 AMD AM5 mATX DDR5",
-  "loja": "shopee"
- },
- "3281597": {
-  "quando": "2026-11-30T17:01:45.480517",
-  "titulo": "Conjunto Infantil Menino Verão (Tam.1 a 4 anos, Diversas cores)",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9AQbpL6TVT",
-  "publico": null,
-  "produto": "shopee:23893782668",
-  "preco": 39.95,
-  "shopee": [
-   408027260,
-   23893782668
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-01T11:34:30.673987"
- },
- "3281644": {
-  "quando": "2026-11-30T17:02:54.093129",
-  "titulo": "Smart TV Samsung 43 FHD HDR HDMI Wi-Fi Bluetooth USB Bixby Alexa",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9V3SE1zGem",
-  "publico": null,
-  "produto": "shopee:53900877462",
-  "preco": 1342.89,
-  "shopee": [
-   683223635,
-   53900877462
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-01T08:05:11.400050"
  },
  "3281681": {
   "quando": "2026-11-30T17:30:40.130484",
@@ -23463,15 +23414,7 @@
   "shopee": [
    1397076460,
    23698853317
-  ],
-  "msg": "PsqZn42VORKr4gg-wmsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqZn42VORKr4gg-wmsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrAZwVSgCysCZQ-12MBq53iqHP95g-Cqk"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Lixeira Automática 12 Litros Com Sensor Infravermelho Tampa Para Cozinha Banheiro Escritório Quarto*\n\nDe ~R$118~\nA partir de *R$57* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LM38S97ah",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-mccb5id6es7v2d",
-  "conferido": "2026-12-29T16:03:16.263836"
+  ]
  },
  "3359005": {
   "quando": "2026-12-27T17:02:11.278693",
@@ -23480,15 +23423,7 @@
   "publico": "masculino",
   "produto": "MLB5410975971",
   "preco": 69.9,
-  "cupom": null,
-  "msg": "PsqpSlt6kw154ww-wmoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqpSlt6kw154ww-wmoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso5mxSkNiJWjaY-19ABq53iqHP95g-Cqo"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Pares Chinelo Reserva Brasileira Confortável 37 Ao 46 Coqueiro + Preto/amarelo 39/40*\n\nDe ~R$99~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Hey4ry\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_715598-MLB119781535441_102026-P.webp",
-  "conferido": "2026-12-29T15:33:45.519387"
+  "cupom": null
  },
  "shopee:58200345903": {
   "quando": "2026-12-27T17:30:55.868954",
@@ -24843,7 +24778,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 4 Baby Doll Conjunto Pijama Feminino Estampados*\n\nDe ~R$120~\nPor *R$52* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2PyUB8E\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_822410-MLB107425455207_022026-P.webp",
-  "conferido": "2026-12-30T10:33:44.605941"
+  "conferido": "2026-12-30T17:03:51.928796"
  },
  "shopee:58205236605": {
   "quando": "2026-12-29T10:01:37.102160",
@@ -25352,7 +25287,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Mini Umidificador De Ar Egg Ultrassônico Difusor Aromatizador De Ambientes + 5 Essências 20ml BRANCO*\n\nDe ~R$62~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2iguDSc",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_995198-MLA122366177057_112026-P.webp",
-  "conferido": "2026-12-30T10:33:33.160217"
+  "conferido": "2026-12-30T17:03:46.296346"
  },
  "shopee:58219710815": {
   "quando": "2026-12-29T16:01:00.699970",
@@ -25390,7 +25325,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa Para Mochila De Chuva Refletiva Impermeável Protetora Para Motoboy Mala Anti Poeira Ajustável Amidila Cor Preto*\n\nDe ~R$29~\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CAQVZd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_630231-MLA112250319607_052026-P.webp",
-  "conferido": "2026-12-30T10:33:41.726759"
+  "conferido": "2026-12-30T17:03:49.191562"
  },
  "cupom:QUEROPROMOS20": {
   "quando": "2026-12-29T16:30:33.044313",
@@ -25960,7 +25895,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Escova Elétrica de Limpeza 5 em 1 Sem Fio Recarregável Multiuso para Cozinha Banheiro Azulejo*\n\nDe ~R$70~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvETtHwHM",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj98stjusbnq22",
-  "conferido": "2026-12-30T13:34:27.539565"
+  "conferido": "2026-12-30T17:03:31.006267"
  },
  "3363718": {
   "quando": "2026-12-30T10:32:26.455624",
@@ -25998,7 +25933,8 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Plus Size Feminino Cintura Alta Bermuda Linho Premium G1 G2 G3*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40jH7pmz9p",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mnx85buikf7k91",
-  "conferido": "2026-12-30T14:03:21.108044"
+  "conferido": "2026-12-30T17:03:31.659502",
+  "encerrada": "2026-12-30T17:03:46.295912"
  },
  "3363689": {
   "quando": "2026-12-30T11:02:51.413204",
@@ -26014,7 +25950,8 @@
    "120363411869793766@newsletter": "PspQHLdv79Ft4VA-13YBq53iqHP95g-CzA"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tenda De Praia Compacta Leve Gazebo Proteção Solar C/ Bolsa*\n\nDe ~R$347~\nPor *R$218* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1YopR44\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978994-MLB106427314381_022026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978994-MLB106427314381_022026-P.webp",
+  "conferido": "2026-12-30T17:03:54.633346"
  },
  "cupom:OFERTANAMAO30": {
   "quando": "2026-12-30T11:30:35.742941",
@@ -26245,7 +26182,8 @@
    "120363411869793766@newsletter": "PsoMpMYTwS_ee1o-110Bq53iqHP95g-Cz0"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*🔥Triciclo Infantil Elétrico Drift 350W LED Bluetooth 3 Velocidades Kart Criança Kit Proteção*\n\nDe ~R$2547~\nA partir de *R$1299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VuTXOanxd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mqfxmslevm68cb"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mqfxmslevm68cb",
+  "conferido": "2026-12-30T17:03:31.438662"
  },
  "3366337": {
   "quando": "2026-12-30T14:02:13.453349",
@@ -26466,5 +26404,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Feminino Venture Tracer 2 Fila Casual E Academia*\n\nDe ~R$399~\nPor *R$240* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ppa9Rg",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_779974-MLB119519362550_112026-P.webp"
+ },
+ "shopee:22594531551": {
+  "quando": "2026-12-30T17:01:13.396423",
+  "titulo": "Faca Esportiva Preta Premium Camping Pesca Sobrevivência Luxuosa Cabo Ergonômico Lâmina 20 cm",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2Lb3XSi31m",
+  "publico": null,
+  "produto": "shopee:22594531551",
+  "preco": 32.9,
+  "shopee": [
+   557502955,
+   22594531551
+  ],
+  "msg": "PspVRQxjd73k66U-wi8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspVRQxjd73k66U-wi8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrXwYVJBHAiYsg-1zgBq53iqHP95g-C0o"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Faca Esportiva Preta Premium Camping Pesca Sobrevivência Luxuosa Cabo Ergonômico Lâmina 20 cm*\n\nDe ~R$56~\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2Lb3XSi31m",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfsm0x5294at42"
+ },
+ "3364809": {
+  "quando": "2026-12-30T17:02:23.750451",
+  "titulo": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
+  "link": "https://meli.la/27bwa39",
+  "publico": "masculino",
+  "produto": "MLB4969918141",
+  "preco": 56.99,
+  "cupom": null,
+  "msg": "Pso5iNBlZURRcvg-wnsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso5iNBlZURRcvg-wnsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqyu04DzH1DzIg-19IBq53iqHP95g-C0s"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original*\n\nDe ~R$129~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/27bwa39\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.webp"
  }
 }
