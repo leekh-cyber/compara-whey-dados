@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T17:33:14.052489",
+  "quando": "2026-12-30T18:03:48.394983",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2203,14 +2203,7 @@
   "shopee": [
    1177319319,
    18299238369
-  ],
-  "msg": "PspYdz_rIAQ4QhU-wggBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspYdz_rIAQ4QhU-wggBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fcVAtu6ue",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a",
-  "conferido": "2026-12-29T15:06:25.988153"
+  ]
  },
  "3359147": {
   "quando": "2026-12-27T19:03:51.561428",
@@ -2753,7 +2746,8 @@
    "120363434791668964@g.us": "PsrXqA7Ru3RHn28-wgoBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Eletro-aromatizador De Carro Premium Perfume Sólido Duradouro | Elimina Odores E Deixa O Carro Cheiroso Cor Morango Fragrância Morango*\n\nDe ~R$83~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1TqaDPN",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846671-MLA117046089989_092026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_846671-MLA117046089989_092026-P.webp",
+  "conferido": "2026-12-30T18:04:51.142935"
  },
  "3366197": {
   "quando": "2026-12-30T13:34:30.979995",
@@ -2804,5 +2798,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bauleto Baú Moto 45 Litros Universal Forro E Base Reforçado Cor Preto*\n\nDe ~R$599~\nPor *R$319* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2FXpSSu",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954359-MLA122588751959_112026-P.webp"
+ },
+ "3364874": {
+  "quando": "2026-12-30T18:03:48.878380",
+  "titulo": "Kit 4 Pneus Pirelli Cinturato 19565R15",
+  "link": "https://meli.la/2LmG4DG",
+  "publico": null,
+  "produto": "MLB34241176",
+  "preco": 2176.0,
+  "cupom": null,
+  "msg": "Psr_mLRuq0YhOI0-wg0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psr_mLRuq0YhOI0-wg0Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit de 4 pneus Pirelli Cinturato P1 P 195/65R15 91 H*\n\nDe ~R$2999~\nPor *R$2176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LmG4DG\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959815-MLA99450365786_112025-P.webp"
  }
 }
