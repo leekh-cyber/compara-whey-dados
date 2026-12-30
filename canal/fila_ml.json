@@ -479,18 +479,6 @@
   "cupom": null
  },
  {
-  "id": "3365479",
-  "quando": "2026-12-30T09:10:05.175500",
-  "titulo": "Micro-ondas Panasonic 21 Litros Branco - Nn-st25lwru",
-  "texto": "*Micro-ondas Panasonic 21 Litros Branco - NN-ST25lWRU*\n\nDe ~R$649~\nPor *R$444* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1fCvmmm\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_858576-MLA99527267354_122025-P.webp",
-  "link": "https://meli.la/1fCvmmm",
-  "produto": "MLB17325969",
-  "publico": null,
-  "preco": 444.06,
-  "cupom": null
- },
- {
   "id": "3365505",
   "quando": "2026-12-30T09:10:14.007415",
   "titulo": "Camiseta Raglan Térmica Segunda Pele Proteção Uv Dry Fit",
@@ -513,5 +501,22 @@
   "publico": null,
   "preco": 29.99,
   "cupom": null
+ },
+ {
+  "id": "3365587",
+  "quando": "2026-12-30T09:45:11.691721",
+  "titulo": "Calça Legging Lupo Max Feminina Academia Cintura Alta",
+  "texto": "*Calça Legging Lupo Max Feminina Academia Cintura Alta*\n\nDe ~R$197~\nPor *R$140* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1o8s3Eq",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_751516-MLB87616956895_072025-P.webp",
+  "link": "https://meli.la/1o8s3Eq",
+  "produto": "MLB3948479327",
+  "publico": "feminino",
+  "preco": 139.87,
+  "cupom": {
+   "codigo": "VALEAGORA35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
