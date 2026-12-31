@@ -383,18 +383,6 @@
   "cupom": null
  },
  {
-  "id": "3367340",
-  "quando": "2026-12-30T22:00:08.276355",
-  "titulo": "Sandália Havaianas Top Branca Original",
-  "texto": "*Havaianas Top Branca Original Em Promoção*\n\nDe ~R$64~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ScNKsP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.webp",
-  "link": "https://meli.la/1ScNKsP",
-  "produto": "MLB1971552076",
-  "publico": "masculino",
-  "preco": 36.89,
-  "cupom": null
- },
- {
   "id": "3367330",
   "quando": "2026-12-30T22:00:16.701981",
   "titulo": "Kit 5 Toalhas De Rosto Onix 400 Gr Hotelaria Premium Karsten Branco Lisa",
@@ -429,23 +417,6 @@
   "publico": null,
   "preco": 106.91,
   "cupom": null
- },
- {
-  "id": "3367380",
-  "quando": "2026-12-30T22:35:05.448651",
-  "titulo": "Relógio Masculino Pulso Couro Marrom Branco E Prata Com Data",
-  "texto": "*Relógio Masculino Pulso Couro Marrom Branco E Prata Com Data*\n\nDe ~R$74~\nPor *R$70* 🔥\n\n🎟️ Cupom: *ECONOMIZEI*\n💸 Com o cupom: *R$49*\n\n👉 *Pegar promoção:* https://meli.la/1XaCKNB",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817180-MLB73388682034_122023-P.webp",
-  "link": "https://meli.la/1XaCKNB",
-  "produto": "MLB4299985170",
-  "publico": "masculino",
-  "preco": 69.99,
-  "cupom": {
-   "codigo": "ECONOMIZEI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  {
   "id": "3367390",
@@ -486,6 +457,54 @@
   "produto": "MLB6693407586",
   "publico": null,
   "preco": 58.49,
+  "cupom": null
+ },
+ {
+  "id": "3367724",
+  "quando": "2026-12-31T09:02:53.278071",
+  "titulo": "Kit 3 Camisetas Térmicas Proteção UV50",
+  "texto": "*Kit 3 Camisetas Térmicas Masculina Térmica Proteção Solauv50*\n\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CSoZ2K",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_684866-MLB111932114311_052026-P.webp",
+  "link": "https://meli.la/2CSoZ2K",
+  "produto": "MLB6221828354",
+  "publico": "masculino",
+  "preco": 45.99,
+  "cupom": null
+ },
+ {
+  "id": "3367721",
+  "quando": "2026-12-31T09:03:11.934456",
+  "titulo": "Kit Com 3 Cuecas Boxer  Algodão Cotton Usee Brasil",
+  "texto": "*Kit Com 3 Cuecas Boxer  Algodão Cotton Usee Brasil*\n\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2zKb93a\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_824888-MLB97100501403_112025-P.webp",
+  "link": "https://meli.la/2zKb93a",
+  "produto": "MLB5858978520",
+  "publico": "masculino",
+  "preco": 28.99,
+  "cupom": null
+ },
+ {
+  "id": "3367738",
+  "quando": "2026-12-31T09:03:16.782818",
+  "titulo": "Relógio Casio Masculino Digital F-201wa-9adf Preto Vintage Lcd Positivo 10 Anos De Bateria Cronômetro Calendário Visor Noturno",
+  "texto": "*Relógio Casio Masculino Digital F-201wa-9adf Preto Vintage Lcd Positivo 10 Anos De Bateria Cronômetro Calendário Visor Noturno*\n\nPor *R$117* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GRk9E3\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668089-MLA120012203899_102026-P.webp",
+  "link": "https://meli.la/2GRk9E3",
+  "produto": "MLB66791767",
+  "publico": "masculino",
+  "preco": 117.22,
+  "cupom": null
+ },
+ {
+  "id": "3367706",
+  "quando": "2026-12-31T09:03:58.955894",
+  "titulo": "Tênis Adidas Boost Run Esportivo Malha Respirável Cadarço",
+  "texto": "*Tênis adidas Boost Run Esportivo Malha Respirável Cadarço*\n\nDe ~R$499~\nPor *R$300* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CesCiR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_903699-MLB122432649118_122026-P.webp",
+  "link": "https://meli.la/2CesCiR",
+  "produto": "MLB5753641207",
+  "publico": "masculino",
+  "preco": 299.99,
   "cupom": null
  }
 ]
