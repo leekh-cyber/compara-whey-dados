@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "wheys": {
     "integralmedica-100-pure": {
       "oferta": {
@@ -253,6 +253,11 @@
           "data": "2026-12-30",
           "valor": 144.49,
           "loja": "Mercado Livre"
+        },
+        {
+          "data": "2026-12-31",
+          "valor": 176.31,
+          "loja": "Pague Menos"
         }
       ],
       "lojas": [
@@ -696,9 +701,9 @@
         },
         {
           "loja": "Pague Menos",
-          "url": "https://www.paguemenos.com.br/whey-100porcento-pure-integral-chocolate-900g/p",
-          "valor": 149.9,
-          "data": "2026-12-30",
+          "url": "https://www.paguemenos.com.br/im-whey-100-pure-chocolate-integralmedica-900g-16999s100xv67249/p",
+          "valor": 176.31,
+          "data": "2026-12-31",
           "embalagem": 900,
           "historico": [
             {
@@ -836,6 +841,10 @@
             {
               "data": "2026-12-30",
               "valor": 149.9
+            },
+            {
+              "data": "2026-12-31",
+              "valor": 176.31
             }
           ]
         },
@@ -891,7 +900,7 @@
         "afiliado": "",
         "valor": 162.34,
         "loja": "Pague Menos",
-        "data": "2026-12-30",
+        "data": "2026-12-31",
         "url": "https://www.paguemenos.com.br/whey-protein-100porcento-max-titanium-baunilha-900g/p"
       },
       "historico": [
@@ -1191,6 +1200,11 @@
         },
         {
           "data": "2026-12-30",
+          "valor": 162.34,
+          "loja": "Pague Menos"
+        },
+        {
+          "data": "2026-12-31",
           "valor": 162.34,
           "loja": "Pague Menos"
         }
@@ -1663,7 +1677,7 @@
           "loja": "Pague Menos",
           "url": "https://www.paguemenos.com.br/whey-protein-100porcento-max-titanium-baunilha-900g/p",
           "valor": 162.34,
-          "data": "2026-12-30",
+          "data": "2026-12-31",
           "embalagem": 900,
           "historico": [
             {
@@ -1736,6 +1750,10 @@
             },
             {
               "data": "2026-12-30",
+              "valor": 162.34
+            },
+            {
+              "data": "2026-12-31",
               "valor": 162.34
             }
           ]
@@ -3564,6 +3582,11 @@
           "data": "2026-12-30",
           "valor": 290.0,
           "loja": "Mercado Livre"
+        },
+        {
+          "data": "2026-12-31",
+          "valor": 379.9,
+          "loja": "Drogasil"
         }
       ],
       "lojas": [
@@ -3861,7 +3884,7 @@
           "loja": "Drogasil",
           "url": "https://www.drogasil.com.br/whey-gold-standard-100-vanilla-ice-cream-flavor-optimum-nutrition-907g-631420.html",
           "valor": 379.9,
-          "data": "2026-12-28",
+          "data": "2026-12-31",
           "embalagem": 907,
           "historico": [
             {
@@ -3883,14 +3906,18 @@
             {
               "data": "2026-12-28",
               "valor": 379.9
+            },
+            {
+              "data": "2026-12-31",
+              "valor": 379.9
             }
           ]
         },
         {
           "loja": "Araujo",
-          "url": "https://www.araujo.com.br/whey-protein-gold-standard-optimum-baunilha-907g/p",
-          "valor": 349.99,
-          "data": "2026-12-28",
+          "url": "https://www.araujo.com.br/on-optimum-nutrition-100-whey-protein-gold-standard-sabor-morango-907g/110581.html",
+          "valor": 429.99,
+          "data": "2026-12-31",
           "embalagem": 907,
           "historico": [
             {
@@ -3904,6 +3931,10 @@
             {
               "data": "2026-12-28",
               "valor": 349.99
+            },
+            {
+              "data": "2026-12-31",
+              "valor": 429.99
             }
           ]
         }
