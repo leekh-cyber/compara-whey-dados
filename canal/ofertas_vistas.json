@@ -1,60 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T09:30:56.003346",
+  "quando": "2026-12-31T10:00:40.972983",
   "titulo": "ultima rodada da nuvem"
- },
- "3283820": {
-  "quando": "2026-12-01T10:00:36.569965",
-  "titulo": "HUAWEI WATCH FIT 5 Pro| Smartwatch Relogio | Tela FullView AMOLED de 1,92\"| Mini Treino | 64 GB ECG",
-  "loja": "shopee"
- },
- "3283709": {
-  "quando": "2026-12-01T10:00:38.102284",
-  "titulo": "Kit 2 Câmeras De Câmera De Segurança Ip Doméstica À Prova D'água 360 ° 2.4 GHz",
-  "loja": "shopee"
- },
- "3283700": {
-  "quando": "2026-12-01T10:00:39.355047",
-  "titulo": "Kit 2 Câmeras De Segurança Ip Doméstica À Prova D'água 360 ° 2.4 GHz",
-  "loja": "shopee"
- },
- "3283612": {
-  "quando": "2026-12-01T10:00:40.506735",
-  "titulo": "Placa mãe Gigabyte B760M Aorus Elite",
-  "loja": "shopee"
- },
- "3283710": {
-  "quando": "2026-12-01T10:00:41.712192",
-  "titulo": "Impressora 3d Creality Ender-3 V3 Se 250mms Bivolt",
-  "loja": "shopee"
- },
- "3283625": {
-  "quando": "2026-12-01T10:00:43.738477",
-  "titulo": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-  "loja": "shopee"
- },
- "3283698": {
-  "quando": "2026-12-01T10:00:45.526305",
-  "titulo": "Dli Novo Drone V88V88 Tela Dual Camera Quadcopter Dobrável Fpv Hd Mini Drone",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4fyDb34mOa",
-  "publico": null,
-  "produto": "shopee:58206781265",
-  "preco": 141.86,
-  "shopee": [
-   1112374385,
-   58206781265
-  ],
-  "cupom": null
- },
- "3283568": {
-  "quando": "2026-12-01T10:01:53.797413",
-  "titulo": "Kit Jogo de Ferramentas 46 Peças Catraca",
-  "link": "https://meli.la/12gACpf",
-  "publico": null,
-  "produto": "MLB45123280",
-  "preco": 24.7,
-  "cupom": null
  },
  "3283877": {
   "quando": "2026-12-01T10:30:31.901080",
@@ -22879,15 +22826,7 @@
   "shopee": [
    275158536,
    52804055938
-  ],
-  "msg": "PsqjaKkOAobnZh8-wlQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqjaKkOAobnZh8-wlQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp5wceQrSja5JA-1wgBq53iqHP95g-Cr8"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador Ventisol Cli0601 6 Litros Branco Cinza 60W*\n\nDe ~R$496~\nPor *R$358* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2e4C2VrE",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj06c2m8m58j9d",
-  "conferido": "2026-12-30T08:33:12.771920"
+  ]
  },
  "3359976": {
   "quando": "2026-12-28T10:02:10.149492",
@@ -22896,15 +22835,7 @@
   "publico": "feminino",
   "produto": "MLB5826606776",
   "preco": 35.99,
-  "cupom": null,
-  "msg": "PsrbzATx88un8U4-ws8Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrbzATx88un8U4-ws8Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrqrrOYwZTxXR4-1w4Bq53iqHP95g-CsA"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chinelo Sandália Top Praia Verão Cores Original Havaianas*\n\nDe ~R$69~\nPor *R$36* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fPj4tA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_816018-MLB95278560048_102025-P.webp",
-  "conferido": "2026-12-30T08:04:47.799954"
+  "cupom": null
  },
  "shopee:22792399382": {
   "quando": "2026-12-28T10:30:57.374147",
@@ -23960,7 +23891,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
-  "conferido": "2026-12-30T21:00:51.926228"
+  "conferido": "2026-12-31T10:03:22.292930"
  },
  "shopee:23599444626": {
   "quando": "2026-12-29T11:31:33.982464",
@@ -24050,7 +23981,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Masculino Technos TS Digitech BJ4060AA/1V*\n\nDe ~R$999~\nPor *R$648* 🔥\n\n👉 *Pegar promoção:* https://meli.la/188RcFg\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_628051-MLA117077569835_092026-P.webp",
-  "conferido": "2026-12-30T21:30:47.788891"
+  "conferido": "2026-12-31T10:03:30.607453"
  },
  "shopee:58207657402": {
   "quando": "2026-12-29T12:31:19.649217",
@@ -24479,7 +24410,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "conferido": "2026-12-30T21:00:49.359831"
+  "conferido": "2026-12-31T10:03:19.351689"
  },
  "shopee:22094965111": {
   "quando": "2026-12-29T17:31:24.023088",
@@ -24556,7 +24487,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Whey Protein Chocolate 450g Parmalat*\n\nDe ~R$85~\nPor *R$56* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sttQQT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613393-MLA99484849270_112025-P.webp",
-  "conferido": "2026-12-30T21:30:44.828164"
+  "conferido": "2026-12-31T10:03:27.832416"
  },
  "shopee:23298844166": {
   "quando": "2026-12-29T18:30:57.933006",
@@ -24594,7 +24525,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Porteiro Residencial Ipr 8010 Preto/Branco Intelbras*\n\nDe ~R$317~\nPor *R$169* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1VWRghq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_915528-MLA99931618165_112025-P.webp",
-  "conferido": "2026-12-30T21:30:50.862036"
+  "conferido": "2026-12-31T10:03:33.393555"
  },
  "shopee:58251614409": {
   "quando": "2026-12-29T19:01:11.321460",
@@ -25362,7 +25293,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Camiseta Raglan Térmica Segunda Pele Proteção Uv Dry Fit*\n\nDe ~R$54~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Efb3BZ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962684-MLB118383990012_102026-P.webp",
-  "conferido": "2026-12-30T21:30:41.830489"
+  "conferido": "2026-12-31T10:03:25.006012"
  },
  "shopee:23793927191": {
   "quando": "2026-12-30T15:25:48.065608",
@@ -25908,5 +25839,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Quarto Bebê Completo Infantil com Guarda-Roupa Cômoda Berço e Colchão Incluso Pimpolho Multimóveis Branco 3 anos de garantia*\n\nDe ~R$2099~\nPor *R$1512* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1qMEpgM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_910191-MLA96123628179_102025-P.webp"
+ },
+ "shopee:53616416772": {
+  "quando": "2026-12-31T10:01:04.609355",
+  "titulo": "Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/BWa5W9mmu",
+  "publico": null,
+  "produto": "shopee:53616416772",
+  "preco": 19.89,
+  "shopee": [
+   1526576446,
+   53616416772
+  ],
+  "msg": "PsrFHAdnCEhCgeA-wjsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrFHAdnCEhCgeA-wjsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspCrAimEYkC3lE-10wBq53iqHP95g-C2E"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat*\n\nDe ~R$45~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWa5W9mmu",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8"
+ },
+ "3367805": {
+  "quando": "2026-12-31T10:02:12.568074",
+  "titulo": "Depilador Britânia Bivolt 4 Acessórios Bdp04 Branco",
+  "link": "https://meli.la/33DybLq",
+  "publico": null,
+  "produto": "MLB38770371",
+  "preco": 111.96,
+  "cupom": null,
+  "msg": "PsrSJe7mqmSCxHQ-wnYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrSJe7mqmSCxHQ-wnYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq3v9Hnbv6dw3I-1ygBq53iqHP95g-C2I"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Depilador Britânia Bivolt 4 Acessórios Bdp04 Branco*\n\nDe ~R$141~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33DybLq\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_834309-MLU78086068865_072024-P.webp"
  }
 }

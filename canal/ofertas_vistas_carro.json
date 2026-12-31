@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T09:34:25.608683",
+  "quando": "2026-12-31T10:03:36.896677",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2258,14 +2258,7 @@
   "publico": null,
   "produto": "MLB7933467540",
   "preco": 34.5,
-  "cupom": null,
-  "msg": "PsoC1MHOpU61_G8-wkUBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoC1MHOpU61_G8-wkUBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Chuva Polaina Impermeável Galocha Capa Moto Motoboy Preto 42/43*\n\nDe ~R$59~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1okwFdA\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_682704-MLB121236704820_122026-P.webp",
-  "conferido": "2026-12-30T09:04:49.035717"
+  "cupom": null
  },
  "3360205": {
   "quando": "2026-12-28T11:34:25.998922",
@@ -2857,5 +2850,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Motul Engine Clean - Limpador Interno do Motor Antes da Troca de Óleo 300ml*\n\nDe ~R$88~\nPor *R$57* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2rzWcpN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986724-MLA99353488290_112025-P.webp"
+ },
+ "shopee:23598541366": {
+  "quando": "2026-12-31T10:03:58.860229",
+  "titulo": "Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4VfZFgEyfI",
+  "publico": null,
+  "produto": "shopee:23598541366",
+  "preco": 23.99,
+  "shopee": [
+   998773037,
+   23598541366
+  ],
+  "msg": "Psq8GYMhrHNOwjI-wqsBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psq8GYMhrHNOwjI-wqsBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfZFgEyfI",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf"
  }
 }
