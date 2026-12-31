@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T10:03:36.896677",
+  "quando": "2026-12-31T10:33:51.665279",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1744,14 +1744,7 @@
   "shopee": [
    451332066,
    58257784255
-  ],
-  "msg": "PsoJaQAvDMzgBcs-wm0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoJaQAvDMzgBcs-wm0Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwhe4AEuz",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mmbt77rtd1xifa",
-  "conferido": "2026-12-30T08:05:56.533635"
+  ]
  },
  "3354178": {
   "quando": "2026-12-25T10:34:08.164796",
@@ -2869,5 +2862,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfZFgEyfI",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf"
+ },
+ "3367703": {
+  "quando": "2026-12-31T10:33:52.451419",
+  "titulo": "Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara",
+  "link": "https://meli.la/13wc3ZA",
+  "publico": null,
+  "produto": "MLB3946528893",
+  "preco": 27.99,
+  "cupom": null,
+  "msg": "PsqIhzWIqfpYhAQ-wi0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqIhzWIqfpYhAQ-wi0Bq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp"
  }
 }

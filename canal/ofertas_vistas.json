@@ -1,60 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T10:00:40.972983",
+  "quando": "2026-12-31T10:30:28.867229",
   "titulo": "ultima rodada da nuvem"
- },
- "3283877": {
-  "quando": "2026-12-01T10:30:31.901080",
-  "titulo": "Baú Kids Organizador Caixa De Brinquedos Com Tampa Multiuso E Rodizios Unisex Cores",
-  "loja": "shopee"
- },
- "3283906": {
-  "quando": "2026-12-01T10:30:33.510359",
-  "titulo": "Kit 2 Câmeras De Câmera De Segurança IP Doméstica À Prova D'água 360 ° 2.4 GHz",
-  "loja": "shopee"
- },
- "3283868": {
-  "quando": "2026-12-01T10:30:35.014747",
-  "titulo": "Puff Baú Recamier Sapateira Capitonê Veludo 1,20m Casal Organizador Envio Imediato",
-  "loja": "shopee"
- },
- "3283702": {
-  "quando": "2026-12-01T10:30:36.571036",
-  "titulo": "Drone V88V88 Tela Dual Camera Quadcopter Dobrável Fpv Hd Mini Drone",
-  "loja": "shopee"
- },
- "3283616": {
-  "quando": "2026-12-01T10:30:38.138862",
-  "titulo": "Fonte XPG Kyber 750W 80 Plus Gold PFC Ativo Cabo Fixo Preta - KYBER750G-BKCBR",
-  "loja": "shopee"
- },
- "3283796": {
-  "quando": "2026-12-01T10:30:39.269325",
-  "titulo": "Massageadora De Pescoço E Lombar Travesseiro Massageador 110V220V",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6VProTGpEt",
-  "publico": null,
-  "produto": "shopee:23897556965",
-  "preco": 91.17,
-  "shopee": [
-   373745451,
-   23897556965
-  ],
-  "cupom": null
- },
- "3283841": {
-  "quando": "2026-12-01T10:31:50.031110",
-  "titulo": "Kit 4 Camisetas Masculinas Polo Wear Sortido Sortido M Liso",
-  "link": "https://meli.la/1NAZmQm",
-  "publico": "masculino",
-  "produto": "MLB4423831637",
-  "preco": 99.99,
-  "cupom": {
-   "codigo": "MODODIVA",
-   "id": "73043",
-   "publicado": "2026-12-01T09:07:29-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  }
  },
  "3283721": {
   "quando": "2026-12-01T11:00:43.048719",
@@ -22848,15 +22795,7 @@
   "shopee": [
    408715442,
    22792399382
-  ],
-  "msg": "PsoZXlFi7nrznhY-wlQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoZXlFi7nrznhY-wlQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrUD.bnurqEJYs-10ABq53iqHP95g-CsE"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador de Coluna TYF 47cm-127cm ajuste de altura livremente, ventilador de pé 110v/220v*\n\nDe ~R$393~\nPor *R$169* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3VmxJ1WsJm",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98r-llozo06hixo6b4",
-  "conferido": "2026-12-30T08:33:13.220332"
+  ]
  },
  "3359170": {
   "quando": "2026-12-28T10:32:04.582268",
@@ -22866,14 +22805,6 @@
   "produto": "MLB29558711",
   "preco": 134.1,
   "cupom": null,
-  "msg": "PsqhWtaA33KF3o4-wksBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqhWtaA33KF3o4-wksBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psr3rgwtqRd9ESA-1xwBq53iqHP95g-CsI"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mala de bordo 10kg ABS Rodas 360° Removíveis Havana Swiss Move Roxo*\n\nPor *R$134* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fKJRcz\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_687641-MLA116764106645_082026-P.webp",
-  "conferido": "2026-12-28T16:33:30.781667",
   "encerrada": "2026-12-28T16:33:44.660127"
  },
  "shopee:58265860706": {
@@ -24024,7 +23955,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Presente Her Code O Boticário Tradicional Feminino Original*\n\nDe ~R$299~\nPor *R$270* 🔥\n\n🎟️ Cupom: *MELIOI*\n💸 Com o cupom: *R$242*\n\n👉 *Pegar promoção:* https://meli.la/2ZuHq8y\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_708486-MLB119130003681_102026-P.webp",
-  "conferido": "2026-12-30T21:30:56.768941"
+  "conferido": "2026-12-31T10:33:26.219943"
  },
  "shopee:58270326089": {
   "quando": "2026-12-29T13:01:08.175633",
@@ -24115,7 +24046,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cômoda 5 Gavetas Para Quarto Adulto Solteiro Com Nicho Pés Corrediças Telescópicas Multiuso Organizadora De Roupas Cor Branco*\n\nPor *R$272* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zkPQfk\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_732212-MLA119120014346_112026-P.webp",
-  "conferido": "2026-12-30T22:00:50.459541"
+  "conferido": "2026-12-31T10:33:37.416579"
  },
  "shopee:22899704249": {
   "quando": "2026-12-29T14:01:17.357572",
@@ -24602,7 +24533,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Purificador Filtro De Água Consul Eletrônico Com Refrigeração Cpb33ab - Branco*\n\nDe ~R$799~\nPor *R$534* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sPDPbJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_891306-MLA111345371709_052026-P.webp",
-  "conferido": "2026-12-30T22:00:45.088609"
+  "conferido": "2026-12-31T10:33:31.823890"
  },
  "shopee:27204922454": {
   "quando": "2026-12-29T20:01:27.415391",
@@ -24640,7 +24571,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Purificador de Água Latina Pa335 Eletrônico Refrigerado Branco Bivolt*\n\nDe ~R$549~\nPor *R$455* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GY1StT",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_833097-MLA111403273898_052026-P.webp",
-  "conferido": "2026-12-30T22:00:47.928915"
+  "conferido": "2026-12-31T10:33:34.620288"
  },
  "cupom:SEUFAVORITO30": {
   "quando": "2026-12-30T08:00:41.191758",
@@ -24780,7 +24711,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Seculus Feminino A Prova D'água Com Bolsa Original Dourado Branco*\n\nPor *R$181* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2nT5Udw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817042-MLA116208908863_082026-P.webp",
-  "conferido": "2026-12-30T21:30:53.807642"
+  "conferido": "2026-12-31T10:33:23.280288"
  },
  "shopee:58264520557": {
   "quando": "2026-12-30T09:31:18.535406",
@@ -25336,7 +25267,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Calça Legging Lupo Max Feminina Academia Cintura Alta*\n\nDe ~R$197~\nPor *R$140* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$90*\n\n👉 *Pegar promoção:* https://meli.la/1o8s3Eq",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_751516-MLB87616956895_072025-P.webp",
-  "conferido": "2026-12-30T22:00:42.481672"
+  "conferido": "2026-12-31T10:33:29.066720"
  },
  "shopee:10871394647": {
   "quando": "2026-12-30T16:01:20.724787",
@@ -25875,5 +25806,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Depilador Britânia Bivolt 4 Acessórios Bdp04 Branco*\n\nDe ~R$141~\nPor *R$112* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33DybLq\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_834309-MLU78086068865_072024-P.webp"
+ },
+ "shopee:58220792746": {
+  "quando": "2026-12-31T10:31:04.619276",
+  "titulo": "Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades 110v/220v",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fk3rWUX9g",
+  "publico": null,
+  "produto": "shopee:58220792746",
+  "preco": 178.88,
+  "shopee": [
+   1468583447,
+   58220792746
+  ],
+  "msg": "PsovGLoQvTBpxqk-wvUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsovGLoQvTBpxqk-wvUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq_XnOK0Ek.mi8-1yYBq53iqHP95g-C2M"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador De Coluna De Chão Turbo Vento Forte 3 Velocidades 110v/220v*\n\nDe ~R$397~\nA partir de *R$179* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fk3rWUX9g",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mumwj8rbompv04"
+ },
+ "3367820": {
+  "quando": "2026-12-31T10:32:15.021665",
+  "titulo": "Kit 8 Body Splash Arabe Tradicional Soul Feminino 200ml",
+  "link": "https://meli.la/2poDohH",
+  "publico": "feminino",
+  "produto": "MLB4497812293",
+  "preco": 110.0,
+  "cupom": null,
+  "msg": "PsqR65qcuZ9mPyo-wqUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqR65qcuZ9mPyo-wqUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrIBG7lAp0ngYA-134Bq53iqHP95g-C2Q"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 8 Body Splash Àrabe , Tradicional Soul Feminino 200 Ml*\n\nDe ~R$190~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2poDohH",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_708346-MLB122027277285_112026-P.webp"
  }
 }
