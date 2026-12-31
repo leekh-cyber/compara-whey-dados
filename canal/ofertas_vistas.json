@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T19:00:33.280828",
+  "quando": "2026-12-31T19:30:28.886310",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:73060": {
-  "quando": "2026-12-01T19:30:32.106869",
-  "titulo": "Cupom de desconto Mercado Livre: 20% OFF em produtos CN",
-  "id": "73060",
-  "publicado": "2026-12-01T17:59:17-03:00",
-  "ate": "2026-12-07T23:59:59-0300"
- },
- "3285550": {
-  "quando": "2026-12-01T19:31:39.935136",
-  "titulo": "Borderlands 4 Playstation 5 Midia Fisica",
-  "loja": "shopee"
- },
- "3285558": {
-  "quando": "2026-12-01T19:31:41.930661",
-  "titulo": "Espelho Lopazzi Grande Corpo Inteiro Decorativo Polido Moderno 90x40cm Quarto Sala Banheiro",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1LhmG8CHLw",
-  "publico": null,
-  "produto": "shopee:18199723451",
-  "preco": 79.99,
-  "shopee": [
-   1248180593,
-   18199723451
-  ],
-  "cupom": null
- },
- "3285719": {
-  "quando": "2026-12-01T19:32:51.382171",
-  "titulo": "Perfume Club De Nuit Sillage 105ml Edp - Masculino",
-  "link": "https://meli.la/1j4AmKr",
-  "publico": "masculino",
-  "produto": "MLB19040301",
-  "preco": 189.0,
-  "cupom": {
-   "codigo": "GLOWUP",
-   "id": "73049",
-   "publicado": "2026-12-01T09:07:32-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  }
  },
  "3285909": {
   "quando": "2026-12-01T20:00:33.953691",
@@ -22660,15 +22620,7 @@
   "shopee": [
    1197848852,
    55918728696
-  ],
-  "msg": "PsoV6mus8EBzwRc-wikBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoV6mus8EBzwRc-wikBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp1PF4gLVXiQQM-118Bq53iqHP95g-CuU"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tapete de Sala Natalino Emborrachado Antiderrapante 118x78cm Decorativo Natal Merry Christmas para Sala e Quarto*\n\nDe ~R$120~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/30qhJBY6Ia",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mtvt7v5q2hoiaa",
-  "conferido": "2026-12-30T18:33:10.278562"
+  ]
  },
  "3361665": {
   "quando": "2026-12-28T19:32:03.324939",
@@ -22682,15 +22634,7 @@
    "id": "73445",
    "publicado": "2026-12-11T00:00:04-03:00",
    "ate": null
-  },
-  "msg": "PspxzaZFQtd79xM-whcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspxzaZFQtd79xM-whcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqomijGqL9Aloo-1zIBq53iqHP95g-CuY"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mochila Masculina Viagem Grande Bolsa Sapato Notebook 17.3 Preto Geométrico*\n\nDe ~R$318~\nPor *R$159* 🔥\n\n🎟️ Cupom: *MAISOFERTAS35* (35% OFF, até R$500)\n💸 Com o cupom: *R$104*\n\n👉 *Pegar promoção:* https://meli.la/1fpcDyP",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_770952-MLB113555553132_072026-P.webp",
-  "conferido": "2026-12-30T16:33:27.061907"
+  }
  },
  "shopee:20999202881": {
   "quando": "2026-12-28T20:01:40.838701",
@@ -23839,7 +23783,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol CLIN80 PRO, 80 Litros 150W Turbo Branco Original Resistente Grande*\n\nDe ~R$1449~\nPor *R$1000* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VY4kEhVVB",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu2-mklg66rzp1qba8",
-  "conferido": "2026-12-31T16:33:11.895738"
+  "conferido": "2026-12-31T19:33:38.374938"
  },
  "3364815": {
   "quando": "2026-12-30T08:32:02.510869",
@@ -23883,7 +23827,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Ventilador de Teto 80W E27 Controle Remoto Silencioso Luminária 3 Modos Luz Econômico*\n\nDe ~R$143~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8fV6Y7jflo",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mnn5bd0f9uyp41",
-  "conferido": "2026-12-31T16:33:13.992085"
+  "conferido": "2026-12-31T19:33:38.948035"
  },
  "3365313": {
   "quando": "2026-12-30T09:02:08.605038",
@@ -24140,7 +24084,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Copo Termico inox Personalizado Time Brasileiros + Seu Nome gravação a laser*\n\nDe ~R$79~\nA partir de *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VJ9MMGeWI",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824g5-mej2joz7xlvn9e",
-  "conferido": "2026-12-31T16:33:12.199923"
+  "conferido": "2026-12-31T19:33:38.507662"
  },
  "3365831": {
   "quando": "2026-12-30T12:02:24.061573",
@@ -24434,7 +24378,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Panela De Pressão 4,5 Litros Antiaderente Teflon Com Tampa Externa Cinza*\n\nDe ~R$230~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W1wRNUpju",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mw76zpv48wsk03",
-  "conferido": "2026-12-31T16:33:12.908909"
+  "conferido": "2026-12-31T19:33:38.821101"
  },
  "3365587": {
   "quando": "2026-12-30T15:26:55.477874",
@@ -24477,7 +24421,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Varal Retratil Parede Recolhível Retrátil Roupa 30mt + Ganchos*\n\nDe ~R$70~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6Anm2OVGdM",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-muhyfb9o80ea19",
-  "conferido": "2026-12-31T16:33:14.307749"
+  "conferido": "2026-12-31T19:33:39.091236"
  },
  "3364816": {
   "quando": "2026-12-30T16:02:30.138187",
@@ -24712,7 +24656,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Árvore de Natal Decorada 150CM/120CM/90CM/60CM Completa com Pisca Pisca Ponteira e 21 Enfeites Variados*\n\nDe ~R$89~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdLCPeqGE",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mw11wepevcow94",
-  "conferido": "2026-12-31T16:33:12.515455"
+  "conferido": "2026-12-31T19:33:38.667483"
  },
  "3364572": {
   "quando": "2026-12-30T19:02:28.764208",
@@ -24949,7 +24893,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Balança de Cozinha Digital Inox 10Kg*\n\nDe ~R$66~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHeRAqj6Q",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mscr6o9fp1qg5b",
-  "conferido": "2026-12-31T16:33:14.593850"
+  "conferido": "2026-12-31T19:33:39.222376"
  },
  "3367315": {
   "quando": "2026-12-31T09:32:49.135504",
@@ -24987,7 +24931,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat*\n\nDe ~R$45~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWa5W9mmu",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
-  "conferido": "2026-12-31T16:33:15.060568"
+  "conferido": "2026-12-31T19:33:39.503985"
  },
  "3367805": {
   "quando": "2026-12-31T10:02:12.568074",
@@ -25220,7 +25164,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Suporte de Celular para Mesa e Carro 1 Unidade Magnético com Ventosa Universal Maxmay Superfície Lisa*\n\nDe ~R$44~\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyze9vHA2",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfwuhn3b6brjbe",
-  "conferido": "2026-12-31T16:33:14.838063"
+  "conferido": "2026-12-31T19:33:39.367947"
  },
  "3367390": {
   "quando": "2026-12-31T13:02:22.334732",
@@ -25258,7 +25202,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Hama Beads 10.000 Peças 2,6mm 24 Cores Pinças + Ferramentas Pegboard Chaveiro Brinquedos*\n\nDe ~R$39~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40jIszph43",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mvekmzmqgpoof1",
-  "conferido": "2026-12-31T16:33:15.296322"
+  "conferido": "2026-12-31T19:33:39.770347"
  },
  "3368370": {
   "quando": "2026-12-31T13:32:24.767666",
@@ -25274,7 +25218,8 @@
    "120363411869793766@newsletter": "PsoV5mmpGM1OINA-12ABq53iqHP95g-C3A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mala Bordo Yin's Arrow Lisa 55cm 35cm 25cm*\n\nDe ~R$349~\nPor *R$258* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33QMUbh\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_958627-MLA99993915241_112025-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_958627-MLA99993915241_112025-P.webp",
+  "conferido": "2026-12-31T19:33:39.898207"
  },
  "shopee:58206314946": {
   "quando": "2026-12-31T14:01:11.765135",
@@ -25447,7 +25392,8 @@
    "120363411869793766@newsletter": "PsowJobOY1UrlnQ-1_4Bq53iqHP95g-C3k"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Refrigerador De Ar Ventilador Umidificador Portátil Com Led Reservatório De Água Envio Imediato*\n\nDe ~R$99~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/115hVp0Pxh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034fzx9twmf58"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m034fzx9twmf58",
+  "conferido": "2026-12-31T19:33:38.069073"
  },
  "3368534": {
   "quando": "2026-12-31T16:32:05.398659",
@@ -25644,5 +25590,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Refletor Led 200w Holofote Bivolt Prova D'água Cor Branco Frio 6500k*\n\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yWGDMT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_993375-MLA112854255007_062026-P.webp"
+ },
+ "shopee:58258051922": {
+  "quando": "2026-12-31T19:31:14.767501",
+  "titulo": "Kit 10 Bucha + 10 Rolamento 608ZZ Ventilador Arno Britânia 8x22x7 Silencioso Alta Durabilidade",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/70MurEO7qg",
+  "publico": null,
+  "produto": "shopee:58258051922",
+  "preco": 30.89,
+  "shopee": [
+   1698065048,
+   58258051922
+  ],
+  "msg": "PspNviEDJDCF9MM-wtcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspNviEDJDCF9MM-wtcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq5bvuuaAGdRik-1yYBq53iqHP95g-C4U"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 10 Bucha + 10 Rolamento 608ZZ Ventilador Arno Britânia 8x22x7 Silencioso Alta Durabilidade*\n\nDe ~R$49~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MurEO7qg",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mou0nr8ycqo51a"
+ },
+ "3368404": {
+  "quando": "2026-12-31T19:32:27.096058",
+  "titulo": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova",
+  "link": "https://meli.la/2rXogn5",
+  "publico": null,
+  "produto": "MLB80245753",
+  "preco": 68.33,
+  "cupom": null,
+  "msg": "Psr94A0RTGbYlJQ-woMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr94A0RTGbYlJQ-woMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp_8JazYN3gbbM-17wBq53iqHP95g-C4Y"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova D'Água*\n\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2rXogn5",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-P.webp"
  }
 }
