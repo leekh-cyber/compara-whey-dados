@@ -474,18 +474,6 @@
   "cupom": null
  },
  {
-  "id": "3368841",
-  "quando": "2026-12-31T17:47:44.778432",
-  "titulo": "Kit 2 Travesseiros Ajustáveis Tecido Branco",
-  "texto": "*Kit 2 Travesseiros Ajustáveis Tecido Inteligente Keiko Cor Branco*\n\nDe ~R$159~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QqMDXU\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611039-MLA99523887664_122025-P.webp",
-  "link": "https://meli.la/2QqMDXU",
-  "produto": "MLB45124389",
-  "publico": null,
-  "preco": 100.0,
-  "cupom": null
- },
- {
   "id": "3368856",
   "quando": "2026-12-31T17:47:51.979536",
   "titulo": "Kit 3 Bermudas Masculina Tactel Lisa",
@@ -513,5 +501,17 @@
    "publicado": "2026-12-29T00:00:06-03:00",
    "ate": null
   }
+ },
+ {
+  "id": "3368874",
+  "quando": "2026-12-31T18:22:44.395522",
+  "titulo": "Chinelo De Dedo Feminino Casual Verão Estampa Praia Tropical",
+  "texto": "*Chinelo De Dedo Feminino Casual Verão Estampa Praia Tropical*\n\nDe ~R$39~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uEGXX1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_982691-MLB112327106398_062026-P.webp",
+  "link": "https://meli.la/1uEGXX1",
+  "produto": "MLB6994290984",
+  "publico": "feminino",
+  "preco": 26.0,
+  "cupom": null
  }
 ]
