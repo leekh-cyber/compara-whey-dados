@@ -1,17 +1,5 @@
 [
  {
-  "id": "3363933",
-  "quando": "2026-12-29T14:52:38.994595",
-  "titulo": "Perfume Árabe Armaf Club De Nuit Woman EDP 105ml Feminino",
-  "texto": "*Perfume Arabe Armaf Club De Nuit Woman 105ml Edp Feminino*\n\nDe ~R$379~\nPor *R$270* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2ahE6Ab\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_907453-MLB117927337527_092026-P.webp",
-  "link": "https://meli.la/2ahE6Ab",
-  "produto": "MLB5249448681",
-  "publico": "feminino",
-  "preco": 269.99,
-  "cupom": null
- },
- {
   "id": "3364050",
   "quando": "2026-12-29T15:27:19.270368",
   "titulo": "Kit com 3 Camisetas Polo Wear Femininas",
@@ -445,18 +433,6 @@
   "cupom": null
  },
  {
-  "id": "3368451",
-  "quando": "2026-12-31T14:17:51.878898",
-  "titulo": "Guarda-sóis Praia Mor 1,80 Mts - Filtro Uv 70 Reclinável - Azulbranco Com Desenho Listras",
-  "texto": "*Guarda-sóis Praia Mor 1,80 mts - filtro uv 70 reclinável - azul/branco com desenho listras*\n\nDe ~R$45~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zfBdPj",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_819985-MLA95502018886_102025-P.webp",
-  "link": "https://meli.la/1zfBdPj",
-  "produto": "MLB42698779",
-  "publico": null,
-  "preco": 37.9,
-  "cupom": null
- },
- {
   "id": "3368476",
   "quando": "2026-12-31T14:17:56.544558",
   "titulo": "Conjunto Feminino Academia Short Saia Com Top Sustentação",
@@ -484,5 +460,58 @@
   "publico": "masculino",
   "preco": 135.79,
   "cupom": null
+ },
+ {
+  "id": "3368520",
+  "quando": "2026-12-31T14:52:46.186711",
+  "titulo": "Saída De Praia Feminino Tricot Manga Longa Ajuste Na Lateral",
+  "texto": "*Saída De Praia Feminino Tricot Manga Longa Ajuste Na Lateral*\n\nDe ~R$39~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QS5CDS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_712413-MLB97494789154_112025-P.webp",
+  "link": "https://meli.la/2QS5CDS",
+  "produto": "MLB5830350956",
+  "publico": "feminino",
+  "preco": 33.99,
+  "cupom": null
+ },
+ {
+  "id": "3368529",
+  "quando": "2026-12-31T14:52:53.292400",
+  "titulo": "Camisa De Linho Masculina Manga Curta Para Verão Moda Praia",
+  "texto": "*Camisa De Linho Masculina Manga Curta Para Verão Moda Praia*\n\nDe ~R$99~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AtEdjd\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842510-MLB81986410202_022025-P.webp",
+  "link": "https://meli.la/2AtEdjd",
+  "produto": "MLB3855138191",
+  "publico": "masculino",
+  "preco": 58.1,
+  "cupom": null
+ },
+ {
+  "id": "3368534",
+  "quando": "2026-12-31T14:52:58.696027",
+  "titulo": "Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco",
+  "texto": "*Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco*\n\nDe ~R$52~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28kScdV\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_977979-MLA121380304171_112026-P.webp",
+  "link": "https://meli.la/28kScdV",
+  "produto": "MLB76155549",
+  "publico": null,
+  "preco": 38.75,
+  "cupom": null
+ },
+ {
+  "id": "3368550",
+  "quando": "2026-12-31T14:53:06.627648",
+  "titulo": "Blusa Feminina Em Visco Tricot Rovitex Preto",
+  "texto": "*Blusa Feminina Em Visco Tricot Rovitex Preto*\n\nDe ~R$84~\nPor *R$41* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/1RXW1hW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989384-MLB108742328228_032026-P.webp",
+  "link": "https://meli.la/1RXW1hW",
+  "produto": "MLB5769924850",
+  "publico": "feminino",
+  "preco": 40.99,
+  "cupom": {
+   "codigo": "OFERTACOMDESCONTO25",
+   "id": "73981",
+   "publicado": "2026-12-29T00:00:04-03:00",
+   "ate": null
+  }
  }
 ]
