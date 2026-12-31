@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T17:00:42.718769",
+  "quando": "2026-12-31T17:30:40.759537",
   "titulo": "ultima rodada da nuvem"
- },
- "3285466": {
-  "quando": "2026-12-01T17:30:33.676392",
-  "titulo": "Xiaomi Poco F9 Ultra 256GB 512GB 1TB 5G Tela Amoled 6.9\" Câmera 200MP Versão Global Original",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80Eg441gCz",
-  "publico": null,
-  "produto": "shopee:58217789322",
-  "preco": 5699.0,
-  "shopee": [
-   1427325462,
-   58217789322
-  ],
-  "cupom": null
- },
- "3285365": {
-  "quando": "2026-12-01T17:30:30.613861",
-  "titulo": "Water Cooler Cooler Master Elite Liquid 360 ARGB 360mm Branco - ELW-D36M-A21DA-RW",
-  "loja": "shopee"
- },
- "3285420": {
-  "quando": "2026-12-01T17:30:31.836500",
-  "titulo": "Processador Intel Core I5 - 11400 11º Geração",
-  "loja": "shopee"
- },
- "3285019": {
-  "quando": "2026-12-01T17:31:41.587984",
-  "titulo": "Kit com 2 Camisetas Tommy Hilfiger 1985",
-  "link": "https://meli.la/1L2UroY",
-  "publico": "masculino",
-  "produto": "MLB7531728274",
-  "preco": 239.99,
-  "cupom": {
-   "codigo": "MODODIVA",
-   "id": "73043",
-   "publicado": "2026-12-01T09:07:29-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  },
-  "encerrada": "2026-12-02T09:03:07.963403"
  },
  "cupom:73058": {
   "quando": "2026-12-01T18:00:40.227643",
@@ -22706,13 +22667,6 @@
    1046010418,
    58211647742
   ],
-  "msg": "Psq6EhyYral2zYc-198Bq53iqHP95g-Ct0",
-  "msgs": {
-   "120363411869793766@newsletter": "Psq6EhyYral2zYc-198Bq53iqHP95g-Ct0"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint*\n\nDe ~R$116~\nA partir de *R$50* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lpw02ztTh",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mwu39f722xhf02",
-  "conferido": "2026-12-29T19:03:25.184935",
   "encerrada": "2026-12-29T19:03:35.088664"
  },
  "3361400": {
@@ -22722,15 +22676,7 @@
   "publico": "masculino",
   "produto": "MLB4752293361",
   "preco": 142.0,
-  "cupom": null,
-  "msg": "PsrO_1sZDEy5isE-wuQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrO_1sZDEy5isE-wuQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoFGJGK8tP7hD8-11YBq53iqHP95g-Ct4"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Dc Shoes New Flash 2tx Unissex | Preto Branco Original Preto 41 Br*\n\nDe ~R$299~\nPor *R$142* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2wv6SYF\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_729386-MLB121223118147_112026-P.webp",
-  "conferido": "2026-12-30T16:03:51.798677"
+  "cupom": null
  },
  "shopee:58255613401": {
   "quando": "2026-12-28T18:00:59.503556",
@@ -23912,7 +23858,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Purificador Filtro De Água Consul Eletrônico Com Refrigeração Cpb33ab - Branco*\n\nDe ~R$799~\nPor *R$534* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sPDPbJ\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_891306-MLA111345371709_052026-P.webp",
-  "conferido": "2026-12-31T10:33:31.823890"
+  "conferido": "2026-12-31T17:33:44.394502"
  },
  "shopee:27204922454": {
   "quando": "2026-12-29T20:01:27.415391",
@@ -23950,7 +23896,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Purificador de Água Latina Pa335 Eletrônico Refrigerado Branco Bivolt*\n\nDe ~R$549~\nPor *R$455* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GY1StT",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_833097-MLA111403273898_052026-P.webp",
-  "conferido": "2026-12-31T10:33:34.620288"
+  "conferido": "2026-12-31T17:33:47.161922"
  },
  "cupom:SEUFAVORITO30": {
   "quando": "2026-12-30T08:00:41.191758",
@@ -24128,7 +24074,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Micro-ondas Panasonic 21 Litros Branco - NN-ST25lWRU*\n\nDe ~R$649~\nPor *R$444* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1fCvmmm\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_858576-MLA99527267354_122025-P.webp",
-  "conferido": "2026-12-31T11:03:47.067522"
+  "conferido": "2026-12-31T17:33:55.654102"
  },
  "cupom:SELECAONOML30": {
   "quando": "2026-12-30T10:00:46.641215",
@@ -24684,7 +24630,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sunga Boxer Mash Lisa Cordão De Regulagem Original Forrada*\n\nDe ~R$89~\nPor *R$59* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2BTAmZj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700474-MLB85963599744_062025-P.webp",
-  "conferido": "2026-12-31T11:03:44.178999"
+  "conferido": "2026-12-31T17:33:52.888317"
  },
  "shopee:40830814218": {
   "quando": "2026-12-30T16:31:04.288074",
@@ -25269,7 +25215,8 @@
    "120363411869793766@newsletter": "PsoKpprK_5E6B4E-13kBq53iqHP95g-C2Y"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
+  "conferido": "2026-12-31T17:33:50.115483"
  },
  "shopee:22994015007": {
   "quando": "2026-12-31T11:31:16.205554",
@@ -25311,7 +25258,8 @@
    "120363411869793766@newsletter": "PsoeA0hcDj1eOpI-1_oBq53iqHP95g-C2g"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tomada Dupla 10a Com Usb E Usb-c Bivolt 4 Em 1 Branca - Contaty*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n🎟️ Cupom: *LEVEAGORA35* (35% OFF, até R$500)\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/257mtRm\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845107-MLA113593121595_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_845107-MLA113593121595_062026-P.webp",
+  "conferido": "2026-12-31T17:33:58.541965"
  },
  "shopee:22393504413": {
   "quando": "2026-12-31T12:01:43.911980",
@@ -25521,7 +25469,8 @@
    "120363411869793766@newsletter": "PsrObLF7y2JdJVw-19kBq53iqHP95g-C3M"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*LYNKALAT Ventilador Teto Com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt*\n\nDe ~R$711~\nPor *R$299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20yEZSUHtW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mqshoi8bcemb6e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mqshoi8bcemb6e",
+  "conferido": "2026-12-31T17:33:44.140063"
  },
  "3368451": {
   "quando": "2026-12-31T14:32:40.870833",
@@ -25682,5 +25631,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio*\n\nDe ~R$119~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LAjB6R\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703362-MLA112276028083_052026-P.webp"
+ },
+ "shopee:58261114179": {
+  "quando": "2026-12-31T17:31:25.199591",
+  "titulo": "KIT FITNESS COMPLETO COLCHONETE ROSA + PAR 1KG HALTER BOLA + PAR 1KG CANELEIRA ROSA | TREINO EM CASA OU ACADEMIA TL",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2BHey7X1N5",
+  "publico": null,
+  "produto": "shopee:58261114179",
+  "preco": 79.97,
+  "shopee": [
+   1814967048,
+   58261114179
+  ],
+  "msg": "PsqvJMLIXuzTPT8-wnMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqvJMLIXuzTPT8-wnMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp_CHYlCssX3O0-19YBq53iqHP95g-C30"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*KIT FITNESS COMPLETO COLCHONETE ROSA + PAR 1KG HALTER BOLA + PAR 1KG CANELEIRA ROSA | TREINO EM CASA OU ACADEMIA TL*\n\nDe ~R$153~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHey7X1N5",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qt-moib4da1mqdoe7"
+ },
+ "3368824": {
+  "quando": "2026-12-31T17:32:33.226129",
+  "titulo": "Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem",
+  "link": "https://meli.la/2QPLta5",
+  "publico": null,
+  "produto": "MLB81157304",
+  "preco": 78.97,
+  "cupom": null,
+  "msg": "PspF7h65YuGHImM-wk4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspF7h65YuGHImM-wk4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqhM.h1rzMUF3Q-19EBq53iqHP95g-C34"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem Desamassa Roupas*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QPLta5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699024-MLA120377483409_102026-P.webp"
  }
 }
