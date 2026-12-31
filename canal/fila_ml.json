@@ -484,18 +484,6 @@
   "cupom": null
  },
  {
-  "id": "3367820",
-  "quando": "2026-12-31T09:37:51.379524",
-  "titulo": "Kit 8 Body Splash Arabe Tradicional Soul Feminino 200ml",
-  "texto": "*Kit 8 Body Splash Àrabe , Tradicional Soul Feminino 200 Ml*\n\nDe ~R$190~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2poDohH",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_708346-MLB122027277285_112026-P.webp",
-  "link": "https://meli.la/2poDohH",
-  "produto": "MLB4497812293",
-  "publico": "feminino",
-  "preco": 110.0,
-  "cupom": null
- },
- {
   "id": "3367781",
   "quando": "2026-12-31T09:38:30.947998",
   "titulo": "Mini Adega Aramado Metaltru Para 20 Garrafas De Vinho",
@@ -517,6 +505,18 @@
   "produto": "MLB2794030545",
   "publico": "masculino",
   "preco": 149.99,
+  "cupom": null
+ },
+ {
+  "id": "3368048",
+  "quando": "2026-12-31T10:47:43.900938",
+  "titulo": "Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada",
+  "texto": "*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
+  "link": "https://meli.la/2pae6io",
+  "produto": "MLB4592320910",
+  "publico": "masculino",
+  "preco": 69.99,
   "cupom": null
  }
 ]
