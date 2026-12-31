@@ -429,5 +429,63 @@
   "publico": null,
   "preco": 106.91,
   "cupom": null
+ },
+ {
+  "id": "3367380",
+  "quando": "2026-12-30T22:35:05.448651",
+  "titulo": "Relógio Masculino Pulso Couro Marrom Branco E Prata Com Data",
+  "texto": "*Relógio Masculino Pulso Couro Marrom Branco E Prata Com Data*\n\nDe ~R$74~\nPor *R$70* 🔥\n\n🎟️ Cupom: *ECONOMIZEI*\n💸 Com o cupom: *R$49*\n\n👉 *Pegar promoção:* https://meli.la/1XaCKNB",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_817180-MLB73388682034_122023-P.webp",
+  "link": "https://meli.la/1XaCKNB",
+  "produto": "MLB4299985170",
+  "publico": "masculino",
+  "preco": 69.99,
+  "cupom": {
+   "codigo": "ECONOMIZEI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3367390",
+  "quando": "2026-12-30T22:35:13.080159",
+  "titulo": "Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo",
+  "texto": "*Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo*\n\nDe ~R$150~\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15eJC7k",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662372-MLB124803566067_122026-P.webp",
+  "link": "https://meli.la/15eJC7k",
+  "produto": "MLB5065727703",
+  "publico": "feminino",
+  "preco": 96.9,
+  "cupom": null
+ },
+ {
+  "id": "3367399",
+  "quando": "2026-12-30T22:35:22.327234",
+  "titulo": "Kit 2 Pulseiras Masculinas Prata Aço Inox 316l Grumet Baiano",
+  "texto": "*Kit 2 Pulseiras Masculinas Prata Aço Inox 316l Grumet Baiano*\n\nDe ~R$49~\nPor *R$29* 🔥\n\n🎟️ Cupom: *LEVEAGORA*\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/1vKEhq6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_888654-MLB112283395341_052026-P.webp",
+  "link": "https://meli.la/1vKEhq6",
+  "produto": "MLB4206786019",
+  "publico": "masculino",
+  "preco": 29.45,
+  "cupom": {
+   "codigo": "LEVEAGORA",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3367358",
+  "quando": "2026-12-30T22:35:54.831881",
+  "titulo": "Kit 5 Tigelas Aço Inox Multiuso Cozinha",
+  "texto": "*Kit 5 Tigelas Bacia Em Aço Inox Multiuso Conjunto De Cozinha*\n\nDe ~R$112~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2XLsJxa\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_632948-MLB111078756723_042026-P.webp",
+  "link": "https://meli.la/2XLsJxa",
+  "produto": "MLB6693407586",
+  "publico": null,
+  "preco": 58.49,
+  "cupom": null
  }
 ]
