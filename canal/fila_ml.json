@@ -438,18 +438,6 @@
   "cupom": null
  },
  {
-  "id": "3368856",
-  "quando": "2026-12-31T17:47:51.979536",
-  "titulo": "Kit 3 Bermudas Masculina Tactel Lisa",
-  "texto": "*Kit 3 Bermudas Masculina Tactel Lisa*\n\nDe ~R$59~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1r53bKT",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_893855-MLB113679410494_072026-P.webp",
-  "link": "https://meli.la/1r53bKT",
-  "produto": "MLB3634737193",
-  "publico": "masculino",
-  "preco": 44.9,
-  "cupom": null
- },
- {
   "id": "3368864",
   "quando": "2026-12-31T17:48:04.975491",
   "titulo": "Sutiã Adesivo Levanta Peito Seio Fita Boob Up Invisível Pele",
@@ -512,6 +500,18 @@
   "produto": "MLB8172247486",
   "publico": null,
   "preco": 3429.0,
+  "cupom": null
+ },
+ {
+  "id": "3369039",
+  "quando": "2026-12-31T20:42:44.753679",
+  "titulo": "Kit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde",
+  "texto": "*Kit 3 Shorts Alfaiataria Feminino Moda Luxo Com Cinto Brinde*\n\nDe ~R$102~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1shNzfD",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_753025-MLB108657959810_032026-P.webp",
+  "link": "https://meli.la/1shNzfD",
+  "produto": "MLB6512920592",
+  "publico": "feminino",
+  "preco": 79.9,
   "cupom": null
  }
 ]
