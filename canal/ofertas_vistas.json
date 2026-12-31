@@ -1,85 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-30T20:30:31.941130",
+  "quando": "2026-12-30T21:00:39.142271",
   "titulo": "ultima rodada da nuvem"
- },
- "3282556": {
-  "quando": "2026-11-30T20:32:04.868793",
-  "titulo": "Controle JoyStick Sony Dualsense sem fio Ps5 - White",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6L6QgZhNvC",
-  "publico": null,
-  "produto": "shopee:57860395814",
-  "preco": 410.9,
-  "shopee": [
-   1343318906,
-   57860395814
-  ],
-  "cupom": null
- },
- "3282563": {
-  "quando": "2026-11-30T20:33:06.126317",
-  "titulo": "Shampoo Invigo Color Brilliance Wella 1L",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/80EefhzgXc",
-  "publico": null,
-  "produto": "shopee:58213520358",
-  "preco": 130.0,
-  "shopee": [
-   1634932891,
-   58213520358
-  ],
-  "cupom": null
- },
- "3282606": {
-  "quando": "2026-11-30T20:31:53.173910",
-  "titulo": "Aspirador de Pó Vertical Britânia 2 em 1 1200W BAS1200C",
-  "loja": "shopee"
- },
- "3282630": {
-  "quando": "2026-11-30T20:31:54.328067",
-  "titulo": "Pore Refiner - Pads Suavizador de Poros - Creamy Skincare",
-  "loja": "shopee"
- },
- "3282568": {
-  "quando": "2026-11-30T20:31:55.691020",
-  "titulo": "Placa-mãe Asus pAMD AM4 B550M-Plus TUF Gaming 4xDDR4 mATX 90MB14A0-C1BAY0",
-  "loja": "shopee"
- },
- "3282598": {
-  "quando": "2026-11-30T20:31:56.558891",
-  "titulo": "Smartwatch Samsung Galaxy Fit 3 40mm Grafite",
-  "loja": "shopee"
- },
- "3282636": {
-  "quando": "2026-11-30T20:31:57.726034",
-  "titulo": "Micro-ondas Philco 33L Pintura Limpa Fácil PM36",
-  "loja": "shopee"
- },
- "3282661": {
-  "quando": "2026-11-30T20:31:58.974011",
-  "titulo": "Chocolate Ao Leite Lindt Lindor Caixa 75g",
-  "loja": "shopee"
- },
- "3282621": {
-  "quando": "2026-11-30T20:32:00.719326",
-  "titulo": "iPhone 18 PRO 256gb Bordô",
-  "loja": "shopee"
- },
- "3282611": {
-  "quando": "2026-11-30T20:32:02.025983",
-  "titulo": "Gel Creme Hidratante Calmante Facial - Calming Cream - Creamy Skincare - 40g",
-  "loja": "shopee"
- },
- "3282612": {
-  "quando": "2026-11-30T20:32:03.214248",
-  "titulo": "Monitor Gamer Curvo Haiz 32\" VA 180hz QHD 1ms",
-  "loja": "shopee"
- },
- "3282655": {
-  "quando": "2026-11-30T20:32:04.030101",
-  "titulo": "Forno Elétrico de Bancada Philco Grill 44L Preto PFE44P",
-  "loja": "shopee"
  },
  "3282705": {
   "quando": "2026-11-30T21:00:54.937092",
@@ -95,96 +17,6 @@
   ],
   "cupom": null,
   "encerrada": "2026-12-02T12:03:18.906728"
- },
- "3282711": {
-  "quando": "2026-11-30T21:00:35.111983",
-  "titulo": "Bolsa Tote Pop Gocase Compacta Com Zíper e Alça",
-  "loja": "shopee"
- },
- "3282730": {
-  "quando": "2026-11-30T21:00:36.601766",
-  "titulo": "Filtro de Linha + DPS Iclamper 5 Tomadas LCF Preto",
-  "loja": "shopee"
- },
- "3282780": {
-  "quando": "2026-11-30T21:00:37.766474",
-  "titulo": "Suporte Articulado Para Monitor Zinnia Rust 100, 17 Pol a 32 Pol, Preto, ZNO-RUST100-BL01-V2",
-  "loja": "shopee"
- },
- "3282740": {
-  "quando": "2026-11-30T21:00:38.693578",
-  "titulo": "Descascador Eletrico De Alho Legumes E Frutas Portatil Automatico Para Cozinha idali life",
-  "loja": "shopee"
- },
- "3282787": {
-  "quando": "2026-11-30T21:00:39.983643",
-  "titulo": "Enfeite Natalino Carro do Papai Noel com Árvore de Natal",
-  "loja": "shopee"
- },
- "3282716": {
-  "quando": "2026-11-30T21:00:41.181804",
-  "titulo": "Espelho Organico Grande Decorativo Abstrato Super Luxo Para Banheiro Sala",
-  "loja": "shopee"
- },
- "3282566": {
-  "quando": "2026-11-30T21:00:42.709736",
-  "titulo": "Fone Ouvido Sem Fio Samsung Galaxy Buds Core",
-  "loja": "shopee"
- },
- "3282707": {
-  "quando": "2026-11-30T21:00:43.626838",
-  "titulo": "Aspirador De Pó e Água Wap Gtw 10 Compacto 1400w 10 Litros 220V",
-  "loja": "shopee"
- },
- "3282781": {
-  "quando": "2026-11-30T21:00:44.839038",
-  "titulo": "LAVA LOUÇAS PHILCO 10 SERVIÇOS 6 OPÇÕES DE LAVAGEM PLL10 PRETO",
-  "loja": "shopee"
- },
- "3282755": {
-  "quando": "2026-11-30T21:00:45.672489",
-  "titulo": "Kit 4 Super Panos De Chão Grandes Em Microfibra Panão 80x50",
-  "loja": "shopee"
- },
- "3282699": {
-  "quando": "2026-11-30T21:00:46.844805",
-  "titulo": "IMPRESSORA MULTIFUNCIONAL JATO DE TINTA ECOTANK EPSON L3250 Bivolt + KIT DE TINTA",
-  "loja": "shopee"
- },
- "3282784": {
-  "quando": "2026-11-30T21:00:47.692243",
-  "titulo": "Geladeira LG Frost Free Inverter 375L Duplex Look GN-B372PFMB Inox",
-  "loja": "shopee"
- },
- "3282758": {
-  "quando": "2026-11-30T21:00:49.302148",
-  "titulo": "Suporte Para Gás Botijão Com Rodinha Cromado Aço",
-  "loja": "shopee"
- },
- "3282776": {
-  "quando": "2026-11-30T21:00:50.460208",
-  "titulo": "Lava e Seca Hisense 11kg Wd1i11 Compacta Fit e Função Steam Inverter Titânio",
-  "loja": "shopee"
- },
- "3282766": {
-  "quando": "2026-11-30T21:00:51.367123",
-  "titulo": "Centrífuga De Salada Secador Verduras Manual 4l",
-  "loja": "shopee"
- },
- "3282759": {
-  "quando": "2026-11-30T21:00:52.236299",
-  "titulo": "Smartphone Samsung Galaxy A17 5G 128GB 4GB 6,7”",
-  "loja": "shopee"
- },
- "3282777": {
-  "quando": "2026-11-30T21:00:53.168853",
-  "titulo": "Kit Coala - Os Favoritos Chá Branco",
-  "loja": "shopee"
- },
- "3282739": {
-  "quando": "2026-11-30T21:00:53.993987",
-  "titulo": "Gabinete Gamer Aquário em Vidro Com 4 Fans RGB GB1796",
-  "loja": "shopee"
  },
  "3282559": {
   "quando": "2026-11-30T21:02:08.312772",
@@ -24499,7 +24331,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Shorts Fitness Canelado Sem Costura Academia Feminino Treino Preto G-gg*\n\nDe ~R$74~\nPor *R$36* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2ST3gNK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898561-MLB110297325068_052026-P.webp",
-  "conferido": "2026-12-30T14:33:36.650356"
+  "conferido": "2026-12-30T21:00:46.752732"
  },
  "shopee:22494542679": {
   "quando": "2026-12-29T11:01:25.699729",
@@ -24536,7 +24368,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
-  "conferido": "2026-12-30T14:33:56.441482"
+  "conferido": "2026-12-30T21:00:51.926228"
  },
  "shopee:23599444626": {
   "quando": "2026-12-29T11:31:33.982464",
@@ -25017,7 +24849,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Freeday Combat White Line Unissex | Preto Branco*\n\nDe ~R$249~\nPor *R$144* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2i6yPqX\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_916453-MLB114931644576_082026-P.webp",
-  "conferido": "2026-12-30T14:33:33.910998"
+  "conferido": "2026-12-30T21:00:44.137035"
  },
  "shopee:56956388310": {
   "quando": "2026-12-29T17:01:25.771317",
@@ -25055,7 +24887,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "conferido": "2026-12-30T14:33:39.036336"
+  "conferido": "2026-12-30T21:00:49.359831"
  },
  "shopee:22094965111": {
   "quando": "2026-12-29T17:31:24.023088",
@@ -25868,7 +25700,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tábua de Corte Cozinha Em Aço Inoxidável - Dupla Face Segura Para Alimentos e Durável Carne Vegetais Frutas*\n\nDe ~R$48~\nA partir de *R$27* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIOLlOHHl",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg1y1e2sl2ivc4",
-  "conferido": "2026-12-30T17:33:09.395237"
+  "conferido": "2026-12-30T21:00:40.795037"
  },
  "3366229": {
   "quando": "2026-12-30T14:32:27.559246",
@@ -25884,7 +25716,8 @@
    "120363411869793766@newsletter": "PspMZEo3ZpnbP30-12IBq53iqHP95g-C0A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Esportivo Feminino Puma Flyer Flex Wn's Bdp 379406*\n\nPor *R$147* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1bkbDPn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_764796-MLB75499120908_042024-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_764796-MLB75499120908_042024-P.webp",
+  "conferido": "2026-12-30T21:00:41.264580"
  },
  "cupom:DESCONTOEXTRA": {
   "quando": "2026-12-30T15:00:38.808854",
