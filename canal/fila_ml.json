@@ -1,41 +1,5 @@
 [
  {
-  "id": "3364050",
-  "quando": "2026-12-29T15:27:19.270368",
-  "titulo": "Kit com 3 Camisetas Polo Wear Femininas",
-  "texto": "*Kit 3 Camisetas Básicas Feminina Polo Wear Sortido*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2dYh1of\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_630999-MLB115771632475_082026-P.webp",
-  "link": "https://meli.la/2dYh1of",
-  "produto": "MLB5014062237",
-  "publico": "feminino",
-  "preco": 79.99,
-  "cupom": null
- },
- {
-  "id": "3364044",
-  "quando": "2026-12-29T15:27:23.972354",
-  "titulo": "Relógio Casual Masculino Mo2035li8e 10 Atm Cinza Mormaii",
-  "texto": "*Relógio Casual Masculino Mo2035li/8e 10 Atm Cinza Mormaii*\n\nDe ~R$250~\nPor *R$110* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pkkWMd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_886209-MLB83894134162_042025-P.webp",
-  "link": "https://meli.la/2pkkWMd",
-  "produto": "MLB5321119028",
-  "publico": "masculino",
-  "preco": 109.99,
-  "cupom": null
- },
- {
-  "id": "3364093",
-  "quando": "2026-12-29T15:27:33.266341",
-  "titulo": "Chinelo Kappa Beach Adulto Unissex Em Borracha",
-  "texto": "*Chinelo Kappa Beach Adulto Unissex Em Borracha*\n\nDe ~R$59~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://meli.la/11cXxZH\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_968330-MLB119863386042_112026-P.webp",
-  "link": "https://meli.la/11cXxZH",
-  "produto": "MLB6003039860",
-  "publico": "masculino",
-  "preco": 28.59,
-  "cupom": null
- },
- {
   "id": "3364148",
   "quando": "2026-12-29T16:02:18.820078",
   "titulo": "Kit 3 Shorts Feminino",
@@ -474,18 +438,6 @@
   "cupom": null
  },
  {
-  "id": "3368529",
-  "quando": "2026-12-31T14:52:53.292400",
-  "titulo": "Camisa De Linho Masculina Manga Curta Para Verão Moda Praia",
-  "texto": "*Camisa De Linho Masculina Manga Curta Para Verão Moda Praia*\n\nDe ~R$99~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AtEdjd\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_842510-MLB81986410202_022025-P.webp",
-  "link": "https://meli.la/2AtEdjd",
-  "produto": "MLB3855138191",
-  "publico": "masculino",
-  "preco": 58.1,
-  "cupom": null
- },
- {
   "id": "3368534",
   "quando": "2026-12-31T14:52:58.696027",
   "titulo": "Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco",
@@ -513,5 +465,58 @@
    "publicado": "2026-12-29T00:00:04-03:00",
    "ate": null
   }
+ },
+ {
+  "id": "3368604",
+  "quando": "2026-12-31T15:27:43.541329",
+  "titulo": "Mochila Grande Tática Militar Impermeável Reforçada 50 Litros Trilhas E Viagens Cor Preto",
+  "texto": "*Mochila Grande Tática Militar Impermeável Reforçada 50 Litros Trilhas E Viagens Cor Preto*\n\nDe ~R$139~\nPor *R$99* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$80*\n\n👉 *Pegar promoção:* https://meli.la/1s6udho",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_654912-MLA100959337244_122025-P.webp",
+  "link": "https://meli.la/1s6udho",
+  "produto": "MLB63192530",
+  "publico": null,
+  "preco": 99.39,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3368601",
+  "quando": "2026-12-31T15:28:56.764259",
+  "titulo": "Jaqueta Masculina Impermeável Resistente Ao Frio Puffer",
+  "texto": "*Jaqueta Masculina Impermeável Resistente Ao Frio Puffer*\n\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2kgQucc",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_953803-MLB114368347535_072026-P.webp",
+  "link": "https://meli.la/2kgQucc",
+  "produto": "MLB7141770678",
+  "publico": "masculino",
+  "preco": 34.9,
+  "cupom": null
+ },
+ {
+  "id": "3368557",
+  "quando": "2026-12-31T15:29:05.578049",
+  "titulo": "Tenis Kappa Pulse",
+  "texto": "*Tênis Kappa Pulse Unissex Academia Caminhada*\n\nDe ~R$229~\nPor *R$109* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Bkh7jU\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_874454-MLB121862583274_122026-P.webp",
+  "link": "https://meli.la/2Bkh7jU",
+  "produto": "MLB5325422870",
+  "publico": "masculino",
+  "preco": 108.6,
+  "cupom": null
+ },
+ {
+  "id": "3368585",
+  "quando": "2026-12-31T15:29:21.899276",
+  "titulo": "Esmerilhadeira Lixadeira Angular 850w 5060hz 110220v 115mm",
+  "texto": "*Esmerilhadeira Lixadeira Angular 850w 50/60hz 110/220v 115mm*\n\nDe ~R$199~\nPor *R$90* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1epyHG6",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_852039-MLB122297419946_122026-P.webp",
+  "link": "https://meli.la/1epyHG6",
+  "produto": "MLB4694107397",
+  "publico": null,
+  "preco": 90.15,
+  "cupom": null
  }
 ]
