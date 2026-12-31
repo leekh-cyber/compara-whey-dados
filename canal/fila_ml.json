@@ -1,34 +1,5 @@
 [
  {
-  "id": "3364512",
-  "quando": "2026-12-29T17:47:22.580858",
-  "titulo": "Creatina Monohidratada Pura 1kg Dark Lab Unidade Sem sabor",
-  "texto": "*Creatina Monohidratada 1kg 100% Pura - Dark Lab*\n\nDe ~R$159~\nPor *R$69* 🔥\n\n🎟️ Cupom: *QUEROPROMOS20* (20% OFF, até R$500)\n💸 Com o cupom: *R$55*\n\n👉 *Pegar promoção:* https://meli.la/1coiN7g\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
-  "link": "https://meli.la/1coiN7g",
-  "produto": "MLB25929487",
-  "publico": null,
-  "preco": 68.99,
-  "cupom": {
-   "codigo": "QUEROPROMOS20",
-   "id": "73985",
-   "publicado": "2026-12-29T00:00:06-03:00",
-   "ate": null
-  }
- },
- {
-  "id": "3364542",
-  "quando": "2026-12-29T17:47:31.623225",
-  "titulo": "Brae Kit Divine Shampoo 250ml + Condicionador 250ml",
-  "texto": "*Brae Kit Divine Shampoo 250ml + Condicionador 250ml*\n\nPor *R$81* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zWNTir\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_643849-MLA99934079455_112025-P.webp",
-  "link": "https://meli.la/1zWNTir",
-  "produto": "MLB31010970",
-  "publico": null,
-  "preco": 80.91,
-  "cupom": null
- },
- {
   "id": "3364688",
   "quando": "2026-12-29T18:57:10.911512",
   "titulo": "Pochete Transversal Impermeável",
@@ -467,18 +438,6 @@
   "cupom": null
  },
  {
-  "id": "3368824",
-  "quando": "2026-12-31T17:12:43.803211",
-  "titulo": "Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem",
-  "texto": "*Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem Desamassa Roupas*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QPLta5\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699024-MLA120377483409_102026-P.webp",
-  "link": "https://meli.la/2QPLta5",
-  "produto": "MLB81157304",
-  "publico": null,
-  "preco": 78.97,
-  "cupom": null
- },
- {
   "id": "3368818",
   "quando": "2026-12-31T17:13:30.808315",
   "titulo": "Sandália Chinelo Feminino Ortopédico Leve Macio",
@@ -513,5 +472,46 @@
   "publico": null,
   "preco": 2093.0,
   "cupom": null
+ },
+ {
+  "id": "3368841",
+  "quando": "2026-12-31T17:47:44.778432",
+  "titulo": "Kit 2 Travesseiros Ajustáveis Tecido Branco",
+  "texto": "*Kit 2 Travesseiros Ajustáveis Tecido Inteligente Keiko Cor Branco*\n\nDe ~R$159~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QqMDXU\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611039-MLA99523887664_122025-P.webp",
+  "link": "https://meli.la/2QqMDXU",
+  "produto": "MLB45124389",
+  "publico": null,
+  "preco": 100.0,
+  "cupom": null
+ },
+ {
+  "id": "3368856",
+  "quando": "2026-12-31T17:47:51.979536",
+  "titulo": "Kit 3 Bermudas Masculina Tactel Lisa",
+  "texto": "*Kit 3 Bermudas Masculina Tactel Lisa*\n\nDe ~R$59~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1r53bKT",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_893855-MLB113679410494_072026-P.webp",
+  "link": "https://meli.la/1r53bKT",
+  "produto": "MLB3634737193",
+  "publico": "masculino",
+  "preco": 44.9,
+  "cupom": null
+ },
+ {
+  "id": "3368864",
+  "quando": "2026-12-31T17:48:04.975491",
+  "titulo": "Sutiã Adesivo Levanta Peito Seio Fita Boob Up Invisível Pele",
+  "texto": "*Sutiã Adesivo Levanta Peito Seio Fita Boob Up Invisível Pele*\n\nDe ~R$32~\nPor *R$20* 🔥\n\n🎟️ Cupom: *QUEROPROMOS20* (20% OFF, até R$500)\n💸 Com o cupom: *R$16*\n\n👉 *Pegar promoção:* https://meli.la/18jhNaW",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_847648-MLB116520119816_092026-P.webp",
+  "link": "https://meli.la/18jhNaW",
+  "produto": "MLB4925996651",
+  "publico": "feminino",
+  "preco": 19.9,
+  "cupom": {
+   "codigo": "QUEROPROMOS20",
+   "id": "73985",
+   "publicado": "2026-12-29T00:00:06-03:00",
+   "ate": null
+  }
  }
 ]
