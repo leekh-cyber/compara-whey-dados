@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T13:03:33.401417",
+  "quando": "2026-12-31T13:33:36.004584",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -607,14 +607,7 @@
   "shopee": [
    832036467,
    22892833180
-  ],
-  "msg": "Psq6ZQmWvSR61Dc-wuIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq6ZQmWvSR61Dc-wuIBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L78smKCLd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
-  "conferido": "2026-12-30T11:36:53.601006"
+  ]
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -2920,5 +2913,20 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo ara Carros Ponto Cego 300mm-Antirreflexo*\n\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARP0c01xP",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mip90b71zf2b52"
+ },
+ "3367829": {
+  "quando": "2026-12-31T13:33:36.889485",
+  "titulo": "Bateria Moto Cg Titan 160 Mix Fan Start Cargo Factor Biz",
+  "link": "https://meli.la/2LNsaAY",
+  "publico": null,
+  "produto": "MLB6612751020",
+  "preco": 134.89,
+  "cupom": null,
+  "msg": "PsqGpO73GBWPY6A-wjABq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqGpO73GBWPY6A-wjABq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bateria Moto Cg Titan 160 Mix Fan Start Cargo Factor Biz*\n\nDe ~R$249~\nPor *R$135* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2LNsaAY",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_780400-MLB116496626756_092026-P.webp"
  }
 }
