@@ -390,18 +390,6 @@
   "cupom": null
  },
  {
-  "id": "3368534",
-  "quando": "2026-12-31T14:52:58.696027",
-  "titulo": "Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco",
-  "texto": "*Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco*\n\nDe ~R$52~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28kScdV\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_977979-MLA121380304171_112026-P.webp",
-  "link": "https://meli.la/28kScdV",
-  "produto": "MLB76155549",
-  "publico": null,
-  "preco": 38.75,
-  "cupom": null
- },
- {
   "id": "3368550",
   "quando": "2026-12-31T14:53:06.627648",
   "titulo": "Blusa Feminina Em Visco Tricot Rovitex Preto",
@@ -522,6 +510,18 @@
   "produto": "MLB19612966",
   "publico": "masculino",
   "preco": 322.0,
+  "cupom": null
+ },
+ {
+  "id": "3368752",
+  "quando": "2026-12-31T16:37:45.227556",
+  "titulo": "Blusa Feminina Baby Look Gola Redonda Careca Canelada Casual",
+  "texto": "*Blusa Feminina Baby Look Gola Redonda Careca Canelada Casual*\n\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ZFKngV",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_823739-MLB117710913931_092026-P.webp",
+  "link": "https://meli.la/1ZFKngV",
+  "produto": "MLB5239498329",
+  "publico": "feminino",
+  "preco": 21.9,
   "cupom": null
  }
 ]
