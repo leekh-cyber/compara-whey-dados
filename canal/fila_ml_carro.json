@@ -80,5 +80,34 @@
   "publico": null,
   "preco": 69.99,
   "cupom": null
+ },
+ {
+  "id": "3367134",
+  "quando": "2026-12-30T22:01:06.115615",
+  "titulo": "Baú Moto Top Case Traseiro 45 L + Base + Encosto Big Trail Cor Preto",
+  "texto": "*Baú Moto Top Case Traseiro 45 L + Base + Encosto Big Trail Cor Preto*\n\nDe ~R$1368~\nPor *R$552* 🔥\n\n👉 *Pegar promoção:* https://meli.la/26a5iYS",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_811626-MLA122540300960_122026-P.webp",
+  "link": "https://meli.la/26a5iYS",
+  "produto": "MLB65171932",
+  "publico": null,
+  "preco": 551.77,
+  "cupom": null
+ },
+ {
+  "id": "3367305",
+  "quando": "2026-12-30T22:01:13.203014",
+  "titulo": "Baú Bauleto Moto 55 Litros Universal Reforçado Base De Ferro Preto",
+  "texto": "*Baú Bauleto Moto 55 Litros Universal Reforçado Base De Ferro Preto*\n\nDe ~R$829~\nPor *R$398* 🔥\n\n🎟️ Cupom: *APOS*\n💸 Com o cupom: *R$372*\n\n👉 *Pegar promoção:* https://meli.la/2Udbjf2",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_864156-MLA106845544397_022026-P.webp",
+  "link": "https://meli.la/2Udbjf2",
+  "produto": "MLB65421602",
+  "publico": null,
+  "preco": 398.24,
+  "cupom": {
+   "codigo": "APOS",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
  }
 ]
