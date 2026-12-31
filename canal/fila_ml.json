@@ -1,41 +1,5 @@
 [
  {
-  "id": "3364148",
-  "quando": "2026-12-29T16:02:18.820078",
-  "titulo": "Kit 3 Shorts Feminino",
-  "texto": "*Kit 3 Shorts Feminino Basico Cintura Alta Confortável*\n\nDe ~R$64~\nPor *R$42* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fFSddk\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_739246-MLB86992204079_062025-P.webp",
-  "link": "https://meli.la/1fFSddk",
-  "produto": "MLB4980179756",
-  "publico": "feminino",
-  "preco": 42.5,
-  "cupom": null
- },
- {
-  "id": "3364161",
-  "quando": "2026-12-29T16:02:30.291469",
-  "titulo": "Kit 10 Pares Meias Sapatilha Invisível Zhamaro Algodão",
-  "texto": "*Kit 10 Pares Meias Zhamaro Algodão Sapatilha Invisível*\n\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LFohqn\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_638847-MLB115059720532_082026-P.webp",
-  "link": "https://meli.la/1LFohqn",
-  "produto": "MLB4104507061",
-  "publico": "masculino",
-  "preco": 56.99,
-  "cupom": null
- },
- {
-  "id": "3364154",
-  "quando": "2026-12-29T16:02:43.412992",
-  "titulo": "Polo Calvin Klein Jeans Piquet Regular Re Issue Azul Marinho",
-  "texto": "*Polo Calvin Klein Jeans Piquet Regular Re Issue Azul Marinho*\n\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19A7RCM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_779288-MLB114987595676_082026-P.webp",
-  "link": "https://meli.la/19A7RCM",
-  "produto": "MLB5087140459",
-  "publico": "masculino",
-  "preco": 159.99,
-  "cupom": null
- },
- {
   "id": "3364267",
   "quando": "2026-12-29T16:38:24.527799",
   "titulo": "Kit 2 Shorts Linho Masculina Bermuda Estilo Mauricinho Leve",
@@ -426,18 +390,6 @@
   "cupom": null
  },
  {
-  "id": "3368520",
-  "quando": "2026-12-31T14:52:46.186711",
-  "titulo": "Saída De Praia Feminino Tricot Manga Longa Ajuste Na Lateral",
-  "texto": "*Saída De Praia Feminino Tricot Manga Longa Ajuste Na Lateral*\n\nDe ~R$39~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QS5CDS",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_712413-MLB97494789154_112025-P.webp",
-  "link": "https://meli.la/2QS5CDS",
-  "produto": "MLB5830350956",
-  "publico": "feminino",
-  "preco": 33.99,
-  "cupom": null
- },
- {
   "id": "3368534",
   "quando": "2026-12-31T14:52:58.696027",
   "titulo": "Tinta Acrilica Economica 3,6l Qualyvinil Galao Cores Branco Fosco",
@@ -517,6 +469,59 @@
   "produto": "MLB4694107397",
   "publico": null,
   "preco": 90.15,
+  "cupom": null
+ },
+ {
+  "id": "3368623",
+  "quando": "2026-12-31T16:02:45.279233",
+  "titulo": "Chinelo Kenner Nk6 Pro Sandália 100% Original C Nota Fiscal",
+  "texto": "*Chinelo Kenner Nk6 Pro Sandália 100% Original C/ Nota Fiscal*\n\nDe ~R$199~\nPor *R$102* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28EjB2R\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_776544-MLB90529231082_082025-P.webp",
+  "link": "https://meli.la/28EjB2R",
+  "produto": "MLB3025171094",
+  "publico": "masculino",
+  "preco": 101.99,
+  "cupom": null
+ },
+ {
+  "id": "3368671",
+  "quando": "2026-12-31T16:03:00.714973",
+  "titulo": "Kit 2 Camisetas Oversized Masculina Lisa Algodao",
+  "texto": "*Kit 2 Camisetas Oversized Masculina Lisa Algodão*\n\nDe ~R$63~\nPor *R$55* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$36*\n\n👉 *Pegar promoção:* https://meli.la/1a3NEg1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_634693-MLB114504011392_082026-P.webp",
+  "link": "https://meli.la/1a3NEg1",
+  "produto": "MLB7366900102",
+  "publico": "masculino",
+  "preco": 54.91,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3368664",
+  "quando": "2026-12-31T16:03:06.136684",
+  "titulo": "Slip On Knit Masculino Palmilha Em Gel Casual Respirável",
+  "texto": "*Slip On Knit Masculino Palmilha Em Gel Casual Respirável*\n\nDe ~R$249~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2nhgFfn",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972355-MLB122149509658_122026-P.webp",
+  "link": "https://meli.la/2nhgFfn",
+  "produto": "MLB7058040304",
+  "publico": "masculino",
+  "preco": 149.9,
+  "cupom": null
+ },
+ {
+  "id": "3368680",
+  "quando": "2026-12-31T16:03:12.841682",
+  "titulo": "Perfume Masculino Eau De Parfum Azzaro The Most Wanted Intense 100 Ml",
+  "texto": "*Perfume Masculino Eau de Parfum Azzaro The Most Wanted Intense 100 ml*\n\nDe ~R$439~\nPor *R$322* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CFEed3",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_694415-MLA124242976453_122026-P.webp",
+  "link": "https://meli.la/2CFEed3",
+  "produto": "MLB19612966",
+  "publico": "masculino",
+  "preco": 322.0,
   "cupom": null
  }
 ]
