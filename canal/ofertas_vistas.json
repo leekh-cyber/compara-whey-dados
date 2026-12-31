@@ -1,30 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T11:30:30.909183",
+  "quando": "2026-12-31T12:00:59.172903",
   "titulo": "ultima rodada da nuvem"
- },
- "3284276": {
-  "quando": "2026-12-01T12:00:36.195971",
-  "titulo": "Ventilador Teto LED 3 Cores 12w Controle Bivolt",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/gS4xvcJJi",
-  "publico": null,
-  "produto": "shopee:23498780349",
-  "preco": 42.83,
-  "shopee": [
-   1408367819,
-   23498780349
-  ],
-  "cupom": null
- },
- "3284220": {
-  "quando": "2026-12-01T12:01:45.470929",
-  "titulo": "Kit 5 Camisetas Masculinas Slim Básicas Coloridas Premium",
-  "link": "https://meli.la/12tBdcY",
-  "publico": "masculino",
-  "produto": "MLB1894079521",
-  "preco": 100.38,
-  "cupom": null
  },
  "3284330": {
   "quando": "2026-12-01T12:30:30.169653",
@@ -22796,15 +22773,7 @@
   "shopee": [
    1371911195,
    42870296283
-  ],
-  "msg": "PspNyqsCGhPtNtg-wlQBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspNyqsCGhPtNtg-wlQBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspH9pA5ys7iEHE-1wMBq53iqHP95g-Csc"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Basike Ventilador portátil mini refrigeração display digital 10000mAh，Ventilador USB 20000RPM Alta potência ，fan330*\n\nDe ~R$218~\nPor *R$140* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7pvwZBwuFA",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4wog2znhmvd6",
-  "conferido": "2026-12-30T09:03:16.350682"
+  ]
  },
  "3359055": {
   "quando": "2026-12-28T12:02:28.702671",
@@ -22813,15 +22782,7 @@
   "publico": null,
   "produto": "MLB5685853011",
   "preco": 63.9,
-  "cupom": null,
-  "msg": "PsqWnPEXXu4QuaY-wp4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqWnPEXXu4QuaY-wp4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrDX.oSMgPPttc-16MBq53iqHP95g-Csg"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cadeira Camping Praia Pesca Dobrável Com 2 Porta Copos Bolsa Preto*\n\nDe ~R$120~\nPor *R$64* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Jo58aq\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_613291-MLB121748257230_122026-P.webp",
-  "conferido": "2026-12-30T10:04:32.072247"
+  "cupom": null
  },
  "shopee:3997173375": {
   "quando": "2026-12-28T12:31:22.629005",
@@ -25622,7 +25583,8 @@
    "120363411869793766@newsletter": "PsolFJaVPs.6lKA-18MBq53iqHP95g-C10"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg*\n\nDe ~R$1609~\nPor *R$660* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQdZ9X7Mv",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
+  "conferido": "2026-12-31T12:03:59.939230"
  },
  "3367330": {
   "quando": "2026-12-31T09:03:53.491178",
@@ -25824,5 +25786,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tomada Dupla 10a Com Usb E Usb-c Bivolt 4 Em 1 Branca - Contaty*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n🎟️ Cupom: *LEVEAGORA35* (35% OFF, até R$500)\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/257mtRm\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845107-MLA113593121595_062026-P.webp"
+ },
+ "shopee:22393504413": {
+  "quando": "2026-12-31T12:01:43.911980",
+  "titulo": "Bota Coturno Masculino CAT Impermeável Palmilha de Gel Promoção",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7VJAxHPZ6h",
+  "publico": "masculino",
+  "produto": "shopee:22393504413",
+  "preco": 89.95,
+  "shopee": [
+   391757444,
+   22393504413
+  ],
+  "msg": "PsoQubc1G5moEEw-wjUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoQubc1G5moEEw-wjUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqCJXa9o0NDv_E-19IBq53iqHP95g-C2k"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Coturno Masculino CAT Impermeável Palmilha de Gel Promoção*\n\nDe ~R$179~\nA partir de *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VJAxHPZ6h",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1xf8m5q8jrc72"
+ },
+ "3368221": {
+  "quando": "2026-12-31T12:02:53.343800",
+  "titulo": "Kit 3 Camisetas Hering Masculino Branco",
+  "link": "https://meli.la/2KisVB2",
+  "publico": "masculino",
+  "produto": "MLB6220088938",
+  "preco": 73.85,
+  "cupom": null,
+  "msg": "PsoXa0XUftoL9Z0-wvUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoXa0XUftoL9Z0-wvUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrPt5mwkDXl_aI-1xwBq53iqHP95g-C2o"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Camisetas Hering Masculino Branco*\n\nDe ~R$159~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KisVB2\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_735167-MLB101057985114_122025-P.webp"
  }
 }
