@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T12:33:37.310221",
+  "quando": "2026-12-31T13:03:33.401417",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2277,14 +2277,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoIiA5AVpM.Mak-wuMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoIiA5AVpM.Mak-wuMBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Rastreador Veicular Gps Com Chip E Aplicativo Em Tempo Real! Preto*\n\nPor *R$70* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$45*\n\n👉 *Pegar promoção:* https://meli.la/1tjkV5m",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_681316-MLB117108251302_102026-P.webp",
-  "conferido": "2026-12-30T08:35:22.441378"
+  }
  },
  "3360911": {
   "quando": "2026-12-28T14:34:27.232947",
@@ -2857,7 +2850,8 @@
    "120363434791668964@g.us": "Psq8GYMhrHNOwjI-wqsBq53n_rQM5A"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfZFgEyfI",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf",
+  "conferido": "2026-12-31T13:04:58.226885"
  },
  "3367703": {
   "quando": "2026-12-31T10:33:52.451419",
@@ -2907,5 +2901,24 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Vonixx V-MOL shampoo automotivo limpeza concentrado 1,5L*\n\nDe ~R$47~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1B5Jvpi",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_868253-MLA109853292346_042026-P.webp"
+ },
+ "shopee:23794741672": {
+  "quando": "2026-12-31T13:03:53.979880",
+  "titulo": "Espelho Retrovisor Interno Universal Panorâmico Automotivo ara Carros Ponto Cego 300mm-Antirreflexo",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9ARP0c01xP",
+  "publico": null,
+  "produto": "shopee:23794741672",
+  "preco": 36.9,
+  "shopee": [
+   1698021301,
+   23794741672
+  ],
+  "msg": "PspAttXvCjMMFq0-wvoBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspAttXvCjMMFq0-wvoBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Espelho Retrovisor Interno Universal Panorâmico Automotivo ara Carros Ponto Cego 300mm-Antirreflexo*\n\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARP0c01xP",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mip90b71zf2b52"
  }
 }

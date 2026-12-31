@@ -1,30 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T12:30:31.332697",
+  "quando": "2026-12-31T13:00:38.401842",
   "titulo": "ultima rodada da nuvem"
- },
- "3284448": {
-  "quando": "2026-12-01T13:00:37.347493",
-  "titulo": "MONITOR GAMER DUEX PRO 27 QHD 180HZ 05MS 2HDMI 2DP PRETO",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1LhlpH2Pjg",
-  "publico": null,
-  "produto": "shopee:55406747465",
-  "preco": 749.9,
-  "shopee": [
-   1051446617,
-   55406747465
-  ],
-  "cupom": null
- },
- "3284328": {
-  "quando": "2026-12-01T13:02:42.064494",
-  "titulo": "Perfume Árabe Al Wataniah Sabah 100ml Feminino",
-  "link": "https://meli.la/2HVqvg8",
-  "publico": "feminino",
-  "produto": "MLB6023248296",
-  "preco": 128.67,
-  "cupom": null
  },
  "3284544": {
   "quando": "2026-12-01T13:30:33.287722",
@@ -22780,15 +22757,7 @@
   "shopee": [
    1005980154,
    58250856565
-  ],
-  "msg": "PsrPe7q0XRfq_es-wtwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrPe7q0XRfq_es-wtwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrnZDELJVdOT0M-1xsBq53iqHP95g-Css"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Câmera De Segurança Lente Dupla IP66 Wi-Fi 360° Sensor Movimento Visão Noturna+MICROSD 16GB*\n\nDe ~R$301~\nA partir de *R$157* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvBSOfBrS",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhcab5rq4n47dc",
-  "conferido": "2026-12-30T12:03:30.515909"
+  ]
  },
  "3360592": {
   "quando": "2026-12-28T13:02:16.633892",
@@ -22797,15 +22766,7 @@
   "publico": null,
   "produto": "MLB5317675865",
   "preco": 49.53,
-  "cupom": null,
-  "msg": "Pso8b_K8fqTfXyU-wnkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso8b_K8fqTfXyU-wnkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqshT7Ex_tyqXM-1.ABq53iqHP95g-Csw"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio De Parede Donum Branco Com Preto 30,5x4cm - Lyor Preto Branco*\n\nDe ~R$79~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/33zXCcu",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_770549-MLB124647108003_122026-P.webp",
-  "conferido": "2026-12-30T10:04:37.778648"
+  "cupom": null
  },
  "shopee:58262972685": {
   "quando": "2026-12-28T13:31:02.028573",
@@ -25603,7 +25564,8 @@
    "120363411869793766@newsletter": "PspCrAimEYkC3lE-10wBq53iqHP95g-C2E"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Toalha Banhão Gigante E Rosto 100% Algodão Alta Absorção Toque Macio Aveludada Enxuga Bem Wave/Premier Habitat*\n\nDe ~R$45~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWa5W9mmu",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mv3ffh8i3vghf8",
+  "conferido": "2026-12-31T13:03:30.566564"
  },
  "3367805": {
   "quando": "2026-12-31T10:02:12.568074",
@@ -25805,5 +25767,41 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra*\n\nDe ~R$299~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aXDXnV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.webp"
+ },
+ "shopee:23598880061": {
+  "quando": "2026-12-31T13:01:13.570879",
+  "titulo": "Suporte de Celular para Mesa e Carro 1 Unidade Magnético com Ventosa Universal Maxmay Superfície Lisa",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4fyze9vHA2",
+  "publico": null,
+  "produto": "shopee:23598880061",
+  "preco": 18.42,
+  "shopee": [
+   376716003,
+   23598880061
+  ],
+  "msg": "Psqcovi3IWWrPYM-wgIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqcovi3IWWrPYM-wgIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoK9UJMximMr20-11cBq53iqHP95g-C20"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Suporte de Celular para Mesa e Carro 1 Unidade Magnético com Ventosa Universal Maxmay Superfície Lisa*\n\nDe ~R$44~\nPor *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fyze9vHA2",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825al-mfwuhn3b6brjbe"
+ },
+ "3367390": {
+  "quando": "2026-12-31T13:02:22.334732",
+  "titulo": "Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo",
+  "link": "https://meli.la/15eJC7k",
+  "publico": "feminino",
+  "produto": "MLB5065727703",
+  "preco": 96.9,
+  "cupom": null,
+  "msg": "PsqS9kv5HZ4YAHo-wqUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqS9kv5HZ4YAHo-wqUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoZnxNev9pG_T8-16cBq53iqHP95g-C24"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo*\n\nDe ~R$150~\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15eJC7k",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_662372-MLB124803566067_122026-P.webp"
  }
 }
