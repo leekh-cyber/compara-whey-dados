@@ -1,51 +1,5 @@
 [
  {
-  "id": "3364267",
-  "quando": "2026-12-29T16:38:24.527799",
-  "titulo": "Kit 2 Shorts Linho Masculina Bermuda Estilo Mauricinho Leve",
-  "texto": "*Kit 2 Shorts Linho Masculina Bermuda Estilo Mauricinho Leve*\n\nDe ~R$75~\nPor *R$46* 🔥\n\n🎟️ Cupom: *VANTAGEMMELI*\n💸 Com o cupom: *R$34*\n\n👉 *Pegar promoção:* https://meli.la/2Eqy4JE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_825326-MLB90813277558_082025-P.webp",
-  "link": "https://meli.la/2Eqy4JE",
-  "produto": "MLB5648205698",
-  "publico": "masculino",
-  "preco": 45.9,
-  "cupom": {
-   "codigo": "VANTAGEMMELI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
-  "id": "3364276",
-  "quando": "2026-12-29T16:38:37.867711",
-  "titulo": "Luminária De Teto Moderna Plafon Sobrepor Redondo 127220v",
-  "texto": "*Luminária De Teto Moderna Plafon Sobrepor Redondo 127/220v*\n\nPor *R$66* 🔥\n\n👉 *Pegar promoção:* https://meli.la/25MfoAC",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_860465-MLB118261504662_102026-P.webp",
-  "link": "https://meli.la/25MfoAC",
-  "produto": "MLB4097114697",
-  "publico": null,
-  "preco": 65.7,
-  "cupom": null
- },
- {
-  "id": "3364284",
-  "quando": "2026-12-29T16:38:45.340732",
-  "titulo": "Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha",
-  "texto": "*Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha*\n\nDe ~R$289~\nPor *R$144* 🔥\n\n🎟️ Cupom: *MELIVIP20*\n💸 Com o cupom: *R$108*\n\n👉 *Pegar promoção:* https://meli.la/2a4W4kD",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_992607-MLB86895961754_072025-P.webp",
-  "link": "https://meli.la/2a4W4kD",
-  "produto": "MLB4113794445",
-  "publico": null,
-  "preco": 144.43,
-  "cupom": {
-   "codigo": "MELIVIP20",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3364512",
   "quando": "2026-12-29T17:47:22.580858",
   "titulo": "Creatina Monohidratada Pura 1kg Dark Lab Unidade Sem sabor",
@@ -337,18 +291,6 @@
   "cupom": null
  },
  {
-  "id": "3368395",
-  "quando": "2026-12-31T13:42:56.034055",
-  "titulo": "Kit 2 Refletores Led 600w Quantacore Branco Frio Ip67 Alumínio",
-  "texto": "*Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio*\n\nDe ~R$119~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LAjB6R\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703362-MLA112276028083_052026-P.webp",
-  "link": "https://meli.la/1LAjB6R",
-  "produto": "MLB62415028",
-  "publico": null,
-  "preco": 52.59,
-  "cupom": null
- },
- {
   "id": "3368446",
   "quando": "2026-12-31T14:17:44.704650",
   "titulo": "Mochila Masculina 20L Notebook 16 USB Escolar Faculdade Impermeável com Alça Reforçada",
@@ -522,6 +464,54 @@
   "produto": "MLB5239498329",
   "publico": "feminino",
   "preco": 21.9,
+  "cupom": null
+ },
+ {
+  "id": "3368824",
+  "quando": "2026-12-31T17:12:43.803211",
+  "titulo": "Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem",
+  "texto": "*Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem Desamassa Roupas*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QPLta5\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_699024-MLA120377483409_102026-P.webp",
+  "link": "https://meli.la/2QPLta5",
+  "produto": "MLB81157304",
+  "publico": null,
+  "preco": 78.97,
+  "cupom": null
+ },
+ {
+  "id": "3368818",
+  "quando": "2026-12-31T17:13:30.808315",
+  "titulo": "Sandália Chinelo Feminino Ortopédico Leve Macio",
+  "texto": "*Sandália Chinelo Feminino Ortopédico Leve Macio Promoção*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PxyJxs\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972976-MLB117666963010_102026-P.webp",
+  "link": "https://meli.la/1PxyJxs",
+  "produto": "MLB5323738938",
+  "publico": "feminino",
+  "preco": 29.9,
+  "cupom": null
+ },
+ {
+  "id": "3368835",
+  "quando": "2026-12-31T17:13:43.085647",
+  "titulo": "Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante",
+  "texto": "*Kit Clareador Facial Hidrabene Skincare 4 Itens Hidratante*\n\nDe ~R$199~\nPor *R$92* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1fjtZQv\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_896593-MLB122489407852_122026-P.webp",
+  "link": "https://meli.la/1fjtZQv",
+  "produto": "MLB2123172444",
+  "publico": null,
+  "preco": 91.91,
+  "cupom": null
+ },
+ {
+  "id": "3368829",
+  "quando": "2026-12-31T17:13:56.056676",
+  "titulo": "Samsung Galaxy A57 256 gb e 8 Ram Dual Sim Lilás",
+  "texto": "*Samsung Galaxy A57 256 gb e 8 Ram Dual Sim Lilás*\n\nDe ~R$4299~\nPor *R$2093* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1kySuaK\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_953261-MLA114603178675_072026-P.webp",
+  "link": "https://meli.la/1kySuaK",
+  "produto": "MLB69983495",
+  "publico": null,
+  "preco": 2093.0,
   "cupom": null
  }
 ]
