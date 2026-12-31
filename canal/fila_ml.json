@@ -1,22 +1,5 @@
 [
  {
-  "id": "3363707",
-  "quando": "2026-12-29T13:42:43.127982",
-  "titulo": "Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida",
-  "texto": "*Kit 5 Camisetas Fit Masculina Dry Academia Treino Corrida*\n\nDe ~R$167~\nPor *R$120* 🔥\n\n🎟️ Cupom: *PROMOIMPERDIVEL*\n💸 Com o cupom: *R$80*\n\n👉 *Pegar promoção:* https://meli.la/1n21t1u",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_604894-MLB118335923141_092026-P.webp",
-  "link": "https://meli.la/1n21t1u",
-  "produto": "MLB7710922906",
-  "publico": "masculino",
-  "preco": 119.9,
-  "cupom": {
-   "codigo": "PROMOIMPERDIVEL",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- {
   "id": "3363769",
   "quando": "2026-12-29T14:17:18.937239",
   "titulo": "Relógio De Pulso Mondaine Masculino 99774gpmvdh1k3 Preto Dourado",
@@ -409,18 +392,6 @@
   "cupom": null
  },
  {
-  "id": "3368370",
-  "quando": "2026-12-31T13:08:21.565973",
-  "titulo": "Mala Bordo Yin's Arrow Lisa 55cm 35cm 25cm",
-  "texto": "*Mala Bordo Yin's Arrow Lisa 55cm 35cm 25cm*\n\nDe ~R$349~\nPor *R$258* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/33QMUbh\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_958627-MLA99993915241_112025-P.webp",
-  "link": "https://meli.la/33QMUbh",
-  "produto": "MLB26929519",
-  "publico": null,
-  "preco": 258.29,
-  "cupom": null
- },
- {
   "id": "3368379",
   "quando": "2026-12-31T13:09:07.708302",
   "titulo": "Kit 12 Meias Mash Esportiva Cano Médio Algodão",
@@ -456,6 +427,59 @@
   "preco": 78.19,
   "cupom": {
    "codigo": "ACHEINOMELI",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  }
+ },
+ {
+  "id": "3368404",
+  "quando": "2026-12-31T13:42:44.009050",
+  "titulo": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova",
+  "texto": "*Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova D'Água*\n\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2rXogn5",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-P.webp",
+  "link": "https://meli.la/2rXogn5",
+  "produto": "MLB80245753",
+  "publico": null,
+  "preco": 72.69,
+  "cupom": null
+ },
+ {
+  "id": "3368392",
+  "quando": "2026-12-31T13:42:51.202398",
+  "titulo": "Kit com 2 Refletores Led 200w Holofote Bivolt Prova D'água Branco Frio 6500k",
+  "texto": "*Refletor Led 200w Holofote Bivolt Prova D'água Cor Branco Frio 6500k*\n\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yWGDMT\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993375-MLA112854255007_062026-P.webp",
+  "link": "https://meli.la/2yWGDMT",
+  "produto": "MLB53880377",
+  "publico": null,
+  "preco": 29.99,
+  "cupom": null
+ },
+ {
+  "id": "3368395",
+  "quando": "2026-12-31T13:42:56.034055",
+  "titulo": "Kit 2 Refletores Led 600w Quantacore Branco Frio Ip67 Alumínio",
+  "texto": "*Kit 2 Refletores LED 600W QuantaCore Branco Frio IP67 Alumínio*\n\nDe ~R$119~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1LAjB6R\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_703362-MLA112276028083_052026-P.webp",
+  "link": "https://meli.la/1LAjB6R",
+  "produto": "MLB62415028",
+  "publico": null,
+  "preco": 52.59,
+  "cupom": null
+ },
+ {
+  "id": "3368428",
+  "quando": "2026-12-31T13:43:08.986989",
+  "titulo": "Kit 7 Bolsas De Viagem Organizador Prático De Mala Roupa",
+  "texto": "*Kit 7 Bolsas De Viagem Organizador Prático De Mala Roupa*\n\nPor *R$34* 🔥\n\n🎟️ Cupom: *MELISUPERCLUB*\n💸 Com o cupom: *R$25*\n\n👉 *Pegar promoção:* https://meli.la/2CYnzpB",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_739662-MLB77325131194_072024-P.webp",
+  "link": "https://meli.la/2CYnzpB",
+  "produto": "MLB7071301094",
+  "publico": null,
+  "preco": 33.99,
+  "cupom": {
+   "codigo": "MELISUPERCLUB",
    "id": null,
    "publicado": null,
    "ate": null
