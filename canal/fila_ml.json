@@ -226,18 +226,6 @@
   }
  },
  {
-  "id": "3368404",
-  "quando": "2026-12-31T13:42:44.009050",
-  "titulo": "Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova",
-  "texto": "*Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova D'Água*\n\nPor *R$73* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2rXogn5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-P.webp",
-  "link": "https://meli.la/2rXogn5",
-  "produto": "MLB80245753",
-  "publico": null,
-  "preco": 72.69,
-  "cupom": null
- },
- {
   "id": "3368446",
   "quando": "2026-12-31T14:17:44.704650",
   "titulo": "Mochila Masculina 20L Notebook 16 USB Escolar Faculdade Impermeável com Alça Reforçada",
@@ -479,18 +467,6 @@
   }
  },
  {
-  "id": "3368909",
-  "quando": "2026-12-31T18:58:20.654346",
-  "titulo": "Kit 5 Camisetas Básicas Masculinas Dry Fit Lisa Tradicional",
-  "texto": "*Kit 5 Camisetas Básicas Masculina Dry Fit Lisa Tradicional*\n\nDe ~R$78~\nPor *R$54* 🔥\n\n👉 *Pegar promoção:* https://meli.la/16AXPKe\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_996753-MLB89971829846_082025-P.webp",
-  "link": "https://meli.la/16AXPKe",
-  "produto": "MLB4484499503",
-  "publico": "masculino",
-  "preco": 53.9,
-  "cupom": null
- },
- {
   "id": "3368911",
   "quando": "2026-12-31T18:58:33.006773",
   "titulo": "Blusa Regata Feminino Decote Quadrado Alça Grossa Casual",
@@ -512,6 +488,30 @@
   "produto": "MLB53208121",
   "publico": "feminino",
   "preco": 49.9,
+  "cupom": null
+ },
+ {
+  "id": "3368930",
+  "quando": "2026-12-31T20:08:28.049339",
+  "titulo": "Alicate Decapador Crimpador De Fios Cortador De Cabos",
+  "texto": "*Alicate Decapador Crimpador De Fios Cortador De Cabos*\n\nDe ~R$59~\nPor *R$31* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2YoqTCq",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_782329-MLA118793163997_102026-P.webp",
+  "link": "https://meli.la/2YoqTCq",
+  "produto": "MLB80253284",
+  "publico": null,
+  "preco": 30.94,
+  "cupom": null
+ },
+ {
+  "id": "3368942",
+  "quando": "2026-12-31T20:08:36.401347",
+  "titulo": "Bicicleta Moto Scooter Eletrica 500w 48v Bateria Removivel",
+  "texto": "*Bicicleta Moto Scooter Eletrica 500w 48v Bateria Removivel*\n\nDe ~R$5199~\nPor *R$3429* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1T2im7J\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931595-MLB122122869162_122026-P.webp",
+  "link": "https://meli.la/1T2im7J",
+  "produto": "MLB8172247486",
+  "publico": null,
+  "preco": 3429.0,
   "cupom": null
  }
 ]
