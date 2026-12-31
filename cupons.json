@@ -1,31 +1,7 @@
 {
-  "atualizado": "2026-12-30T14:01-03:00",
+  "atualizado": "2026-12-31T14:13-03:00",
   "fonte": "Promobit",
   "cupons": [
-    {
-      "codigo": "POUPAAGORA35",
-      "pct": 35,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
-    },
-    {
-      "codigo": "LEVEAGORA35",
-      "pct": 35,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-29T00:00-03:00"
-    },
     {
       "codigo": "SEUFAVORITO30",
       "pct": 30,
@@ -65,6 +41,18 @@
     {
       "codigo": "OFERTACOMDESCONTO30",
       "pct": 30,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": 500.0,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": null,
+      "publicado": "2026-12-30T00:00-03:00"
+    },
+    {
+      "codigo": "DESCONTOEXTRA",
+      "pct": 25,
       "fixo": null,
       "minimo": 0.0,
       "teto": 500.0,
