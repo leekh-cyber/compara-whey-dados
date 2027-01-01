@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T19:00:32.118373",
+  "quando": "2027-01-01T19:30:26.018882",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:QUEROCUPONS30": {
-  "quando": "2026-12-02T19:30:34.421875",
-  "titulo": "Mercado Livre: cupom de 30% OFF em Esportes, Saúde e mais",
-  "id": "73085",
-  "publicado": "2026-12-02T13:06:37-03:00",
-  "ate": "2026-12-20T23:59:59-0300"
- },
- "3289297": {
-  "quando": "2026-12-02T19:31:40.347948",
-  "titulo": "Kit Conduíte Corrugado Pergon Reforflex 34\" x 100m 1 rolo",
-  "loja": "shopee"
- },
- "3289157": {
-  "quando": "2026-12-02T19:31:41.256990",
-  "titulo": "Kit 500 Copos Descartáveis 180ml Plástico Água Suco Festa Escritório",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9Kk5Niqzdx",
-  "publico": null,
-  "produto": "shopee:58224102238",
-  "preco": 37.0,
-  "shopee": [
-   1871582044,
-   58224102238
-  ],
-  "cupom": null
- },
- "3289250": {
-  "quando": "2026-12-02T19:32:53.819560",
-  "titulo": "Teclado Mecânico Gamer Compacto 60% 63 Teclas Switch Blue Rainbow RGB Anti-Ghosting USB",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/3g5idOIvxB",
-  "publico": null,
-  "produto": "shopee:58214913448",
-  "preco": 99.88,
-  "shopee": [
-   1541994310,
-   58214913448
-  ],
-  "cupom": null
  },
  "3289408": {
   "quando": "2026-12-02T20:00:49.666814",
@@ -22284,15 +22244,7 @@
   "shopee": [
    1927337589,
    58217716573
-  ],
-  "msg": "Psq9ncaYVYf5hbk-whgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq9ncaYVYf5hbk-whgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrvc.C9r.WvKbI-13UBq53iqHP95g-Cx0"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bicicleta EléTrica DobráVel Para Adultos 9Cavalo, Pedal Tripulado, Compras Ao Ar Livre, Viagem Bicicleta Scooter EléTric*\n\nDe ~R$5404~\nA partir de *R$2270* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkmRibEuo",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-msuupcouf405c7",
-  "conferido": "2026-12-31T18:33:15.639511"
+  ]
  },
  "3364691": {
   "quando": "2026-12-29T19:32:05.786569",
@@ -22301,15 +22253,7 @@
   "publico": null,
   "produto": "MLB20199064",
   "preco": 533.51,
-  "cupom": null,
-  "msg": "Psq2LTTiq7ysufg-wkcBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq2LTTiq7ysufg-wkcBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoSVVXUIB0Eb24-1zQBq53iqHP95g-Cx4"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Purificador Filtro De Água Consul Eletrônico Com Refrigeração Cpb33ab - Branco*\n\nDe ~R$799~\nPor *R$534* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2sPDPbJ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_891306-MLA111345371709_052026-P.webp",
-  "conferido": "2026-12-31T17:33:44.394502"
+  "cupom": null
  },
  "shopee:27204922454": {
   "quando": "2026-12-29T20:01:27.415391",
@@ -24881,7 +24825,8 @@
    "120363411869793766@newsletter": "PspkRPUUYb.89Hw-17oBq53iqHP95g-C6U"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 12 Meias Mash Esportiva Cano Médio Algodão*\n\nDe ~R$148~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GpAx91\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_952456-MLB73085436662_112023-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_952456-MLB73085436662_112023-P.webp",
+  "conferido": "2027-01-01T19:33:06.508440"
  },
  "shopee:42986680055": {
   "quando": "2027-01-01T14:01:18.204617",
@@ -25111,7 +25056,8 @@
    "120363411869793766@newsletter": "PsqvhH9B62_z_jE-1wgBq53iqHP95g-C7A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Colcha Queen Premium Texturizada 2,40m x 2,60m com 2 Fronhas  – Macia, Elegante e Sofisticada*\n\nDe ~R$149~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiZVK8WaN",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e",
+  "conferido": "2027-01-01T19:33:06.123328"
  },
  "3367399": {
   "quando": "2027-01-01T16:32:07.989356",
@@ -25313,5 +25259,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bolsa De Praia Feminina + Brinde Modelo Grande Piscina Verão*\n\nDe ~R$74~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CWuyUV",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_894225-MLB115909326514_092026-P.webp"
+ },
+ "shopee:21497494758": {
+  "quando": "2027-01-01T19:30:50.585439",
+  "titulo": "Escorredor Multiuso de Cozinha Deend UpDry",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/W9Si9J3Ny",
+  "publico": null,
+  "produto": "shopee:21497494758",
+  "preco": 113.04,
+  "shopee": [
+   939446263,
+   21497494758
+  ],
+  "msg": "Pso2rxWpyOTLJC8-wn4Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso2rxWpyOTLJC8-wn4Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspKCEsIPDDKB7I-1zUBq53iqHP95g-C7w"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Escorredor Multiuso de Cozinha Deend UpDry*\n\nDe ~R$163~\nPor *R$113* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9Si9J3Ny",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mpciccc7v5dt0d"
+ },
+ "3370389": {
+  "quando": "2027-01-01T19:31:59.231952",
+  "titulo": "Camiseta Alive Origins 1970 Branco Original",
+  "link": "https://meli.la/1NfUEbi",
+  "publico": "masculino",
+  "produto": "MLB4709255763",
+  "preco": 47.43,
+  "cupom": null,
+  "msg": "PsohCnw4hB2c0Fw-wuwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsohCnw4hB2c0Fw-wuwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJ1J5AeIMxrfY-174Bq53iqHP95g-C70"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Camiseta Alive Origins 1970 Branco Original*\n\nPor *R$47* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1NfUEbi\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_961443-MLB119485093398_112026-P.webp"
  }
 }

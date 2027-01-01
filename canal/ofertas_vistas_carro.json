@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T19:03:10.062902",
+  "quando": "2027-01-01T19:33:10.170480",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -641,17 +641,23 @@
   "cupom": null
  },
  "shopee:58200034184": {
-  "quando": "2026-12-28T15:04:00.748511",
+  "quando": "2027-01-01T19:33:33.938577",
   "titulo": "Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/7AgFyVtUsq",
+  "link": "https://s.shopee.com.br/6L7Ff3VWEo",
   "publico": null,
   "produto": "shopee:58200034184",
   "preco": 54.98,
   "shopee": [
    1531826276,
    58200034184
-  ]
+  ],
+  "msg": "PspZfgqUgXyJtwY-wi4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspZfgqUgXyJtwY-wi4Bq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Marmita Elétrica Veicular Bivolt P/ Carro Casa Taxi Uber Caminhão 12V 24V 110V 220V C*\n\nA partir de *R$55* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6L7Ff3VWEo",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg90u8sbzcas0d"
  },
  "3337099": {
   "quando": "2026-12-17T21:03:29.832867",
@@ -1200,7 +1206,8 @@
    "120363434791668964@g.us": "Psq9skWmUlacss8-wtIBq53n_rQM5A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx*\n\nDe ~R$165~\nPor *R$118* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4fz1Tem2x0",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc",
+  "conferido": "2027-01-01T19:34:37.685770"
  },
  "3347528": {
   "quando": "2026-12-22T08:04:15.490775",
@@ -2486,14 +2493,7 @@
   "publico": null,
   "produto": "MLB1875143425",
   "preco": 289.9,
-  "cupom": null,
-  "msg": "Psrl3H6VqNB.vJA-wjMBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psrl3H6VqNB.vJA-wjMBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pneu Barum By Continental 175/70r14 88t Xl Bravuris 5hm*\n\nDe ~R$385~\nPor *R$290* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2uCcwmt\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_939639-MLB109853956540_042026-P.webp",
-  "conferido": "2026-12-31T15:04:33.231913"
+  "cupom": null
  },
  "3364953": {
   "quando": "2026-12-29T21:01:15.192204",
