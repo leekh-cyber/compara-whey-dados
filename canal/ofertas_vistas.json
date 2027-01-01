@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T17:00:31.545333",
+  "quando": "2027-01-01T17:30:27.050695",
   "titulo": "ultima rodada da nuvem"
- },
- "3288884": {
-  "quando": "2026-12-02T17:30:31.372543",
-  "titulo": "Kit de Baloes Dinossauro",
-  "loja": "shopee"
- },
- "3288793": {
-  "quando": "2026-12-02T17:30:33.024665",
-  "titulo": "Kit Bella Festa Completo 200 Pecas",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/6q2kGoJgth",
-  "publico": null,
-  "produto": "shopee:22095196944",
-  "preco": 24.0,
-  "shopee": [
-   1865058975,
-   22095196944
-  ],
-  "cupom": null
- },
- "3287252": {
-  "quando": "2026-12-02T17:31:42.611556",
-  "titulo": "Celular Samsung Galaxy A08 128GB 4GB RAM 6.000mAh 6,7\" - Prata",
-  "link": "https://meli.la/2zU4Atp",
-  "publico": null,
-  "produto": "MLB79122903",
-  "preco": 899.1,
-  "cupom": {
-   "codigo": "CASAELUZ",
-   "id": "73063",
-   "publicado": "2026-12-02T09:06:38-03:00",
-   "ate": "2026-12-02T23:59:59-0300",
-   "encerrado": "2026-12-03T08:05:34.674476"
-  }
  },
  "cupom:PROMOSCERTAS30": {
   "quando": "2026-12-02T18:00:44.473772",
@@ -22336,15 +22302,7 @@
   "shopee": [
    1357069533,
    22094965111
-  ],
-  "msg": "PspBzrt6fZGleGI-wlwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspBzrt6fZGleGI-wlwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqbP2LZiTkUKGQ-12EBq53iqHP95g-CxU"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nDe ~R$70~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdJRTasS2",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e",
-  "conferido": "2026-12-31T16:33:11.517877"
+  ]
  },
  "3364367": {
   "quando": "2026-12-29T17:32:31.671156",
@@ -22354,14 +22312,6 @@
   "produto": "MLB5221332016",
   "preco": 54.9,
   "cupom": null,
-  "msg": "Psr5fzK3r8RI93E-wnIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr5fzK3r8RI93E-wnIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspxiVny5GqtPno-160Bq53iqHP95g-CxY"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 5 Bermuda Masculina Short Calção Futebol Academia Praia*\n\nDe ~R$74~\nPor *R$55* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pvjBhm",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_660884-MLB114532891838_082026-P.webp",
-  "conferido": "2026-12-30T08:33:17.248009",
   "encerrada": "2026-12-30T08:33:31.227801"
  },
  "shopee:58257107729": {
@@ -23526,7 +23476,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 T-shirts Oversized Classic Algodão Cléa Store*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pEVvfP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_635641-MLB113144873198_072026-P.webp",
-  "conferido": "2027-01-01T11:03:34.660944"
+  "conferido": "2027-01-01T17:33:32.157039"
  },
  "shopee:19399663917": {
   "quando": "2026-12-30T19:31:21.881978",
@@ -23564,7 +23514,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Fila Vector Feminino Esportivo Leve Conforto Diário*\n\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Lp9uLK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897657-MLB108420100281_032026-P.webp",
-  "conferido": "2027-01-01T11:03:37.092825"
+  "conferido": "2027-01-01T17:33:34.865147"
  },
  "shopee:58255939884": {
   "quando": "2026-12-30T20:01:03.199362",
@@ -23726,7 +23676,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 5 Toalhas De Rosto Onix 400 Gr Hotelaria Premium Karsten Branco Lisa*\n\nDe ~R$149~\nPor *R$83* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1sZAqm3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986699-MLA114387249603_072026-P.webp",
-  "conferido": "2027-01-01T11:03:11.908507"
+  "conferido": "2027-01-01T17:33:29.152044"
  },
  "shopee:58216972775": {
   "quando": "2026-12-31T09:31:40.813517",
@@ -24615,7 +24565,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Ventilador de Teto 80W Lâmpada 3 Cores E27 Silencioso Bivolt 2 em 1 Controle Remoto PREMIUM Branco*\n\nDe ~R$160~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fccU0oUFj",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mmhjtpdoaxhg03",
-  "conferido": "2027-01-01T14:03:35.554063"
+  "conferido": "2027-01-01T17:33:28.728040"
  },
  "3369039": {
   "quando": "2027-01-01T08:03:05.614365",
@@ -24876,7 +24826,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Cortina de Proteção Solar Retrátil com Ventosas - Bloqueio de UV sem Furos para Vidros de Carro e Janelas*\n\nDe ~R$54~\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AgLvKvuHN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me14bp4y3vgg6e",
-  "conferido": "2027-01-01T14:03:35.175554"
+  "conferido": "2027-01-01T17:33:28.317849"
  },
  "3368818": {
   "quando": "2027-01-01T11:02:05.059397",
@@ -24930,7 +24880,8 @@
    "120363411869793766@newsletter": "PsqBj.2N18gJjxA-18cBq53iqHP95g-C50"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Jaqueta Esportiva Polo Wear Com Zíper*\n\nDe ~R$299~\nPor *R$135* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1vSFxDQ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_955494-MLB115518751699_082026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_955494-MLB115518751699_082026-P.webp",
+  "conferido": "2027-01-01T17:33:37.695373"
  },
  "shopee:23197629302": {
   "quando": "2027-01-01T12:01:17.245841",
@@ -25145,7 +25096,8 @@
    "120363411869793766@newsletter": "PsoB6MxAfuaDdws-11EBq53iqHP95g-C6g"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Moedor de especiarias elétrico 110V/220V, com 4 lâminas de aço inoxidável, para uso doméstico.*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qepy1RMjy",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-mqj5ngu5mcy509"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-mqj5ngu5mcy509",
+  "conferido": "2027-01-01T17:33:28.952921"
  },
  "3368249": {
   "quando": "2027-01-01T14:32:23.975369",
@@ -25366,5 +25318,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 2 Camisetas Aramis Basic Lisa*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xP5PkR\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp"
+ },
+ "shopee:23999014996": {
+  "quando": "2027-01-01T17:31:02.564798",
+  "titulo": "Árvore de Natal Decorada 60cm/90cm/120cm/150CM Completa com Pisca Pisca Ponteira e 21 Enfeites Variado",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9ARQtqgokT",
+  "publico": null,
+  "produto": "shopee:23999014996",
+  "preco": 59.99,
+  "shopee": [
+   767883690,
+   23999014996
+  ],
+  "msg": "Psor5iabFl667q8-wooBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psor5iabFl667q8-wooBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJP9ZB3FdWG5U-1_kBq53iqHP95g-C7Q"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Árvore de Natal Decorada 60cm/90cm/120cm/150CM Completa com Pisca Pisca Ponteira e 21 Enfeites Variado*\n\nDe ~R$89~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQtqgokT",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0uwcivo6wz1e"
+ },
+ "3368942": {
+  "quando": "2027-01-01T17:32:18.979181",
+  "titulo": "Bicicleta Moto Scooter Eletrica 500w 48v Bateria Removivel",
+  "link": "https://meli.la/1T2im7J",
+  "publico": null,
+  "produto": "MLB8172247486",
+  "preco": 3429.0,
+  "cupom": null,
+  "msg": "PsoZuYOcsyEWcBg-wgwBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoZuYOcsyEWcBg-wgwBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrGcuo4FWJLL4g-1.4Bq53iqHP95g-C7U"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bicicleta Moto Scooter Eletrica 500w 48v Bateria Removivel*\n\nDe ~R$5199~\nPor *R$3429* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1T2im7J\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_931595-MLB122122869162_122026-P.webp"
  }
 }

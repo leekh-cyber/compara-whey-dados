@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T17:04:04.957670",
+  "quando": "2027-01-01T17:33:40.851839",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1649,7 +1649,8 @@
    "120363434791668964@g.us": "PsotFa16MiNftK8-wqYBq53n_rQM5A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9SNlnam3",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
+  "conferido": "2027-01-01T17:35:05.393306"
  },
  "3354861": {
   "quando": "2026-12-24T18:03:49.995061",
@@ -2429,17 +2430,23 @@
   "cupom": null
  },
  "shopee:22094965111": {
-  "quando": "2026-12-29T16:35:03.379160",
+  "quando": "2027-01-01T17:34:02.835295",
   "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/AKdJRTasS2",
+  "link": "https://s.shopee.com.br/gSsmQyiIB",
   "publico": null,
   "produto": "shopee:22094965111",
   "preco": 29.68,
   "shopee": [
    1357069533,
    22094965111
-  ]
+  ],
+  "msg": "PsrkqSSFXsaiPO4-wsQBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrkqSSFXsaiPO4-wsQBq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nDe ~R$70~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSsmQyiIB",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e"
  },
  "3364321": {
   "quando": "2026-12-29T17:33:56.613082",
@@ -2453,14 +2460,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoCIvI9Sqx2qDI-wqgBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoCIvI9Sqx2qDI-wqgBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Multimidia Mp5 Liso Tela 7'' Espelhamento Android +camera Ré*\n\nDe ~R$269~\nPor *R$248* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$161*\n\n👉 *Pegar promoção:* https://meli.la/2twXnTE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_692348-MLB92377289655_092025-P.webp",
-  "conferido": "2026-12-31T15:04:27.932597"
+  }
  },
  "3364531": {
   "quando": "2026-12-29T18:04:04.419507",
