@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2026-12-31T21:30:55.733527",
+  "quando": "2026-12-31T22:01:13.069443",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -590,17 +590,23 @@
   "cupom": null
  },
  "shopee:22892833180": {
-  "quando": "2026-12-28T13:33:40.777072",
+  "quando": "2026-12-31T22:01:33.369824",
   "titulo": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/6L78smKCLd",
+  "link": "https://s.shopee.com.br/5VY7EnUxfE",
   "publico": null,
   "produto": "shopee:22892833180",
-  "preco": 28.99,
+  "preco": 29.9,
   "shopee": [
    832036467,
    22892833180
-  ]
+  ],
+  "msg": "PsqJoURVmkZP6f8-whkBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsqJoURVmkZP6f8-whkBq53n_rQM5A"
+  },
+  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5VY7EnUxfE",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7"
  },
  "3336839": {
   "quando": "2026-12-20T20:29:35.538248",
@@ -2333,14 +2339,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsrhXuNZXNQkQ2M-wjwBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrhXuNZXNQkQ2M-wjwBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bolsa Caixa Organizar Porta Malas Multiuso Veicular Cinza Cinza*\n\nDe ~R$52~\nPor *R$40* 🔥\n\n🎟️ Cupom: *PEGUEISEU*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2F85X7J",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_886078-MLB107431763766_032026-P.webp",
-  "conferido": "2026-12-30T15:28:30.577988"
+  }
  },
  "3362054": {
   "quando": "2026-12-29T08:35:50.572485",
@@ -2688,7 +2687,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Snow Foam Pulverizador Manual Borrifador Espuma 2l Veículos*\n\nDe ~R$59~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2L8FUFw\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929695-MLB120940357041_112026-P.webp",
-  "conferido": "2026-12-31T15:33:42.757568"
+  "conferido": "2026-12-31T22:02:39.356435"
  },
  "3364933": {
   "quando": "2026-12-30T16:33:38.038242",
@@ -2789,7 +2788,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Motul Engine Clean - Limpador Interno do Motor Antes da Troca de Óleo 300ml*\n\nDe ~R$88~\nPor *R$57* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2rzWcpN\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986724-MLA99353488290_112025-P.webp",
-  "conferido": "2026-12-31T15:33:40.343116"
+  "conferido": "2026-12-31T22:02:36.488547"
  },
  "shopee:23598541366": {
   "quando": "2026-12-31T10:03:58.860229",
