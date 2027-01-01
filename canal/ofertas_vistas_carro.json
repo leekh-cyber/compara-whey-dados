@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T09:34:59.748587",
+  "quando": "2027-01-01T10:03:59.382232",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1895,14 +1895,7 @@
   "shopee": [
    962458284,
    58207786315
-  ],
-  "msg": "PsqjS3bL87gLmrQ-wm8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsqjS3bL87gLmrQ-wm8Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Retrátil Dobrável UV Painel Universal Guarda Sol*\n\nDe ~R$38~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfW3wzcTO",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpzehd5bxh4w49",
-  "conferido": "2026-12-31T08:04:58.348468"
+  ]
  },
  "shopee:58272113065": {
   "quando": "2026-12-29T19:04:03.003589",
@@ -3031,5 +3024,24 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Pingente Aromático Batman Personalizado Recarregável  Aromatizador Automotivo*\n\nDe ~R$69~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CYyPg1",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879693-MLB116812698783_082026-P.webp"
+ },
+ "shopee:48703194596": {
+  "quando": "2027-01-01T10:04:21.053822",
+  "titulo": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5frYEk0t0A",
+  "publico": null,
+  "produto": "shopee:48703194596",
+  "preco": 153.58,
+  "shopee": [
+   316945044,
+   48703194596
+  ],
+  "msg": "Pspi8CPbV_KX60o-wqwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pspi8CPbV_KX60o-wqwBq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx*\n\nDe ~R$204~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frYEk0t0A",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7"
  }
 }
