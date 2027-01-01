@@ -1,49 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T16:30:30.191904",
+  "quando": "2027-01-01T17:00:31.545333",
   "titulo": "ultima rodada da nuvem"
- },
- "3287089": {
-  "quando": "2026-12-02T16:33:46.923362",
-  "titulo": "Camiseta Básica Slim Koenig",
-  "link": "https://meli.la/25zAsg8",
-  "publico": "masculino",
-  "produto": "MLB5048420616",
-  "preco": 34.93,
-  "cupom": {
-   "codigo": "GARIMPEI",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
- },
- "3288764": {
-  "quando": "2026-12-02T17:00:36.792117",
-  "titulo": "Kit de Balões Dinossauro",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/qlX5jAEst",
-  "publico": null,
-  "produto": "shopee:21698273657",
-  "preco": 32.9,
-  "shopee": [
-   1557380446,
-   21698273657
-  ],
-  "cupom": null
- },
- "3288185": {
-  "quando": "2026-12-02T17:01:45.917139",
-  "titulo": "Deo Colônia Infantil Natura Kaiak Vibe Mini 25ml",
-  "link": "https://meli.la/1UETt4B",
-  "publico": null,
-  "produto": "MLB52719953",
-  "preco": 41.31,
-  "cupom": {
-   "codigo": "CUPOMDEHOJE25",
-   "id": "73082",
-   "publicado": "2026-12-02T13:06:36-03:00",
-   "ate": "2026-12-19T23:59:59-0300"
-  }
  },
  "3288884": {
   "quando": "2026-12-02T17:30:31.372543",
@@ -22356,15 +22314,7 @@
   "shopee": [
    1265597786,
    56956388310
-  ],
-  "msg": "PsorM0LxR_3Zh3I-wj4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsorM0LxR_3Zh3I-wj4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqLpkoF4qSntY4-15ABq53iqHP95g-CxM"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Porta Ovos Organizador de Geladeira Dispenser Rolante 4 Andares Para 20 a 30 Ovos Branco Plástico*\n\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1BP4YRQ3j4",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
-  "conferido": "2026-12-31T15:03:15.671813"
+  ]
  },
  "3364268": {
   "quando": "2026-12-29T17:02:34.392164",
@@ -22373,15 +22323,7 @@
   "publico": "masculino",
   "produto": "MLB3443829616",
   "preco": 77.9,
-  "cupom": null,
-  "msg": "Pso36btaUUK5xgk-woIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso36btaUUK5xgk-woIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspbDDaH434XNAU-17IBq53iqHP95g-CxQ"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Bermudas Lisas Amarração Shorts Academia Treino Praia*\n\nDe ~R$117~\nPor *R$78* 🔥\n\n👉 *Pegar promoção:* https://meli.la/28quE5a\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_668467-MLB96965784135_112025-P.webp",
-  "conferido": "2026-12-31T10:03:19.351689"
+  "cupom": null
  },
  "shopee:22094965111": {
   "quando": "2026-12-29T17:31:24.023088",
@@ -23468,7 +23410,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Perfume da Sereia - Lattafa Fakhar Rose Feminino Eau de parfum*\n\nPor *R$159* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1bngXpP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750217-MLA114107455086_082026-P.webp",
-  "conferido": "2027-01-01T10:33:29.900328"
+  "conferido": "2027-01-01T17:03:45.340812"
  },
  "shopee:58272305223": {
   "quando": "2026-12-30T18:01:05.465568",
@@ -23742,7 +23684,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Havaianas Top Branca Original Em Promoção*\n\nDe ~R$64~\nPor *R$37* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1ScNKsP",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.webp",
-  "conferido": "2027-01-01T10:33:24.768309"
+  "conferido": "2027-01-01T17:03:42.912019"
  },
  "aviso:Ano Novo:2026-12-31": {
   "quando": "2026-12-31T09:00:58.868048",
@@ -24216,7 +24158,8 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Guarda-sóis Praia Mor 1,80 mts - filtro uv 70 reclinável - azul/branco com desenho listras*\n\nDe ~R$45~\nPor *R$38* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1zfBdPj",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_819985-MLA95502018886_102025-P.webp",
-  "conferido": "2027-01-01T10:33:22.060965"
+  "conferido": "2027-01-01T17:03:27.887850",
+  "encerrada": "2027-01-01T17:03:40.911846"
  },
  "shopee:58252136453": {
   "quando": "2026-12-31T15:00:56.582751",
@@ -24254,7 +24197,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Camisa De Linho Masculina Manga Curta Para Verão Moda Praia*\n\nDe ~R$99~\nPor *R$58* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AtEdjd\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_842510-MLB81986410202_022025-P.webp",
-  "conferido": "2027-01-01T10:33:32.493378"
+  "conferido": "2027-01-01T17:03:47.872586"
  },
  "shopee:22399794432": {
   "quando": "2026-12-31T15:31:09.419884",
@@ -24292,7 +24235,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Saída De Praia Feminino Tricot Manga Longa Ajuste Na Lateral*\n\nDe ~R$39~\nPor *R$34* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QS5CDS",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712413-MLB97494789154_112025-P.webp",
-  "conferido": "2027-01-01T10:33:35.064569"
+  "conferido": "2027-01-01T17:03:50.282952"
  },
  "shopee:22593275540": {
   "quando": "2026-12-31T16:30:55.196694",
@@ -24949,7 +24892,8 @@
    "120363411869793766@newsletter": "PsriDcR7eUdQiuo-1w8Bq53iqHP95g-C5s"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Sandália Chinelo Feminino Ortopédico Leve Macio Promoção*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PxyJxs\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972976-MLB117666963010_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972976-MLB117666963010_102026-P.webp",
+  "conferido": "2027-01-01T17:03:52.833612"
  },
  "shopee:58204470007": {
   "quando": "2027-01-01T11:31:05.886104",
@@ -25159,7 +25103,8 @@
    "120363411869793766@newsletter": "Psq2XLECZ1Lb84Y-13cBq53iqHP95g-C6Y"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit De Sobrevivência 14 Em 1, Ferramenta Multifuncional Para Camping, Trilha, Pesca E Emergência Ao Ar Livre*\n\nDe ~R$129~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEi6OvML8",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-mxdwe1xsasr818"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-mxdwe1xsasr818",
+  "conferido": "2027-01-01T17:03:27.624643"
  },
  "3368476": {
   "quando": "2027-01-01T14:02:28.784298",
@@ -25385,5 +25330,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Tênis Kappa Pulse Supra Unissex De Corrida Conforto*\n\nDe ~R$259~\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1i8XfWj\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_802382-MLB117165413363_092026-P.webp"
+ },
+ "shopee:58261446368": {
+  "quando": "2027-01-01T17:01:07.060293",
+  "titulo": "Para-Sol Automotivo Dobrável com Proteção UV",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/gSsNhkt1y",
+  "publico": null,
+  "produto": "shopee:58261446368",
+  "preco": 25.99,
+  "shopee": [
+   1388228431,
+   58261446368
+  ],
+  "msg": "PsqTDUyeSinxIOg-wgsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqTDUyeSinxIOg-wgsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrrjJMgghDCwng-12wBq53iqHP95g-C7I"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Para-Sol Automotivo Dobrável com Proteção UV*\n\nDe ~R$35~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSsNhkt1y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moq2iccgqpkz1e"
+ },
+ "3367304": {
+  "quando": "2027-01-01T17:02:21.086512",
+  "titulo": "Kit 2 Camisetas Aramis Basic Lisa",
+  "link": "https://meli.la/2xP5PkR",
+  "publico": "masculino",
+  "produto": "MLB5573128249",
+  "preco": 199.99,
+  "cupom": null,
+  "msg": "Psr30KW1vGmuV88-wrcBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr30KW1vGmuV88-wrcBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsprS_D1.JUR6Es-13kBq53iqHP95g-C7M"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 2 Camisetas Aramis Basic Lisa*\n\nPor *R$200* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2xP5PkR\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_667658-MLB118501612749_092026-P.webp"
  }
 }
