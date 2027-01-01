@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T15:33:37.239494",
+  "quando": "2027-01-01T16:00:32.934300",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -452,17 +452,23 @@
   "cupom": null
  },
  "shopee:55702430893": {
-  "quando": "2026-12-29T15:05:20.625863",
+  "quando": "2027-01-01T16:00:55.944010",
   "titulo": "Revitalizador de farol remove amarelado e aspecto fosco",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/7fcYAPlLZ5",
+  "link": "https://s.shopee.com.br/9ARQnezXjW",
   "publico": null,
   "produto": "shopee:55702430893",
   "preco": 16.0,
   "shopee": [
    739065041,
    55702430893
-  ]
+  ],
+  "msg": "PsonqatWeJ6eXvM-wg0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsonqatWeJ6eXvM-wg0Bq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQnezXjW",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
  },
  "3335372": {
   "quando": "2026-12-20T14:33:52.119635",
