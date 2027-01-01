@@ -1,52 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T10:30:27.942872",
+  "quando": "2027-01-01T11:00:30.153572",
   "titulo": "ultima rodada da nuvem"
- },
- "3287256": {
-  "quando": "2026-12-02T11:00:38.561859",
-  "titulo": "Smartphone Poco F9 Ultra 5G 200MP 6.9 polegadas AMOLED",
-  "loja": "shopee"
- },
- "3287247": {
-  "quando": "2026-12-02T11:00:39.861363",
-  "titulo": "Gabinete Gamer Mancer Cv100 Purple, Mid-Tower, 3 Fans",
-  "loja": "shopee"
- },
- "3287165": {
-  "quando": "2026-12-02T11:00:43.471106",
-  "titulo": "Monitor LG Gamer 24\" 100Hz 5ms Full HD - 24MS500-B",
-  "loja": "shopee"
- },
- "3287244": {
-  "quando": "2026-12-02T11:00:45.595833",
-  "titulo": "Forno Eletrico 43L Britania",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8pnoDiRD3T",
-  "publico": null,
-  "produto": "shopee:23097342780",
-  "preco": 315.9,
-  "shopee": [
-   811879342,
-   23097342780
-  ],
-  "cupom": {
-   "codigo": "40N0C4RR1NH0",
-   "id": null,
-   "publicado": null,
-   "ate": null,
-   "encerrado": "2026-12-03T21:35:01.395574"
-  }
- },
- "3287385": {
-  "quando": "2026-12-02T11:01:53.650297",
-  "titulo": "Kit com 2 Chinelos Polo Wear",
-  "link": "https://meli.la/1tLwqmr",
-  "publico": "masculino",
-  "produto": "MLB4475276699",
-  "preco": 38.99,
-  "cupom": null,
-  "encerrada": "2026-12-03T21:03:26.649648"
  },
  "3287441": {
   "quando": "2026-12-02T11:30:33.028637",
@@ -22527,15 +22482,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsocLqRBooJBw6o-wsgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsocLqRBooJBw6o-wsgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsonDic2.189z0U-13QBq53iqHP95g-CvY"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Shorts Fitness Canelado Sem Costura Academia Feminino Treino Preto G-gg*\n\nDe ~R$74~\nPor *R$36* 🔥\n\n🎟️ Cupom: *PAGUEMENOS*\n💸 Com o cupom: *R$29*\n\n👉 *Pegar promoção:* https://meli.la/2ST3gNK\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_898561-MLB110297325068_052026-P.webp",
-  "conferido": "2026-12-31T09:34:23.218367"
+  }
  },
  "shopee:22494542679": {
   "quando": "2026-12-29T11:01:25.699729",
@@ -22548,14 +22495,7 @@
   "shopee": [
    1415574878,
    22494542679
-  ],
-  "msg": "PsrC2Iin3dzNM4U-wp0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrC2Iin3dzNM4U-wp0Bq53jF1LjNQ"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Hand Grip Metal 5-165kg com Contador – Resistente Fortalecedor Exercício Braço Antebraço Mola com Ajuste de Força*\n\nDe ~R$62~\nPor *R$39* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AgHIkFEud",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh8pylrh4ikl7d",
-  "conferido": "2026-12-31T08:33:16.747730"
+  ]
  },
  "3359874": {
   "quando": "2026-12-29T11:03:30.431775",
@@ -22564,15 +22504,7 @@
   "publico": "masculino",
   "produto": "MLB4983153156",
   "preco": 48.93,
-  "cupom": null,
-  "msg": "PsqpZMlR4DOlAmk-whoBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqpZMlR4DOlAmk-whoBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspdD_XGD_y_s20-11cBq53iqHP95g-Cvg"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Meias New Balance Cano Longo 39 Ao 42 Unissex Conforto*\n\nDe ~R$69~\nPor *R$49* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2en4Hyy\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_925008-MLB105495292600_012026-P.webp",
-  "conferido": "2026-12-31T10:03:22.292930"
+  "cupom": null
  },
  "shopee:23599444626": {
   "quando": "2026-12-29T11:31:33.982464",
@@ -23719,7 +23651,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Camiseta Calvin Klein Jeans Light Omega Logo Preta Original*\n\nDe ~R$219~\nPor *R$105* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1QadXwc\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_941664-MLB115718308313_082026-P.webp",
-  "conferido": "2026-12-31T22:01:02.044815"
+  "conferido": "2027-01-01T11:03:14.473804"
  },
  "shopee:58267787649": {
   "quando": "2026-12-30T12:30:58.153807",
@@ -23757,7 +23689,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*6 Taças Cristal Vinho Tinto Branco 460ml Linha Xtra Titanio Incolor*\n\nDe ~R$189~\nPor *R$137* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HyaJJH",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_944650-MLA115356612708_082026-P.webp",
-  "conferido": "2026-12-31T22:01:07.521170"
+  "conferido": "2027-01-01T11:03:32.263789"
  },
  "shopee:46857165898": {
   "quando": "2026-12-30T13:01:36.021450",
@@ -24255,7 +24187,8 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Calça Legging Fitness Polo Wear*\n\nDe ~R$159~\nPor *R$65* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2AyNuFM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_755260-MLB114011579759_072026-P.webp",
-  "conferido": "2026-12-31T22:01:04.778498"
+  "conferido": "2027-01-01T11:03:16.956141",
+  "encerrada": "2027-01-01T11:03:30.263660"
  },
  "shopee:23999015054": {
   "quando": "2026-12-30T19:01:20.983256",
@@ -24293,7 +24226,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 T-shirts Oversized Classic Algodão Cléa Store*\n\nPor *R$130* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pEVvfP\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_635641-MLB113144873198_072026-P.webp",
-  "conferido": "2026-12-31T22:01:10.207589"
+  "conferido": "2027-01-01T11:03:34.660944"
  },
  "shopee:19399663917": {
   "quando": "2026-12-30T19:31:21.881978",
@@ -24331,7 +24264,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tênis Fila Vector Feminino Esportivo Leve Conforto Diário*\n\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1Lp9uLK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_897657-MLB108420100281_032026-P.webp",
-  "conferido": "2026-12-31T22:30:33.643855"
+  "conferido": "2027-01-01T11:03:37.092825"
  },
  "shopee:58255939884": {
   "quando": "2026-12-30T20:01:03.199362",
@@ -24492,7 +24425,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 5 Toalhas De Rosto Onix 400 Gr Hotelaria Premium Karsten Branco Lisa*\n\nDe ~R$149~\nPor *R$83* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1sZAqm3\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986699-MLA114387249603_072026-P.webp",
-  "conferido": "2026-12-31T22:00:59.412406"
+  "conferido": "2027-01-01T11:03:11.908507"
  },
  "shopee:58216972775": {
   "quando": "2026-12-31T09:31:40.813517",
@@ -25379,7 +25312,8 @@
    "120363411869793766@newsletter": "PsrahVWlMPxUCtQ-1yIBq53iqHP95g-C4w"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Ventilador de Teto 80W Lâmpada 3 Cores E27 Silencioso Bivolt 2 em 1 Controle Remoto PREMIUM Branco*\n\nDe ~R$160~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fccU0oUFj",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mmhjtpdoaxhg03"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mmhjtpdoaxhg03",
+  "conferido": "2027-01-01T11:03:11.603523"
  },
  "3369039": {
   "quando": "2027-01-01T08:03:05.614365",
@@ -25609,5 +25543,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Tênis Kappa Pulse Unissex Academia Caminhada*\n\nDe ~R$229~\nPor *R$109* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2Bkh7jU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_874454-MLB121862583274_122026-P.webp"
+ },
+ "shopee:21499849981": {
+  "quando": "2027-01-01T11:00:54.427009",
+  "titulo": "Cortina de Proteção Solar Retrátil com Ventosas - Bloqueio de UV sem Furos para Vidros de Carro e Janelas",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7AgLvKvuHN",
+  "publico": null,
+  "produto": "shopee:21499849981",
+  "preco": 32.9,
+  "shopee": [
+   1609078353,
+   21499849981
+  ],
+  "msg": "PspQchEMuBZy4Pw-wvkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspQchEMuBZy4Pw-wvkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspvHZoIO31nZg4-17YBq53iqHP95g-C5o"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Cortina de Proteção Solar Retrátil com Ventosas - Bloqueio de UV sem Furos para Vidros de Carro e Janelas*\n\nDe ~R$54~\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AgLvKvuHN",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me14bp4y3vgg6e"
+ },
+ "3368818": {
+  "quando": "2027-01-01T11:02:05.059397",
+  "titulo": "Sandália Chinelo Feminino Ortopédico Leve Macio",
+  "link": "https://meli.la/1PxyJxs",
+  "publico": "feminino",
+  "produto": "MLB5323738938",
+  "preco": 29.9,
+  "cupom": null,
+  "msg": "PsrNfRv1kWdfcKI-wv8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrNfRv1kWdfcKI-wv8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsriDcR7eUdQiuo-1w8Bq53iqHP95g-C5s"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Sandália Chinelo Feminino Ortopédico Leve Macio Promoção*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PxyJxs\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_972976-MLB117666963010_102026-P.webp"
  }
 }
