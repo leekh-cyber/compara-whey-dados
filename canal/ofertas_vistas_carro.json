@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T12:33:13.108494",
+  "quando": "2027-01-01T13:03:24.788649",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2392,14 +2392,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "PsoVRZgL16FL.Ic-wjEBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoVRZgL16FL.Ic-wjEBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 6 Pano Microfibra Automotivo Lavar Limpeza Carro Moto*\n\nDe ~R$49~\nPor *R$35* 🔥\n\n🎟️ Cupom: *COMPRAS*\n💸 Com o cupom: *R$30*\n\n👉 *Pegar promoção:* https://meli.la/2z8n9mZ",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_780030-MLB116317694621_082026-P.webp",
-  "conferido": "2026-12-31T08:35:24.617397"
+  }
  },
  "3363785": {
   "quando": "2026-12-29T14:33:44.246320",
@@ -3029,7 +3022,8 @@
    "120363434791668964@g.us": "Pspi8CPbV_KX60o-wqwBq53n_rQM5A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Vonixx*\n\nDe ~R$204~\nPor *R$154* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frYEk0t0A",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mqxfxka52rd0a7",
+  "conferido": "2027-01-01T13:04:52.776051"
  },
  "3367115": {
   "quando": "2027-01-01T10:33:38.360629",
@@ -3089,5 +3083,24 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Baú Bauleto Moto 55 Litros Universal Reforçado Base De Ferro Preto*\n\nDe ~R$829~\nPor *R$373* 🔥\n\n🎟️ Cupom: *APOS*\n\n👉 *Pegar promoção:* https://meli.la/2Udbjf2",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_864156-MLA106845544397_022026-P.webp"
+ },
+ "shopee:52759374511": {
+  "quando": "2027-01-01T13:03:46.272011",
+  "titulo": "Kit  para Lavar Moto Pretinho Foxy  V-Floc  Tok Final Limpa Corrente",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1qeps1ArBV",
+  "publico": null,
+  "produto": "shopee:52759374511",
+  "preco": 108.32,
+  "shopee": [
+   316945044,
+   52759374511
+  ],
+  "msg": "PspZDxjqUQtgEfM-wiQBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspZDxjqUQtgEfM-wiQBq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit  para Lavar Moto Pretinho Foxy  V-Floc  Tok Final Limpa Corrente*\n\nDe ~R$146~\nPor *R$108* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qeps1ArBV",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mov7a1yl7ocm29"
  }
 }

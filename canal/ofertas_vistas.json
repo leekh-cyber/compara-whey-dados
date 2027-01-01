@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T12:30:28.773564",
+  "quando": "2027-01-01T13:00:32.340866",
   "titulo": "ultima rodada da nuvem"
- },
- "3287801": {
-  "quando": "2026-12-02T13:00:40.685120",
-  "titulo": "Saia Para Árvore De Natal 90cm 120cm Decoração Natalina Elegante Com Laços Vermelhos Pelúcia Macia",
-  "loja": "shopee"
- },
- "3287843": {
-  "quando": "2026-12-02T13:00:43.305640",
-  "titulo": "Kit 5 Short Bermuda Infantil Juvenil Tactel",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/9zzlk69ST2",
-  "publico": null,
-  "produto": "shopee:58270211702",
-  "preco": 46.07,
-  "shopee": [
-   424773647,
-   58270211702
-  ],
-  "cupom": null
- },
- "3287250": {
-  "quando": "2026-12-02T13:01:53.506300",
-  "titulo": "Hot Wheels Pista de Brinquedo Desafio Turbina de Ação",
-  "link": "https://meli.la/1A25Zng",
-  "publico": null,
-  "produto": "MLB54086247",
-  "preco": 196.55,
-  "cupom": {
-   "codigo": "MUNDOINFANTIL",
-   "id": "73047",
-   "publicado": "2026-12-01T09:07:31-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  },
-  "encerrada": "2026-12-03T21:34:16.809667"
  },
  "cupom:MELIVIP35": {
   "quando": "2026-12-02T13:30:30.805483",
@@ -22465,15 +22431,7 @@
   "shopee": [
    1767477931,
    58270326089
-  ],
-  "msg": "PsphvwXaoJznzsE-wvkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsphvwXaoJznzsE-wvkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsojTf4DYw4RUl8-1_sBq53iqHP95g-CwA"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tapete de Porta Natalino 40x60cm Emborrachado Antiderrapante Feliz Natal Papai Noel Decoração Natal Estampado*\n\nDe ~R$39~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00SoAncyJ",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mu86pz2opkhtbe",
-  "conferido": "2026-12-31T11:33:31.739023"
+  ]
  },
  "3363501": {
   "quando": "2026-12-29T13:02:16.309152",
@@ -22483,14 +22441,6 @@
   "produto": "MLB16000064",
   "preco": 499.89,
   "cupom": null,
-  "msg": "PsoPpthAQAO91RY-wv0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoPpthAQAO91RY-wv0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoQhllYR5FnBww-17MBq53iqHP95g-CwE"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Micro-ondas Continental Branco 34 Litros com Função Descongelar MC34B*\n\nDe ~R$827~\nPor *R$500* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2WFroZU\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_975430-MLA95942613943_102025-P.webp",
-  "conferido": "2026-12-30T15:28:03.547007",
   "encerrada": "2026-12-30T15:28:16.433709"
  },
  "cupom:OFERTACOMDESCONTO25": {
@@ -24223,7 +24173,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg*\n\nDe ~R$1609~\nPor *R$660* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQdZ9X7Mv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
-  "conferido": "2027-01-01T09:34:31.905541"
+  "conferido": "2027-01-01T13:03:20.694690"
  },
  "3367330": {
   "quando": "2026-12-31T09:03:53.491178",
@@ -24496,7 +24446,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Feminino Marrante Reto Em Dominique Cintura Alta Com Botão Frontal E Bolsos Laterais Casual Urbano Verão*\n\nDe ~R$70~\nA partir de *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V4FMzFRxf",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260x-mk1eak2f277mee",
-  "conferido": "2027-01-01T09:34:32.097666"
+  "conferido": "2027-01-01T13:03:20.959901"
  },
  "3367918": {
   "quando": "2026-12-31T12:32:25.861925",
@@ -24959,7 +24909,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Corda De Pular Profissional Ajustavel Crossfit Malhar Academia Exercício em Casa*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSrHXc0h4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hs0m8ec8lh30",
-  "conferido": "2027-01-01T09:34:31.435384"
+  "conferido": "2027-01-01T13:03:20.213420"
  },
  "3368392": {
   "quando": "2026-12-31T19:02:31.769359",
@@ -25303,7 +25253,8 @@
    "120363411869793766@newsletter": "PsrcCn4IY1m4osc-1x0Bq53iqHP95g-C5Y"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Mini Climatizador de Ar Portátil 3 em 1 Ventilador Umidificador LED 3 Velocidades USB Tipo-C*\n\nDe ~R$90~\nA partir de *R$52* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvHdbzecJ",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvzb8rup1xc7b7"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvzb8rup1xc7b7",
+  "conferido": "2027-01-01T13:03:21.218066"
  },
  "3368911": {
   "quando": "2027-01-01T10:02:25.276039",
@@ -25505,5 +25456,46 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Mochila Masculina 20L Notebook 16 USB Escolar Faculdade Impermeável com Alça Reforçada*\n\nDe ~R$98~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2j5WiGM\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981475-MLA112988961914_072026-P.webp"
+ },
+ "shopee:23697744513": {
+  "quando": "2027-01-01T13:00:59.478763",
+  "titulo": "Lavadora De Alta Pressão Vonder Lav1300",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/6fk5ci1I8y",
+  "publico": null,
+  "produto": "shopee:23697744513",
+  "preco": 324.18,
+  "shopee": [
+   939446263,
+   23697744513
+  ],
+  "msg": "Psp5MJL7ekI77Ww-wiQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp5MJL7ekI77Ww-wiQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psobcr8fAtV2F2M-13QBq53iqHP95g-C6I"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Lavadora De Alta Pressão Vonder Lav1300*\n\nDe ~R$483~\nPor *R$324* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6fk5ci1I8y",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2ngw9pdds444"
+ },
+ "3368550": {
+  "quando": "2027-01-01T13:02:12.372352",
+  "titulo": "Blusa Feminina Em Visco Tricot Rovitex Preto",
+  "link": "https://meli.la/1RXW1hW",
+  "publico": "feminino",
+  "produto": "MLB5769924850",
+  "preco": 40.99,
+  "cupom": {
+   "codigo": "OFERTACOMDESCONTO25",
+   "id": "73981",
+   "publicado": "2026-12-29T00:00:04-03:00",
+   "ate": null
+  },
+  "msg": "PspPMbJzVWYufPk-wpUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspPMbJzVWYufPk-wpUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspamcUnCPnxWWg-12sBq53iqHP95g-C6M"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Blusa Feminina Em Visco Tricot Rovitex Preto*\n\nDe ~R$84~\nPor *R$41* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/1RXW1hW\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989384-MLB108742328228_032026-P.webp"
  }
 }
