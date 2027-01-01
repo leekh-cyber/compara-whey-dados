@@ -1,66 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T09:00:32.206199",
+  "quando": "2027-01-01T09:30:26.682396",
   "titulo": "ultima rodada da nuvem"
- },
- "3287024": {
-  "quando": "2026-12-02T09:30:30.682656",
-  "titulo": "Kit Wella Professionals Invigo Nutri-Enrich Shampoo Condicionador e Valvula",
-  "loja": "shopee"
- },
- "3287032": {
-  "quando": "2026-12-02T09:30:37.041691",
-  "titulo": "Kit S.O.S Hidratação Óleo de Rícino Shampoo e Condicionador Litrão Salon Line",
-  "loja": "shopee"
- },
- "3287004": {
-  "quando": "2026-12-02T09:30:38.653673",
-  "titulo": "KIT 01 und Panettone Frutas Cristalizadas 400g + 01 und Chocottone 400g Bauducco",
-  "loja": "shopee"
- },
- "3287031": {
-  "quando": "2026-12-02T09:30:39.897809",
-  "titulo": "Kit 3 Lencos Umedecidos Babysec 192 unidades",
-  "loja": "shopee"
- },
- "3287006": {
-  "quando": "2026-12-02T09:30:41.641195",
-  "titulo": "Kit de 2 Chocottones Tradicionais 400g Bauducco",
-  "loja": "shopee"
- },
- "3287000": {
-  "quando": "2026-12-02T09:30:42.762314",
-  "titulo": "Tablet POCO PAD X1 11 Processador Snapdragon 7+ Gen 3 512GB8GB RAM Bateria de 8850mAh Versão global Tela 3.2K",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2gDAmCc8iW",
-  "publico": null,
-  "produto": "shopee:58259527789",
-  "preco": 2566.0,
-  "shopee": [
-   1263417865,
-   58259527789
-  ],
-  "cupom": {
-   "codigo": "3SQU3NT41212",
-   "id": null,
-   "publicado": null,
-   "ate": null,
-   "encerrado": "2026-12-03T21:34:39.514501"
-  }
- },
- "3286959": {
-  "quando": "2026-12-02T09:31:55.365118",
-  "titulo": "Kit Com 5 Cuecas Boxer Masculina Microfibra Original",
-  "link": "https://meli.la/2Pv8qny",
-  "publico": "masculino",
-  "produto": "MLB2758900183",
-  "preco": 49.9,
-  "cupom": {
-   "codigo": "MELISUPERCLUB",
-   "id": null,
-   "publicado": null,
-   "ate": null
-  }
  },
  "3287173": {
   "quando": "2026-12-02T10:00:44.344370",
@@ -22603,14 +22544,7 @@
   "titulo": "Cupom Mercado Livre: 35% OFF em produtos selecionados",
   "id": "73980",
   "publicado": "2026-12-29T00:00:04-03:00",
-  "ate": null,
-  "msg": "Psq7nLXnpqMs3vI-wnwBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq7nLXnpqMs3vI-wnwBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoqaWx8dG2sFWM-1yoBq53iqHP95g-CvA"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*35% OFF, até R$500*\n\nCódigo: *LEVEAGORA35*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "shopee:23997769396": {
   "quando": "2026-12-29T09:32:13.181857",
@@ -24661,7 +24595,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bicicleta Bike Ergometrica Spinning Academia Fitness Profissional 120kg*\n\nDe ~R$1609~\nPor *R$660* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/6VQdZ9X7Mv",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8dq90menppta0",
-  "conferido": "2026-12-31T22:30:33.033577"
+  "conferido": "2027-01-01T09:34:31.905541"
  },
  "3367330": {
   "quando": "2026-12-31T09:03:53.491178",
@@ -24913,7 +24847,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Camisetas Hering Masculino Branco*\n\nDe ~R$159~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KisVB2\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_735167-MLB101057985114_122025-P.webp",
-  "conferido": "2026-12-31T18:03:21.389934"
+  "conferido": "2027-01-01T09:34:32.381348"
  },
  "shopee:58254242708": {
   "quando": "2026-12-31T12:31:18.217083",
@@ -24934,7 +24868,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Feminino Marrante Reto Em Dominique Cintura Alta Com Botão Frontal E Bolsos Laterais Casual Urbano Verão*\n\nDe ~R$70~\nA partir de *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V4FMzFRxf",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260x-mk1eak2f277mee",
-  "conferido": "2026-12-31T22:30:33.326369"
+  "conferido": "2027-01-01T09:34:32.097666"
  },
  "3367918": {
   "quando": "2026-12-31T12:32:25.861925",
@@ -24951,7 +24885,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra*\n\nDe ~R$299~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aXDXnV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.webp",
-  "conferido": "2026-12-31T18:33:16.873390"
+  "conferido": "2027-01-01T09:34:37.345124"
  },
  "shopee:23598880061": {
   "quando": "2026-12-31T13:01:13.570879",
@@ -24990,7 +24924,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo*\n\nDe ~R$150~\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15eJC7k",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662372-MLB124803566067_122026-P.webp",
-  "conferido": "2026-12-31T19:03:39.213223"
+  "conferido": "2027-01-01T09:34:42.230541"
  },
  "shopee:58272795381": {
   "quando": "2026-12-31T13:31:15.897948",
@@ -25375,7 +25309,8 @@
    "120363411869793766@newsletter": "PsoGoA03aPGHFRU-1xIBq53iqHP95g-C4I"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chinelo De Dedo Feminino Casual Verão Estampa Praia Tropical*\n\nDe ~R$39~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uEGXX1",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_982691-MLB112327106398_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_982691-MLB112327106398_062026-P.webp",
+  "conferido": "2027-01-01T09:34:34.985384"
  },
  "shopee:22393669273": {
   "quando": "2026-12-31T19:01:22.199344",
@@ -25396,7 +25331,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Corda De Pular Profissional Ajustavel Crossfit Malhar Academia Exercício em Casa*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSrHXc0h4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hs0m8ec8lh30",
-  "conferido": "2026-12-31T22:30:32.284617"
+  "conferido": "2027-01-01T09:34:31.435384"
  },
  "3368392": {
   "quando": "2026-12-31T19:02:31.769359",
@@ -25412,7 +25347,8 @@
    "120363411869793766@newsletter": "Psq9nsLO3CfA2DQ-13UBq53iqHP95g-C4Q"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Refletor Led 200w Holofote Bivolt Prova D'água Cor Branco Frio 6500k*\n\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yWGDMT\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993375-MLA112854255007_062026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_993375-MLA112854255007_062026-P.webp",
+  "conferido": "2027-01-01T09:34:39.725659"
  },
  "shopee:58258051922": {
   "quando": "2026-12-31T19:31:14.767501",
@@ -25449,7 +25385,9 @@
    "120363411869793766@newsletter": "Psp_8JazYN3gbbM-17wBq53iqHP95g-C4Y"
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Mochila Reforçada Jiesipote Para Viagem Com Compartimento Para Notebook 15.6\" E À Prova D'Água*\n\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2rXogn5",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_680341-MLA118784298481_102026-P.webp",
+  "conferido": "2027-01-01T09:34:44.679706",
+  "encerrada": "2027-01-01T09:34:57.744755"
  },
  "shopee:23693341739": {
   "quando": "2026-12-31T20:01:00.388530",
@@ -25656,5 +25594,60 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Penteadeira Infantil Menina Acessórios Princesa Maquiagem Cor Rosa*\n\nDe ~R$119~\nPor *R$50* 🔥\n\n👉 *Pegar promoção:* https://meli.la/29xLmCh\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_965274-MLA99622391302_122025-P.webp"
+ },
+ "cupom:74080": {
+  "quando": "2027-01-01T09:30:50.307275",
+  "titulo": "Cupom Mercado Livre: 25% OFF em produtos selecionados acima de R$ 79",
+  "id": "74080",
+  "publicado": "2026-12-31T11:03:31-03:00",
+  "ate": "2027-01-06T23:59:59-0300",
+  "msg": "Pso_8yxRQqzBTNQ-wlUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pso_8yxRQqzBTNQ-wlUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psq5wsTtG1YeXP8-1yUBq53iqHP95g-C5M"
+  },
+  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF acima de R$79*\n\n_Desconto aplicado automaticamente nos itens participantes_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
+  "imagem": null
+ },
+ "shopee:21276599648": {
+  "quando": "2027-01-01T09:32:16.341831",
+  "titulo": "Bota Caterpillar Trilha Coturno Adventure Envio Rápido",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1DBS7lLT8",
+  "publico": null,
+  "produto": "shopee:21276599648",
+  "preco": 74.99,
+  "shopee": [
+   397535661,
+   21276599648
+  ],
+  "msg": "PsqEL4MhYUFLwaY-wo8Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqEL4MhYUFLwaY-wo8Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoHPRZHNTwjHWc-104Bq53iqHP95g-C5Q"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bota Caterpillar Trilha Coturno Adventure Envio Rápido*\n\nDe ~R$159~\nA partir de *R$75* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1DBS7lLT8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97"
+ },
+ "3368671": {
+  "quando": "2027-01-01T09:33:24.238696",
+  "titulo": "Kit 2 Camisetas Oversized Masculina Lisa Algodao",
+  "link": "https://meli.la/1a3NEg1",
+  "publico": "masculino",
+  "produto": "MLB7366900102",
+  "preco": 54.91,
+  "cupom": {
+   "codigo": "OFERTAS35",
+   "id": null,
+   "publicado": null,
+   "ate": null
+  },
+  "msg": "Psr_h2RZoGBLVK0-wiMBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psr_h2RZoGBLVK0-wiMBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrOkA.nI.oAWCc-1_EBq53iqHP95g-C5U"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 2 Camisetas Oversized Masculina Lisa Algodão*\n\nDe ~R$63~\nPor *R$55* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$36*\n\n👉 *Pegar promoção:* https://meli.la/1a3NEg1",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_634693-MLB114504011392_082026-P.webp"
  }
 }
