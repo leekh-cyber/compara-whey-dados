@@ -1,43 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T13:00:32.340866",
+  "quando": "2027-01-01T13:30:28.755473",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:MELIVIP35": {
-  "quando": "2026-12-02T13:30:30.805483",
-  "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "73071",
-  "publicado": "2026-12-02T12:57:04-03:00",
-  "ate": "2026-12-23T23:59:59-0300"
- },
- "3287994": {
-  "quando": "2026-12-02T13:31:38.204184",
-  "titulo": "Ducha Higiênica Mangueira Espiral Controle de Água",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2BGuRpHEig",
-  "publico": null,
-  "produto": "shopee:58208580036",
-  "preco": 27.99,
-  "shopee": [
-   1177319319,
-   58208580036
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-03T08:05:18.171297"
- },
- "3286398": {
-  "quando": "2026-12-02T13:32:47.285454",
-  "titulo": "Kit Tigela Inox 6 Em 1 Ralador Cortador Bowl Multifuncional Macarrão Alimentos - R$ 25,80",
-  "link": "https://meli.la/1n4tZpE",
-  "publico": null,
-  "produto": "MLB79381497",
-  "preco": 25.8,
-  "cupom": {
-   "codigo": "LARCOMESTILO",
-   "id": "73045",
-   "publicado": "2026-12-01T09:07:30-03:00",
-   "ate": "2026-12-06T23:59:59-0300"
-  }
  },
  "3287925": {
   "quando": "2026-12-02T14:00:45.849422",
@@ -22448,14 +22412,7 @@
   "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73981",
   "publicado": "2026-12-29T00:00:04-03:00",
-  "ate": null,
-  "msg": "PsqYCjPuJmiIjE0-whkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqYCjPuJmiIjE0-whkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrk5w6BCF2uebo-12cBq53iqHP95g-CwI"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*25% OFF, até R$500*\n\nCódigo: *OFERTACOMDESCONTO25*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "shopee:44507228624": {
   "quando": "2026-12-29T13:32:06.164486",
@@ -22468,15 +22425,7 @@
   "shopee": [
    818186604,
    44507228624
-  ],
-  "msg": "PspM.5kRe2BtZaU-wvgBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspM.5kRe2BtZaU-wvgBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspqiNTS0ZOO7ZQ-17QBq53iqHP95g-CwM"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Faca de Garra Tática Militar Com Bainha E Cordão Caniverte de Coleção Camping Pesca Uso Doméstico*\n\nDe ~R$40~\nA partir de *R$25* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8AYoevkwKH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mwk2htc6rdoh27",
-  "conferido": "2026-12-31T11:33:32.492357"
+  ]
  },
  "3363553": {
   "quando": "2026-12-29T13:33:17.491084",
@@ -25290,7 +25239,8 @@
    "120363411869793766@newsletter": "Pso3tcMyhgg3at4-15UBq53iqHP95g-C5g"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Isqueiro Eletrico Acendedor De Fogão Churrasqueira Vela Sem Chama Flexível Recarregável USB*\n\nDe ~R$49~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWbiSyFrs",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mukxb5adpszm42"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mukxb5adpszm42",
+  "conferido": "2027-01-01T13:33:06.740560"
  },
  "3368623": {
   "quando": "2027-01-01T10:32:12.161642",
@@ -25497,5 +25447,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Blusa Feminina Em Visco Tricot Rovitex Preto*\n\nDe ~R$84~\nPor *R$41* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/1RXW1hW\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989384-MLB108742328228_032026-P.webp"
+ },
+ "shopee:23698179357": {
+  "quando": "2027-01-01T13:30:50.864865",
+  "titulo": "Porta Tempero Inox Giratório Vidro 12 Potes 360",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/Lq277VIUF",
+  "publico": null,
+  "produto": "shopee:23698179357",
+  "preco": 56.99,
+  "shopee": [
+   408653169,
+   23698179357
+  ],
+  "msg": "PsqgxOkna5xC5lQ-wqYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqgxOkna5xC5lQ-wqYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoxFiozkVoA_uk-1zgBq53iqHP95g-C6Q"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Porta Tempero Inox Giratório Vidro 12 Potes 360*\n\nDe ~R$86~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lq277VIUF",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu0r4v7y1p8h3b"
+ },
+ "3368379": {
+  "quando": "2027-01-01T13:32:00.964978",
+  "titulo": "Kit 12 Meias Mash Esportiva Cano Médio Algodão",
+  "link": "https://meli.la/2GpAx91",
+  "publico": "masculino",
+  "produto": "MLB4470378525",
+  "preco": 71.91,
+  "cupom": null,
+  "msg": "PspKz39R2miyzbc-wlYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspKz39R2miyzbc-wlYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspkRPUUYb.89Hw-17oBq53iqHP95g-C6U"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 12 Meias Mash Esportiva Cano Médio Algodão*\n\nDe ~R$148~\nPor *R$72* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2GpAx91\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_952456-MLB73085436662_112023-P.webp"
  }
 }
