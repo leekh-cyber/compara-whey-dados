@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T18:33:17.435292",
+  "quando": "2027-01-01T19:03:10.062902",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -468,7 +468,8 @@
    "120363434791668964@g.us": "PsonqatWeJ6eXvM-wg0Bq53n_rQM5A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Revitalizador de farol remove amarelado e aspecto fosco*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQnezXjW",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht87kjg5b7qd2",
+  "conferido": "2027-01-01T19:04:37.191960"
  },
  "3335372": {
   "quando": "2026-12-20T14:33:52.119635",
@@ -1932,14 +1933,7 @@
   "shopee": [
    1936844765,
    58272113065
-  ],
-  "msg": "PspYckH25e2kFHw-wuEBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PspYckH25e2kFHw-wuEBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KkmPs4ABE",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6",
-  "conferido": "2026-12-31T15:33:39.903423"
+  ]
  },
  "shopee:56217949695": {
   "quando": "2026-12-29T20:31:02.283192",
@@ -2383,17 +2377,23 @@
   "encerrada": "2026-12-30T14:35:49.233056"
  },
  "shopee:19397732017": {
-  "quando": "2026-12-29T11:35:08.362356",
+  "quando": "2027-01-01T19:03:32.809309",
   "titulo": "Guarda Sol Para Brisa Carro Sombrinha Automotivo Protetor Solar Termico Dobravel Anti UV Refletivo Com Bolsa Preto",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/LpxCVDsnX",
+  "link": "https://s.shopee.com.br/8KsK0faQTO",
   "publico": null,
   "produto": "shopee:19397732017",
   "preco": 22.89,
   "shopee": [
    1129772667,
    19397732017
-  ]
+  ],
+  "msg": "PsrFq85HpmV7uTM-wqEBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsrFq85HpmV7uTM-wqEBq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Guarda Sol Para Brisa Carro Sombrinha Automotivo Protetor Solar Termico Dobravel Anti UV Refletivo Com Bolsa Preto*\n\nPor *R$23* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KsK0faQTO",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257u-mwpvmrmh9wy7ed"
  },
  "3361895": {
   "quando": "2026-12-29T12:04:44.400375",

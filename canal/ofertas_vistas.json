@@ -1,50 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T18:30:26.554351",
+  "quando": "2027-01-01T19:00:32.118373",
   "titulo": "ultima rodada da nuvem"
- },
- "3289212": {
-  "quando": "2026-12-02T19:00:37.105105",
-  "titulo": "Quebra-Cabeça 3D Encaixe Divertido",
-  "loja": "shopee"
- },
- "3289170": {
-  "quando": "2026-12-02T19:00:39.368995",
-  "titulo": "Smartphone HUAWEI Pura 80 12GB+256GB Preto",
-  "loja": "shopee"
- },
- "3289122": {
-  "quando": "2026-12-02T19:00:40.385518",
-  "titulo": "HUAWEI Pura 80 12GB+256GB | Smartphone | 12GB+256GB | Câmera Ultra Chroma XMAGE | Preto",
-  "loja": "shopee"
- },
- "3289153": {
-  "quando": "2026-12-02T19:00:41.381822",
-  "titulo": "TCL TABLET TAB 10L GEN3 64GB ROM 4GB RAM Octacore 2.2Ghz - 10.1\" 4G LTE",
-  "loja": "shopee"
- },
- "3289051": {
-  "quando": "2026-12-02T19:00:42.948614",
-  "titulo": "Kit 6 Carrinhos de Metal",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/BVqQkZHZy",
-  "publico": null,
-  "produto": "shopee:21399554622",
-  "preco": 17.85,
-  "shopee": [
-   399751373,
-   21399554622
-  ],
-  "cupom": null
- },
- "3286157": {
-  "quando": "2026-12-02T19:01:51.756461",
-  "titulo": "Carregador Compativel Com iPhone 8 X Xr 11 12 13 14 Pro Max Turbo Fonte Tipo C Premium",
-  "link": "https://meli.la/1hDmYcw",
-  "publico": null,
-  "produto": "MLB43351618",
-  "preco": 20.27,
-  "cupom": null
  },
  "cupom:QUEROCUPONS30": {
   "quando": "2026-12-02T19:30:34.421875",
@@ -22304,15 +22261,7 @@
   "shopee": [
    1240652277,
    58251614409
-  ],
-  "msg": "PsooKYKQVW8qkNg-wnsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsooKYKQVW8qkNg-wnsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspyiWTf6ecmi5E-1z4Bq53iqHP95g-Cxs"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*ROMANTIC CROWN Copo Térmico Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável À prova de vazamentos*\n\nDe ~R$79~\nA partir de *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MrdO0IKD",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-msdnnzmmtpfp25",
-  "conferido": "2026-12-31T16:33:13.749541"
+  ]
  },
  "3364714": {
   "quando": "2026-12-29T19:02:19.365806",
@@ -22322,14 +22271,6 @@
   "produto": "MLB69301715",
   "preco": 910.71,
   "cupom": null,
-  "msg": "PsqWnDPau4hb7P4-wq0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqWnDPau4hb7P4-wq0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspc.yhwz7wWa1E-16oBq53iqHP95g-Cxw"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Frigobar Philco 121L Branco com Porta Reversível*\n\nDe ~R$1143~\nPor *R$911* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2Eq28ye\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_734622-MLA110405491282_052026-P.webp",
-  "conferido": "2026-12-30T15:04:47.543898",
   "encerrada": "2026-12-30T15:05:00.646112"
  },
  "shopee:58217716573": {
@@ -23520,7 +23461,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Climatizador de Ar Ventisol Portátil Turbo Potente Clin 60 Pro CLIN60PRO, 60 Litros, 150W, Branco*\n\nDe ~R$1198~\nA partir de *R$899* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4B2ikg91IU",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mik7bgnwya6b8e",
-  "conferido": "2027-01-01T15:33:15.653032"
+  "conferido": "2027-01-01T19:03:05.445666"
  },
  "3367340": {
   "quando": "2026-12-31T08:32:05.382217",
@@ -23797,7 +23738,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bota Coturno Masculino CAT Impermeável Palmilha de Gel Promoção*\n\nDe ~R$179~\nA partir de *R$90* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7VJAxHPZ6h",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1xf8m5q8jrc72",
-  "conferido": "2027-01-01T15:33:16.340893"
+  "conferido": "2027-01-01T19:03:05.664552"
  },
  "3368221": {
   "quando": "2026-12-31T12:02:53.343800",
@@ -24033,7 +23974,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2/3 Litro Triturador De Alimentos Carne e Legumes Elétrico Multiprocessador 2-5 Modos Bivolt Inox Fácil De Limpar*\n\nDe ~R$143~\nA partir de *R$73* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIPygdP5C",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-monq46k7sow00a",
-  "conferido": "2027-01-01T15:33:15.242615"
+  "conferido": "2027-01-01T19:03:04.993710"
  },
  "3368529": {
   "quando": "2026-12-31T15:02:07.103159",
@@ -24071,7 +24012,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*100 pcs Prendedor Híbrido De Clipes De Fixação De Pino Pára-Choques Kits Autopeças*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KsIBC5FU7",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtghv9mnl9tu2b",
-  "conferido": "2027-01-01T15:33:16.621196"
+  "conferido": "2027-01-01T19:03:05.910589"
  },
  "3368520": {
   "quando": "2026-12-31T15:32:17.598300",
@@ -24261,7 +24202,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Óculos de Sol Retro Sport UV400 Antirreflexo para Pesca, Ciclismo, Caminhada, Corrida e Direção*\n\nDe ~R$32~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KsINXQ8fd",
   "imagem": "https://cf.shopee.com.br/file/sg-11134253-8258l-mr2a16hajzeo5b",
-  "conferido": "2027-01-01T15:33:15.448773"
+  "conferido": "2027-01-01T19:03:05.171090"
  },
  "3368874": {
   "quando": "2026-12-31T18:32:06.553078",
@@ -24605,7 +24546,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bota Caterpillar Trilha Coturno Adventure Envio Rápido*\n\nDe ~R$159~\nA partir de *R$75* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1DBS7lLT8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97",
-  "conferido": "2027-01-01T15:33:16.999242"
+  "conferido": "2027-01-01T19:03:06.110119"
  },
  "3368671": {
   "quando": "2027-01-01T09:33:24.238696",
@@ -24843,7 +24784,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VuWcyyo76",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf",
-  "conferido": "2027-01-01T15:33:14.422219"
+  "conferido": "2027-01-01T19:03:04.649517"
  },
  "3368446": {
   "quando": "2027-01-01T12:32:02.449233",
@@ -24902,7 +24843,8 @@
    "120363411869793766@newsletter": "PspamcUnCPnxWWg-12sBq53iqHP95g-C6M"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Blusa Feminina Em Visco Tricot Rovitex Preto*\n\nDe ~R$84~\nPor *R$41* 🔥\n\n🎟️ Cupom: *OFERTACOMDESCONTO25* (25% OFF, até R$500)\n💸 Com o cupom: *R$31*\n\n👉 *Pegar promoção:* https://meli.la/1RXW1hW\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989384-MLB108742328228_032026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_989384-MLB108742328228_032026-P.webp",
+  "conferido": "2027-01-01T19:03:06.587798"
  },
  "shopee:23698179357": {
   "quando": "2027-01-01T13:30:50.864865",
@@ -25132,7 +25074,8 @@
    "120363411869793766@newsletter": "PsrHWzYlF0wPzcg-19EBq53iqHP95g-C64"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Churrasqueira a Bafo Portátil para Pescaria Viagens Camping Material Resistente*\n\nDe ~R$149~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQmyPmR3",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3",
+  "conferido": "2027-01-01T19:03:06.333989"
  },
  "3367724": {
   "quando": "2027-01-01T15:52:09.881422",
@@ -25334,5 +25277,41 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Samsung Galaxy A57 256 gb e 8 Ram Dual Sim Lilás*\n\nDe ~R$4299~\nPor *R$2093* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/1kySuaK\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953261-MLA114603178675_072026-P.webp"
+ },
+ "shopee:23598095981": {
+  "quando": "2027-01-01T19:00:43.792195",
+  "titulo": "Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4qIRq2oGZn",
+  "publico": null,
+  "produto": "shopee:23598095981",
+  "preco": 28.9,
+  "shopee": [
+   343936854,
+   23598095981
+  ],
+  "msg": "Pspl70vuKnA_zWc-wj0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Pspl70vuKnA_zWc-wj0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoButZtp7AwbOo-10sBq53iqHP95g-C7o"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar*\n\nDe ~R$40~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIRq2oGZn",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m42feehn1tmp03"
+ },
+ "3370383": {
+  "quando": "2027-01-01T19:01:54.648977",
+  "titulo": "Bolsa De Praia Feminina + Brinde Modelo Grande Piscina Verão Palha Concha",
+  "link": "https://meli.la/1CWuyUV",
+  "publico": "feminino",
+  "produto": "MLB7608496196",
+  "preco": 45.9,
+  "cupom": null,
+  "msg": "PspXEjzdGDUysZ4-wnEBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspXEjzdGDUysZ4-wnEBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsrOMGnYcT34FHs-164Bq53iqHP95g-C7s"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bolsa De Praia Feminina + Brinde Modelo Grande Piscina Verão*\n\nDe ~R$74~\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1CWuyUV",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_894225-MLB115909326514_092026-P.webp"
  }
 }
