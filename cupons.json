@@ -1,66 +1,54 @@
 {
-  "atualizado": "2026-12-31T14:13-03:00",
+  "atualizado": "2027-01-01T14:27-03:00",
   "fonte": "Promobit",
   "cupons": [
     {
-      "codigo": "SEUFAVORITO30",
-      "pct": 30,
+      "codigo": "OFERTAS35",
+      "pct": 35,
       "fixo": null,
       "minimo": 0.0,
-      "teto": 500.0,
+      "teto": null,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-30T00:00-03:00"
+      "ate": "2027-01-06T23:59:59-03:00",
+      "publicado": "2026-12-31T11:05-03:00"
     },
     {
-      "codigo": "SELECAONOML30",
-      "pct": 30,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-30T00:00-03:00"
-    },
-    {
-      "codigo": "OFERTANAMAO30",
-      "pct": 30,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-30T00:00-03:00"
-    },
-    {
-      "codigo": "OFERTACOMDESCONTO30",
-      "pct": 30,
-      "fixo": null,
-      "minimo": 0.0,
-      "teto": 500.0,
-      "categoria": "Selecionados",
-      "suplementos": false,
-      "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-30T00:00-03:00"
-    },
-    {
-      "codigo": "DESCONTOEXTRA",
+      "codigo": "",
       "pct": 25,
       "fixo": null,
-      "minimo": 0.0,
+      "minimo": 79.0,
+      "teto": null,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": true,
+      "ate": "2027-01-06T23:59:59-03:00",
+      "publicado": "2026-12-31T11:03-03:00"
+    },
+    {
+      "codigo": "DESCONTO",
+      "pct": 25,
+      "fixo": null,
+      "minimo": 1.0,
       "teto": 500.0,
       "categoria": "Selecionados",
       "suplementos": false,
       "automatico": false,
-      "ate": null,
-      "publicado": "2026-12-30T00:00-03:00"
+      "ate": "2027-05-31T23:59:59-03:00",
+      "publicado": "2026-12-31T05:46-03:00"
+    },
+    {
+      "codigo": "MELISUPERCLUB",
+      "pct": 20,
+      "fixo": null,
+      "minimo": 0.0,
+      "teto": null,
+      "categoria": "Selecionados",
+      "suplementos": false,
+      "automatico": false,
+      "ate": "2027-05-31T23:59:59-03:00",
+      "publicado": "2026-12-31T12:07-03:00"
     }
   ]
 }
