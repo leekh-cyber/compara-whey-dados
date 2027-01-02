@@ -1,21 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T13:00:28.878548",
+  "quando": "2027-01-02T13:30:28.515726",
   "titulo": "ultima rodada da nuvem"
- },
- "3291201": {
-  "quando": "2026-12-03T13:30:33.495168",
-  "titulo": "Kit 5 Macacão Menina Liso Bebê Algodão Zíper",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4B20QJpXbw",
-  "publico": null,
-  "produto": "shopee:58251587448",
-  "preco": 75.91,
-  "shopee": [
-   580787446,
-   58251587448
-  ],
-  "cupom": null
  },
  "cupom:OFERTAJA35": {
   "quando": "2026-12-03T14:00:37.853830",
@@ -22007,29 +21993,14 @@
   "publico": null,
   "produto": "MLB16591406",
   "preco": 488.08,
-  "cupom": null,
-  "msg": "PspxGh.i8iIv.Zc-wigBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PspxGh.i8iIv.Zc-wigBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsrGUWn7YqyvR8o-16QBq53iqHP95g-Czk"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Microondas Panasonic Nn-st27lwru 21L Branco Espelhado Tecnologia Pega Fácil*\n\nDe ~R$699~\nPor *R$488* 🔥\n\n👉 *Pegar promoção:* https://meli.la/29iJtfJ\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_990028-MLA99859945565_112025-P.webp",
-  "conferido": "2027-01-01T08:04:43.162054"
+  "cupom": null
  },
  "cupom:OFERTACOMDESCONTO30": {
   "quando": "2026-12-30T13:30:46.702282",
   "titulo": "30% OFF em produtos selecionados com cupom Mercado Livre",
   "id": "73996",
   "publicado": "2026-12-30T00:00:04-03:00",
-  "ate": null,
-  "msg": "PsqCdtRHbMxDi50-wp0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqCdtRHbMxDi50-wp0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspu64TQMdgzPH4-114Bq53iqHP95g-Czo"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *OFERTACOMDESCONTO30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "shopee:58265851887": {
   "quando": "2026-12-30T13:32:13.408674",
@@ -22042,15 +22013,7 @@
   "shopee": [
    1512084630,
    58265851887
-  ],
-  "msg": "Psr0_4_L8S0L2e0-wk4Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr0_4_L8S0L2e0-wk4Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqqbXYVEOqimMY-1wsBq53iqHP95g-Czs"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MsppjPwH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b",
-  "conferido": "2027-01-01T12:03:37.882613"
+  ]
  },
  "3366065": {
   "quando": "2026-12-30T13:33:21.226102",
@@ -22059,15 +22022,7 @@
   "publico": null,
   "produto": "MLB27339047",
   "preco": 531.75,
-  "cupom": null,
-  "msg": "PsqLvw6QpFJVvio-wiMBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsqLvw6QpFJVvio-wiMBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsooTvGzwZWCWVs-1.cBq53iqHP95g-Czw"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Vídeoporteiro Residencial Módulo Interno E Externo IVR 1070 HS Branco E Preto Intelbras*\n\nDe ~R$1121~\nPor *R$532* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2cuFgcL\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_687107-MLA99583660338_122025-P.webp",
-  "conferido": "2027-01-01T08:05:00.397474"
+  "cupom": null
  },
  "shopee:58209819604": {
   "quando": "2026-12-30T14:01:03.513337",
@@ -24819,7 +24774,8 @@
    "120363411869793766@newsletter": "PsqEwyDqnSiIccs-19ABq53iqHP95g-C8o"
   },
   "texto": "*Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint*\n\nDe ~R$109~\nA partir de *R$57* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60UQG4Y5Ps",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mwu21tc55sebb6"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mwu21tc55sebb6",
+  "conferido": "2027-01-02T13:33:30.362719"
  },
  "3368333": {
   "quando": "2027-01-02T10:32:15.205073",
@@ -25036,5 +24992,45 @@
   },
   "texto": "*Preenchedor de Vão do Banco Automotivo 1 Par Universal para Carro SUV e Pickup Anti Queda*\n\nDe ~R$37~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdPI1OlRf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtnmcl2xarr5a0"
+ },
+ "shopee:21598313618": {
+  "quando": "2027-01-02T13:31:06.926089",
+  "titulo": "Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5fra3pXVa8",
+  "publico": null,
+  "produto": "shopee:21598313618",
+  "preco": 79.9,
+  "shopee": [
+   1244503758,
+   21598313618
+  ],
+  "msg": "Psp9l.kSn6APl7A-wmUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psp9l.kSn6APl7A-wmUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqZgALBqPK3L5k-1y4Bq53iqHP95g-C9Y"
+  },
+  "texto": "*Árvore de Natal 150cm 350 Galhos Pinheiro Canadense Tradicional*\n\nDe ~R$109~\nA partir de *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5fra3pXVa8",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mv3xg200p3wi24"
+ },
+ "shopee:18299238369": {
+  "quando": "2027-01-02T13:32:19.983630",
+  "titulo": "2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/4qIT4NlNbk",
+  "publico": null,
+  "produto": "shopee:18299238369",
+  "preco": 19.99,
+  "shopee": [
+   1177319319,
+   18299238369
+  ],
+  "msg": "PsrJkF2UIw5y9lo-whUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrJkF2UIw5y9lo-whUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psqsp.EcA2XGNLo-18ABq53iqHP95g-C9c"
+  },
+  "texto": "*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIT4NlNbk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a"
  }
 }

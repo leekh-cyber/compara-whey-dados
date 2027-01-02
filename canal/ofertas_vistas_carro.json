@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T13:03:33.996315",
+  "quando": "2027-01-02T13:33:45.175974",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1963,7 +1963,8 @@
    "120363434791668964@g.us": "PspPN0bMAInkVsU-wh4Bq53n_rQM5A"
   },
   "texto": "*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lq3Vs5rzE",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6",
+  "conferido": "2027-01-02T13:35:11.668901"
  },
  "shopee:56217949695": {
   "quando": "2027-01-01T20:31:07.646456",
@@ -2068,14 +2069,7 @@
   "shopee": [
    1512084630,
    58265851887
-  ],
-  "msg": "Psq8uLo2PIwIG5A-whIBq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psq8uLo2PIwIG5A-whIBq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Para-brisa Carro Quebra Sol Portatil Uv Painel Universal - Fácil de usar e guardar！*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/70MsppjPwH",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mrv0tc94vxmv5b",
-  "conferido": "2027-01-01T11:35:02.074168"
+  ]
  },
  "shopee:18672096501": {
   "quando": "2026-12-30T14:34:36.357611",
@@ -2215,17 +2209,23 @@
   "cupom": null
  },
  "shopee:18299238369": {
-  "quando": "2026-12-27T18:03:58.017733",
+  "quando": "2027-01-02T13:34:07.350342",
   "titulo": "2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/7fcVAtu6ue",
+  "link": "https://s.shopee.com.br/4qIT4NlNbk",
   "publico": null,
   "produto": "shopee:18299238369",
   "preco": 19.99,
   "shopee": [
    1177319319,
    18299238369
-  ]
+  ],
+  "msg": "PsoqCENPehXiK_0-wuIBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoqCENPehXiK_0-wuIBq53n_rQM5A"
+  },
+  "texto": "*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIT4NlNbk",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a"
  },
  "3359147": {
   "quando": "2026-12-27T19:03:51.561428",
@@ -2589,14 +2589,7 @@
   "publico": null,
   "produto": "MLB7011280492",
   "preco": 53.18,
-  "cupom": null,
-  "msg": "PsozZNI7bRyfoYE-wp8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsozZNI7bRyfoYE-wp8Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capa De Chuva Pvc Para Moto/motoqueiro Masculina E Feminina*\n\nDe ~R$78~\nPor *R$53* 🔥\n\n👉 *Pegar promoção:* https://meli.la/31vXdZi",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_670520-MLB113605916597_062026-P.webp",
-  "conferido": "2027-01-01T09:06:25.949256"
+  "cupom": null
  },
  "3366136": {
   "quando": "2026-12-30T15:05:03.204834",
