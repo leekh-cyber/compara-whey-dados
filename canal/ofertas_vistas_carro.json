@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T08:33:54.678260",
+  "quando": "2027-01-02T09:03:55.697173",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2546,13 +2546,6 @@
   "produto": "MLB61721249",
   "preco": 29.98,
   "cupom": null,
-  "msg": "Psqyrx9sgtLTuD0-wg0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psqyrx9sgtLTuD0-wg0Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chave De Roda Cruz Estrela 4 Bocas 17mm 19mm 21mm 23mm Aço Universal Carro Profissional 35cm Troca Pneu Blueforce*\n\nDe ~R$49~\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1jTy78a\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_799733-MLA96890665292_112025-P.webp",
-  "conferido": "2026-12-31T09:06:33.634220",
   "encerrada": "2026-12-31T09:06:40.478598"
  },
  "3365721": {
@@ -3140,5 +3133,24 @@
   },
   "texto": "*Preenchedor de Vão do Banco Automotivo 1 Par Universal para Carro SUV e Pickup Anti Queda*\n\nDe ~R$37~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AKdPI1OlRf",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtnmcl2xarr5a0"
+ },
+ "shopee:22093996015": {
+  "quando": "2027-01-02T09:04:17.056304",
+  "titulo": "Kit 2 Pneus 195/60R15 A608 88H Aplus",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9ARRvwH1ql",
+  "publico": null,
+  "produto": "shopee:22093996015",
+  "preco": 554.9,
+  "shopee": [
+   1311743114,
+   22093996015
+  ],
+  "msg": "Pso9mG7MhTI1lX0-wpwBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Pso9mG7MhTI1lX0-wpwBq53n_rQM5A"
+  },
+  "texto": "*Kit 2 Pneus 195/60R15 A608 88H Aplus*\n\nDe ~R$804~\nPor *R$555* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARRvwH1ql",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msd4al63epl0cb"
  }
 }
