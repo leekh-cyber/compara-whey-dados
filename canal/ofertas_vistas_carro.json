@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T09:34:16.266310",
+  "quando": "2027-01-02T10:03:33.189746",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1980,17 +1980,23 @@
   "conferido": "2027-01-02T08:06:03.769524"
  },
  "shopee:23294336245": {
-  "quando": "2026-12-29T22:01:31.674781",
+  "quando": "2027-01-02T10:03:54.769205",
   "titulo": "Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/60UKdvsZN3",
+  "link": "https://s.shopee.com.br/3Vn5FcSOSi",
   "publico": null,
   "produto": "shopee:23294336245",
   "preco": 19.9,
   "shopee": [
    224767626,
    23294336245
-  ]
+  ],
+  "msg": "PsoVzeTdoNlMU7c-wocBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PsoVzeTdoNlMU7c-wocBq53n_rQM5A"
+  },
+  "texto": "*Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vn5FcSOSi",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7"
  },
  "shopee:58265860706": {
   "quando": "2026-12-30T10:05:07.605945",
