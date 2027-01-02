@@ -1,41 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T17:30:38.595189",
+  "quando": "2027-01-02T18:00:37.048891",
   "titulo": "ultima rodada da nuvem"
- },
- "3292275": {
-  "quando": "2026-12-03T18:00:34.574030",
-  "titulo": "HUAWEI Band 10 | Relógio Smartchwatch | Análise do Sono em Nível Profissional",
-  "loja": "shopee"
- },
- "3292292": {
-  "quando": "2026-12-03T18:00:36.860978",
-  "titulo": "Kit 2 Fraldas Descartáveis Cremer Magic Care Hiper G 60 Tiras",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/qlYkjr04g",
-  "publico": null,
-  "produto": "shopee:22394467891",
-  "preco": 95.99,
-  "shopee": [
-   683941545,
-   22394467891
-  ],
-  "cupom": null
- },
- "3292181": {
-  "quando": "2026-12-03T18:01:48.472006",
-  "titulo": "TENIS MASCULINO PROGRESS LITE",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8AY9UIVnEq",
-  "publico": "masculino",
-  "produto": "shopee:58263978600",
-  "preco": 199.99,
-  "shopee": [
-   1409759902,
-   58263978600
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-04T08:33:25.925048"
  },
  "cupom:CORREPROMELI30": {
   "quando": "2026-12-03T18:30:29.108003",
@@ -21945,15 +21911,7 @@
   "shopee": [
    343246764,
    58272305223
-  ],
-  "msg": "Psph52YQx7yKMUw-wssBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psph52YQx7yKMUw-wssBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoFfvdidjotVuE-13MBq53iqHP95g-C04"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Hama Beads 10.000 Peças 2,6mm 24 Cores Pinças + Ferramentas Pegboard Chaveiro Brinquedos*\n\nDe ~R$29~\nA partir de *R$17* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7KzjYlJ8wl",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mwpt46jgd7nl88",
-  "conferido": "2027-01-01T15:33:15.906289"
+  ]
  },
  "3364624": {
   "quando": "2026-12-30T18:02:13.896794",
@@ -21963,14 +21921,6 @@
   "produto": "MLB50275420",
   "preco": 178.0,
   "cupom": null,
-  "msg": "Psrb9BMlE8AGQVM-wmIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrb9BMlE8AGQVM-wmIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psq5OjV7BR2zVog-1wABq53iqHP95g-C08"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Perfume Masculino Homem Evolut.io 100ml Natura*\n\nPor *R$178* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1pkniAf",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_956621-MLA120035417191_102026-P.webp",
-  "conferido": "2026-12-31T08:33:32.277107",
   "encerrada": "2026-12-31T08:33:47.754420"
  },
  "shopee:58217460894": {
@@ -24733,7 +24683,8 @@
    "120363411869793766@newsletter": "Psr_GSAs35oUzcE-1yEBq53iqHP95g-C9w"
   },
   "texto": "*Kit Jogo de Ferramentas Completo com Soquetes Chaves e Maleta Organizadora para Oficina e Uso Doméstico*\n\nDe ~R$119~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvJZ5H1QV",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mvghpi7124g30b"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mvghpi7124g30b",
+  "conferido": "2027-01-02T18:03:18.149619"
  },
  "shopee:16373904109": {
   "quando": "2027-01-02T15:02:11.119124",
@@ -24753,7 +24704,8 @@
    "120363411869793766@newsletter": "Psrmqogj9oT6jvs-11UBq53iqHP95g-C90"
   },
   "texto": "*Panela De Pressão Elétrica Inox - 4 Litros Inox - Multifuncional Digital 800W - In Brasil*\n\nDe ~R$448~\nPor *R$305* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3BAFBUQbUn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mw7pvpv85cshc3"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mw7pvpv85cshc3",
+  "conferido": "2027-01-02T18:03:18.479927"
  },
  "shopee:58200883581": {
   "quando": "2027-01-02T15:30:54.594441",
@@ -24954,5 +24906,45 @@
   },
   "texto": "*Cozedor De Ovos Portátil Elétrico Cozinha A Vapor 110v/220v*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3LTfY69pb9",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbxi2wd1amvtfc"
+ },
+ "shopee:29028867072": {
+  "quando": "2027-01-02T18:01:01.785261",
+  "titulo": "Torneira De Cozinha Gourmet Alça Única Com Extensor De Spray Tubo De Água Flexível Superior Prateado Para Ajuste",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2qXOz9xFO7",
+  "publico": null,
+  "produto": "shopee:29028867072",
+  "preco": 64.99,
+  "shopee": [
+   1398191070,
+   29028867072
+  ],
+  "msg": "PsocOFF7dPou.p8-wk0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsocOFF7dPou.p8-wk0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoHbUZEe.ZlCAk-138Bq53iqHP95g-C.g"
+  },
+  "texto": "*Torneira De Cozinha Gourmet Alça Única Com Extensor De Spray Tubo De Água Flexível Superior Prateado Para Ajuste*\n\nA partir de *R$65* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qXOz9xFO7",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262u-mjtxop93dsed0a"
+ },
+ "shopee:58256926114": {
+  "quando": "2027-01-02T18:02:11.004762",
+  "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1qernOv7GX",
+  "publico": null,
+  "produto": "shopee:58256926114",
+  "preco": 31.92,
+  "shopee": [
+   1397809275,
+   58256926114
+  ],
+  "msg": "PsoV0uUTWApXDX0-wgQBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoV0uUTWApXDX0-wgQBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqJCxeH5HHLJUY-13sBq53iqHP95g-C.k"
+  },
+  "texto": "*Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga*\n\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qernOv7GX",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f"
  }
 }

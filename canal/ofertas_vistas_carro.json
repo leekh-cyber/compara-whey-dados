@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T17:33:21.007722",
+  "quando": "2027-01-02T18:03:21.274524",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1372,13 +1372,19 @@
   "cupom": null
  },
  "3350240": {
-  "quando": "2026-12-26T08:04:04.825816",
+  "quando": "2027-01-02T18:03:44.619781",
   "titulo": "Capacete Kyt Tt Course Ricardo Ross Esportivo Moto Masculino",
   "link": "https://meli.la/2FHU8no",
   "publico": "masculino",
   "produto": "MLB5028135058",
   "preco": 599.0,
-  "cupom": null
+  "cupom": null,
+  "msg": "Psqiym96veFtwpo-wvkBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "Psqiym96veFtwpo-wvkBq53n_rQM5A"
+  },
+  "texto": "*Capacete Kyt Tt Course Ricardo Ross Esportivo Moto Masculino*\n\nDe ~R$807~\nPor *R$599* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2FHU8no\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_786563-MLB89505621786_082025-P.webp"
  },
  "3350358": {
   "quando": "2026-12-22T20:31:00.361077",
@@ -2087,7 +2093,8 @@
    "120363434791668964@g.us": "PspWSF87jqxPSEg-wgUBq53n_rQM5A"
   },
   "texto": "*Protetor Solar para Carro Capa Protetor para Janela Cortina de Carro Cortina Blackout para Carro*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4LMCZmACzn",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01",
+  "conferido": "2027-01-02T18:04:47.127886"
  },
  "shopee:54967954522": {
   "quando": "2026-12-31T20:34:09.032306",
@@ -2635,14 +2642,7 @@
   "publico": null,
   "produto": "MLB34241176",
   "preco": 2176.0,
-  "cupom": null,
-  "msg": "Psr_mLRuq0YhOI0-wg0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psr_mLRuq0YhOI0-wg0Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit de 4 pneus Pirelli Cinturato P1 P 195/65R15 91 H*\n\nDe ~R$2999~\nPor *R$2176* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2LmG4DG\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_959815-MLA99450365786_112025-P.webp",
-  "conferido": "2027-01-01T15:05:54.316670"
+  "cupom": null
  },
  "3364252": {
   "quando": "2026-12-30T19:33:47.982561",
