@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T16:03:37.367719",
+  "quando": "2027-01-02T16:33:31.003877",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -525,17 +525,23 @@
   "cupom": null
  },
  "shopee:20898029183": {
-  "quando": "2026-12-30T16:04:16.226188",
+  "quando": "2027-01-02T16:33:54.462506",
   "titulo": "Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/1qemsdGWhY",
+  "link": "https://s.shopee.com.br/2qXOtB2KkU",
   "publico": null,
   "produto": "shopee:20898029183",
   "preco": 99.99,
   "shopee": [
    1064041485,
    20898029183
-  ]
+  ],
+  "msg": "PspCZRthVmZuu_E-wi4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspCZRthVmZuu_E-wi4Bq53n_rQM5A"
+  },
+  "texto": "*Gravação De Espelho Retrovisor Lente Dupla De 64GB Monitoramento De Carro HD 1080P Dianteira E Traseira*\n\nDe ~R$199~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qXOtB2KkU",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hf-me02r3ndjvnkcf"
  },
  "3336410": {
   "quando": "2026-12-20T18:03:38.906676",
@@ -2230,7 +2236,8 @@
    "120363434791668964@g.us": "PsoqCENPehXiK_0-wuIBq53n_rQM5A"
   },
   "texto": "*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIT4NlNbk",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a",
+  "conferido": "2027-01-02T16:34:56.911635"
  },
  "3359147": {
   "quando": "2026-12-27T19:03:51.561428",
@@ -2619,13 +2626,6 @@
   "produto": "MLB65092096",
   "preco": 318.83,
   "cupom": null,
-  "msg": "Psr06xM48NcR2zA-wi0Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Psr06xM48NcR2zA-wi0Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Bauleto Baú Moto 45 Litros Universal Forro E Base Reforçado Cor Preto*\n\nDe ~R$599~\nPor *R$319* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2FXpSSu",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_954359-MLA122588751959_112026-P.webp",
-  "conferido": "2027-01-01T08:35:45.330886",
   "encerrada": "2027-01-01T08:35:51.283264"
  },
  "3364874": {
