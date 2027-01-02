@@ -1,36 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T11:00:30.755277",
+  "quando": "2027-01-02T11:30:30.762352",
   "titulo": "ultima rodada da nuvem"
- },
- "3290828": {
-  "quando": "2026-12-03T11:30:31.935408",
-  "titulo": "Kit 10 Cuecas Boxer Masculinas PoloWear Microfibra Sortidas",
-  "loja": "shopee"
- },
- "3290783": {
-  "quando": "2026-12-03T11:30:33.328770",
-  "titulo": "Processador Intel Core Ultra 5 225F 3.3 Ghz (4.9Ghz Turbo) Série 2 10-Cores 10-Threa",
-  "loja": "shopee"
- },
- "3290794": {
-  "quando": "2026-12-03T11:30:34.553317",
-  "titulo": "Placa de Vídeo Gamer Ninja NVIDIA GeForce RTX 2060 Super Ronin 8GB GDDR6 Ray Tracing",
-  "loja": "shopee"
- },
- "3290678": {
-  "quando": "2026-12-03T11:30:35.745569",
-  "titulo": "Livro Bilíngue Português e Inglês",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2VtmJ14Jh8",
-  "publico": null,
-  "produto": "shopee:58218130205",
-  "preco": 33.8,
-  "shopee": [
-   1824003005,
-   58218130205
-  ],
-  "cupom": null
  },
  "3290914": {
   "quando": "2026-12-03T12:00:43.647332",
@@ -22034,14 +22005,7 @@
   "titulo": "Use o cupom Mercado Livre e ganhe 30% OFF em produtos selecionados",
   "id": "73997",
   "publicado": "2026-12-30T00:00:04-03:00",
-  "ate": null,
-  "msg": "Psqqx5Ggezbn6wM-wlIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psqqx5Ggezbn6wM-wlIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspS9cPMreCmtZE-198Bq53iqHP95g-CzE"
-  },
-  "texto": "🎟️ *CUPOM MERCADO LIVRE*\n\n*30% OFF, até R$500*\n\nCódigo: *OFERTANAMAO30*\n_Aplique no carrinho antes de pagar_\n\n⚠️ Válido enquanto durar o limite de usos\n\n👉 *Ver achados:* https://www.mercadolivre.com.br/social/ferreiradasilvaalex61",
-  "imagem": null
+  "ate": null
  },
  "shopee:20297809108": {
   "quando": "2026-12-30T11:32:01.794964",
@@ -22055,13 +22019,6 @@
    391739739,
    20297809108
   ],
-  "msg": "PsrlHch4dsap22Q-1_MBq53iqHP95g-CzI",
-  "msgs": {
-   "120363411869793766@newsletter": "PsrlHch4dsap22Q-1_MBq53iqHP95g-CzI"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Babá Eletrônica com Monitor Visão Noturna Áudio Bidirecional Sensor de Temperatura Monitor Infantil Digital*\n\nDe ~R$604~\nPor *R$242* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3g6QlIyDob",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwc-lzz9hn7c0eaqdc",
-  "conferido": "2027-01-01T09:04:35.931719",
   "encerrada": "2027-01-01T09:04:43.834805"
  },
  "3365948": {
@@ -23149,7 +23106,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Feminino Marrante Reto Em Dominique Cintura Alta Com Botão Frontal E Bolsos Laterais Casual Urbano Verão*\n\nDe ~R$70~\nA partir de *R$38* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V4FMzFRxf",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260x-mk1eak2f277mee",
-  "conferido": "2027-01-02T08:03:59.822043"
+  "conferido": "2027-01-02T11:33:17.346056"
  },
  "3367918": {
   "quando": "2026-12-31T12:32:25.861925",
@@ -23613,7 +23570,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Corda De Pular Profissional Ajustavel Crossfit Malhar Academia Exercício em Casa*\n\nDe ~R$29~\nPor *R$16* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSrHXc0h4",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m5hs0m8ec8lh30",
-  "conferido": "2027-01-02T08:03:59.304792"
+  "conferido": "2027-01-02T11:33:17.105306"
  },
  "3368392": {
   "quando": "2026-12-31T19:02:31.769359",
@@ -23782,7 +23739,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Ventilador de Teto 80W Lâmpada 3 Cores E27 Silencioso Bivolt 2 em 1 Controle Remoto PREMIUM Branco*\n\nDe ~R$160~\nPor *R$69* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7fccU0oUFj",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mmhjtpdoaxhg03",
-  "conferido": "2027-01-02T08:04:01.870078"
+  "conferido": "2027-01-02T11:33:19.194676"
  },
  "3369039": {
   "quando": "2027-01-01T08:03:05.614365",
@@ -23962,7 +23919,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Mini Climatizador de Ar Portátil 3 em 1 Ventilador Umidificador LED 3 Velocidades USB Tipo-C*\n\nDe ~R$90~\nA partir de *R$52* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvHdbzecJ",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvzb8rup1xc7b7",
-  "conferido": "2027-01-02T08:04:00.068912"
+  "conferido": "2027-01-02T11:33:17.561819"
  },
  "3368911": {
   "quando": "2027-01-01T10:02:25.276039",
@@ -24000,7 +23957,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Isqueiro Eletrico Acendedor De Fogão Churrasqueira Vela Sem Chama Flexível Recarregável USB*\n\nDe ~R$49~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/BWbiSyFrs",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mukxb5adpszm42",
-  "conferido": "2027-01-02T08:04:00.565744"
+  "conferido": "2027-01-02T11:33:17.979568"
  },
  "3368623": {
   "quando": "2027-01-01T10:32:12.161642",
@@ -24043,7 +24000,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Cortina de Proteção Solar Retrátil com Ventosas - Bloqueio de UV sem Furos para Vidros de Carro e Janelas*\n\nDe ~R$54~\nA partir de *R$33* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AgLvKvuHN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me14bp4y3vgg6e",
-  "conferido": "2027-01-02T08:04:01.607759"
+  "conferido": "2027-01-02T11:33:18.840827"
  },
  "3368818": {
   "quando": "2027-01-01T11:02:05.059397",
@@ -24239,7 +24196,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Porta Tempero Inox Giratório Vidro 12 Potes 360*\n\nDe ~R$86~\nPor *R$57* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lq277VIUF",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu0r4v7y1p8h3b",
-  "conferido": "2027-01-02T08:04:00.314889"
+  "conferido": "2027-01-02T11:33:17.781211"
  },
  "3368379": {
   "quando": "2027-01-01T13:32:00.964978",
@@ -24278,7 +24235,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit De Sobrevivência 14 Em 1, Ferramenta Multifuncional Para Camping, Trilha, Pesca E Emergência Ao Ar Livre*\n\nDe ~R$129~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEi6OvML8",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aa-mxdwe1xsasr818",
-  "conferido": "2027-01-02T08:04:01.068280"
+  "conferido": "2027-01-02T11:33:18.402448"
  },
  "3368476": {
   "quando": "2027-01-01T14:02:28.784298",
@@ -24321,7 +24278,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Moedor de especiarias elétrico 110V/220V, com 4 lâminas de aço inoxidável, para uso doméstico.*\n\nDe ~R$70~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1qepy1RMjy",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258a-mqj5ngu5mcy509",
-  "conferido": "2027-01-02T08:33:10.216742"
+  "conferido": "2027-01-02T11:33:19.656978"
  },
  "3368249": {
   "quando": "2027-01-01T14:32:23.975369",
@@ -24493,7 +24450,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Colcha Queen Premium Texturizada 2,40m x 2,60m com 2 Fronhas  – Macia, Elegante e Sofisticada*\n\nDe ~R$149~\nA partir de *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1LiZVK8WaN",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mttl4dpsan7n5e",
-  "conferido": "2027-01-02T08:03:42.177793"
+  "conferido": "2027-01-02T11:33:16.730414"
  },
  "3367399": {
   "quando": "2027-01-01T16:32:07.989356",
@@ -24536,7 +24493,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Para-Sol Automotivo Dobrável com Proteção UV*\n\nDe ~R$35~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSsNhkt1y",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moq2iccgqpkz1e",
-  "conferido": "2027-01-02T08:04:00.809868"
+  "conferido": "2027-01-02T11:33:18.187344"
  },
  "3367304": {
   "quando": "2027-01-01T17:02:21.086512",
@@ -24574,7 +24531,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Árvore de Natal Decorada 60cm/90cm/120cm/150CM Completa com Pisca Pisca Ponteira e 21 Enfeites Variado*\n\nDe ~R$89~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQtqgokT",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw0uwcivo6wz1e",
-  "conferido": "2027-01-02T08:04:01.340501"
+  "conferido": "2027-01-02T11:33:18.619344"
  },
  "3368942": {
   "quando": "2027-01-01T17:32:18.979181",
@@ -24727,7 +24684,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Escorredor Multiuso de Cozinha Deend UpDry*\n\nDe ~R$163~\nPor *R$113* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9Si9J3Ny",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mpciccc7v5dt0d",
-  "conferido": "2027-01-02T08:03:41.868699"
+  "conferido": "2027-01-02T11:33:16.360769"
  },
  "3370389": {
   "quando": "2027-01-01T19:31:59.231952",
@@ -24765,7 +24722,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Conjunto Mesa Jantar Lupita MDF 120x80cm 4 Cadeiras Casa 812*\n\nDe ~R$1503~\nPor *R$977* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9080rqMz1s",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-msycrbpp3zlzb6",
-  "conferido": "2027-01-02T08:03:42.466105"
+  "conferido": "2027-01-02T11:33:16.916022"
  },
  "3370380": {
   "quando": "2027-01-01T20:02:12.139466",
@@ -24839,7 +24796,8 @@
    "120363411869793766@newsletter": "PsrytYuVuk7yTjc-15UBq53iqHP95g-C8I"
   },
   "texto": "*Mini Ventilador Refrigerador Ar Condicionado Umidificador Portátil Com Led Reservatório De Água USB*\n\nDe ~R$52~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/qmJyKHhuq",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu43we9da41s82"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mu43we9da41s82",
+  "conferido": "2027-01-02T11:33:19.461050"
  },
  "3368835": {
   "quando": "2027-01-02T08:32:03.593092",
@@ -25050,5 +25008,45 @@
   },
   "texto": "*Bule De Inox Para Café Chá leite 280ml 420ml 550ml Cafeteira Leiteira Multiuso  Elegante Com Alça Imperial Com Tampa*\n\nDe ~R$41~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEjUzQlAF",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mso0xvmdeupsba"
+ },
+ "shopee:23394846845": {
+  "quando": "2027-01-02T11:30:55.116462",
+  "titulo": "Mangueira de Jardim Siliconada 50 Metros Laranja Kit Completo Reforçada Resistente Anti Torção",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9KksIJbBMy",
+  "publico": null,
+  "produto": "shopee:23394846845",
+  "preco": 34.99,
+  "shopee": [
+   1724343506,
+   23394846845
+  ],
+  "msg": "PsqIf.vy2Kg5IVM-wlYBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqIf.vy2Kg5IVM-wlYBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqG_8zWnwaqWr4-13sBq53iqHP95g-C84"
+  },
+  "texto": "*Mangueira de Jardim Siliconada 50 Metros Laranja Kit Completo Reforçada Resistente Anti Torção*\n\nDe ~R$69~\nPor *R$35* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9KksIJbBMy",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mr1stfgsb66e07"
+ },
+ "shopee:58221856763": {
+  "quando": "2027-01-02T11:32:08.172866",
+  "titulo": "Organizador de bolsas com compartimentos 4 e 6 para melhor organização",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/7AgNiPu848",
+  "publico": null,
+  "produto": "shopee:58221856763",
+  "preco": 28.91,
+  "shopee": [
+   1905544518,
+   58221856763
+  ],
+  "msg": "PspMdMrFUYoTfoU-wjIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspMdMrFUYoTfoU-wjIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp16nBeOYLRaoU-15UBq53iqHP95g-C88"
+  },
+  "texto": "*Organizador de bolsas com compartimentos 4 e 6 para melhor organização*\n\nDe ~R$48~\nA partir de *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/7AgNiPu848",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mux27zokwhdte0"
  }
 }
