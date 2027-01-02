@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-01T20:30:44.962163",
+  "quando": "2027-01-01T21:01:08.628603",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -781,17 +781,23 @@
   "encerrada": "2026-12-18T15:05:55.952994"
  },
  "shopee:58206133021": {
-  "quando": "2026-12-28T18:05:33.120021",
+  "quando": "2027-01-01T21:01:31.858897",
   "titulo": "Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/AAJrkUiH12",
+  "link": "https://s.shopee.com.br/A00Y7ppcEv",
   "publico": null,
   "produto": "shopee:58206133021",
-  "preco": 89.98,
+  "preco": 79.99,
   "shopee": [
    1241281618,
    58206133021
-  ]
+  ],
+  "msg": "PspYz_4RcomdcuM-wusBq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspYz_4RcomdcuM-wusBq53n_rQM5A"
+  },
+  "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bomba de Ar Elétrica 12V Compressor Portátil para Pneus de Carro, Moto, Bicicleta e Acessórios -M6*\n\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/A00Y7ppcEv",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn3qn52awuf61b"
  },
  "shopee:58217292873": {
   "quando": "2026-12-18T13:33:35.191968",
@@ -1664,7 +1670,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Aspirador 3 em 1 De Pó Usb Portátil Completo Premium Carro E Casa 2000mAh*\n\nDe ~R$34~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/W9SNlnam3",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82593-mtpkqnksszr7a1",
-  "conferido": "2027-01-01T17:35:05.393306"
+  "conferido": "2027-01-01T21:02:35.579121"
  },
  "3354861": {
   "quando": "2026-12-24T18:03:49.995061",
@@ -2459,7 +2465,8 @@
    "120363434791668964@g.us": "PsrkqSSFXsaiPO4-wsQBq53n_rQM5A"
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves*\n\nDe ~R$70~\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSsmQyiIB",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-muzr096xw3r47e",
+  "conferido": "2027-01-01T21:02:35.082965"
  },
  "3364321": {
   "quando": "2026-12-29T17:33:56.613082",
@@ -2501,14 +2508,7 @@
   "publico": "masculino",
   "produto": "MLB7387573032",
   "preco": 426.79,
-  "cupom": null,
-  "msg": "PsrQCAORSXfQvaA-wlABq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsrQCAORSXfQvaA-wlABq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Capacete Moto Masculino Asx City Solid Preto Fosco*\n\nDe ~R$599~\nPor *R$427* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2RS6xrC\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_826685-MLB115942508449_082026-P.webp",
-  "conferido": "2026-12-31T15:33:45.142275"
+  "cupom": null
  },
  "3365027": {
   "quando": "2026-12-30T08:04:51.444480",
@@ -2774,7 +2774,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit Reparo Pneus 25 Remendo Macarrão Carro Moto Sem Câmara*\n\nDe ~R$33~\nPor *R$28* 🔥\n\n👉 *Pegar promoção:* https://meli.la/13wc3ZA\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_926869-MLB112260394236_062026-P.webp",
-  "conferido": "2027-01-01T14:35:13.860060"
+  "conferido": "2027-01-01T21:02:38.671881"
  },
  "shopee:58262194347": {
   "quando": "2026-12-31T11:33:55.721123",
@@ -2810,7 +2810,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Vonixx V-MOL shampoo automotivo limpeza concentrado 1,5L*\n\nDe ~R$47~\nPor *R$40* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1B5Jvpi",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_868253-MLA109853292346_042026-P.webp",
-  "conferido": "2027-01-01T14:35:21.666807"
+  "conferido": "2027-01-01T21:03:16.782798"
  },
  "shopee:23794741672": {
   "quando": "2026-12-31T13:03:53.979880",
@@ -2899,7 +2899,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Rastreador GPS Veicular 4G com App em Tempo Real | Ideal para Frotas, Carro, Moto, Caminhão e Veículos Elétricos*\n\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TyiZ59\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957300-MLA104155632809_012026-P.webp",
-  "conferido": "2027-01-01T14:35:16.420518"
+  "conferido": "2027-01-01T21:02:41.378934"
  },
  "3368857": {
   "quando": "2026-12-31T18:03:24.892807",
@@ -2915,7 +2915,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2 Aditivo Fluido 2016 Á 2025 Hb20 Fiat Vw Gm Fiat Pronto Uso*\n\nDe ~R$46~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2qp8XZR",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890076-MLA113772182701_062026-P.webp",
-  "conferido": "2027-01-01T14:35:19.116984"
+  "conferido": "2027-01-01T21:02:44.138413"
  },
  "3368783": {
   "quando": "2026-12-31T19:33:53.931124",
@@ -2931,7 +2931,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Amplificador Taramps TS 800x4 800W 4 Canais para Som Automotivo*\n\nDe ~R$396~\nPor *R$304* 🔥 no pix\n\n👉 *Pegar promoção:* https://meli.la/2CEjP3D\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_600401-MLA120713935254_112026-P.webp",
-  "conferido": "2027-01-01T14:35:24.321007"
+  "conferido": "2027-01-01T21:03:49.485373"
  },
  "3367755": {
   "quando": "2026-12-31T21:30:56.158031",
@@ -2963,7 +2963,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*ÓLEO MOBIL SUPER MOTO 10w30 1L*\n\nDe ~R$55~\nPor *R$45* 🔥\n\n👉 *Pegar promoção:* https://meli.la/19Pz7bY",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_716292-MLA124540540737_122026-P.webp",
-  "conferido": "2027-01-01T14:35:10.858255"
+  "conferido": "2027-01-01T21:02:35.766833"
  },
  "shopee:21499849981": {
   "quando": "2027-01-01T08:34:38.524725",
