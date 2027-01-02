@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T12:33:36.151887",
+  "quando": "2027-01-02T13:03:33.996315",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -2002,7 +2002,8 @@
    "120363434791668964@g.us": "PsoVzeTdoNlMU7c-wocBq53n_rQM5A"
   },
   "texto": "*Protetor Solar Para-brisa Painel De Carro Corta Sol Quebra Tapa Para Carros Universal (130x60cm)*\n\nDe ~R$49~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/3Vn5FcSOSi",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mscwa55tqcqta7",
+  "conferido": "2027-01-02T13:04:58.038829"
  },
  "shopee:58265860706": {
   "quando": "2026-12-30T10:05:07.605945",
@@ -3151,5 +3152,24 @@
   "texto": "*Kit 2 Pneus 195/60R15 A608 88H Aplus*\n\nDe ~R$804~\nPor *R$555* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARRvwH1ql",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msd4al63epl0cb",
   "conferido": "2027-01-02T12:05:08.148551"
+ },
+ "shopee:23593919146": {
+  "quando": "2027-01-02T13:03:55.319301",
+  "titulo": "Bicicleta Aro 29 Cripto 24 Marchas Freios Disco e Suspensão Pneu Bege",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/2qXOekxsBR",
+  "publico": null,
+  "produto": "shopee:23593919146",
+  "preco": 828.89,
+  "shopee": [
+   1055795792,
+   23593919146
+  ],
+  "msg": "PspSfdp4ZfTCXPQ-wv0Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspSfdp4ZfTCXPQ-wv0Bq53n_rQM5A"
+  },
+  "texto": "*Bicicleta Aro 29 Cripto 24 Marchas Freios Disco e Suspensão Pneu Bege*\n\nDe ~R$1105~\nA partir de *R$829* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2qXOekxsBR",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-7reow-m8si66n93u9309"
  }
 }
