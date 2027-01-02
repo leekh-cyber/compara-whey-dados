@@ -1,35 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T12:00:32.450530",
+  "quando": "2027-01-02T12:30:31.258205",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:GARANTIDO": {
-  "quando": "2026-12-03T12:30:44.629202",
-  "titulo": "Use o cupom Mercado Livre e ganhe 30% OFF em produtos selecionados",
-  "id": "73138",
-  "publicado": "2026-12-03T11:30:07-03:00",
-  "ate": "2027-01-02T23:59:59-0300"
- },
- "3290962": {
-  "quando": "2026-12-03T12:31:49.627449",
-  "titulo": "Vinho Português Branco DOC Vinho Verde Casal Garcia 750ml",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/1gKfNguagE",
-  "publico": null,
-  "produto": "shopee:23798891430",
-  "preco": 49.99,
-  "shopee": [
-   1614205847,
-   23798891430
-  ],
-  "cupom": {
-   "codigo": "V1NH010OFF",
-   "id": null,
-   "publicado": null,
-   "ate": null,
-   "encerrado": "2026-12-03T21:35:22.406715"
-  },
-  "encerrada": "2026-12-04T09:34:25.490671"
  },
  "3291029": {
   "quando": "2026-12-03T13:00:36.986760",
@@ -22044,15 +22016,7 @@
   "shopee": [
    1835165712,
    58267787649
-  ],
-  "msg": "PsrRCWuS030DmRM-wt0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsrRCWuS030DmRM-wt0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psp0jmbK69WXoY8-1ywBq53iqHP95g-CzY"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Torneira Giratória 360° com Braço Articulado e 2 Modos de Jato para Cozinha e Banheiro*\n\nDe ~R$48~\nA partir de *R$26* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/gSpFq9J8C",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-msnwwizw62v6a8",
-  "conferido": "2027-01-01T12:03:37.193597"
+  ]
  },
  "3366108": {
   "quando": "2026-12-30T12:32:06.300558",
@@ -22061,15 +22025,7 @@
   "publico": null,
   "produto": "MLB77980519",
   "preco": 137.49,
-  "cupom": null,
-  "msg": "Psr9HQpmU3Horf0-wrsBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psr9HQpmU3Horf0-wrsBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoqpShwR6M0sPc-12sBq53iqHP95g-Czc"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*6 Taças Cristal Vinho Tinto Branco 460ml Linha Xtra Titanio Incolor*\n\nDe ~R$189~\nPor *R$137* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2HyaJJH",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_944650-MLA115356612708_082026-P.webp",
-  "conferido": "2027-01-01T11:03:32.263789"
+  "cupom": null
  },
  "shopee:46857165898": {
   "quando": "2026-12-30T13:01:36.021450",
@@ -23221,7 +23177,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*LYNKALAT Ventilador Teto Com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt*\n\nDe ~R$711~\nPor *R$299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20yEZSUHtW",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mqshoi8bcemb6e",
-  "conferido": "2027-01-02T09:03:34.262451"
+  "conferido": "2027-01-02T12:33:30.564848"
  },
  "3368451": {
   "quando": "2026-12-31T14:32:40.870833",
@@ -23260,7 +23216,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*2/3 Litro Triturador De Alimentos Carne e Legumes Elétrico Multiprocessador 2-5 Modos Bivolt Inox Fácil De Limpar*\n\nDe ~R$143~\nA partir de *R$73* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIPygdP5C",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-monq46k7sow00a",
-  "conferido": "2027-01-02T09:03:35.377510"
+  "conferido": "2027-01-02T12:33:31.993320"
  },
  "3368529": {
   "quando": "2026-12-31T15:02:07.103159",
@@ -23298,7 +23254,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*100 pcs Prendedor Híbrido De Clipes De Fixação De Pino Pára-Choques Kits Autopeças*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KsIBC5FU7",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtghv9mnl9tu2b",
-  "conferido": "2027-01-02T09:03:35.991869"
+  "conferido": "2027-01-02T12:33:32.487958"
  },
  "3368520": {
   "quando": "2026-12-31T15:32:17.598300",
@@ -23412,7 +23368,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*KIT FITNESS COMPLETO COLCHONETE ROSA + PAR 1KG HALTER BOLA + PAR 1KG CANELEIRA ROSA | TREINO EM CASA OU ACADEMIA TL*\n\nDe ~R$153~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2BHey7X1N5",
   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qt-moib4da1mqdoe7",
-  "conferido": "2027-01-02T09:03:33.976689"
+  "conferido": "2027-01-02T12:33:30.255306"
  },
  "3368824": {
   "quando": "2026-12-31T17:32:33.226129",
@@ -23450,7 +23406,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar para Carro Capa Protetor para Janela Cortina de Carro Cortina Blackout para Carro*\n\nDe ~R$33~\nA partir de *R$19* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1gLOPEWUd9",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrk9zr9yl1d01",
-  "conferido": "2027-01-02T09:03:34.439106"
+  "conferido": "2027-01-02T12:33:30.799602"
  },
  "3368841": {
   "quando": "2026-12-31T18:02:11.378906",
@@ -23488,7 +23444,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Óculos de Sol Retro Sport UV400 Antirreflexo para Pesca, Ciclismo, Caminhada, Corrida e Direção*\n\nDe ~R$32~\nA partir de *R$18* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/8KsINXQ8fd",
   "imagem": "https://cf.shopee.com.br/file/sg-11134253-8258l-mr2a16hajzeo5b",
-  "conferido": "2027-01-02T09:03:35.553040"
+  "conferido": "2027-01-02T12:33:32.232893"
  },
  "3368874": {
   "quando": "2026-12-31T18:32:06.553078",
@@ -23780,7 +23736,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*LYNKALAT Ventilador Teto Inverter DC 5 Pás Madeira 42\" Silencioso 6 Velocidades Controle Remoto Moderno Residencial*\n\nDe ~R$793~\nPor *R$349* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5frYAScLzx",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mr8fxqagvuh0a1",
-  "conferido": "2027-01-02T09:03:34.630731"
+  "conferido": "2027-01-02T12:33:31.050542"
  },
  "3368954": {
   "quando": "2027-01-01T09:03:11.674735",
@@ -23832,7 +23788,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Bota Caterpillar Trilha Coturno Adventure Envio Rápido*\n\nDe ~R$159~\nA partir de *R$75* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1DBS7lLT8",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munuitt6odfk97",
-  "conferido": "2027-01-02T09:03:36.152684"
+  "conferido": "2027-01-02T12:33:32.695705"
  },
  "3368671": {
   "quando": "2027-01-01T09:33:24.238696",
@@ -24070,7 +24026,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Suporte Retrovisor de Celular Para Carro Central Extensível Giro 360º Facil Instalação Todos Celular*\n\nDe ~R$39~\nPor *R$24* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VuWcyyo76",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mum6l6bigw01cf",
-  "conferido": "2027-01-02T09:03:35.232141"
+  "conferido": "2027-01-02T12:33:31.758389"
  },
  "3368446": {
   "quando": "2027-01-01T12:32:02.449233",
@@ -24325,7 +24281,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Caixa Caixinha De Som Bluetooth Pendrive Fm Sd Portátil 50w Preto Ipx4*\n\nDe ~R$89~\nA partir de *R$60* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AUwoM2kZk7",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mrkjuicep53b42",
-  "conferido": "2027-01-02T09:03:34.788417"
+  "conferido": "2027-01-02T12:33:31.277214"
  },
  "3367738": {
   "quando": "2027-01-01T15:32:05.172441",
@@ -24368,7 +24324,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Churrasqueira a Bafo Portátil para Pescaria Viagens Camping Material Resistente*\n\nDe ~R$149~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9ARQmyPmR3",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc55mc5rhodjb3",
-  "conferido": "2027-01-02T09:03:36.398100"
+  "conferido": "2027-01-02T12:33:32.914526"
  },
  "3367724": {
   "quando": "2027-01-01T15:52:09.881422",
@@ -24602,7 +24558,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Protetor De Parabrisa Tapa Sol Veicular Painel + Lateral Protetor Solar*\n\nDe ~R$40~\nPor *R$29* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIRq2oGZn",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m42feehn1tmp03",
-  "conferido": "2027-01-02T09:03:34.965663"
+  "conferido": "2027-01-02T12:33:31.510694"
  },
  "3370383": {
   "quando": "2027-01-01T19:01:54.648977",
@@ -24826,7 +24782,8 @@
    "120363411869793766@newsletter": "PspPGTWQZp8z3ys-18UBq53iqHP95g-C8Y"
   },
   "texto": "*Massegeador de Pescoço 8 Pontos Aquecimento Relaxamento Tensão Ombro Mãos Massagem Alívio*\n\nDe ~R$199~\nPor *R$80* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4VfcPDN7uA",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zq-mm36v4rd0s8x39"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zq-mm36v4rd0s8x39",
+  "conferido": "2027-01-02T12:33:33.159371"
  },
  "3368604": {
   "quando": "2027-01-02T09:32:29.722870",
@@ -25045,5 +25002,45 @@
   },
   "texto": "*Climatizador De Ar Portátil 8/20/30/45/60/70 Litros 127/220v Zellox 3 Velocidades C/ Rodas Reservatório Gelo Econômico*\n\nDe ~R$905~\nPor *R$489* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/50btAUufZK",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mse7p5ijmfpj24"
+ },
+ "shopee:58262194347": {
+  "quando": "2027-01-02T12:31:09.479699",
+  "titulo": "Bateria Moura Moto 5ah Titan/biz/bros/fazer/xre 125 150",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/1W2123XaHy",
+  "publico": null,
+  "produto": "shopee:58262194347",
+  "preco": 159.97,
+  "shopee": [
+   1283935251,
+   58262194347
+  ],
+  "msg": "PspkhEfBgeWyjaw-wscBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspkhEfBgeWyjaw-wscBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psr1y6HefqumIys-13MBq53iqHP95g-C9I"
+  },
+  "texto": "*Bateria Moura Moto 5ah Titan/biz/bros/fazer/xre 125 150*\n\nDe ~R$271~\nPor *R$160* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/1W2123XaHy",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mst7nzv63fnp71"
+ },
+ "shopee:23597767441": {
+  "quando": "2027-01-02T12:32:21.834363",
+  "titulo": "Lavadora De Alta Pressão Vonder C/ Rodas, 1.600 lbf/pol² 1400w Super Potente - Original Vonder",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/9V4IYq9QdF",
+  "publico": null,
+  "produto": "shopee:23597767441",
+  "preco": 379.99,
+  "shopee": [
+   601021305,
+   23597767441
+  ],
+  "msg": "PsoMSnjfc5tkj44-wvkBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoMSnjfc5tkj44-wvkBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspjwGv9uhWxjbA-1.IBq53iqHP95g-C9M"
+  },
+  "texto": "*Lavadora De Alta Pressão Vonder C/ Rodas, 1.600 lbf/pol² 1400w Super Potente - Original Vonder*\n\nDe ~R$603~\nPor *R$380* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/9V4IYq9QdF",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m86573g91ngx80"
  }
 }
