@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T13:30:28.515726",
+  "quando": "2027-01-02T14:00:32.277639",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:OFERTAJA35": {
-  "quando": "2026-12-03T14:00:37.853830",
-  "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "73156",
-  "publicado": "2026-12-03T13:06:19-03:00",
-  "ate": "2026-12-23T23:59:59-0300"
- },
- "3291255": {
-  "quando": "2026-12-03T14:02:03.985784",
-  "titulo": "Microfone Gamer Fifine AM8T RGB USBXLR Preto Com Braço Articulado",
-  "loja": "shopee"
- },
- "3291327": {
-  "quando": "2026-12-03T14:02:05.812786",
-  "titulo": "Brinquedo Pelucia Pet Porquinho Interativo Azul Vermelho Movimento Automatico Pula Com Som E Voz",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7pvIpDrzGG",
-  "publico": null,
-  "produto": "shopee:41636662273",
-  "preco": 61.9,
-  "shopee": [
-   1730155726,
-   41636662273
-  ],
-  "cupom": null
- },
- "3291336": {
-  "quando": "2026-12-03T14:03:18.925430",
-  "titulo": "Conjunto Masculino Infantil Verão Silk Speed Tam 2 a 14",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/7fbsd07id4",
-  "publico": "masculino",
-  "produto": "shopee:18799880984",
-  "preco": 29.9,
-  "shopee": [
-   457624450,
-   18799880984
-  ],
-  "cupom": null
  },
  "3291385": {
   "quando": "2026-12-03T14:30:38.590475",
@@ -22035,15 +21995,7 @@
   "shopee": [
    1778671572,
    58209819604
-  ],
-  "msg": "Psrg4TfkVIrAIRE-wiEBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psrg4TfkVIrAIRE-wiEBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsoMpMYTwS_ee1o-110Bq53iqHP95g-Cz0"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*🔥Triciclo Infantil Elétrico Drift 350W LED Bluetooth 3 Velocidades Kart Criança Kit Proteção*\n\nDe ~R$2547~\nA partir de *R$1299* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/2VuTXOanxd",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mqfxmslevm68cb",
-  "conferido": "2027-01-01T12:33:08.491848"
+  ]
  },
  "3366337": {
   "quando": "2026-12-30T14:02:13.453349",
@@ -22053,14 +22005,6 @@
   "produto": "MLB65191731",
   "preco": 78.99,
   "cupom": null,
-  "msg": "Pso.QyyNQXRlBQo-wp0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Pso.QyyNQXRlBQo-wp0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pso.mwwzsYwuIQM-10IBq53iqHP95g-Cz4"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Cadeira de Praia Dobrável em Alumínio Botafogo para Lazer*\n\nDe ~R$184~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aSVn9f\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_652680-MLA105752502092_022026-P.webp",
-  "conferido": "2026-12-31T09:34:01.497258",
   "encerrada": "2026-12-31T09:34:15.459967"
  },
  "shopee:22494553033": {
@@ -24580,7 +24524,7 @@
   },
   "texto": "*Vestido Feminino Lisa Alçinha Soltinho verão praia Babado Chiki Elegante Lindo Blusa Luxo Moderno 2026*\n\nDe ~R$54~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvJ6GPi6Z",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvm8ejp1c741fa",
-  "conferido": "2027-01-02T11:03:17.550185"
+  "conferido": "2027-01-02T14:03:18.462098"
  },
  "3370342": {
   "quando": "2027-01-02T08:02:34.545624",
@@ -24596,7 +24540,8 @@
    "120363411869793766@newsletter": "PsrUP618CWvuDeM-1.ABq53iqHP95g-C8E"
   },
   "texto": "*Sutiã Nayane Rodrigues Tomara Que Caia Bojo Feminino*\n\nDe ~R$120~\nPor *R$68* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2y4AL3Q\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611575-MLB120951098307_112026-P.webp"
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_611575-MLB120951098307_112026-P.webp",
+  "conferido": "2027-01-02T14:03:18.712698"
  },
  "shopee:58253865327": {
   "quando": "2027-01-02T08:30:49.495320",
@@ -24811,7 +24756,8 @@
    "120363411869793766@newsletter": "Psra5p6.bUeeZY0-1.sBq53iqHP95g-C8w"
   },
   "texto": "*100 peças /Rolo Pano De Limpeza Reutilizável Absorvente Água Preguiçoso Seco Lavável Toalha De Papel*\n\nDe ~R$49~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJzFmoNeU",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yk-miak9picqubr18"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yk-miak9picqubr18",
+  "conferido": "2027-01-02T14:03:17.907222"
  },
  "shopee:58267474013": {
   "quando": "2027-01-02T11:02:10.644011",
@@ -24831,7 +24777,8 @@
    "120363411869793766@newsletter": "PsoJyE008fstLZA-1x4Bq53iqHP95g-C80"
   },
   "texto": "*Bule De Inox Para Café Chá leite 280ml 420ml 550ml Cafeteira Leiteira Multiuso  Elegante Com Alça Imperial Com Tampa*\n\nDe ~R$41~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEjUzQlAF",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mso0xvmdeupsba"
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mso0xvmdeupsba",
+  "conferido": "2027-01-02T14:03:18.228327"
  },
  "shopee:23394846845": {
   "quando": "2027-01-02T11:30:55.116462",
@@ -25032,5 +24979,45 @@
   },
   "texto": "*2 pçs Protetor Solar Lateral para Carro Adesão Eletrostática Sem Ventosa UV*\n\nDe ~R$29~\nA partir de *R$20* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/4qIT4NlNbk",
   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-ml7wat9wrtvq2a"
+ },
+ "shopee:51070134170": {
+  "quando": "2027-01-02T14:00:58.929744",
+  "titulo": "Kit Sachê Friskies Sachê para Gatos Ração Úmida para Gatos Sachê 15 Unidades Sabores Friskies Sachê",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/20yHj8vlIh",
+  "publico": null,
+  "produto": "shopee:51070134170",
+  "preco": 32.4,
+  "shopee": [
+   1194006916,
+   51070134170
+  ],
+  "msg": "Psqpld2WUKemjEI-wssBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psqpld2WUKemjEI-wssBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PspoH4ax6APdTx8-16IBq53iqHP95g-C9g"
+  },
+  "texto": "*Kit Sachê Friskies Sachê para Gatos Ração Úmida para Gatos Sachê 15 Unidades Sabores Friskies Sachê*\n\nDe ~R$60~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/20yHj8vlIh",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-muw83ws92bk684"
+ },
+ "shopee:58214454194": {
+  "quando": "2027-01-02T14:02:09.471326",
+  "titulo": "LYNKALAT Ventilador Teto com Luz LED e Controle Remoto - Silencioso, 6 Velocidades, Design Inovador",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/908245XQN6",
+  "publico": null,
+  "produto": "shopee:58214454194",
+  "preco": 349.0,
+  "shopee": [
+   1824020058,
+   58214454194
+  ],
+  "msg": "PsrAKh5CzPSwig0-wr0Bq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsrAKh5CzPSwig0-wr0Bq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psp4tJ0owQrVxyo-17UBq53iqHP95g-C9k"
+  },
+  "texto": "*LYNKALAT Ventilador Teto com Luz LED e Controle Remoto - Silencioso, 6 Velocidades, Design Inovador*\n\nDe ~R$793~\nPor *R$349* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/908245XQN6",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mqskath94feo44"
  }
 }
