@@ -1,47 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T10:30:31.908365",
+  "quando": "2027-01-02T11:00:30.755277",
   "titulo": "ultima rodada da nuvem"
- },
- "cupom:CORREPROMELI25": {
-  "quando": "2026-12-03T11:00:37.927904",
-  "titulo": "25% OFF em produtos selecionados com cupom Mercado Livre",
-  "id": "73089",
-  "publicado": "2026-12-02T13:06:38-03:00",
-  "ate": "2026-12-31T23:59:59-0300"
- },
- "3290712": {
-  "quando": "2026-12-03T11:01:44.402523",
-  "titulo": "Kit 20 Moldes Desenhos MDF 11x11cm",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/8pnpofuh2Y",
-  "publico": null,
-  "produto": "shopee:58270746345",
-  "preco": 15.85,
-  "shopee": [
-   475664959,
-   58270746345
-  ],
-  "cupom": null
- },
- "3290723": {
-  "quando": "2026-12-03T11:02:56.474596",
-  "titulo": "Copo Termico Quente e Frio com Tampa 473ml Verde Fox Stainless",
-  "loja": "shopee"
- },
- "3290743": {
-  "quando": "2026-12-03T11:02:57.783533",
-  "titulo": "Copo Térmico Fox 473ml Quente e Frio",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/4qHh3PL6MQ",
-  "publico": null,
-  "produto": "shopee:19199665418",
-  "preco": 20.95,
-  "shopee": [
-   1388709282,
-   19199665418
-  ],
-  "cupom": null
  },
  "3290828": {
   "quando": "2026-12-03T11:30:31.935408",
@@ -22058,14 +22018,6 @@
    675760682,
    52410060223
   ],
-  "msg": "Psp2H57o1ENdLR4-wucBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psp2H57o1ENdLR4-wucBq53jF1LjNQ",
-   "120363411869793766@newsletter": "Psrp99TVxj8v.qQ-11MBq53iqHP95g-Cy8"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Short Plus Size Feminino Cintura Alta Bermuda Linho Premium G1 G2 G3*\n\nA partir de *R$30* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/40jH7pmz9p",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mnx85buikf7k91",
-  "conferido": "2026-12-30T17:03:31.659502",
   "encerrada": "2026-12-30T17:03:46.295912"
  },
  "3363689": {
@@ -22075,15 +22027,7 @@
   "publico": null,
   "produto": "MLB5619964070",
   "preco": 217.85,
-  "cupom": null,
-  "msg": "Psq7HlXNakrX8Fg-wnkBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "Psq7HlXNakrX8Fg-wnkBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PspQHLdv79Ft4VA-13YBq53iqHP95g-CzA"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tenda De Praia Compacta Leve Gazebo Proteção Solar C/ Bolsa*\n\nDe ~R$347~\nPor *R$218* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1YopR44\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_978994-MLB106427314381_022026-P.webp",
-  "conferido": "2027-01-01T10:33:27.300970"
+  "cupom": null
  },
  "cupom:OFERTANAMAO30": {
   "quando": "2026-12-30T11:30:35.742941",
@@ -23184,7 +23128,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 3 Camisetas Hering Masculino Branco*\n\nDe ~R$159~\nPor *R$74* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2KisVB2\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_735167-MLB101057985114_122025-P.webp",
-  "conferido": "2027-01-01T22:30:49.135297"
+  "conferido": "2027-01-02T11:03:20.565292"
  },
  "shopee:58254242708": {
   "quando": "2026-12-31T12:31:18.217083",
@@ -23222,7 +23166,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 6 Cuecas Boxer Lupo Poliamida Sem Costura Box Microfibra*\n\nDe ~R$299~\nPor *R$150* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1aXDXnV\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.webp",
-  "conferido": "2027-01-01T22:30:53.821270"
+  "conferido": "2027-01-02T11:03:25.487569"
  },
  "shopee:23598880061": {
   "quando": "2026-12-31T13:01:13.570879",
@@ -23261,7 +23205,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Relógio Feminino Dourado Xufeng Prova D'água + Estojo Luxo*\n\nDe ~R$150~\nPor *R$97* 🔥\n\n👉 *Pegar promoção:* https://meli.la/15eJC7k",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662372-MLB124803566067_122026-P.webp",
-  "conferido": "2027-01-01T22:30:58.644749"
+  "conferido": "2027-01-02T11:03:30.566265"
  },
  "shopee:58272795381": {
   "quando": "2026-12-31T13:31:15.897948",
@@ -23648,7 +23592,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Chinelo De Dedo Feminino Casual Verão Estampa Praia Tropical*\n\nDe ~R$39~\nPor *R$26* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1uEGXX1",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_982691-MLB112327106398_062026-P.webp",
-  "conferido": "2027-01-01T22:30:51.495276"
+  "conferido": "2027-01-02T11:03:23.016800"
  },
  "shopee:22393669273": {
   "quando": "2026-12-31T19:01:22.199344",
@@ -23686,7 +23630,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Refletor Led 200w Holofote Bivolt Prova D'água Cor Branco Frio 6500k*\n\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2yWGDMT\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_993375-MLA112854255007_062026-P.webp",
-  "conferido": "2027-01-01T22:30:56.180797"
+  "conferido": "2027-01-02T11:03:27.957248"
  },
  "shopee:58258051922": {
   "quando": "2026-12-31T19:31:14.767501",
@@ -23997,7 +23941,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 2 Camisetas Oversized Masculina Lisa Algodão*\n\nDe ~R$63~\nPor *R$55* 🔥\n\n🎟️ Cupom: *OFERTAS35*\n💸 Com o cupom: *R$36*\n\n👉 *Pegar promoção:* https://meli.la/1a3NEg1",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_634693-MLB114504011392_082026-P.webp",
-  "conferido": "2027-01-01T22:30:46.669069"
+  "conferido": "2027-01-02T11:03:17.919410"
  },
  "shopee:58216709235": {
   "quando": "2027-01-01T10:01:17.434141",
@@ -24858,7 +24802,8 @@
    "120363411869793766@newsletter": "Psqnw9ihg07JLwM-1wQBq53iqHP95g-C8A"
   },
   "texto": "*Vestido Feminino Lisa Alçinha Soltinho verão praia Babado Chiki Elegante Lindo Blusa Luxo Moderno 2026*\n\nDe ~R$54~\nA partir de *R$28* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvJ6GPi6Z",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvm8ejp1c741fa"
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvm8ejp1c741fa",
+  "conferido": "2027-01-02T11:03:17.550185"
  },
  "3370342": {
   "quando": "2027-01-02T08:02:34.545624",
@@ -25065,5 +25010,45 @@
   },
   "texto": "*Rastreador GPS Veicular 4G com App em Tempo Real | Ideal para Frotas, Carro, Moto, Caminhão e Veículos Elétricos*\n\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TyiZ59\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957300-MLA104155632809_012026-P.webp"
+ },
+ "shopee:58251969064": {
+  "quando": "2027-01-02T11:00:55.748918",
+  "titulo": "100 peças /Rolo Pano De Limpeza Reutilizável Absorvente Água Preguiçoso Seco Lavável Toalha De Papel",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/AAJzFmoNeU",
+  "publico": null,
+  "produto": "shopee:58251969064",
+  "preco": 20.99,
+  "shopee": [
+   1270301055,
+   58251969064
+  ],
+  "msg": "PspFZI2KaA4WfAM-wiIBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PspFZI2KaA4WfAM-wiIBq53jF1LjNQ",
+   "120363411869793766@newsletter": "Psra5p6.bUeeZY0-1.sBq53iqHP95g-C8w"
+  },
+  "texto": "*100 peças /Rolo Pano De Limpeza Reutilizável Absorvente Água Preguiçoso Seco Lavável Toalha De Papel*\n\nDe ~R$49~\nA partir de *R$21* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/AAJzFmoNeU",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yk-miak9picqubr18"
+ },
+ "shopee:58267474013": {
+  "quando": "2027-01-02T11:02:10.644011",
+  "titulo": "Bule De Inox Para Café Chá leite 280ml 420ml 550ml Cafeteira Leiteira Multiuso  Elegante Com Alça Imperial Com Tampa",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/5LEjUzQlAF",
+  "publico": null,
+  "produto": "shopee:58267474013",
+  "preco": 21.5,
+  "shopee": [
+   1249020836,
+   58267474013
+  ],
+  "msg": "Psq5obe5bIeYrDc-wmsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "Psq5obe5bIeYrDc-wmsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsoJyE008fstLZA-1x4Bq53iqHP95g-C80"
+  },
+  "texto": "*Bule De Inox Para Café Chá leite 280ml 420ml 550ml Cafeteira Leiteira Multiuso  Elegante Com Alça Imperial Com Tampa*\n\nDe ~R$41~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5LEjUzQlAF",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mso0xvmdeupsba"
  }
 }
