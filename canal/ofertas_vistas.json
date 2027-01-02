@@ -1,46 +1,7 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T10:00:31.706191",
+  "quando": "2027-01-02T10:30:31.908365",
   "titulo": "ultima rodada da nuvem"
- },
- "3286738": {
-  "quando": "2026-12-03T10:30:31.462741",
-  "titulo": "Camiseta Fusca 53 Herbie Vintage Unissex | Camisa Carro Clássico Volkswagen Estampa Exclusiva Fusca",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/2LaM2aKMsf",
-  "publico": "masculino",
-  "produto": "shopee:23799196672",
-  "preco": 19.99,
-  "shopee": [
-   1571321922,
-   23799196672
-  ],
-  "cupom": null
- },
- "3289985": {
-  "quando": "2026-12-03T10:31:48.385950",
-  "titulo": "Smart TV 50 4K TCL P7L QLED Google 120Hz",
-  "loja": "shopee",
-  "link": "https://s.shopee.com.br/W8hrIyf5D",
-  "publico": null,
-  "produto": "shopee:28945469566",
-  "preco": 2109.9,
-  "shopee": [
-   1343318906,
-   28945469566
-  ],
-  "cupom": null,
-  "encerrada": "2026-12-03T17:33:00.875327"
- },
- "3286999": {
-  "quando": "2026-12-03T10:31:45.412919",
-  "titulo": "Vinho Chileno Tinto Seco Casillero Del Diablo Cabernet Sauvignon 375ml",
-  "loja": "shopee"
- },
- "3290607": {
-  "quando": "2026-12-03T10:31:46.548006",
-  "titulo": "Cadeira Roma em Polipropileno para Sala de Jantar e Cozinha Design Moderno Branco Suporta até 120kg",
-  "loja": "shopee"
  },
  "cupom:CORREPROMELI25": {
   "quando": "2026-12-03T11:00:37.927904",
@@ -22074,15 +22035,7 @@
   "shopee": [
    1636434489,
    19599890018
-  ],
-  "msg": "PsplXWYobI26NPk-wj0Bq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsplXWYobI26NPk-wj0Bq53jF1LjNQ",
-   "120363411869793766@newsletter": "Pspij1GpHyPPOyc-128Bq53iqHP95g-Cy0"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Escova Elétrica de Limpeza 5 em 1 Sem Fio Recarregável Multiuso para Cozinha Banheiro Azulejo*\n\nDe ~R$70~\nPor *R$32* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5AvETtHwHM",
-  "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj98stjusbnq22",
-  "conferido": "2027-01-01T09:04:19.997847"
+  ]
  },
  "3363718": {
   "quando": "2026-12-30T10:32:26.455624",
@@ -22091,15 +22044,7 @@
   "publico": null,
   "produto": "MLB6160490738",
   "preco": 356.67,
-  "cupom": null,
-  "msg": "PsoIBxmnBBvFdTo-wkIBq53jF1LjNQ",
-  "msgs": {
-   "120363413729895221@g.us": "PsoIBxmnBBvFdTo-wkIBq53jF1LjNQ",
-   "120363411869793766@newsletter": "PsqW_TLL2meYEV0-1ysBq53iqHP95g-Cy4"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Sofá Cama 2 Lugares Inflável Camping Casa Praia 160kg Bege*\n\nDe ~R$426~\nPor *R$357* 🔥\n\n👉 *Pegar promoção:* https://meli.la/1PXTyfM\n\nLoja oficial no MELI!",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_935379-MLB104558297003_012026-P.webp",
-  "conferido": "2026-12-31T20:54:05.217760"
+  "cupom": null
  },
  "shopee:52410060223": {
   "quando": "2026-12-30T11:01:42.008299",
@@ -23157,7 +23102,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 4 Camiseta Dry-fit Sandrini Masculina Academia Caminhada*\n\nDe ~R$135~\nPor *R$70* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2pae6io\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.webp",
-  "conferido": "2027-01-01T22:00:52.078110"
+  "conferido": "2027-01-02T10:33:29.106825"
  },
  "shopee:22994015007": {
   "quando": "2026-12-31T11:31:16.205554",
@@ -23201,7 +23146,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Tomada Dupla 10a Com Usb E Usb-c Bivolt 4 Em 1 Branca - Contaty*\n\nDe ~R$39~\nPor *R$29* 🔥\n\n🎟️ Cupom: *LEVEAGORA35* (35% OFF, até R$500)\n💸 Com o cupom: *R$19*\n\n👉 *Pegar promoção:* https://meli.la/257mtRm\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845107-MLA113593121595_062026-P.webp",
-  "conferido": "2027-01-01T22:00:54.522643"
+  "conferido": "2027-01-02T10:33:32.205204"
  },
  "shopee:22393504413": {
   "quando": "2026-12-31T12:01:43.911980",
@@ -23627,7 +23572,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Passadeira a Vapor Portátil Vaporizador de Roupas Ferro de Passar Vertical Compacto para Viagem Desamassa Roupas*\n\nDe ~R$149~\nPor *R$79* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QPLta5\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_699024-MLA120377483409_102026-P.webp",
-  "conferido": "2027-01-01T22:00:49.534591"
+  "conferido": "2027-01-02T10:33:25.995785"
  },
  "shopee:18672096501": {
   "quando": "2026-12-31T18:01:00.116189",
@@ -23665,7 +23610,7 @@
   },
   "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Kit 2 Travesseiros Ajustáveis Tecido Inteligente Keiko Cor Branco*\n\nDe ~R$159~\nPor *R$100* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2QqMDXU\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_611039-MLA99523887664_122025-P.webp",
-  "conferido": "2027-01-01T22:00:56.972474"
+  "conferido": "2027-01-02T10:33:35.077799"
  },
  "shopee:48214927406": {
   "quando": "2026-12-31T18:30:54.464689",
@@ -24545,7 +24490,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit Com 3 Cuecas Boxer  Algodão Cotton Usee Brasil*\n\nPor *R$30* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2zKb93a\n\nLoja oficial no MELI!",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_824888-MLB97100501403_112025-P.webp",
-  "conferido": "2027-01-01T22:00:46.909129"
+  "conferido": "2027-01-02T10:33:23.003479"
  },
  "shopee:20420779647": {
   "quando": "2027-01-01T15:50:55.745191",
@@ -24583,7 +24528,7 @@
   },
   "texto": "🎆 *FELIZ ANO NOVO*\n\n*Kit 3 Camisetas Térmicas Masculina Térmica Proteção Solauv50*\n\nPor *R$46* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2CSoZ2K",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_684866-MLB111932114311_052026-P.webp",
-  "conferido": "2027-01-01T22:00:59.465584"
+  "conferido": "2027-01-02T10:33:38.037618"
  },
  "shopee:53368701386": {
   "quando": "2027-01-01T16:30:54.480986",
@@ -25084,5 +25029,41 @@
   },
   "texto": "*Lustre Pendente Moderna Led,luminaria Dourado Redondo Sala*\n\nDe ~R$169~\nPor *R$76* 🔥\n\n🎟️ Cupom: *ACHEINOMELI*\n\n👉 *Pegar promoção:* https://meli.la/1fXnVVA",
   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762811-MLB91071468801_082025-P.webp"
+ },
+ "shopee:23699488417": {
+  "quando": "2027-01-02T10:30:58.213411",
+  "titulo": "Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint",
+  "loja": "shopee",
+  "link": "https://s.shopee.com.br/60UQG4Y5Ps",
+  "publico": null,
+  "produto": "shopee:23699488417",
+  "preco": 56.99,
+  "shopee": [
+   967211054,
+   23699488417
+  ],
+  "msg": "PsoJ3DUJeqSaox4-whsBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsoJ3DUJeqSaox4-whsBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqEwyDqnSiIccs-19ABq53iqHP95g-C8o"
+  },
+  "texto": "*Filamento PETG 1kg 1.75mm Para Impressora 3D Alta Resistência Baixo Empenamento Masterprint*\n\nDe ~R$109~\nA partir de *R$57* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/60UQG4Y5Ps",
+  "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mwu21tc55sebb6"
+ },
+ "3368333": {
+  "quando": "2027-01-02T10:32:15.205073",
+  "titulo": "Rastreador Gps Veicular 4g Com App Em Tempo Real | Ideal Para Frotas, Carro, Moto, Caminhão E Veículos Elétricos",
+  "link": "https://meli.la/2TyiZ59",
+  "publico": null,
+  "produto": "MLB63990262",
+  "preco": 62.95,
+  "cupom": null,
+  "msg": "PsqCKfOZYKBwuKY-wrUBq53jF1LjNQ",
+  "msgs": {
+   "120363413729895221@g.us": "PsqCKfOZYKBwuKY-wrUBq53jF1LjNQ",
+   "120363411869793766@newsletter": "PsqfXuScNgpYuKY-16wBq53iqHP95g-C8s"
+  },
+  "texto": "*Rastreador GPS Veicular 4G com App em Tempo Real | Ideal para Frotas, Carro, Moto, Caminhão e Veículos Elétricos*\n\nPor *R$63* 🔥\n\n👉 *Pegar promoção:* https://meli.la/2TyiZ59\n\nLoja oficial no MELI!",
+  "imagem": "https://http2.mlstatic.com/D_NQ_NP_957300-MLA104155632809_012026-P.webp"
  }
 }

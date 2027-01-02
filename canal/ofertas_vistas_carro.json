@@ -1,6 +1,6 @@
 {
  "rodada:nuvem": {
-  "quando": "2027-01-02T10:03:33.189746",
+  "quando": "2027-01-02T10:33:41.896695",
   "titulo": "ultima rodada da nuvem"
  },
  "3306583": {
@@ -1947,17 +1947,23 @@
   "conferido": "2027-01-02T08:35:22.816567"
  },
  "shopee:58272113065": {
-  "quando": "2026-12-29T19:04:03.003589",
+  "quando": "2027-01-02T10:34:04.606355",
   "titulo": "Painel Guarda Sol Proteção Solar Uv Para-brisa Carro",
   "loja": "shopee",
-  "link": "https://s.shopee.com.br/9KkmPs4ABE",
+  "link": "https://s.shopee.com.br/Lq3Vs5rzE",
   "publico": null,
   "produto": "shopee:58272113065",
   "preco": 21.99,
   "shopee": [
    1936844765,
    58272113065
-  ]
+  ],
+  "msg": "PspPN0bMAInkVsU-wh4Bq53n_rQM5A",
+  "msgs": {
+   "120363434791668964@g.us": "PspPN0bMAInkVsU-wh4Bq53n_rQM5A"
+  },
+  "texto": "*Painel Guarda Sol Proteção Solar Uv Para-brisa Carro*\n\nDe ~R$49~\nPor *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/Lq3Vs5rzE",
+  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mv21szs3ffnuf6"
  },
  "shopee:56217949695": {
   "quando": "2027-01-01T20:31:07.646456",
@@ -2009,14 +2015,7 @@
   "shopee": [
    1654808008,
    58265860706
-  ],
-  "msg": "PsoJqd6XTIQIlFw-wm4Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "PsoJqd6XTIQIlFw-wm4Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Protetor Solar Dobrável para Para-brisa Carro com Proteção UV Térmica Refletiva*\n\nDe ~R$48~\nA partir de *R$22* 🔥\n\n👉 *Pegar promoção:* https://s.shopee.com.br/5qAvFJphrm",
-  "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mroa1r61ubr938",
-  "conferido": "2027-01-01T08:06:12.243253"
+  ]
  },
  "shopee:58223156992": {
   "quando": "2026-12-30T11:35:42.974875",
@@ -2566,14 +2565,7 @@
    "id": null,
    "publicado": null,
    "ate": null
-  },
-  "msg": "Pso8NoCGPeF9Y5g-ws8Bq53n_rQM5A",
-  "msgs": {
-   "120363434791668964@g.us": "Pso8NoCGPeF9Y5g-ws8Bq53n_rQM5A"
-  },
-  "texto": "🥂 *ACHADOS DE ANO NOVO*\n\n*Pulverizador Elétrico Snow Foam para Carro, Moto e Jardim – 2 L*\n\nDe ~R$99~\nPor *R$89* 🔥\n\n🎟️ Cupom: *VALEAGORA35*\n💸 Com o cupom: *R$57*\n\n👉 *Pegar promoção:* https://meli.la/2rTWCNE",
-  "imagem": "https://http2.mlstatic.com/D_NQ_NP_746190-MLA116818615537_082026-P.webp",
-  "conferido": "2027-01-01T08:35:53.283437"
+  }
  },
  "3364978": {
   "quando": "2026-12-30T12:03:36.775783",
